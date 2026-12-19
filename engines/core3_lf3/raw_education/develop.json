@@ -1,0 +1,47 @@
+{
+  "lessons": [
+    {
+      "op": "quotient",
+      "a": "raw.delay4",
+      "name": "raw.delay4.q"
+    },
+    {
+      "op": "compose",
+      "a": "raw.delay4.q",
+      "b": "raw.delay4.q",
+      "name": "raw.path"
+    },
+    {
+      "op": "quotient",
+      "a": "raw.path",
+      "name": "raw.observed"
+    },
+    {
+      "op": "reverse",
+      "a": "raw.observed",
+      "name": "raw.reflected"
+    },
+    {
+      "op": "compose",
+      "a": "raw.observed",
+      "b": "raw.reflected",
+      "name": "raw.shared"
+    },
+    {
+      "op": "quotient",
+      "a": "raw.shared",
+      "name": "raw.shared.q"
+    },
+    {
+      "op": "compose",
+      "a": "raw.shared.q",
+      "b": "raw.observed",
+      "name": "raw.expanded"
+    },
+    {
+      "op": "quotient",
+      "a": "raw.expanded",
+      "name": "raw.syntax"
+    }
+  ]
+}

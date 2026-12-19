@@ -1,0 +1,6 @@
+:new
+:sequence markov 2 s
+:learn
+:read lecture/data/markov_train.txt
+:freeze
+:test lecture/data/markov_validation.txt

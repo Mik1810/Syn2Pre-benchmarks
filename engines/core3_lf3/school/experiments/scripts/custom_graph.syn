@@ -1,0 +1,5 @@
+# Teach the supplied transition relation, then examine bounded queries.
+:school-fit-graph student.graph school/experiments/data/graph_edges.json
+:school-search student.graph 0 3 4
+:school-search student.graph 0 3 2
+:school-search student.graph 3 0 5

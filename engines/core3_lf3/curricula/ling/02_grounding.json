@@ -1,0 +1,11 @@
+{"lessons":[
+["ground","Alice likes tea.","assert","likes","alice","tea"],
+["ground","Bob likes coffee.","assert","likes","bob","coffee"],
+["ground","What does Alice like?","ask_object","likes","alice","?"],
+["ground","What does Bob like?","ask_object","likes","bob","?"],
+["ground","Who likes tea?","ask_subject","likes","?","tea"],
+["ground","Who likes coffee?","ask_subject","likes","?","coffee"],
+["express","Alice likes tea.","answer","likes","alice","tea"],
+["express","Bob likes coffee.","answer","likes","bob","coffee"],
+["express","I recorded that Alice likes tea.","ack","likes","alice","tea"],
+["express","I recorded that Bob likes coffee.","ack","likes","bob","coffee"]]}

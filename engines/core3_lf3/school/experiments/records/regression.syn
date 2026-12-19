@@ -1,0 +1,6 @@
+:new
+:educate regression
+:read school/experiments/data/sine_train.csv header=true
+:freeze
+:test school/experiments/data/sine_test.csv header=true
+0.35 ?

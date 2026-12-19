@@ -1,0 +1,26 @@
+[
+  {
+    "id": "csv_iris",
+    "title": "Custom / CSV classifier",
+    "description": "Train, validate, and predict from numeric CSV files",
+    "script": "scripts/csv_iris.syn"
+  },
+  {
+    "id": "scalar_regression",
+    "title": "Custom / Scalar regression",
+    "description": "Fit continuous targets with graded completion",
+    "script": "scripts/scalar_regression.syn"
+  },
+  {
+    "id": "integer_sequence",
+    "title": "Custom / Integer predictor",
+    "description": "Learn separate integer episodes; predict and complete",
+    "script": "scripts/integer_sequence.syn"
+  },
+  {
+    "id": "custom_graph",
+    "title": "Custom / State navigation",
+    "description": "Supply a directed transition relation and query horizons",
+    "script": "scripts/custom_graph.syn"
+  }
+]

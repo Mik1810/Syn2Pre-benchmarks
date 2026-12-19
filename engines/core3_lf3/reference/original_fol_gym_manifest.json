@@ -1,0 +1,584 @@
+[
+  {
+    "name": "syllogism",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "existential_import",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "quantifier_swap_valid",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "quantifier_swap_invalid",
+    "family": "quantified",
+    "expected": "CounterSatisfiable",
+    "tier": "basic"
+  },
+  {
+    "name": "skolem_dependency",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "shadowing",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "free_scope",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "excluded_middle",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "equivalence",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "xor",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "nand",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "nor",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "reverse_imp",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "false_constant",
+    "family": "quantified",
+    "expected": "CounterSatisfiable",
+    "tier": "basic"
+  },
+  {
+    "name": "true_constant",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "nonempty_domain",
+    "family": "equality",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "distinct_not_assumed",
+    "family": "equality",
+    "expected": "CounterSatisfiable",
+    "tier": "basic"
+  },
+  {
+    "name": "constants_not_equal",
+    "family": "equality",
+    "expected": "CounterSatisfiable",
+    "tier": "basic"
+  },
+  {
+    "name": "eq_reflexivity",
+    "family": "equality",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "eq_symmetry",
+    "family": "equality",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "eq_transitivity",
+    "family": "equality",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "eq_congruence",
+    "family": "equality",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "predicate_congruence",
+    "family": "equality",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "equality_in_disjunction",
+    "family": "equality",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "involution",
+    "family": "equality",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "injectivity_not_implied",
+    "family": "equality",
+    "expected": "CounterSatisfiable",
+    "tier": "basic"
+  },
+  {
+    "name": "injectivity",
+    "family": "equality",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "all_equal",
+    "family": "equality",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "not_all_equal",
+    "family": "equality",
+    "expected": "CounterSatisfiable",
+    "tier": "basic"
+  },
+  {
+    "name": "exists_unique",
+    "family": "equality",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "occurs_check",
+    "family": "quantified",
+    "expected": "CounterSatisfiable",
+    "tier": "basic"
+  },
+  {
+    "name": "factoring",
+    "family": "quantified",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "factor_refutation",
+    "family": "quantified",
+    "expected": "Unsatisfiable",
+    "tier": "basic"
+  },
+  {
+    "name": "sat_functions",
+    "family": "equality",
+    "expected": "Satisfiable",
+    "tier": "basic"
+  },
+  {
+    "name": "unsat_reflexive",
+    "family": "equality",
+    "expected": "Unsatisfiable",
+    "tier": "basic"
+  },
+  {
+    "name": "transitive_closure",
+    "family": "recursive",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "nested_functions",
+    "family": "recursive",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "conjunction_join",
+    "family": "recursive",
+    "expected": "Theorem",
+    "tier": "basic"
+  },
+  {
+    "name": "binding_mismatch",
+    "family": "recursive",
+    "expected": "CounterSatisfiable",
+    "tier": "basic"
+  },
+  {
+    "name": "nontransitive",
+    "family": "recursive",
+    "expected": "CounterSatisfiable",
+    "tier": "basic"
+  },
+  {
+    "name": "surjection_not_injection",
+    "family": "equality",
+    "expected": "GaveUp",
+    "tier": "open"
+  },
+  {
+    "name": "exponent_two_commutative",
+    "family": "algebra",
+    "expected": "Theorem",
+    "tier": "challenge"
+  },
+  {
+    "name": "monoid_identity_unique",
+    "family": "algebra",
+    "expected": "Theorem",
+    "tier": "challenge"
+  },
+  {
+    "name": "group_inverse_unique",
+    "family": "algebra",
+    "expected": "Theorem",
+    "tier": "challenge"
+  },
+  {
+    "name": "idempotent_iterate",
+    "family": "algebra",
+    "expected": "Theorem",
+    "tier": "challenge"
+  },
+  {
+    "name": "left_cancel_group",
+    "family": "algebra",
+    "expected": "Theorem",
+    "tier": "challenge"
+  },
+  {
+    "name": "semilattice_absorption",
+    "family": "algebra",
+    "expected": "Theorem",
+    "tier": "challenge"
+  },
+  {
+    "name": "distributivity_example",
+    "family": "algebra",
+    "expected": "Theorem",
+    "tier": "challenge"
+  },
+  {
+    "name": "semigroup_commutativity_invalid",
+    "family": "algebra",
+    "expected": "CounterSatisfiable",
+    "tier": "challenge"
+  },
+  {
+    "name": "chain_00",
+    "family": "generated_chain",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_false_00",
+    "family": "generated_chain",
+    "expected": "CounterSatisfiable",
+    "tier": "generated"
+  },
+  {
+    "name": "graph_00",
+    "family": "generated_graph",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "equality_00",
+    "family": "generated_equality",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_01",
+    "family": "generated_chain",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_false_01",
+    "family": "generated_chain",
+    "expected": "CounterSatisfiable",
+    "tier": "generated"
+  },
+  {
+    "name": "graph_01",
+    "family": "generated_graph",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "equality_01",
+    "family": "generated_equality",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_02",
+    "family": "generated_chain",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_false_02",
+    "family": "generated_chain",
+    "expected": "CounterSatisfiable",
+    "tier": "generated"
+  },
+  {
+    "name": "graph_02",
+    "family": "generated_graph",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "equality_02",
+    "family": "generated_equality",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_03",
+    "family": "generated_chain",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_false_03",
+    "family": "generated_chain",
+    "expected": "CounterSatisfiable",
+    "tier": "generated"
+  },
+  {
+    "name": "graph_03",
+    "family": "generated_graph",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "equality_03",
+    "family": "generated_equality",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_04",
+    "family": "generated_chain",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_false_04",
+    "family": "generated_chain",
+    "expected": "CounterSatisfiable",
+    "tier": "generated"
+  },
+  {
+    "name": "graph_04",
+    "family": "generated_graph",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "equality_04",
+    "family": "generated_equality",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_05",
+    "family": "generated_chain",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_false_05",
+    "family": "generated_chain",
+    "expected": "CounterSatisfiable",
+    "tier": "generated"
+  },
+  {
+    "name": "graph_05",
+    "family": "generated_graph",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "equality_05",
+    "family": "generated_equality",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_06",
+    "family": "generated_chain",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_false_06",
+    "family": "generated_chain",
+    "expected": "CounterSatisfiable",
+    "tier": "generated"
+  },
+  {
+    "name": "graph_06",
+    "family": "generated_graph",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "equality_06",
+    "family": "generated_equality",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_07",
+    "family": "generated_chain",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_false_07",
+    "family": "generated_chain",
+    "expected": "CounterSatisfiable",
+    "tier": "generated"
+  },
+  {
+    "name": "graph_07",
+    "family": "generated_graph",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "equality_07",
+    "family": "generated_equality",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_08",
+    "family": "generated_chain",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_false_08",
+    "family": "generated_chain",
+    "expected": "CounterSatisfiable",
+    "tier": "generated"
+  },
+  {
+    "name": "graph_08",
+    "family": "generated_graph",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "equality_08",
+    "family": "generated_equality",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_09",
+    "family": "generated_chain",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_false_09",
+    "family": "generated_chain",
+    "expected": "CounterSatisfiable",
+    "tier": "generated"
+  },
+  {
+    "name": "graph_09",
+    "family": "generated_graph",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "equality_09",
+    "family": "generated_equality",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_10",
+    "family": "generated_chain",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_false_10",
+    "family": "generated_chain",
+    "expected": "CounterSatisfiable",
+    "tier": "generated"
+  },
+  {
+    "name": "graph_10",
+    "family": "generated_graph",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "equality_10",
+    "family": "generated_equality",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_11",
+    "family": "generated_chain",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "chain_false_11",
+    "family": "generated_chain",
+    "expected": "CounterSatisfiable",
+    "tier": "generated"
+  },
+  {
+    "name": "graph_11",
+    "family": "generated_graph",
+    "expected": "Theorem",
+    "tier": "generated"
+  },
+  {
+    "name": "equality_11",
+    "family": "generated_equality",
+    "expected": "Theorem",
+    "tier": "generated"
+  }
+]

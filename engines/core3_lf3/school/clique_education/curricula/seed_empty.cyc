@@ -1,0 +1,2 @@
+seed.begin * copy empty - best seed.score
+seed.score * size best - bestscore search.fetch

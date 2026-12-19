@@ -1,0 +1,15 @@
+{
+  "name": "General first-order mathematics gym",
+  "type": "operational school; implemented inference rules, not learned rules",
+  "architecture": "SynPre 2.1, exact bipolar joins and clause selection",
+  "lessons": [
+    {"name": "Terms", "exercises": ["binding_mismatch", "occurs_check", "nested_functions"]},
+    {"name": "Quantifiers", "exercises": ["existential_import", "quantifier_swap_valid", "quantifier_swap_invalid", "skolem_dependency", "shadowing"]},
+    {"name": "Logical connectives", "exercises": ["excluded_middle", "equivalence", "xor", "nand", "nor", "reverse_imp"]},
+    {"name": "First-order inference", "exercises": ["factoring", "factor_refutation", "conjunction_join", "transitive_closure"]},
+    {"name": "Equality and algebra", "exercises": ["eq_congruence", "exists_unique", "exponent_two_commutative", "left_cancel_group", "group_inverse_unique", "semilattice_absorption"]},
+    {"name": "Epistemic boundaries", "exercises": ["distinct_not_assumed", "occurs_check", "surjection_not_injection"]}
+  ],
+  "evaluation": "See manifest.json. Expected labels are evaluation metadata only. Solver receives TPTP problem files, not this curriculum manifest or labels.",
+  "research_seed": null
+}

@@ -1,0 +1,8 @@
+:new
+:relation wine r* s
+:learn
+:read lecture/data/wine_train_raw.csv header=true
+:freeze
+:observation
+:test lecture/data/wine_validation_raw.csv header=true
+:test lecture/data/wine_test_raw.csv header=true

@@ -1,0 +1,1262 @@
+{
+  "count": 120,
+  "modules": [
+    "control_language.py",
+    "unified_lab.py",
+    "syn2lab.py",
+    "observations.py",
+    "school/bench.py",
+    "school/custom.py",
+    "linguistic.py",
+    "recursive_linguistic.py",
+    "multilingual.py",
+    "assimilation.py",
+    "lesson_console.py",
+    "raw_stream.py",
+    "syn2_terminal.py"
+  ],
+  "names": [
+    ":ac-correct",
+    ":ac-help",
+    ":ac-load",
+    ":ac-observe",
+    ":ac-parse",
+    ":ac-say",
+    ":ac-status",
+    ":assimilate",
+    ":complete",
+    ":compose",
+    ":context",
+    ":converge",
+    ":cycle",
+    ":dyad-converge",
+    ":dyad-cycle",
+    ":dyad-last",
+    ":dyad-learn",
+    ":dyad-next",
+    ":dyad-pair",
+    ":dyad-query",
+    ":dyad-settings",
+    ":dyad-status",
+    ":dyad-text",
+    ":educate",
+    ":execute",
+    ":feedback",
+    ":freeze",
+    ":grid",
+    ":help",
+    ":inference",
+    ":inspect",
+    ":learn",
+    ":ling-correct",
+    ":ling-express",
+    ":ling-generate",
+    ":ling-ground",
+    ":ling-help",
+    ":ling-load",
+    ":ling-pair",
+    ":ling-say",
+    ":ling-status",
+    ":ling-understand",
+    ":load",
+    ":machine",
+    ":merge",
+    ":ml-accept",
+    ":ml-alias",
+    ":ml-assist",
+    ":ml-chat",
+    ":ml-help",
+    ":ml-learn",
+    ":ml-lex",
+    ":ml-load",
+    ":ml-omw",
+    ":ml-pair",
+    ":ml-query",
+    ":ml-retract",
+    ":ml-say",
+    ":ml-status",
+    ":ml-teach",
+    ":ml-translate",
+    ":new",
+    ":objects",
+    ":observation",
+    ":quit",
+    ":quotient",
+    ":raw-check",
+    ":raw-help",
+    ":raw-learn",
+    ":raw-mask",
+    ":raw-next",
+    ":raw-text",
+    ":read",
+    ":rec-create",
+    ":rec-equivalents",
+    ":rec-generate",
+    ":rec-help",
+    ":rec-load",
+    ":rec-parse",
+    ":rec-say",
+    ":rec-status",
+    ":rec-teach",
+    ":regulate",
+    ":relation",
+    ":restore",
+    ":reverse",
+    ":save",
+    ":school-bench",
+    ":school-classify",
+    ":school-clique",
+    ":school-clique-educate",
+    ":school-clique-solve",
+    ":school-demo",
+    ":school-digit",
+    ":school-digits",
+    ":school-episode",
+    ":school-fit",
+    ":school-fit-graph",
+    ":school-fit-regression",
+    ":school-fit-sequence",
+    ":school-help",
+    ":school-iris",
+    ":school-next",
+    ":school-path",
+    ":school-predict",
+    ":school-regress",
+    ":school-search",
+    ":script",
+    ":sequence",
+    ":serial-help",
+    ":serial-learn",
+    ":serial-query",
+    ":serial-run",
+    ":start",
+    ":status",
+    ":step",
+    ":stop",
+    ":study",
+    ":test",
+    ":use"
+  ],
+  "groups": [
+    {
+      "title": "Lifecycle, inspection and execution",
+      "intro": "These commands manage the machine or the local session. They do not depend on a particular competence.",
+      "entries": [
+        {
+          "syntax": ":new",
+          "effect": "Replace the live native OS with an empty one, clear observation schemas/context, trace, episode and active probe. Architecture selection and dyad settings are retained. The live checkpoint is updated; separately saved files are untouched. Destructive to unsaved live memory.",
+          "output": "Newborn created.",
+          "example": ":new",
+          "names": [
+            ":new"
+          ]
+        },
+        {
+          "syntax": ":status",
+          "effect": "Inspect native OS objects, construction history, core ticks/audit, regulator state and background progress. No education.",
+          "output": "Structured machine summary.",
+          "example": ":status",
+          "names": [
+            ":status"
+          ]
+        },
+        {
+          "syntax": ":objects",
+          "effect": "List names, witness counts, encoded endpoint dimensions and provenance.",
+          "output": "Object descriptions.",
+          "example": ":objects",
+          "names": [
+            ":objects"
+          ]
+        },
+        {
+          "syntax": ":inspect NAME",
+          "effect": "Read the full native object NAME, including all witness endpoint arrays, masses, costs and provenance. No decoding of typed symbolic labels unless you use its vocabulary.",
+          "output": "Native Instruction dictionary as plain report.",
+          "example": ":inspect classifier",
+          "names": [
+            ":inspect"
+          ]
+        },
+        {
+          "syntax": ":observation",
+          "effect": "Read active typed relation name, schema, policy, context, declared names and vocabulary.",
+          "output": "Full typed observation-session summary.",
+          "example": ":observation",
+          "names": [
+            ":observation"
+          ]
+        },
+        {
+          "syntax": ":save PATH",
+          "effect": "Write an atomic named checkpoint, including current lab settings and resumable background state when present. Allowed during background execution.",
+          "output": "Saved PATH.",
+          "example": ":save iris_educated.json",
+          "names": [
+            ":save"
+          ]
+        },
+        {
+          "syntax": ":restore PATH",
+          "effect": "Replace current machine from a trusted checkpoint. Restore its saved context and background configuration if present, with stopped or finished background phase; also checkpoint the live path.",
+          "output": "Restored PATH, or error.",
+          "example": ":restore iris_educated.json",
+          "names": [
+            ":restore"
+          ]
+        },
+        {
+          "syntax": ":merge PATH",
+          "effect": "Import native instruction objects from a trusted checkpoint without replacing unequal existing names. Equal collisions are retained; any unequal collision rejects the merge. Does not import session policy or global history.",
+          "output": "Imported and identical counts, names.",
+          "example": ":merge education_library/educated_132.json",
+          "names": [
+            ":merge"
+          ]
+        },
+        {
+          "syntax": ":help",
+          "effect": "Show the complete live command-family syntax summaries. Does not change the machine.",
+          "output": "Plain-text help.",
+          "example": ":help",
+          "names": [
+            ":help"
+          ]
+        },
+        {
+          "syntax": ":script PATH",
+          "effect": "Read a trusted UTF-8 file (max 200,000 bytes), ignore blank/comment lines, execute up to 2,000 command or observation lines serially. Submit alone; nested scripts and background starts rejected. Earlier lines remain effective on failure.",
+          "output": "Completed/failed status, stopping line, per-line results.",
+          "example": ":script school/experiments/records/classification.syn",
+          "names": [
+            ":script"
+          ]
+        },
+        {
+          "syntax": ":load PATH",
+          "effect": "Run the original JSON curriculum format, dictionary with `lessons`; each lesson has `op` and arguments. Supported ops: educate, grid, study, compose, quotient, reverse, assimilate, execute. The OS may replace named objects. This is not a .syn script.",
+          "output": "List of lesson results.",
+          "example": ":load curricula/fol/00_all.json",
+          "names": [
+            ":load"
+          ]
+        },
+        {
+          "syntax": ":start",
+          "effect": "Start or resume a background stream already configured through the advanced dashboard; no arguments. Submit separately. If no configured stream, error.",
+          "output": "Background progress and phase.",
+          "example": ":start",
+          "names": [
+            ":start"
+          ]
+        },
+        {
+          "syntax": ":stop",
+          "effect": "Stop a running background presentation at a sample boundary and checkpoint its resumable state. Does not delete learned memory.",
+          "output": "Background progress and phase.",
+          "example": ":stop",
+          "names": [
+            ":stop"
+          ]
+        },
+        {
+          "syntax": ":quit",
+          "effect": "Terminal only: leave the terminal loop; stop and checkpoint in cleanup. Not a browser/API command, not a script line.",
+          "output": "Process returns.",
+          "example": ":quit",
+          "names": [
+            ":quit"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Uniform observation protocol",
+      "intro": "These are the only commands normally needed for student ML experiments. Every observation is encoded into a native Instruction; the implementation is `observations.py`.",
+      "entries": [
+        {
+          "syntax": ":educate FILE",
+          "effect": "One-argument form: run a trusted .syn educational script. A bare word resolves to `education/observation/WORD.syn`; bundled words are classifier, regression, sequence, xor, transition. A path with .syn is used directly. A file education may appear in an outer experiment script; recursive file education is rejected. No implicit newborn.",
+          "output": "Script status and line results; the education sets the competence/schema and can acquire examples.",
+          "example": ":educate classifier",
+          "names": [
+            ":educate"
+          ]
+        },
+        {
+          "syntax": ":relation NAME LEFT RIGHT [hard=true|false] [temperature=0.1] [readout=mean|map]",
+          "effect": "Declare and select a record relation. LEFT/RIGHT are comma-separated r/s types or r*N/s*N. LEFT alone can be r* or s* for dimension learned from first complete row. A compatible existing name retains witnesses; conflicting schema rejected. Clears context. Default hard=true iff all coordinates symbolic. T must be positive.",
+          "output": "Active schema and witness count. A declaration by itself has no stored witness table.",
+          "example": ":relation myclassifier r*4 s",
+          "names": [
+            ":relation"
+          ]
+        },
+        {
+          "syntax": ":sequence NAME ORDER [r|s] [hard=true|false] [temperature=0.1] [readout=mean|map]",
+          "effect": "Declare and activate a rolling temporal relation of ORDER=1–63 tokens to one next token. Default type s and hard=true. A compatible name retains witnesses; resets context. The user supplies the window order.",
+          "output": "Active schema and witness count.",
+          "example": ":sequence text 3 s",
+          "names": [
+            ":sequence"
+          ]
+        },
+        {
+          "syntax": ":use NAME",
+          "effect": "Select a declared typed relation or a native object with typed provenance. Clears temporal context. Locally stored inference settings retained; defaults for imported typed objects. Ordinary native objects without typed metadata are rejected.",
+          "output": "Active schema and policy.",
+          "example": ":use classifier",
+          "names": [
+            ":use"
+          ]
+        },
+        {
+          "syntax": ":learn",
+          "effect": "Set observation policy to learn. Complete records/windows acquire or reinforce witnesses. Partial records still query; no automatic imputation learning.",
+          "output": "Observation status.",
+          "example": ":learn",
+          "names": [
+            ":learn"
+          ]
+        },
+        {
+          "syntax": ":freeze",
+          "effect": "Set observation policy to freeze. Full record examines right boundary, complete temporal tokens update context only, partial inputs query. Does not prevent separate native teaching commands.",
+          "output": "Observation status.",
+          "example": ":freeze",
+          "names": [
+            ":freeze"
+          ]
+        },
+        {
+          "syntax": ":context",
+          "effect": "Clear the rolling temporal history. Does not remove any relation or alter learn/freeze policy.",
+          "output": "Observation status.",
+          "example": ":context",
+          "names": [
+            ":context"
+          ]
+        },
+        {
+          "syntax": ":inference [hard=true|false] [temperature=T] [readout=mean|map]",
+          "effect": "Change the active schema’s completion parameters. Hard means exact compatible evidence (native tolerance); graded means residual weighting over all witnesses. T>0, map selects first minimum-energy row, mean uses numeric means and categorical marginal modes. No arguments reports current settings.",
+          "output": "Observation status.",
+          "example": ":inference hard=false temperature=0.03 readout=mean",
+          "names": [
+            ":inference"
+          ]
+        },
+        {
+          "syntax": ":read PATH [header=true|false] [episodes=true|false]",
+          "effect": "Read UTF-8 text records exactly as interactive observations. Default header=false, episodes=false. Header skips first nonblank/noncomment line. For sequence only, episodes=true resets history before each data line. Stops at first error, earlier records remain. File may contain data only.",
+          "output": "Record/status counts, witness count and query results.",
+          "example": ":read school/experiments/data/iris_train.csv header=true",
+          "names": [
+            ":read"
+          ]
+        },
+        {
+          "syntax": ":test PATH [header=true|false] [episodes=true|false] [mask=plus|minus]",
+          "effect": "Independent frozen assessment. Default mask=plus and other options false. Masks all evaluated target coordinates; target values must be known, other evidence can be NaN. Sequence requires mask=plus, scores next tokens with a fresh private context. Never changes acquired tables, live context or policy. Increments execution audit.",
+          "output": "Cases, unresolved, categorical coverage/accuracy and numeric coverage/RMSE; per-case detail in structured output.",
+          "example": ":test school/experiments/data/iris_test.csv header=true",
+          "names": [
+            ":test"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Native construction, completion and regulation",
+      "intro": "These commands address the actual instruction-relations and operate on their numeric endpoint realizations. They are the original bipolar OS language. Explicit native composition requires matching encoded interfaces. Typed symbolic metadata is not inferred for a native composition, reverse or quotient.",
+      "entries": [
+        {
+          "syntax": ":educate NAME X->Y X->Y ...",
+          "effect": "Paired-example form (at least one full pair). Construct or replace NAME with one witness per example. All examples have equal left/right dimensions; X,Y are numeric vectors without masks. Unlike typed acquisition, duplicate native examples get separate witness rows initially.",
+          "output": "Native object summary.",
+          "example": ":educate xor_native 0,0->0 0,1->1 1,0->1 1,1->0",
+          "names": [
+            ":educate"
+          ]
+        },
+        {
+          "syntax": ":complete NAME [minus=V] [plus=V] [hard=true|false] [temperature=0.1] [mode=exact|local|direct] [sweeps=1] [tolerance=1e-8]",
+          "effect": "Reflect the supplied clamps into the existing relation, then realize weighted and selected endpoints. Omitted sides or * are fully free; ? masks a coordinate. Console default hard=true, exhaustive exact scan. Graded local/direct only for binary-grid instructions; sweeps>=0, temperature>0, tolerance>=0. Hard ignores local/direct. Alias `:execute` accepts the identical arguments.",
+          "output": "Native execution dictionary: compatibility, support/weights, weighted and selected endpoints, residual energy, work, trace; explicit contradiction.",
+          "example": ":complete xor_native minus=1,0",
+          "names": [
+            ":complete",
+            ":execute"
+          ]
+        },
+        {
+          "syntax": ":reverse A NAME",
+          "effect": "Construct NAME from A by swapping left and right endpoint matrices; retain symbols, mass and cost. Native name replacement permitted.",
+          "output": "Object summary.",
+          "example": ":reverse identity reverse_identity",
+          "names": [
+            ":reverse"
+          ]
+        },
+        {
+          "syntax": ":compose A B NAME",
+          "effect": "Construct NAME via exact matching of A.plus to B.minus, each row a pair of component witnesses. Mass multiplies and cost adds. Dimensions must align, Cartesian budget <=1,000,000, nonempty join.",
+          "output": "Object summary and composition provenance.",
+          "example": ":compose edge edge path2",
+          "names": [
+            ":compose"
+          ]
+        },
+        {
+          "syntax": ":quotient A NAME",
+          "effect": "Group rows of A having identical left/right realizations and identical cost. Sum their masses, retain member witnesses in provenance, name the new quotient.",
+          "output": "Object summary and quotient metadata.",
+          "example": ":quotient path2 qpath2",
+          "names": [
+            ":quotient"
+          ]
+        },
+        {
+          "syntax": ":assimilate A NAME [eta=0.2] [epochs=100]",
+          "effect": "Create a student relation aligned with A’s witnesses; start realizations at zero and adapt toward teacher endpoints for the given number of residual updates. Preserve masses/costs. This is explicitly aligned imitation, not unsupervised discovery.",
+          "output": "Object summary, including reconstruction error in provenance.",
+          "example": ":assimilate identity student_identity eta=0.2 epochs=100",
+          "names": [
+            ":assimilate"
+          ]
+        },
+        {
+          "syntax": ":grid NAME X->Y X->Y ... [bits=5] [pairs=false] [seed=0] [eta=0.05] [epochs=1]",
+          "effect": "Train a real decoder of an enumerated binary witness space. Bits 1–12; optional pairwise bit features; random seed initializes decoder, epochs/eta control hard-assignment residual updates. Full paired observations supplied; target not separately fed to inference.",
+          "output": "Native binary-grid object, learned linear and decoder coefficients in provenance.",
+          "example": ":grid square 0->0 1->1 2->4 bits=4 epochs=20",
+          "names": [
+            ":grid"
+          ]
+        },
+        {
+          "syntax": ":study NAME primitives=A,B train=X->Y;X->Y validation=X->Y;X->Y [depth=4] [budget=512] [patience=2] [penalty=0.00001]",
+          "effect": "Bounded breadth-first construction of programs by native composition of named primitives. Quotient extensional duplicates; nominate on training loss; retain on validation loss plus length penalty. Depth/budget/patience positive. No test access.",
+          "output": "Selected composed object, program, losses, examined count and stopping status.",
+          "example": ":study learned primitives=identity train=0->0 validation=1->1 depth=2",
+          "names": [
+            ":study"
+          ]
+        },
+        {
+          "syntax": ":regulate NAME [minus=V] [plus=V] [weight=0.05] [explore=true]",
+          "effect": "Execute a binary-grid relation through an adaptive effort policy that chooses direct, one-sweep, four-sweep or exact inference based on prior loss, cost and exploration bonus. Requires no outstanding pending episode. Leaves pending feedback.",
+          "output": "Chosen mode, completion and work/situation key.",
+          "example": ":regulate square minus=2",
+          "names": [
+            ":regulate"
+          ]
+        },
+        {
+          "syntax": ":feedback minus=V plus=V",
+          "effect": "Provide full true numeric endpoints for the pending regulation episode. Score mean squared error over the previously unknown coordinates; update the effort policy and clear pending. Both endpoints required; no unknown coordinates.",
+          "output": "Loss scalar.",
+          "example": ":feedback minus=2 plus=4",
+          "names": [
+            ":feedback"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Coupled-field and sensory controls",
+      "intro": "These are the original Syn²Pre Boolean dyad interface. The typed record interface is independent of the selected sensory architecture. To observe raw text or streams, use the advanced page; its raw sensory input is never parsed as Human Control.",
+      "entries": [
+        {
+          "syntax": ":machine [synpre|syn2pre]",
+          "effect": "No argument reports current sensory architecture; one argument selects architecture for future presentations, invalidates the probe/episode without deleting native instructions. Use synpre for legacy raw/serial curricula.",
+          "output": "Architecture, settings and acquired dyads.",
+          "example": ":machine syn2pre",
+          "names": [
+            ":machine"
+          ]
+        },
+        {
+          "syntax": ":dyad-settings [horizon=N] [rounds=N] [quantum=Q]",
+          "effect": "Configure future dyad presentations: horizon 1–63, rounds 0–256 (0 convergence bound), quantum 0–1e12 (0 exact, positive bins at multiples). Incompatible quantization/schema cannot extend existing memory. No args reports settings.",
+          "output": "Dyad status.",
+          "example": ":dyad-settings horizon=8 rounds=0 quantum=0",
+          "names": [
+            ":dyad-settings"
+          ]
+        },
+        {
+          "syntax": ":dyad-status",
+          "effect": "List B1/B2 native memories, mode/schema/quantum, settings and active probe name.",
+          "output": "Dyad summary.",
+          "example": ":dyad-status",
+          "names": [
+            ":dyad-status"
+          ]
+        },
+        {
+          "syntax": ":dyad-learn NAME \"TEXT\"",
+          "effect": "Teach an independent 2–4000-character Unicode episode under syn2pre sensory architecture. Code points are literal, including punctuation; append witnessed transitions and within-episode B2 adjacency. Existing name must have compatible schema.",
+          "output": "Dyad status and object sizes.",
+          "example": ":dyad-learn letters \"abcabcabc\"",
+          "names": [
+            ":dyad-learn"
+          ]
+        },
+        {
+          "syntax": ":dyad-query NAME V V V ...",
+          "effect": "Open a temporal manual probe with at least two vector positions, each numeric V or * (all unknown); at most 63 boundary pairs. Adjacent positions form B1 clamps. Does not converge automatically.",
+          "output": "Initial B1/B2 support counts and target alternatives.",
+          "example": ":dyad-query recurrence 49 50 *",
+          "names": [
+            ":dyad-query"
+          ]
+        },
+        {
+          "syntax": ":dyad-text NAME \"TEXT\" MASK",
+          "effect": "Open a literal Unicode temporal probe. TEXT length fixes positions; MASK is comma-separated zero-based positions to unobserve, or - for none. Needs a Unicode dyad, not an arbitrary numeric object.",
+          "output": "Initial supports and Unicode target alternatives.",
+          "example": ":dyad-text letters \"ab.\" 2",
+          "names": [
+            ":dyad-text"
+          ]
+        },
+        {
+          "syntax": ":dyad-next NAME \"PAST\"",
+          "effect": "Append an unknown next character to the literal Unicode prefix and run the manual probe to convergence. Does not acquire the inferred character.",
+          "output": "Converged support summary and Unicode target alternatives.",
+          "example": ":dyad-next letters \"ab\"",
+          "names": [
+            ":dyad-next"
+          ]
+        },
+        {
+          "syntax": ":dyad-pair NAME V->V V->V ...",
+          "effect": "Open paired-mode probe, one clamp pair or more. V may contain ? or be *; each pair corresponds to a B1 position. Needs acquired paired-mode dyad.",
+          "output": "Initial support summary.",
+          "example": ":dyad-pair xor 0,1->* 1,0->*",
+          "names": [
+            ":dyad-pair"
+          ]
+        },
+        {
+          "syntax": ":dyad-cycle [N]",
+          "effect": "Advance the existing manual probe N internal support-propagation cycles (default 1, range 1–256); stop early if converged. Aliases :cycle, :step. Does not change acquired relations.",
+          "output": "New supports, trace, convergence status.",
+          "example": ":cycle 1",
+          "names": [
+            ":dyad-cycle",
+            ":cycle",
+            ":step"
+          ]
+        },
+        {
+          "syntax": ":dyad-converge",
+          "effect": "Run current manual probe to convergence bound (no arguments). Alias :converge.",
+          "output": "Support summary, convergence and alternatives.",
+          "example": ":converge",
+          "names": [
+            ":dyad-converge",
+            ":converge"
+          ]
+        },
+        {
+          "syntax": ":dyad-last",
+          "effect": "Inspect current manual probe without advancing it. Error if no active probe.",
+          "output": "Last support summary.",
+          "example": ":dyad-last",
+          "names": [
+            ":dyad-last"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Original School application and benchmark extensions",
+      "intro": "The following commands remain fully available for reproducing historical comparisons or investigating particular schedulers. They are not required to educate an ordinary classifier, regressor or fixed-order predictor. Teacher preprocessing and host search schedules are explicit, not new native arithmetic primitives.",
+      "entries": [
+        {
+          "syntax": ":school-help",
+          "effect": "Show School extension and custom-data command syntax.",
+          "output": "Plain-text help.",
+          "example": ":school-help",
+          "names": [
+            ":school-help"
+          ]
+        },
+        {
+          "syntax": ":school-demo TASK",
+          "effect": "Install an inspectable live demonstration and open a probe for TASK in classifier, sequence, graph, planner, clique. Existing conflicting object names are rejected. Clique delegates to its demonstration.",
+          "output": "Object names, initial support/experiment summary.",
+          "example": ":school-demo planner",
+          "names": [
+            ":school-demo"
+          ]
+        },
+        {
+          "syntax": ":school-iris",
+          "effect": "Install the original fixed-seed-0 Iris graded and Boolean models: 90 training, 30 validation, 30 test. Training-only scaling/binning and validation temperature are host protocol.",
+          "output": "Objects and split/next-command information.",
+          "example": ":school-iris",
+          "names": [
+            ":school-iris"
+          ]
+        },
+        {
+          "syntax": ":school-classify V",
+          "effect": "Read the installed original Iris models with exactly four real measurements. Scales/bin-encodes and performs soft class readout and Boolean paired dyad probe. No unknowns in these four values.",
+          "output": "Soft posterior, class index, bins, dyad supports.",
+          "example": ":school-classify 5.1,3.5,1.4,0.2",
+          "names": [
+            ":school-classify"
+          ]
+        },
+        {
+          "syntax": ":school-digits",
+          "effect": "Install the original fixed-seed-0 digit witness classifier, 600/200/300 train/validation/test, validated temperatures for full/masked observations.",
+          "output": "Objects and next command.",
+          "example": ":school-digits",
+          "names": [
+            ":school-digits"
+          ]
+        },
+        {
+          "syntax": ":school-digit INDEX [full|checkerboard]",
+          "effect": "Classify a held-out index 0–299 in the original digit experiment; default full, or hide alternating pixels.",
+          "output": "Predicted class, reference label, class weights and 8x8 observed grid.",
+          "example": ":school-digit 0 checkerboard",
+          "names": [
+            ":school-digit"
+          ]
+        },
+        {
+          "syntax": ":school-episode NAME temporal V V ...",
+          "effect": "Teach an independent sequence of at least two and at most 1000 full numeric frames, consistent dimensions, exact quantum; do not connect across episode boundaries.",
+          "output": "B1/B2 witness counts.",
+          "example": ":school-episode walk temporal 0 1 2 3",
+          "names": [
+            ":school-episode"
+          ]
+        },
+        {
+          "syntax": ":school-episode NAME paired X->Y X->Y ...",
+          "effect": "Teach an independent paired episode of 2–1000 full numeric pairs; consistent left/right dimensions. Uses school-specific schema.",
+          "output": "B1/B2 witness counts.",
+          "example": ":school-episode pairs paired 0,1->1 1,0->1",
+          "names": [
+            ":school-episode"
+          ]
+        },
+        {
+          "syntax": ":school-bench TASK [SEEDS]",
+          "effect": "Run a separate benchmark of the chosen School task, no live witness acquisition. TASK classifier, sequence, graph, planner, clique; default one seed, 1–10 in console.",
+          "output": "Compact original benchmark metrics.",
+          "example": ":school-bench classifier 3",
+          "names": [
+            ":school-bench"
+          ]
+        },
+        {
+          "syntax": ":school-search NAME START GOAL [MAX]",
+          "effect": "Use an educated exact temporal dyad with B2 adjacency to search increasing horizons. START full V; GOAL V may contain masks; matching state dimension. MAX default 12, 1–63.",
+          "output": "Compatible path or explicit no path within bound, work, cycles, horizon trace.",
+          "example": ":school-search walk 0 3 6",
+          "names": [
+            ":school-search"
+          ]
+        },
+        {
+          "syntax": ":school-path",
+          "effect": "Read a compatible path from the current temporal probe, typically after :converge.",
+          "output": "Path or none, work/cycles; action labels for school.planner.",
+          "example": ":school-path",
+          "names": [
+            ":school-path"
+          ]
+        },
+        {
+          "syntax": ":school-clique GRAPH [ROUNDS]",
+          "effect": "Run the original bilateral MaxClique demonstration for bundled graph case: C5, multipartite, bipartite, ER24_0.3, ER24_0.7, ER50_0.5, ER80_0.5, planted8, historical150. Default 20 rounds, 1–100. Install graph-related memories.",
+          "output": "Regime bounds, candidates, local reconstruction and educated solver reference; long proofs may be truncated in report.",
+          "example": ":school-clique C5 20",
+          "names": [
+            ":school-clique"
+          ]
+        },
+        {
+          "syntax": ":school-clique-educate [MODE]",
+          "effect": "Install the original cyclic search curriculum in native objects. MODE plain, greedy, color (default), multi.",
+          "output": "Object name and row count.",
+          "example": ":school-clique-educate color",
+          "names": [
+            ":school-clique-educate"
+          ]
+        },
+        {
+          "syntax": ":school-clique-solve GRAPH [MODE]",
+          "effect": "Execute previously installed cyclic search education on bundled graph; default color. Budget 1,200,000 scheduler steps. Independent certificate verifier checks result.",
+          "output": "Optimality or budget-limited feasibility, clique, counters and certificate status.",
+          "example": ":school-clique-solve C5 color",
+          "names": [
+            ":school-clique-solve"
+          ]
+        },
+        {
+          "syntax": ":school-fit NAME TRAIN.csv VALID.csv",
+          "effect": "Original custom classifier adapter: train/validation CSV final header label; complete training features, fit scaling on training, choose temperature on validation. Installs a native object and metadata; conflicting names rejected.",
+          "output": "Object provenance, validation scores and scaling.",
+          "example": ":school-fit iris_custom school/experiments/data/iris_train.csv school/experiments/data/iris_validation.csv",
+          "names": [
+            ":school-fit"
+          ]
+        },
+        {
+          "syntax": ":school-predict NAME V",
+          "effect": "Read a :school-fit model with numeric comma-vector or *; ? masks individual coordinates. Uses its stored scale and temperature.",
+          "output": "Class and class weights, observed count, work.",
+          "example": ":school-predict iris_custom 5.1,?,1.4,0.2",
+          "names": [
+            ":school-predict"
+          ]
+        },
+        {
+          "syntax": ":school-fit-regression NAME TRAIN.csv VALID.csv",
+          "effect": "Original scalar regression adapter: final CSV header target, fit scaling from training, choose temperature on validation. Install native object.",
+          "output": "Object/provenance and validation MSE.",
+          "example": ":school-fit-regression sine_custom school/experiments/data/sine_train.csv school/experiments/data/sine_validation.csv",
+          "names": [
+            ":school-fit-regression"
+          ]
+        },
+        {
+          "syntax": ":school-regress NAME V",
+          "effect": "Read original :school-fit-regression object, applying stored scaling and numeric masks.",
+          "output": "Weighted real prediction, observed count and work.",
+          "example": ":school-regress sine_custom 0.35",
+          "names": [
+            ":school-regress"
+          ]
+        },
+        {
+          "syntax": ":school-fit-sequence NAME TRAIN.jsonl",
+          "effect": "Teach integer episodes, each JSON line an array of 3–1000 integers. Separate episodes, native B1/B2.",
+          "output": "Dyad counts.",
+          "example": ":school-fit-sequence recurrence_custom school/experiments/data/recurrence_train.jsonl",
+          "names": [
+            ":school-fit-sequence"
+          ]
+        },
+        {
+          "syntax": ":school-next NAME A B",
+          "effect": "Original integer dyad predictor using the two supplied integer tokens; compare B1 and B2 supports.",
+          "output": "Next-token alternatives, weights/status/top-one for both fields.",
+          "example": ":school-next recurrence_custom 1 2",
+          "names": [
+            ":school-next"
+          ]
+        },
+        {
+          "syntax": ":school-fit-graph NAME EDGES.json",
+          "effect": "Teach an explicit state-transition graph and its legal adjacent walks from JSON.",
+          "output": "Dyad counts.",
+          "example": ":school-fit-graph nav_custom school/experiments/data/graph_edges.json",
+          "names": [
+            ":school-fit-graph"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Raw Unicode and serial legacy lessons",
+      "intro": "Select `:machine synpre` first for these legacy commands (help is accessible in either architecture). They teach exact native temporal windows through the original sensory adapter. The ordinary typed observation console has a separate token grammar.",
+      "entries": [
+        {
+          "syntax": ":raw-help",
+          "effect": "Read the raw-stream syntax summary.",
+          "output": "Help text.",
+          "example": ":raw-help",
+          "names": [
+            ":raw-help"
+          ]
+        },
+        {
+          "syntax": ":raw-learn NAME WIDTH FILE",
+          "effect": "Learn raw UTF-8 characters with a uniform causal delay sensor; WIDTH 2–32, stream length WIDTH+2 to 4000 chars. Includes punctuation, spaces, newlines and literal question marks.",
+          "output": "Delay-width, counts and capacity misses.",
+          "example": ":raw-learn grammar 4 raw_education/history.txt",
+          "names": [
+            ":raw-learn"
+          ]
+        },
+        {
+          "syntax": ":raw-check NAME FILE",
+          "effect": "Check all full native windows of a raw UTF-8 file against acquired exact support; length from encoded boundary width to 4000.",
+          "output": "Window coverage, unsupported examples and work.",
+          "example": ":raw-check grammar raw_education/probe_good.txt",
+          "names": [
+            ":raw-check"
+          ]
+        },
+        {
+          "syntax": ":raw-text NAME \"TEXT\"",
+          "effect": "Same check on explicit Unicode text argument.",
+          "output": "Window support counts.",
+          "example": ":raw-text grammar \"abacabad\"",
+          "names": [
+            ":raw-text"
+          ]
+        },
+        {
+          "syntax": ":raw-mask NAME \"TEXT\" POSITIONS",
+          "effect": "Supply exactly the full native window width of characters. Mask comma-separated zero-based positions, or - for none.",
+          "output": "Supported alternative strings, weights, work and ambiguity.",
+          "example": ":raw-mask grammar \"abacabad\" 2,3",
+          "names": [
+            ":raw-mask"
+          ]
+        },
+        {
+          "syntax": ":raw-next NAME \"LEFT\"",
+          "effect": "Supply exactly the left encoded window width of literal characters; complete the entirely free right boundary.",
+          "output": "Supported continuation alternatives and weights.",
+          "example": ":raw-next grammar \"abac\"",
+          "names": [
+            ":raw-next"
+          ]
+        },
+        {
+          "syntax": ":serial-help",
+          "effect": "Show original Lesson 1–2 serial stream commands.",
+          "output": "Help text.",
+          "example": ":serial-help",
+          "names": [
+            ":serial-help"
+          ]
+        },
+        {
+          "syntax": ":serial-learn FILE",
+          "effect": "Teach raw 4–100000-character history to the original lesson.serial relation, retaining prior experience. In this interface literal ? is reserved as mask marker.",
+          "output": "Memory and witness counts.",
+          "example": ":serial-learn education/history_A.txt",
+          "names": [
+            ":serial-learn"
+          ]
+        },
+        {
+          "syntax": ":serial-run CHARACTERS",
+          "effect": "Frozen serial alternating completion of an explicit string, max 10000 characters.",
+          "output": "Serial trace and responses.",
+          "example": ":serial-run \"0N01\"",
+          "names": [
+            ":serial-run"
+          ]
+        },
+        {
+          "syntax": ":serial-query MASK",
+          "effect": "Four chronological positions, ? unobserved, internally rearranged into past/future delay coordinates.",
+          "output": "Supported strings, multiplicity, determinate/ambiguous/unsupported status.",
+          "example": ":serial-query \"0N??\"",
+          "names": [
+            ":serial-query"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Linguistic education",
+      "intro": "These inherited teacher-aligned protocols use native memories plus host tokenization, template extraction and dialogue logic. They are research examples, not unrestricted natural language ability. ACT is assert, ask_object, ask_subject, answer or ack; ? marks a queried role.",
+      "entries": [
+        {
+          "syntax": ":ling-help",
+          "effect": "Show linguistic command syntax.",
+          "output": "Help text.",
+          "example": ":ling-help",
+          "names": [
+            ":ling-help"
+          ]
+        },
+        {
+          "syntax": ":ling-status",
+          "effect": "Read acquired lexical/template/fact memory status.",
+          "output": "Counts and status.",
+          "example": ":ling-status",
+          "names": [
+            ":ling-status"
+          ]
+        },
+        {
+          "syntax": ":ling-load PATH",
+          "effect": "Load a trusted linguistic JSON lesson file, constructing examples and relations.",
+          "output": "Loaded count and status.",
+          "example": ":ling-load curricula/ling/01_contact.json",
+          "names": [
+            ":ling-load"
+          ]
+        },
+        {
+          "syntax": ":ling-ground \"UTTERANCE\" ACT RELATION SUBJECT OBJECT",
+          "effect": "Teach an input utterance aligned by the teacher to a semantic frame; rebuild parse memory.",
+          "output": "Teaching result and template status.",
+          "example": ":ling-ground \"Ada knows Bob\" assert knows ada bob",
+          "names": [
+            ":ling-ground"
+          ]
+        },
+        {
+          "syntax": ":ling-express \"UTTERANCE\" ACT RELATION SUBJECT OBJECT",
+          "effect": "Teach an output realization for a teacher-provided semantic frame.",
+          "output": "Teaching result.",
+          "example": ":ling-express \"Ada knows Bob\" assert knows ada bob",
+          "names": [
+            ":ling-express"
+          ]
+        },
+        {
+          "syntax": ":ling-correct \"UTTERANCE\" ACT RELATION SUBJECT OBJECT",
+          "effect": "Supersede earlier input grounding of this utterance with explicit corrected frame.",
+          "output": "Correction/teaching result.",
+          "example": ":ling-correct \"Ada knows Bob\" assert knows ada bob",
+          "names": [
+            ":ling-correct"
+          ]
+        },
+        {
+          "syntax": ":ling-pair \"UTTERANCE\" \"REPLY\"",
+          "effect": "Teach an exact dialogue exchange.",
+          "output": "Stored pair status.",
+          "example": ":ling-pair \"Hello\" \"Hello\"",
+          "names": [
+            ":ling-pair"
+          ]
+        },
+        {
+          "syntax": ":ling-understand \"UTTERANCE\"",
+          "effect": "Frozen comprehension using acquired parse templates and lexical constraints.",
+          "output": "Candidate frames and status.",
+          "example": ":ling-understand \"Ada knows Bob\"",
+          "names": [
+            ":ling-understand"
+          ]
+        },
+        {
+          "syntax": ":ling-generate ACT RELATION SUBJECT OBJECT",
+          "effect": "Generate utterance candidates from the learned emit relation for a semantic frame.",
+          "output": "Possible realizations.",
+          "example": ":ling-generate assert knows ada bob",
+          "names": [
+            ":ling-generate"
+          ]
+        },
+        {
+          "syntax": ":ling-say \"UTTERANCE\"",
+          "effect": "Interpret and respond, potentially recording supported testimony in the dialogue memory.",
+          "output": "Status, interpretation and reply.",
+          "example": ":ling-say \"Ada knows Bob\"",
+          "names": [
+            ":ling-say"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Recursive linguistic education",
+      "intro": "Semantic trees are quoted JSON arrays `[sort,head,child1,...]` (the internal curriculum format, not a shell expression); supplied sorts include np, s, q. Parsing/generation is bounded and externally scheduled.",
+      "entries": [
+        {
+          "syntax": ":rec-help",
+          "effect": "Show recursive language command syntax.",
+          "output": "Help text.",
+          "example": ":rec-help",
+          "names": [
+            ":rec-help"
+          ]
+        },
+        {
+          "syntax": ":rec-status",
+          "effect": "Inspect recursive example/rule/fact counts and constructors.",
+          "output": "Status dictionary.",
+          "example": ":rec-status",
+          "names": [
+            ":rec-status"
+          ]
+        },
+        {
+          "syntax": ":rec-load PATH",
+          "effect": "Load a recursive JSON lesson file with lessons and optional policy (default fifo); acquire constructions.",
+          "output": "Education report.",
+          "example": ":rec-load curricula/ling/00_recursive_all.json",
+          "names": [
+            ":rec-load"
+          ]
+        },
+        {
+          "syntax": ":rec-teach \"UTTERANCE\" 'JSON TREE'",
+          "effect": "Add one explicitly aligned utterance and semantic tree to recursive education.",
+          "output": "Acquisition report.",
+          "example": ":rec-teach \"Ada\" '[\"np\",\"ada\"]'",
+          "names": [
+            ":rec-teach"
+          ]
+        },
+        {
+          "syntax": ":rec-parse \"UTTERANCE\" [SORT]",
+          "effect": "Parse to possible semantic trees of the requested sort (default s).",
+          "output": "Candidate trees, work/status.",
+          "example": ":rec-parse \"Ada\" np",
+          "names": [
+            ":rec-parse"
+          ]
+        },
+        {
+          "syntax": ":rec-generate 'JSON TREE'",
+          "effect": "Generate realizations of the supplied semantic tree using learned rules.",
+          "output": "Utterance candidates and work/status.",
+          "example": ":rec-generate '[\"np\",\"ada\"]'",
+          "names": [
+            ":rec-generate"
+          ]
+        },
+        {
+          "syntax": ":rec-create \"UTTERANCE\" [SORT]",
+          "effect": "Parse, generate and verify equivalent paraphrases, then reify their relation. Default sort s.",
+          "output": "Created equivalence object and results.",
+          "example": ":rec-create \"Ada\" np",
+          "names": [
+            ":rec-create"
+          ]
+        },
+        {
+          "syntax": ":rec-equivalents \"UTTERANCE\"",
+          "effect": "Query previously compiled paraphrase/equivalence relation.",
+          "output": "Known equivalents or unsupported status.",
+          "example": ":rec-equivalents \"Ada\"",
+          "names": [
+            ":rec-equivalents"
+          ]
+        },
+        {
+          "syntax": ":rec-say \"UTTERANCE\"",
+          "effect": "Interpret utterance; unambiguous s testimony may be recorded, q/ask can invoke bounded propositional inference.",
+          "output": "Tree/status, reply, inference when applicable.",
+          "example": ":rec-say \"Ada knows Bob\"",
+          "names": [
+            ":rec-say"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Multilingual and acquired-frame research",
+      "intro": "LANG, FROM and TO are en, it or es. The multilingual extension is not a general translation model. Its corpus and optional external resources are distinct from native acquisition. Ollama/OMW features may require additional software/models/corpora; no model is needed for the ordinary console.",
+      "entries": [
+        {
+          "syntax": ":ml-help",
+          "effect": "Show multilingual command syntax.",
+          "output": "Help text.",
+          "example": ":ml-help",
+          "names": [
+            ":ml-help"
+          ]
+        },
+        {
+          "syntax": ":ml-status",
+          "effect": "Read multilingual memory and corpus status.",
+          "output": "Counts/status.",
+          "example": ":ml-status",
+          "names": [
+            ":ml-status"
+          ]
+        },
+        {
+          "syntax": ":ml-load",
+          "effect": "Load supplied teacher trilingual lexicon and starter world.",
+          "output": "Acquisition status.",
+          "example": ":ml-load",
+          "names": [
+            ":ml-load"
+          ]
+        },
+        {
+          "syntax": ":ml-teach SUBJECT PREDICATE OBJECT",
+          "effect": "Record an explicit canonical testimony triple with provenance.",
+          "output": "Recorded fact status.",
+          "example": ":ml-teach ada knows bob",
+          "names": [
+            ":ml-teach"
+          ]
+        },
+        {
+          "syntax": ":ml-alias LANG CONCEPT \"FORM\"",
+          "effect": "Approve a new lexical realization of a concept in the specified language.",
+          "output": "Updated alias status.",
+          "example": ":ml-alias en ada \"Ada\"",
+          "names": [
+            ":ml-alias"
+          ]
+        },
+        {
+          "syntax": ":ml-pair FROM TO \"SOURCE\" \"TARGET\"",
+          "effect": "Approve an explicit translation pair.",
+          "output": "Stored pair status.",
+          "example": ":ml-pair en it \"hello\" \"ciao\"",
+          "names": [
+            ":ml-pair"
+          ]
+        },
+        {
+          "syntax": ":ml-retract SUBJECT PREDICATE OBJECT",
+          "effect": "Retract exactly the specified triple.",
+          "output": "Retraction status.",
+          "example": ":ml-retract ada knows bob",
+          "names": [
+            ":ml-retract"
+          ]
+        },
+        {
+          "syntax": ":ml-query LANG SUBJECT PREDICATE OBJECT",
+          "effect": "Query known canonical evidence; ? marks any unknown field.",
+          "output": "Matches and rendered response.",
+          "example": ":ml-query en ada knows ?",
+          "names": [
+            ":ml-query"
+          ]
+        },
+        {
+          "syntax": ":ml-lex LANG WORD",
+          "effect": "Look up a native lexical concept and corpus examples.",
+          "output": "Lexical matches/evidence.",
+          "example": ":ml-lex it casa",
+          "names": [
+            ":ml-lex"
+          ]
+        },
+        {
+          "syntax": ":ml-translate FROM TO \"TEXT\"",
+          "effect": "Retrieve explicit/lexical or corpus translation evidence; exact/similar status distinguished.",
+          "output": "Translation evidence and provenance.",
+          "example": ":ml-translate en it \"hello\"",
+          "names": [
+            ":ml-translate"
+          ]
+        },
+        {
+          "syntax": ":ml-say LANG \"UTTERANCE\"",
+          "effect": "Run the inherited multilingual dialogue parser: supported assertions, questions, translation/arithmetic patterns. May record testimony.",
+          "output": "Interpretation and reply or unparsed status.",
+          "example": ":ml-say en \"hello\"",
+          "names": [
+            ":ml-say"
+          ]
+        },
+        {
+          "syntax": ":ml-chat LANG \"UTTERANCE\"",
+          "effect": "Same as :ml-say; if unparsed and SYNPRE_OLLAMA_MODEL is set, invoke optional local model assistance.",
+          "output": "Native reply or proposed assistance result.",
+          "example": ":ml-chat it \"ciao\"",
+          "names": [
+            ":ml-chat"
+          ]
+        },
+        {
+          "syntax": ":ml-omw LANG WORD",
+          "effect": "Optional Open Multilingual WordNet lookup through installed NLTK resources.",
+          "output": "Sense/evidence list or dependency error.",
+          "example": ":ml-omw it cane",
+          "names": [
+            ":ml-omw"
+          ]
+        },
+        {
+          "syntax": ":ml-assist LANG \"TEXT\"",
+          "effect": "Invoke optional locally configured Ollama assistance to propose evidence/facts; not automatically trusted.",
+          "output": "Proposed facts and review indices or unavailable/error.",
+          "example": ":ml-assist en \"What is a dog?\"",
+          "names": [
+            ":ml-assist"
+          ]
+        },
+        {
+          "syntax": ":ml-accept INDEX",
+          "effect": "Explicitly approve one proposed fact from the last assistance result.",
+          "output": "Recorded testimony/approval status.",
+          "example": ":ml-accept 0",
+          "names": [
+            ":ml-accept"
+          ]
+        },
+        {
+          "syntax": ":ml-learn LANG \"INPUT\" \"REPLY\"",
+          "effect": "Explicitly retain a language-specific dialogue example.",
+          "output": "Stored dialogue status.",
+          "example": ":ml-learn en \"hello\" \"hello\"",
+          "names": [
+            ":ml-learn"
+          ]
+        },
+        {
+          "syntax": ":ac-help",
+          "effect": "Show annotated-frame acquisition commands.",
+          "output": "Help text.",
+          "example": ":ac-help",
+          "names": [
+            ":ac-help"
+          ]
+        },
+        {
+          "syntax": ":ac-status",
+          "effect": "Report counts of frame examples, consolidated frames, facts and corrections.",
+          "output": "Counts.",
+          "example": ":ac-status",
+          "names": [
+            ":ac-status"
+          ]
+        },
+        {
+          "syntax": ":ac-load PATH",
+          "effect": "Read trusted JSON list of approved annotations with language, text, kind, predicate, spans; teach on temporary copy and commit validated frame objects.",
+          "output": "Frame/example counts.",
+          "example": ":ac-load curricula/multi/acquisition_frames.json",
+          "names": [
+            ":ac-load"
+          ]
+        },
+        {
+          "syntax": ":ac-observe LANG KIND PREDICATE \"UTTERANCE\" \"SUBJECT SPAN\" \"OBJECT SPAN\"",
+          "effect": "Teach an approved annotation. KIND assert/polar require both roles; forward requires subject, reverse requires object; write - for missing role. Each specified span must occur uniquely and not overlap. Productive frame requires distinct teacher examples per role.",
+          "output": "Acquired annotation/frame status.",
+          "example": ":ac-observe en assert knows \"Ada knows Bob\" \"Ada\" \"Bob\"",
+          "names": [
+            ":ac-observe"
+          ]
+        },
+        {
+          "syntax": ":ac-parse LANG \"UTTERANCE\"",
+          "effect": "Interpret using acquired frame patterns and known lexical realizations; does not assert the result.",
+          "output": "Candidate interpretation/status.",
+          "example": ":ac-parse en \"Ada knows Bob\"",
+          "names": [
+            ":ac-parse"
+          ]
+        },
+        {
+          "syntax": ":ac-say LANG \"UTTERANCE\"",
+          "effect": "Interpret and respond via acquired frames; supported assertion may record testimony.",
+          "output": "Status, triple and rendered reply.",
+          "example": ":ac-say en \"Ada knows Bob\"",
+          "names": [
+            ":ac-say"
+          ]
+        },
+        {
+          "syntax": ":ac-correct SUBJECT PREDICATE OLD_OBJECT NEW_OBJECT",
+          "effect": "Correct a previously recorded triple with explicit provenance.",
+          "output": "Old/new triples and corrected status.",
+          "example": ":ac-correct ada knows bob charlie",
+          "names": [
+            ":ac-correct"
+          ]
+        }
+      ]
+    }
+  ]
+}

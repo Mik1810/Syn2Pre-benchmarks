@@ -1,0 +1,219 @@
+{
+  "premises": [
+    [
+      1
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      -2,
+      3
+    ]
+  ],
+  "goal": [
+    3
+  ],
+  "truth_table_countermodels": [],
+  "results": {
+    "fifo": {
+      "status": "Theorem",
+      "proof": [
+        {
+          "clause": [
+            1
+          ],
+          "parents": null,
+          "pivot": null
+        },
+        {
+          "clause": [
+            -1,
+            2
+          ],
+          "parents": null,
+          "pivot": null
+        },
+        {
+          "clause": [
+            -2,
+            3
+          ],
+          "parents": null,
+          "pivot": null
+        },
+        {
+          "clause": [
+            -3
+          ],
+          "parents": null,
+          "pivot": null
+        },
+        {
+          "clause": [
+            2
+          ],
+          "parents": [
+            0,
+            1
+          ],
+          "pivot": 1
+        },
+        {
+          "clause": [
+            -1,
+            3
+          ],
+          "parents": [
+            1,
+            2
+          ],
+          "pivot": 2
+        },
+        {
+          "clause": [
+            -2
+          ],
+          "parents": [
+            2,
+            3
+          ],
+          "pivot": 3
+        },
+        {
+          "clause": [
+            3
+          ],
+          "parents": [
+            2,
+            4
+          ],
+          "pivot": -2
+        },
+        {
+          "clause": [
+            -1
+          ],
+          "parents": [
+            3,
+            5
+          ],
+          "pivot": -3
+        },
+        {
+          "clause": [],
+          "parents": [
+            4,
+            6
+          ],
+          "pivot": 2
+        }
+      ],
+      "expanded": 8,
+      "peak_frontier": 5,
+      "generated": 10,
+      "pressure_steps": 2,
+      "policy_queries": 0
+    },
+    "regulated": {
+      "status": "Theorem",
+      "proof": [
+        {
+          "clause": [
+            1
+          ],
+          "parents": null,
+          "pivot": null
+        },
+        {
+          "clause": [
+            -1,
+            2
+          ],
+          "parents": null,
+          "pivot": null
+        },
+        {
+          "clause": [
+            -2,
+            3
+          ],
+          "parents": null,
+          "pivot": null
+        },
+        {
+          "clause": [
+            -3
+          ],
+          "parents": null,
+          "pivot": null
+        },
+        {
+          "clause": [
+            2
+          ],
+          "parents": [
+            0,
+            1
+          ],
+          "pivot": 1
+        },
+        {
+          "clause": [
+            -1,
+            3
+          ],
+          "parents": [
+            1,
+            2
+          ],
+          "pivot": 2
+        },
+        {
+          "clause": [
+            -2
+          ],
+          "parents": [
+            2,
+            3
+          ],
+          "pivot": 3
+        },
+        {
+          "clause": [
+            3
+          ],
+          "parents": [
+            2,
+            4
+          ],
+          "pivot": -2
+        },
+        {
+          "clause": [
+            -1
+          ],
+          "parents": [
+            3,
+            5
+          ],
+          "pivot": -3
+        },
+        {
+          "clause": [],
+          "parents": [
+            4,
+            6
+          ],
+          "pivot": 2
+        }
+      ],
+      "expanded": 8,
+      "peak_frontier": 5,
+      "generated": 10,
+      "pressure_steps": 2,
+      "policy_queries": 8
+    }
+  }
+}

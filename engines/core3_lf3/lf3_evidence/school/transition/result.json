@@ -1,0 +1,373 @@
+{
+  "status": "completed",
+  "completed": 10,
+  "error": null,
+  "results": [
+    {
+      "line": 1,
+      "command": ":new",
+      "result": "Newborn created"
+    },
+    {
+      "line": 2,
+      "command": ":educate transition",
+      "result": {
+        "status": "completed",
+        "completed": 2,
+        "error": null,
+        "results": [
+          {
+            "line": 2,
+            "command": ":relation transition s s",
+            "result": {
+              "active": "transition",
+              "schema": {
+                "left": [
+                  "s"
+                ],
+                "right": [
+                  "s"
+                ],
+                "order": null,
+                "auto_left": null,
+                "hard": true,
+                "temperature": 0.1,
+                "readout": "mean"
+              },
+              "policy": "learn",
+              "context": [],
+              "declared": [
+                "transition"
+              ],
+              "witnesses": 0,
+              "vocabulary": null
+            }
+          },
+          {
+            "line": 3,
+            "command": ":learn",
+            "result": {
+              "active": "transition",
+              "schema": {
+                "left": [
+                  "s"
+                ],
+                "right": [
+                  "s"
+                ],
+                "order": null,
+                "auto_left": null,
+                "hard": true,
+                "temperature": 0.1,
+                "readout": "mean"
+              },
+              "policy": "learn",
+              "context": [],
+              "declared": [
+                "transition"
+              ],
+              "witnesses": 0,
+              "vocabulary": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "line": 3,
+      "command": "start A",
+      "result": {
+        "status": "acquired",
+        "relation": "transition",
+        "witnesses": 1
+      }
+    },
+    {
+      "line": 4,
+      "command": "A B",
+      "result": {
+        "status": "acquired",
+        "relation": "transition",
+        "witnesses": 2
+      }
+    },
+    {
+      "line": 5,
+      "command": "B goal",
+      "result": {
+        "status": "acquired",
+        "relation": "transition",
+        "witnesses": 3
+      }
+    },
+    {
+      "line": 6,
+      "command": "start C",
+      "result": {
+        "status": "acquired",
+        "relation": "transition",
+        "witnesses": 4
+      }
+    },
+    {
+      "line": 7,
+      "command": "C goal",
+      "result": {
+        "status": "acquired",
+        "relation": "transition",
+        "witnesses": 5
+      }
+    },
+    {
+      "line": 8,
+      "command": ":freeze",
+      "result": {
+        "active": "transition",
+        "schema": {
+          "left": [
+            "s"
+          ],
+          "right": [
+            "s"
+          ],
+          "order": null,
+          "auto_left": null,
+          "hard": true,
+          "temperature": 0.1,
+          "readout": "mean"
+        },
+        "policy": "freeze",
+        "context": [],
+        "declared": [
+          "transition"
+        ],
+        "witnesses": 5,
+        "vocabulary": [
+          [
+            "start",
+            "A",
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "B",
+            "goal",
+            "C"
+          ]
+        ],
+        "coupled_core": {
+          "state": "LF3 shared phi/psi plasticity",
+          "B1": 5,
+          "B2": 5,
+          "events": 5,
+          "actuality": {
+            "b1": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "b2": {
+              "4:4": 1.0
+            },
+            "present": true
+          },
+          "temperature_source": "acquired_psi"
+        }
+      }
+    },
+    {
+      "line": 9,
+      "command": "start ?",
+      "result": {
+        "status": "compatible",
+        "relation": "transition",
+        "completed": [
+          "start",
+          "C"
+        ],
+        "missing_indices": [
+          1
+        ],
+        "missing_values": [
+          "C"
+        ],
+        "symbol_weights": {
+          "1": {
+            "A": 0.3178066560981581,
+            "B": 0.0,
+            "goal": 0.0,
+            "C": 0.6821933439018418
+          }
+        },
+        "marginal_ties": {},
+        "selected": "w3",
+        "actuality": {
+          "b1": {
+            "0": 0.3178066560981581,
+            "3": 0.6821933439018418
+          },
+          "b2": {
+            "0:0": 0.3178066560981581,
+            "[[[0,0.5],[3,0.5]],[[3,1.0]]]": 0.6821933439018418
+          },
+          "temporal_used": false
+        },
+        "energy": 0.0,
+        "support": 2,
+        "work": 10,
+        "temperature_source": "acquired_psi",
+        "dyad": {
+          "base": [
+            0.5,
+            0.0,
+            0.0,
+            0.5,
+            0.0
+          ],
+          "b1": [
+            0.3178066560981581,
+            0.0,
+            0.0,
+            0.6821933439018418,
+            0.0
+          ],
+          "b2": {
+            "0:0": 0.3178066560981581,
+            "[[[0,0.5],[3,0.5]],[[3,1.0]]]": 0.6821933439018418
+          },
+          "r1_phi": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3178066560981581,
+            0.0,
+            0.0,
+            0.6821933439018418
+          ],
+          "r1_psi_actual": [
+            0.0,
+            4.075792141623862,
+            4.030423586338266,
+            0.0,
+            4.0
+          ],
+          "r1_observed_mask": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "r1_psi_radius": 0.5,
+          "cycles": [],
+          "coupled": true
+        }
+      }
+    },
+    {
+      "line": 10,
+      "command": "? goal",
+      "result": {
+        "status": "compatible",
+        "relation": "transition",
+        "completed": [
+          "B",
+          "goal"
+        ],
+        "missing_indices": [
+          0
+        ],
+        "missing_values": [
+          "B"
+        ],
+        "symbol_weights": {
+          "0": {
+            "start": 0.0,
+            "A": 0.0,
+            "B": 0.5,
+            "C": 0.5
+          }
+        },
+        "marginal_ties": {
+          "0": [
+            "B",
+            "C"
+          ]
+        },
+        "selected": "w2",
+        "actuality": {
+          "b1": {
+            "2": 0.5,
+            "4": 0.5
+          },
+          "b2": {
+            "2:2": 0.5,
+            "4:4": 0.5
+          },
+          "temporal_used": false
+        },
+        "energy": 0.0,
+        "support": 2,
+        "work": 10,
+        "temperature_source": "acquired_psi",
+        "dyad": {
+          "base": [
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "b1": [
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.5
+          ],
+          "b2": {
+            "2:2": 0.5,
+            "4:4": 0.5
+          },
+          "r1_phi": [
+            0.0,
+            0.0,
+            0.5,
+            0.5,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          "r1_psi_actual": [
+            4.208792326611317,
+            4.15992264619535,
+            0.0,
+            4.039860169188482,
+            0.0
+          ],
+          "r1_observed_mask": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "r1_psi_radius": 0.5,
+          "cycles": [],
+          "coupled": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "status": "completed",
+  "completed": 12,
+  "error": null,
+  "results": [
+    {
+      "line": 2,
+      "command": ":new",
+      "result": "Newborn created"
+    },
+    {
+      "line": 3,
+      "command": ":educate classifier",
+      "result": {
+        "status": "completed",
+        "completed": 2,
+        "error": null,
+        "results": [
+          {
+            "line": 2,
+            "command": ":relation classifier r* s",
+            "result": {
+              "active": "classifier",
+              "schema": {
+                "left": [
+                  "r",
+                  "r",
+                  "r",
+                  "r"
+                ],
+                "right": [
+                  "s"
+                ],
+                "order": null,
+                "auto_left": "r",
+                "hard": false,
+                "temperature": 0.1,
+                "readout": "mean"
+              },
+              "policy": "learn",
+              "context": [],
+              "declared": [
+                "classifier"
+              ],
+              "witnesses": 0,
+              "vocabulary": null
+            }
+          },
+          {
+            "line": 3,
+            "command": ":learn",
+            "result": {
+              "active": "classifier",
+              "schema": {
+                "left": [
+                  "r",
+                  "r",
+                  "r",
+                  "r"
+                ],
+                "right": [
+                  "s"
+                ],
+                "order": null,
+                "auto_left": "r",
+                "hard": false,
+                "temperature": 0.1,
+                "readout": "mean"
+              },
+              "policy": "learn",
+              "context": [],
+              "declared": [
+                "classifier"
+              ],
+              "witnesses": 0,
+              "vocabulary": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "command": "5.1 3.5 1.4 0.2 setosa",
+      "result": {
+        "status": "acquired",
+        "relation": "classifier",
+        "witnesses": 1
+      }
+    },
+    {
+      "line": 5,
+      "command": "4.9 3.0 1.4 0.2 setosa",
+      "result": {
+        "status": "acquired",
+        "relation": "classifier",
+        "witnesses": 2
+      }
+    },
+    {
+      "line": 6,
+      "command": "7.0 3.2 4.7 1.4 versicolor",
+      "result": {
+        "status": "acquired",
+        "relation": "classifier",
+        "witnesses": 3
+      }
+    },
+    {
+      "line": 7,
+      "command": "6.3 3.3 6.0 2.5 virginica",
+      "result": {
+        "status": "acquired",
+        "relation": "classifier",
+        "witnesses": 4
+      }
+    },
+    {
+      "line": 8,
+      "command": "5.0 3.4 1.5 0.2 ?",
+      "result": {
+        "status": "graded",
+        "relation": "classifier",
+        "completed": [
+          5.0,
+          3.4,
+          1.5,
+          0.2,
+          "setosa"
+        ],
+        "missing_indices": [
+          4
+        ],
+        "missing_values": [
+          "setosa"
+        ],
+        "symbol_weights": {
+          "4": {
+            "setosa": 0.980893192672831,
+            "versicolor": 0.013540228623859424,
+            "virginica": 0.005566578703309727
+          }
+        },
+        "marginal_ties": {},
+        "selected": "w0",
+        "actuality": {
+          "b1": {
+            "0": 0.8360339939502067,
+            "1": 0.1448591987226243,
+            "2": 0.013540228623859424,
+            "3": 0.005566578703309727
+          },
+          "b2": {
+            "0:0": 0.8360339939502067,
+            "1:1": 0.1448591987226243,
+            "2:2": 0.013540228623859424,
+            "3:3": 0.005566578703309727
+          },
+          "temporal_used": false
+        },
+        "energy": 0.029999999999999964,
+        "support": 4,
+        "work": 8,
+        "temperature_source": "acquired_psi",
+        "dyad": {
+          "base": [
+            0.8360339939502067,
+            0.1448591987226243,
+            0.013540228623859424,
+            0.005566578703309727
+          ],
+          "b1": [
+            0.8360339939502067,
+            0.1448591987226243,
+            0.013540228623859424,
+            0.005566578703309727
+          ],
+          "b2": {
+            "0:0": 0.8360339939502067,
+            "1:1": 0.1448591987226243,
+            "2:2": 0.013540228623859424,
+            "3:3": 0.005566578703309727
+          },
+          "r1_phi": [
+            5.103434489084781,
+            3.422395016310868,
+            1.470289016493961,
+            0.22905140536624374,
+            0.980893192672831,
+            0.013540228623859424,
+            0.005566578703309727
+          ],
+          "r1_psi_actual": [
+            0.2731979350033315,
+            4.022249360234138,
+            8.745088902873297,
+            10.743135142717314
+          ],
+          "r1_observed_mask": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "r1_psi_radius": 1.234724506239999,
+          "cycles": [],
+          "coupled": true
+        }
+      }
+    },
+    {
+      "line": 9,
+      "command": "5.0 NaN 1.5 0.2 ?",
+      "result": {
+        "status": "graded",
+        "relation": "classifier",
+        "completed": [
+          5.0,
+          3.2390879100395025,
+          1.5,
+          0.2,
+          "setosa"
+        ],
+        "missing_indices": [
+          1,
+          4
+        ],
+        "missing_values": [
+          3.2390879100395025,
+          "setosa"
+        ],
+        "symbol_weights": {
+          "4": {
+            "setosa": 1.0,
+            "versicolor": 5e-324,
+            "virginica": 5e-324
+          }
+        },
+        "marginal_ties": {},
+        "selected": "w1",
+        "actuality": {
+          "b1": {
+            "0": 0.4781758200790044,
+            "1": 0.5218241799209956,
+            "2": 5e-324,
+            "3": 5e-324
+          },
+          "b2": {
+            "0:0": 0.4781758200790044,
+            "1:1": 0.5218241799209956,
+            "2:2": 5e-324,
+            "3:3": 5e-324
+          },
+          "temporal_used": false
+        },
+        "energy": 0.01999999999999995,
+        "support": 4,
+        "work": 8,
+        "temperature_source": "acquired_psi",
+        "dyad": {
+          "base": [
+            0.4781758200790044,
+            0.5218241799209956,
+            5e-324,
+            5e-324
+          ],
+          "b1": [
+            0.4781758200790044,
+            0.5218241799209956,
+            5e-324,
+            5e-324
+          ],
+          "b2": {
+            "0:0": 0.4781758200790044,
+            "1:1": 0.5218241799209956,
+            "2:2": 5e-324,
+            "3:3": 5e-324
+          },
+          "r1_phi": [
+            4.995635164015801,
+            3.2390879100395025,
+            1.4,
+            0.2,
+            1.0,
+            5e-324,
+            5e-324
+          ],
+          "r1_psi_actual": [
+            3.1234275340380675,
+            3.0465003480224087,
+            1811.9064606605502,
+            2456.931259775788
+          ],
+          "r1_observed_mask": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "r1_psi_radius": 0.005273700627689247,
+          "cycles": [],
+          "coupled": true
+        }
+      }
+    },
+    {
+      "line": 10,
+      "command": "? ? ? ? setosa",
+      "result": {
+        "status": "graded",
+        "relation": "classifier",
+        "completed": [
+          5.3311812084957975,
+          3.2504991202154536,
+          2.207680349174063,
+          0.5604487087378511,
+          "setosa"
+        ],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_values": [
+          5.3311812084957975,
+          3.2504991202154536,
+          2.207680349174063,
+          0.5604487087378511
+        ],
+        "symbol_weights": {},
+        "marginal_ties": {},
+        "selected": "w0",
+        "actuality": {
+          "b1": {
+            "0": 0.3985833181806127,
+            "1": 0.3985833181806127,
+            "2": 0.09642547966484552,
+            "3": 0.10640788397392893
+          },
+          "b2": {
+            "0:0": 0.3985833181806127,
+            "1:1": 0.3985833181806127,
+            "2:2": 0.09642547966484552,
+            "3:3": 0.10640788397392893
+          },
+          "temporal_used": false
+        },
+        "energy": 0.0,
+        "support": 4,
+        "work": 8,
+        "temperature_source": "acquired_psi",
+        "dyad": {
+          "base": [
+            0.3985833181806127,
+            0.3985833181806127,
+            0.09642547966484549,
+            0.10640788397392893
+          ],
+          "b1": [
+            0.3985833181806127,
+            0.3985833181806127,
+            0.09642547966484552,
+            0.10640788397392893
+          ],
+          "b2": {
+            "0:0": 0.3985833181806127,
+            "1:1": 0.3985833181806127,
+            "2:2": 0.09642547966484552,
+            "3:3": 0.10640788397392893
+          },
+          "r1_phi": [
+            5.3311812084957975,
+            3.2504991202154536,
+            2.207680349174063,
+            0.5604487087378511,
+            0.7971666363612254,
+            0.09642547966484552,
+            0.10640788397392893
+          ],
+          "r1_psi_actual": [
+            0.0,
+            0.0,
+            3.0313807926871967,
+            3.0
+          ],
+          "r1_observed_mask": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "r1_psi_radius": 0.6666666666666666,
+          "cycles": [],
+          "coupled": true
+        }
+      }
+    },
+    {
+      "line": 11,
+      "command": ":freeze",
+      "result": {
+        "active": "classifier",
+        "schema": {
+          "left": [
+            "r",
+            "r",
+            "r",
+            "r"
+          ],
+          "right": [
+            "s"
+          ],
+          "order": null,
+          "auto_left": "r",
+          "hard": false,
+          "temperature": 0.1,
+          "readout": "mean"
+        },
+        "policy": "freeze",
+        "context": [],
+        "declared": [
+          "classifier"
+        ],
+        "witnesses": 4,
+        "vocabulary": [
+          [],
+          [],
+          [],
+          [],
+          [
+            "setosa",
+            "versicolor",
+            "virginica"
+          ]
+        ],
+        "coupled_core": {
+          "state": "LF3 shared phi/psi plasticity",
+          "B1": 4,
+          "B2": 4,
+          "events": 4,
+          "actuality": {
+            "b1": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "b2": {
+              "3:3": 1.0
+            },
+            "present": true
+          },
+          "temperature_source": "acquired_psi"
+        }
+      }
+    },
+    {
+      "line": 12,
+      "command": "5.0 3.4 1.5 0.2 setosa",
+      "result": {
+        "status": "graded",
+        "relation": "classifier",
+        "completed": [
+          5.0,
+          3.4,
+          1.5,
+          0.2,
+          "setosa"
+        ],
+        "missing_indices": [
+          4
+        ],
+        "missing_values": [
+          "setosa"
+        ],
+        "symbol_weights": {
+          "4": {
+            "setosa": 0.980893192672831,
+            "versicolor": 0.013540228623859424,
+            "virginica": 0.005566578703309727
+          }
+        },
+        "marginal_ties": {},
+        "selected": "w0",
+        "actuality": {
+          "b1": {
+            "0": 0.8360339939502067,
+            "1": 0.1448591987226243,
+            "2": 0.013540228623859424,
+            "3": 0.005566578703309727
+          },
+          "b2": {
+            "0:0": 0.8360339939502067,
+            "1:1": 0.1448591987226243,
+            "2:2": 0.013540228623859424,
+            "3:3": 0.005566578703309727
+          },
+          "temporal_used": false
+        },
+        "energy": 0.029999999999999964,
+        "support": 4,
+        "work": 8,
+        "temperature_source": "acquired_psi",
+        "dyad": {
+          "base": [
+            0.8360339939502067,
+            0.1448591987226243,
+            0.013540228623859424,
+            0.005566578703309727
+          ],
+          "b1": [
+            0.8360339939502067,
+            0.1448591987226243,
+            0.013540228623859424,
+            0.005566578703309727
+          ],
+          "b2": {
+            "0:0": 0.8360339939502067,
+            "1:1": 0.1448591987226243,
+            "2:2": 0.013540228623859424,
+            "3:3": 0.005566578703309727
+          },
+          "r1_phi": [
+            5.103434489084781,
+            3.422395016310868,
+            1.470289016493961,
+            0.22905140536624374,
+            0.980893192672831,
+            0.013540228623859424,
+            0.005566578703309727
+          ],
+          "r1_psi_actual": [
+            0.2731979350033315,
+            4.022249360234138,
+            8.745088902873297,
+            10.743135142717314
+          ],
+          "r1_observed_mask": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "r1_psi_radius": 1.234724506239999,
+          "cycles": [],
+          "coupled": true
+        },
+        "target": [
+          "setosa"
+        ]
+      }
+    },
+    {
+      "line": 13,
+      "command": ":objects",
+      "result": [
+        {
+          "name": "classifier",
+          "witnesses": 4,
+          "dimensions": [
+            4,
+            3
+          ],
+          "provenance": {
+            "adapter": "typed-observation-v1",
+            "schema": {
+              "left": [
+                "r",
+                "r",
+                "r",
+                "r"
+              ],
+              "right": [
+                "s"
+              ],
+              "order": null
+            },
+            "vocabulary": [
+              [],
+              [],
+              [],
+              [],
+              [
+                "setosa",
+                "versicolor",
+                "virginica"
+              ]
+            ],
+            "encoding": "r scalar; s one-hot per coordinate; repeated record increases mass",
+            "dyad_status": "LF3 shared phi/psi plasticity"
+          }
+        }
+      ]
+    }
+  ]
+}

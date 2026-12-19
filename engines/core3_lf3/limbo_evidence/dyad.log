@@ -1,0 +1,90 @@
+PASS legacy structural, grid and pending-feedback checks
+PASS legacy 12 composition trials
+PASS legacy developmental curriculum
+PASS newborn acquired B1 and B2
+PASS categorical expansion retains prior connections
+PASS hard exact compatibility and contradiction
+PASS both psi fields evolve
+PASS temperature invariant graded execution
+PASS B2 causally changes B1 activation
+PASS changed B1 actuality acts back on B2
+PASS B2 erasure equals passive B1 for fixed acquired B1
+PASS frozen queries preserve both acquired states
+PASS B2 changes acquisition, not only inference
+PASS unit change invariance
+PASS checkpoint restores identical graded activation and B2 state
+PASS reverse transports both learned maps
+PASS unclamped internal alternation depends on B2
+PASS uncommitted internal probe preserves state
+PASS committed actuality persists
+PASS adaptive quotient explicitly marked legacy
+{
+  "legacy_semantics": {
+    "quotient_and_assimilation_cases": 18,
+    "local_exact_cases": 100,
+    "void": true,
+    "contradiction": true,
+    "bidirectional": true,
+    "regulatory_choice": true,
+    "checkpoint_pending_feedback": true,
+    "raw_paths": 5,
+    "quotient_witnesses": 4,
+    "assimilation_max_error": 6.111107175854613e-10
+  },
+  "legacy structural, grid and pending-feedback checks": true,
+  "legacy_composition_correct": 48,
+  "legacy 12 composition trials": true,
+  "legacy_development": {
+    "program": [
+      "invented",
+      "A"
+    ],
+    "correct": 2,
+    "test": 2,
+    "examined": 12
+  },
+  "legacy developmental curriculum": true,
+  "newborn acquired B1 and B2": true,
+  "categorical expansion retains prior connections": true,
+  "hard exact compatibility and contradiction": true,
+  "both psi fields evolve": true,
+  "temperature invariant graded execution": true,
+  "B2 causally changes B1 activation": true,
+  "changed B1 actuality acts back on B2": true,
+  "B2 erasure equals passive B1 for fixed acquired B1": true,
+  "frozen queries preserve both acquired states": true,
+  "raw_wine": {
+    "coupled_accuracy": 0.9705882352941176,
+    "passive_accuracy": 0.9705882352941176,
+    "erased_accuracy": 0.9705882352941176,
+    "mean_b1_feedback_l1": 0.16599189494002137,
+    "max_b1_feedback_l1": 0.6020146067450225,
+    "mean_b2_reentry_l1": 0.00018285375186210848,
+    "B1": 110,
+    "B2": 32,
+    "passive_acquisition_and_inference_accuracy": 0.9705882352941176,
+    "acquired_psi1_max_difference": 0.0145864946286472
+  },
+  "B2 changes acquisition, not only inference": true,
+  "unit_change_max_activation_difference": 2.1094237467877974e-15,
+  "unit change invariance": true,
+  "checkpoint restores identical graded activation and B2 state": true,
+  "reverse transports both learned maps": true,
+  "unclamped": {
+    "coupled_trace_l1": [
+      1.973092180796114,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "difference_from_passive": 0.3854255125346678
+  },
+  "unclamped internal alternation depends on B2": true,
+  "uncommitted internal probe preserves state": true,
+  "committed actuality persists": true,
+  "adaptive quotient explicitly marked legacy": true
+}

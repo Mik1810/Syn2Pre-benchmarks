@@ -1,0 +1,9 @@
+{"lessons":[
+["ground","Alice reads novels.","assert","reads","alice","novels"],
+["ground","Bob reads poems.","assert","reads","bob","poems"],
+["ground","What does Alice read?","ask_object","reads","alice","?"],
+["ground","What does Bob read?","ask_object","reads","bob","?"],
+["ground","Who reads novels?","ask_subject","reads","?","novels"],
+["ground","Who reads poems?","ask_subject","reads","?","poems"],
+["express","Alice reads novels.","answer","reads","alice","novels"],
+["express","Bob reads poems.","answer","reads","bob","poems"]]}

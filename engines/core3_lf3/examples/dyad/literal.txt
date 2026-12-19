@@ -1,0 +1,5 @@
+the cat runs.
+the dog runs.
+the cats run.
+the dogs run.
+:help? is ordinary sensory text.

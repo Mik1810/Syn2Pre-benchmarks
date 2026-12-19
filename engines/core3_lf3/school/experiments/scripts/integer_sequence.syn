@@ -1,0 +1,7 @@
+# Teach episodes; first two symbols are observed, later symbols withheld.
+:school-fit-sequence student.recurrence school/experiments/data/recurrence_train.jsonl
+:school-next student.recurrence 1 2
+:dyad-query student.recurrence 1 2 ? ? ? ? ? ? ? ? ? ?
+:cycle 1
+:converge
+:school-path

@@ -1,0 +1,1808 @@
+% Compile twice with pdfLaTeX.
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,booktabs,amsmath}
+\usepackage{tema}
+\usepackage{listings}
+\definecolor{codePaper}{HTML}{EFF3F8}
+\definecolor{codeInk}{HTML}{213346}
+\definecolor{codeKey}{HTML}{8028A0}
+\definecolor{codeType}{HTML}{006957}
+\definecolor{codeCall}{HTML}{164FA3}
+\definecolor{codeString}{HTML}{A33316}
+\lstdefinestyle{slidePython}{
+  language=Python,basicstyle=\small\ttfamily\color{codeInk},
+  columns=fullflexible,keepspaces=true,showstringspaces=false,
+  backgroundcolor=\color{codePaper},frame=single,framerule=0pt,
+  framesep=4pt,xleftmargin=5pt,xrightmargin=5pt,
+  aboveskip=7pt,belowskip=7pt,
+  keywordstyle=\color{codeKey}\bfseries,stringstyle=\color{codeString},
+  commentstyle=\color{codeType}\itshape,
+  morekeywords={True,False,None},deletekeywords={print},
+  emph={Multi,BipolarOS,Developmental},emphstyle=\color{codeType}\bfseries,
+  emph={[2]print,load,say,symbolic_education},emphstyle=[2]\color{codeCall},
+  literate=*{8}{{{\color{codeString}8}}}1
+}
+\newcommand{\shellcmd}[1]{\texttt{\textcolor{codeCall}{\textbf{#1}}}}
+\title{\texorpdfstring{\syn{} Benchmarks}{Syn²Pre Benchmarks}}
+\author{Michael Piccirilli}
+\newcommand{\voce}[2]{\hyperlink{#1}{#2}&\hyperlink{#1}{\focus{\pageref*{#1}}}\\}
+\usepackage{tikz}
+\usepackage{adjustbox}
+\usetikzlibrary{arrows.meta}
+\newcommand{\cattura}[3]{%
+\begin{tikzpicture}
+\node[inner sep=0,anchor=south west] (im) at (0,0) {\includegraphics[width=\linewidth]{figure/#1.png}};
+\begin{scope}[x={(im.south east)},y={(im.north west)}]
+\draw[navy,line width=3.1mm,-{Stealth[length=6mm,width=6.4mm]},line cap=round] #2 to[bend left=22] #3;
+\draw[arancio,line width=2mm,-{Stealth[length=5mm,width=5.1mm]},shorten >=.7mm,line cap=round] #2 to[bend left=22] #3;
+\end{scope}\end{tikzpicture}}
+\newcommand{\bestscore}[1]{\colorbox{teal!14}{\focus{#1}}}
+\newcommand{\higherror}[1]{\colorbox{rosso!10}{\textcolor{rosso!72!black}{\textbf{#1}}}}
+\newcommand{\cityscore}[1]{\ifnum#1=12\textcolor{teal}{\rule{1.15cm}{.65em}\enspace\textbf{12/12}}\else\textcolor{navy!12}{\rule{1.15cm}{.65em}}\enspace\textcolor{rosso!75!black}{\textbf{0/12}}\fi}
+\newcommand{\dataset}[1]{%
+  \addtobeamertemplate{footline}{\hspace*{10mm}{\scriptsize\textcolor{teal}{\textbf{Dataset}}\enspace\textcolor{muted}{#1}}}{}}
+\begin{document}
+{\begin{frame}[plain]
+\raggedright
+{\LARGE\bfseries \syn{} Benchmarks\par}
+\vspace{2mm}
+{\large Regression, Classification, Sequence Prediction and Language Tasks\par}
+\vspace{2mm}
+{\color{arancio}\rule{\linewidth}{.8pt}\par}
+\vspace{4mm}
+Machine Learning\par
+{\small Release: \syn{} School 04\par}
+{\small Michael Piccirilli\par}
+\end{frame}}
+
+\begin{frame}{Contents}
+\small
+\renewcommand{\arraystretch}{1.22}
+\hyperlink{coreisa}{\focus{\syn{} Architecture and CoreISA}}\hfill\hyperlink{coreisa}{\focus{\pageref*{coreisa}}}\par
+\hyperlink{method}{\focus{Experimental protocol}}\hfill\hyperlink{method}{\focus{\pageref*{method}}}\par\smallskip
+\begin{columns}[T,onlytextwidth]
+\column{.478\textwidth}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
+\textbf{Numbers and images}&\textbf{Page}\\[5pt]
+\voce{e01}{01. Linear regression}
+\voce{e02}{02. Digit recognition}
+\voce{e03}{03. Bar orientation}
+\voce{e04}{04. Object counting}
+\voce{e05}{05. Cat and dog classification}
+\voce{e06}{06. Binary parity}
+\voce{e07}{07. Sum threshold}
+\end{tabular*}
+\column{.478\textwidth}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
+\textbf{Sequences, language and cost}&\textbf{Page}\\[5pt]
+\voce{e08}{08. Noisy sequences}
+\voce{e09}{09. Delayed XOR}
+\voce{e10}{10. Factual dialogue}
+\voce{e11}{11. Sentence retrieval}
+\voce{e12}{12. Minimal pairs}
+\voce{e13}{13. Runtime and storage}
+\end{tabular*}
+\end{columns}
+\smallskip
+\hyperlink{fine}{\focus{Which model would we choose?}}\hfill\hyperlink{fine}{\focus{\pageref*{fine}}}
+\par
+\hyperlink{conclusion}{\focus{Conclusions}}\hfill\hyperlink{conclusion}{\focus{\pageref*{conclusion}}}
+\end{frame}
+
+\begin{frame}[label=coreisa]{\syn{} Architecture}
+\textbf{CoreISA 0.1} is the arithmetic engine of \syn{}. It compares the known parts of a query with stored examples to help fill in the missing parts.
+
+\medskip
+\begin{center}
+\begin{tabular}{@{}c@{\quad$\longrightarrow$\quad}c@{\quad$\longrightarrow$\quad}c@{}}
+\focus{Encode the input} & \focus{Compare rows} & \focus{Read the result}\\
+Pixels or words to numbers & CoreISA & Number, label or fact
+\end{tabular}
+\end{center}
+\medskip
+\begin{columns}[c,onlytextwidth]
+\column{.35\textwidth}\centering
+\begin{tabular}{rr}
+\toprule
+Input $x$ & Output $y$\\
+\midrule
+$-1$ & $-5$\\
+$1$ & $1$\\
+\bottomrule
+\end{tabular}
+\column{.60\textwidth}\raggedright
+\focus{Example}\quad We give the system two points on a line. Its operating system stores the pairs as rows in a table.
+
+At prediction time we supply $x$ and leave $y$ blank. The core compares only the known values.
+\end{columns}
+\note{The adapter encodes the input. The OS stores and runs relations. The application interprets the result. In this example the table contains only two rows and the model does not receive the equation of the line.\par Sources: TECHNICAL\_MANUAL.md, synpre/core.py.}
+\end{frame}
+
+\begin{frame}{CoreISA Matching Modes}
+The core compares the known parts of a query with stored rows. The matching mode determines which rows contribute to the answer.
+
+\bigskip
+\begin{columns}[T,onlytextwidth]
+\column{.47\textwidth}\raggedright
+\focus{Exact matching (hard)}\par
+Keep a row only if all known values match within the chosen tolerance.
+
+\medskip
+A partial query can match several rows. If none match, the core reports that there is no compatible answer.
+\column{.47\textwidth}\raggedright
+\focus{Similarity matching (soft)}\par
+Give more weight to closer rows when all other factors are equal.
+
+\medskip
+The core combines the weighted rows to estimate the missing values, even when no row matches exactly.
+\end{columns}
+\note{Source: synpre/core.py, Core.execute. Hard matching restricts the set of compatible rows. Soft matching uses graded weights.}
+\end{frame}
+
+\begin{frame}{From Core Operations to Learning Tasks}
+\small
+The core compares stored examples. Each application uses the result differently.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}p{2.45cm}p{4.85cm}p{5.75cm}@{}}
+\toprule
+\textbf{Task} & \textbf{Core operation} & \textbf{How the program uses it}\\
+\midrule
+\focus{Regression} & Assign weights to the stored input values. & Use the weighted average of the stored outputs as the prediction.\\[7pt]
+\focus{Digits} & Compare visible pixels and weight each stored image. & Add the weights for each digit and choose the digit with the highest total.\\[7pt]
+\focus{Sequences} & Find transitions that match the known symbols. & Check how the transitions connect to identify possible next symbols.\\[7pt]
+\focus{Dialogue} & Find facts that match the known parts of a query. & Parse the question, then use the matching facts to form a reply.\\
+\bottomrule
+\end{tabular}
+\end{center}
+\note{Sources: school/bench.py, dyad.py, multilingual.py and benchmarks/regression\_clustering.py.}
+\end{frame}
+
+\begin{frame}[label=method]{Experimental protocol}
+\small
+\focus{What do we test?}\quad We compare \textbf{\syn{}} with \textbf{models chosen for each task}. We ask how well each method handles new examples and changes to familiar inputs.
+
+\medskip
+\focus{How do we compare them?}\quad Within each test, the methods receive the \textbf{same test cases}. We define the expected answer and explain how we score each prediction.
+
+\medskip
+\focus{What does it cost?}\quad Where available, we report \textbf{training time}, \textbf{prediction time}, \textbf{peak memory use} and \textbf{storage} separately.
+
+\medskip
+\focus{How can we check the results?}\quad The notebook includes the data, code and \textbf{saved models}. It identifies which results it recomputes and which come from \textbf{recorded runs}.
+\end{frame}
+
+\begin{frame}[label=e01]{01. Linear regression}
+\focus{Objective}\quad Test whether a model can extend a straight line beyond the training interval.
+
+\medskip
+\focus{Input}\quad We train on 81 pairs from $y=3x-2$ with $-1\leq x\leq 1$. The model sees only the pairs. At test time it receives a new value of $x$.
+
+\medskip
+\focus{Output}\quad A prediction $\hat y$ for each new $x$, both inside and outside $[-1,1]$.
+\medskip
+\riquadro{verde}{Example}{\centering
+$\displaystyle x=10 \qquad \underbrace{3\cdot10-2=28}_{\text{Target}} \qquad \underbrace{\hat y\approx 1}_{\text{\syn{} prediction}} \qquad \underbrace{|28-1|=27}_{\text{Absolute error}}$}
+\note{\textbf{Sources}\par confronto\_school04/regressione\_fasce.csv, Lag\_XOR\_Rumore.ipynb}
+\end{frame}
+
+\begin{frame}{01. Predictions inside and outside the training interval}
+\centering
+\includegraphics[height=5.1cm,width=.98\linewidth,keepaspectratio]{figure/retta.png}
+\par\small The dashed line shows the true values. With $\alpha=0$, Ridge is ordinary least squares (OLS) linear regression.
+\note{\textbf{Sources}\par confronto\_school04/regressione\_fasce.csv, Lag\_XOR\_Rumore.ipynb}
+\end{frame}
+
+\begin{frame}{01. Extrapolation beyond the training range}
+\small
+\begin{columns}[c,onlytextwidth]
+\column{.51\linewidth}\raggedright
+Training data follow $y=3x-2$.
+\begin{center}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Left & Right\\
+\midrule
+Training input $x$ & $-1$ & $1$\\
+Training output $y$ & \focus{$-5$} & \focus{$1$}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\column{.46\linewidth}\centering
+\includegraphics[width=\linewidth]{figure/comic-01-ridge.png}
+\end{columns}
+\par\smallskip
+\riquadro{verde}{Effect of a wider test range}{For this line, it can be shown that the root mean squared error (RMSE) grows approximately linearly as the test range extends beyond the training data.}
+\note{For uniformly sampled inputs with $1<|x|<R$, the distance $d=|x|-1$ is uniform on $[0,R-1]$. The target is $3d$ outside the training output range, which has width 6. Thus $3d\leq |y-\hat y|\leq 3d+6$. Taking root mean squares and using the triangle inequality gives $\sqrt{3}(R-1)\leq\mathrm{RMSE}\leq\sqrt{3}(R-1)+6$. The ratio of RMSE to $R-1$ therefore approaches $\sqrt{3}$.}
+\end{frame}
+
+\begin{frame}{01. Interpolation and extrapolation RMSE}
+\small
+We train on $[-1,1]$. \textbf{Inside} measures error within that interval. \focus{$R$} sets the outer limits of the test range at $-R$ and $+R$. For example, $R=5$ tests only $(-5,-1)$ and $(1,5)$.
+\begin{center}
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Model & Inside & $R=2$ & $R=5$ & $R=10$\\
+Test points & 8,000 & 8,000 & 32,000 & 72,000\\
+\midrule
+Ridge ($\alpha=0$) &\bestscore{0.0000}&\bestscore{0.00}&\bestscore{0.00}&\bestscore{0.00}\\
+Multilayer perceptron (MLP)&0.0010&0.39&3.83&9.82\\
+1-NN&0.0216&1.73&6.93&15.59\\
+\syn{}&0.0019&\higherror{1.73}&\higherror{6.93}&\higherror{15.59}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\riquadro{verde}{Linear growth in the test results}{The RMSE of \syn{} and 1-NN grows linearly with the extrapolation range, increasing from 1.73 to 15.59. Ridge maintains an almost zero error.}
+\note{\textbf{Sources}\par confronto\_school04/regressione\_fasce.csv, regression\_clustering\_results/metrics.json, Lag\_XOR\_Rumore.ipynb. Validation selected one neighbor from 1, 5, 15 and 30. Ridge errors round to zero.}
+\end{frame}
+
+% LF3 comparison 01
+\begin{frame}[label=lfcompare01]{01. Linear regression error outside the training range}
+\small
+Root mean squared error (RMSE) on the same test points. Lower values are better.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Test interval} & \textbf{\syn{}} & \textbf{\syn{} LF3} & \textbf{Ridge}\\
+\midrule
+Inside [-1, 1] & 0.0019 & \higherror{0.0022} & \bestscore{0.0000}\\
+Outside to $\pm$2 & \higherror{1.7321} & \higherror{1.7321} & \bestscore{0.0000}\\
+Outside to $\pm$5 & \higherror{6.9282} & \higherror{6.9282} & \bestscore{0.0000}\\
+Outside to $\pm$10 & \higherror{15.5885} & \higherror{15.5885} & \bestscore{0.0000}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{Both versions make nearly identical errors outside the training interval. Ridge fits the linear rule to numerical precision.}
+\note{\textbf{Sources}\par benchmarks\_lf3.ipynb, section 01, output 6. Historical references from models\_01.csv.}
+\end{frame}
+
+
+\begingroup
+\dataset{\href{https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits}{UCI Optical Recognition of Handwritten Digits} (scikit-learn Digits)}
+\begin{frame}[label=e02]{02. Digit recognition}
+\small
+\begin{columns}[c,onlytextwidth]
+\column{.49\linewidth}\raggedright
+\focus{Objective}\quad Measure how missing pixels and small shifts affect digit recognition.
+
+\medskip
+\focus{Input}\quad An $8\times8$ grayscale image. A separate drawing tool also converts mouse strokes to this grid.
+
+\medskip
+\focus{Output}\quad One digit from 0 to 9, compared with the true label.
+\column{.48\linewidth}\centering
+\includegraphics[width=\linewidth]{figure/comic-02-digits.png}
+\end{columns}
+\par\smallskip
+\riquadro{verde}{Example}{We test two versions of the same handwritten 0.\\[2pt]
+\textbf{Hide every other pixel in a checkerboard pattern.} \syn{} correctly reads 0.\\[2pt]
+\textbf{Shift the original image one pixel to the left.} \syn{} misreads it as 2.}
+\note{\textbf{Sources}\par vision\_review.py, vision\_review/digits.csv, vision\_review/tratti.json}
+\end{frame}
+\endgroup
+
+\begin{frame}{02. School 04 digit example}
+\begin{columns}[c,onlytextwidth]
+\column{.52\linewidth}
+\cattura{digits}{(.54,.42)}{(.27,.29)}
+\small Select \textbf{03 / Digits} in the advanced console, then \textbf{Execute script}. The model sees 32 of 64 pixels and correctly predicts zero.
+\column{.42\linewidth}
+\cattura{esito}{(.46,.79)}{(.16,.68)}
+\end{columns}
+\smallprint{These screenshots show the original School 04 console. The grid displays the result.}
+\note{\textbf{Sources}\par vision\_review.py, vision\_review/digits.csv, vision\_review/tratti.json}
+\end{frame}
+
+\begin{frame}{02. Digit recognition on an $8\times8$ grid}
+\small
+We train on 600 original digits, validate on 200 and test on 300. We hide half the pixels in a checkerboard pattern or move each digit one column to the left or right.
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Model & Original & Half hidden & Left & Right\\
+\midrule
+\syn{} & \bestscore{99.0\%} & 95.0\% & \bestscore{53.3\%} & \bestscore{59.3\%}\\
+1-NN & \bestscore{99.0\%} & 94.3\% & 53.0\% & \bestscore{59.3\%}\\
+SVM (RBF) & \bestscore{99.0\%} & \bestscore{96.0\%} & 46.7\% & 50.3\%\\
+MLP & \higherror{96.1\%} & \higherror{91.5\%} & \higherror{38.8\%} & \higherror{40.0\%}\\
+CNN & 96.3\% & 92.3\% & 49.0\% & 51.0\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{columns}[c,onlytextwidth]
+\column{.35\linewidth}\centering
+\includegraphics[width=1.1cm]{figure/zero1.png}\quad
+\includegraphics[width=1.1cm]{figure/zero0.png}\quad
+\includegraphics[width=1.1cm]{figure/zero2.png}
+\column{.63\linewidth}\footnotesize
+For this dataset image, \syn{} predicts \alert{2} on the left, \focus{0} in the center and \alert{6} on the right. CNN and MLP scores average five runs without augmentation.
+\end{columns}
+\end{frame}
+
+\begin{frame}{02. Programmed drawing test}
+Each digit is drawn in the UI and replayed in three positions. This new zero gets \alert{2} on the left, \focus{0} in the center and \focus{0} on the right. Red marks errors.
+\begin{center}\small
+\begin{tabular}{l*{10}{c}r}
+\toprule
+Target digit & 0&1&2&3&4&5&6&7&8&9& Correct\\
+\midrule
+Center&0&1&2&3&\alert{1}&5&6&7&8&9&9/10\\
+Left&\alert{2}&1&2&\alert{5}&4&5&\alert{5}&\alert{2}&\alert{5}&\alert{4}&4/10\\
+Right&0&1&\alert{7}&\alert{9}&\alert{1}&\alert{9}&6&7&\alert{6}&9&5/10\\
+\bottomrule
+\end{tabular}\end{center}
+\riquadro{giallo}{Effect of position}{The model recognizes 9 of 10 digits in the center, 4 on the left and 5 on the right. Each shift covers 10\% of the drawing area's width.}
+\note{A separate tool replays one programmed mouse path per digit. \textbf{Sources}\par vision\_review.py, vision\_review/digits.csv, vision\_review/tratti.json}
+\end{frame}
+
+
+\begingroup
+\dataset{\href{https://storage.googleapis.com/tensorflow/tf-keras-datasets/mnist.npz}{MNIST handwritten digits (Keras archive)}}
+\begin{frame}{02. Handwritten digit recognition on MNIST}
+\small
+\focus{Objective}\quad Can the models recognize a digit after it moves?\par\medskip
+\focus{Input}\quad We use all 60,000 training images ($28\times28$ pixels). Testing all 10,000 digits in nine positions would take \syn{} about \higherror{11 hours}, so we use a balanced subset of \textbf{500 test images}, 50 per digit.\par
+\medskip
+{\centering\includegraphics[width=.90\linewidth,height=2.85cm,keepaspectratio]{figure/mnist_examples.png}\par}
+\smallskip
+\focus{Target}\quad The correct label stays 7 in all four images. Pixels that cross the edge disappear. We fill the empty space with black pixels.
+\end{frame}
+\endgroup
+
+\begin{frame}[fragile]{02. Testing \syn{} on MNIST with Python}
+\small
+We load all 60,000 training images and their labels directly into memory.
+\begin{lstlisting}[style=slidePython,literate={},basicstyle=\footnotesize\ttfamily\color{codeInk},emph={BipolarOS,Instruction,install,predict,execute,bincount,argmax,reshape,ravel}]
+def install(x, y):
+    lab = BipolarOS()
+    lab.install(Instruction("digits", x.reshape(len(x), 784) / 255,
+                            y[:, None], list(range(len(y)))))
+    return lab
+\end{lstlisting}
+\syn{} gives more weight to training images that look like the test image. We sum these weights by digit and choose the digit with the highest total.
+\begin{lstlisting}[style=slidePython,literate={},basicstyle=\footnotesize\ttfamily\color{codeInk},emph={BipolarOS,Instruction,install,predict,execute,bincount,argmax,reshape,ravel}]
+def predict(lab, labels, image):
+    result = lab.execute("digits", minus=image.ravel() / 255,
+                         temperature=0.5)
+    return int(np.bincount(labels, weights=result["weights"],
+                           minlength=10).argmax())
+\end{lstlisting}
+\end{frame}
+
+\begin{frame}{02. Classification of original MNIST digits}
+\small
+We test the five models on the same 500 unshifted images, 50 per digit.\par\vspace{3.5mm}
+\begin{columns}[c,onlytextwidth]
+\column{.61\linewidth}
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Model & Correct & Errors & Accuracy & Macro F1\\
+\midrule
+\syn{} & 486 & 14 & \higherror{97.20\%} & \higherror{97.21\%}\\
+1-NN & 487 & 13 & 97.40\% & 97.41\%\\
+SVM & 496 & 4 & \bestscore{99.20\%} & \bestscore{99.20\%}\\
+MLP & 495 & 5 & 99.00\% & 99.00\%\\
+CNN & 496 & 4 & \bestscore{99.20\%} & \bestscore{99.20\%}\\
+\bottomrule
+\end{tabular}
+\column{.37\linewidth}
+\centering\footnotesize
+\focus{\syn{} and 1-NN errors}\par
+\smallskip
+\includegraphics[width=\linewidth]{figure/mnist_errors.png}\par
+True digit $\rightarrow$ prediction
+\end{columns}
+\medskip
+\riquadro{giallo}{\syn{} and 1-NN agree on 99.8\% of the images}{They predict the same digit on \textbf{499 of 500 images}. Both get 486 right and make the same 13 mistakes.}
+\end{frame}
+
+\begin{frame}{02. MNIST accuracy by shift distance}
+\small
+We shift each digit left and right by 1, 3 and 5 pixels, then up and down by 3 pixels.
+\begin{columns}[c,onlytextwidth]
+\column{.52\linewidth}
+\includegraphics[width=\linewidth]{figure/mnist_accuracy.png}
+\column{.475\linewidth}
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+& Original & H $\pm3$ & V $\pm3$\\
+\midrule
+\syn{} & \higherror{97.2\%} & \higherror{43.7\%} & \higherror{51.6\%}\\
+1-NN & 97.4\% & 44.5\% & 51.8\%\\
+SVM & \bestscore{99.2\%} & 58.2\% & 58.7\%\\
+MLP & 99.0\% & 66.9\% & 55.4\%\\
+CNN & \bestscore{99.2\%} & \bestscore{87.4\%} & \bestscore{79.7\%}\\
+\bottomrule
+\end{tabular}
+\end{columns}
+\medskip
+\footnotesize H averages left and right shifts. V averages up and down shifts.\par\medskip
+\focus{At five pixels}\quad \syn{} scores \higherror{16.3\%} and the CNN scores \bestscore{52.2\%} on horizontal shifts.
+\end{frame}
+
+\begin{frame}{02. MNIST runtime, memory and storage}
+\small
+\focus{Setup}\quad With all 60,000 images in RAM, \syn{} takes 0.126 seconds to normalize the pixels and build its memory (median of five runs).
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Model & Saved data & Median per image & Extra RAM$^{*}$ & Size\\
+\midrule
+\syn{} & Session JSON & \higherror{836.40~ms} & \higherror{1,799.1~MiB} & 349.76~MiB\\
+1-NN & FP64 (.npz) & 116.57~ms & 718.3~MiB & \higherror{359.34~MiB}\\
+SVM & Pickle & 4.72~ms & 720.7~MiB & 70.83~MiB\\
+MLP & Weights (.pt) & \bestscore{0.031~ms} & \bestscore{538.9~MiB} & \bestscore{0.90~MiB}\\
+CNN & Weights (.pt) & 0.173~ms & \bestscore{538.9~MiB} & 1.61~MiB\\
+\bottomrule
+\end{tabular}
+\end{center}
+\focus{\syn{} test time}\quad Two CPU workers took \higherror{33.2 minutes} for 4,500 predictions. Testing all 10,000 digits in nine positions would take \higherror{about 11 hours}.\par\smallskip
+\focus{Per image}\quad The MLP, CNN and SVM each took \textbf{under 5 ms} per prediction.\par\medskip
+\footnotesize $^{*}$Extra RAM: peak minus the memory after imports and data loading. Excludes saving, server and UI.
+\end{frame}
+
+% LF3 comparison 02
+\begin{frame}[label=lfcompare02]{02. MNIST accuracy with 5,000 training images}
+\small
+All three models use the same 500 test digits. Each shift combines both directions.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Test position} & \textbf{\syn{}} & \textbf{\syn{} LF3} & \textbf{CNN}\\
+\midrule
+Original & 93.4\% & \higherror{89.4\%} & \bestscore{96.6\%}\\
+Horizontal $\pm$1 pixel & 88.9\% & \higherror{80.3\%} & \bestscore{95.6\%}\\
+Horizontal $\pm$3 pixels & 36.3\% & \higherror{30.2\%} & \bestscore{63.5\%}\\
+Horizontal $\pm$5 pixels & \higherror{13.6\%} & 23.6\% & \bestscore{28.5\%}\\
+Vertical $\pm$3 pixels & 40.2\% & \higherror{23.1\%} & \bestscore{53.7\%}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{In the common cost run, LF3 took 38 minutes to learn 5,000 images and make 4,500 predictions (page~\pageref*{lfcost02}). With 60,000 training images, we estimate \higherror{59 hours} for the same test.}
+\note{\textbf{Sources}\par benchmarks\_lf3.ipynb, section 02, outputs 12, 14 and 15. See also results/lf3/LF3\_TIMING.md.}
+\end{frame}
+
+
+\begin{frame}[label=lfcost02]{02. MNIST runtime, RAM and file size}
+\small
+On the same data, we also measured training and test time, extra RAM and file size. Each model ran in a fresh four-thread CPU process, one query per request.
+\begin{center}
+\footnotesize
+\setlength{\fboxsep}{1.5pt}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.0}
+\begin{tabular*}{.99\linewidth}{@{}l@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+& \textbf{Training} & \textbf{Full test} & \textbf{Median} & \multicolumn{2}{c}{\textbf{Extra RAM (MiB)}} & \textbf{File}\\
+\cmidrule(lr){5-6}
+\textbf{Model} & \textbf{(s)} & \textbf{(s)} & \textbf{(ms/query)} & \textbf{training} & \textbf{test} & \textbf{(MiB)}\\
+\midrule
+\syn{} & \bestscore{0.023} & 226.58 & 49.63 & 60.5 & 151.4 & 29.14\\
+\syn{} LF3 & \higherror{963.40} & \higherror{1,331.22} & \higherror{286.83} & \higherror{367.4} & \higherror{221.9} & \higherror{60.16}\\
+CNN & 8.03 & \bestscore{1.25} & \bestscore{0.21} & 121.9 & 107.5 & \bestscore{1.61}\\
+1-NN & 0.205 & 8.31 & 1.58 & \bestscore{30.7} & \bestscore{33.5} & 29.95\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\riquadro{giallo}{On all 60,000 images, LF3 would take about \textcolor{rosso!72!black}{59 hours}}{An earlier LF3 run on 5,000 images took 33.75 minutes. From it we estimated 53.15 h of training and 5.48 h of testing. We did not remeasure this estimate.}
+\footnotesize One run, seed 0 for the CNN. \textbf{Extra RAM}: peak resident memory (RSS) minus that before training, with libraries and data loaded. \textbf{File}: School 04 JSON for \syn{}, pickle for the others.
+\note{Sources: benchmarks\_lf3.ipynb (appendix), results/costs/02\_05\_digits\_pets/20261218\_154008\_693934/summary.csv. Training includes conversion and fit. In this run LF3 took 38.25 minutes in total. The 59-hour estimate comes from the earlier reduced LF3 timings.csv, 02-mnist-5000: training time from the cost of adding images at several training set sizes, test time from the estimated time per prediction. Accuracy on original digits: 93.4, 89.4, 96.6 and 93.6 percent; on all 4,500 queries: 50.16, 44.87, 64.38 and 50.40 percent.}
+\end{frame}
+
+\begin{frame}[label=e03]{03. Bar orientation}
+\focus{Objective}\quad Test whether the model recognizes orientation at a new position.
+
+\medskip
+\focus{Input}\quad Each image contains one seven-pixel bar. We use the same $32\times32$ grid throughout this experiment.
+
+\medskip
+\focus{Output}\quad One of two labels, horizontal or vertical.
+\medskip
+\riquadro{verde}{Example}{We move both horizontal and vertical bars down the grid. Can the model still tell them apart?}
+\note{\textbf{Sources}\par structural\_stress.py, stress\_results/translation/predictions.csv}
+\end{frame}
+
+\begin{frame}{03. Training and test positions}
+\small
+The 288 training images have bar centers in rows 4 to 11. We move \textbf{both orientations} down one row at a time, keeping each bar in the same column.
+\begin{center}
+\includegraphics[height=4.1cm,width=.96\linewidth,keepaspectratio]{figure/barre.png}
+\end{center}
+The test set contains \textbf{216 horizontal and 216 vertical bars}, all drawn between rows 12 and 20.
+\end{frame}
+
+\begin{frame}{03. Horizontal and vertical bars at new positions}
+\small
+\focus{CNN and Vision Transformer}\quad Both scored 432/432 in all three runs.
+\begin{center}
+\includegraphics[width=.99\linewidth,height=3.82cm,keepaspectratio]{figure/bar_positions.png}
+\end{center}
+\footnotesize
+\focus{1-NN}\quad At 4 pixels, 25 test bars are equally close to every training image. 1-NN then picks the first one, a horizontal bar, so 24 of those 25 are right by luck. With the other 23 correct, it scores \textbf{47/48}.\par
+\focus{\syn{} soft}\quad At 4 pixels, 23 correct answers and 25 ties score 47.92\% or 73.96\% with half credit.\par
+\focus{\syn{} hard}\quad No test image matches a training image exactly. The model answers 0 of 432 queries.
+\note{Each step uses 48 images. We score the single prediction from 1-NN. In this run it always matches the first closest example in training order. At offset 4, Syn2Pre has 23 correct decisions and 25 ties. Always choosing horizontal yields 47/48, always vertical yields 24/48. The original, wider test in the notebook includes positions beyond row 20. The ViT missed one example there.}
+\end{frame}
+
+% LF3 comparison 03
+\begin{frame}[label=lfcompare03]{03. Bar orientation at unfamiliar positions}
+\small
+Each offset has 48 images. We score \syn{} ties as half a point or as zero. LF3 and the CNN never tie.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+\textbf{Bar offset} & \textbf{\syn{} (tie \textonehalf)} & \textbf{\syn{} (tie 0)} & \textbf{\syn{} LF3} & \textbf{CNN}\\
+\midrule
+1 pixel & 50.00\% & 50.00\% & \higherror{47.92\%} & \bestscore{100\%}\\
+4 pixels & 73.96\% & \higherror{47.92\%} & 97.92\% & \bestscore{100\%}\\
+5 pixels & 72.92\% & \higherror{45.83\%} & 95.83\% & \bestscore{100\%}\\
+6 pixels & 70.83\% & \higherror{41.67\%} & 83.33\% & \bestscore{100\%}\\
+All 9 offsets & 57.06\% & \higherror{31.25\%} & 63.89\% & \bestscore{100\%}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{\textbf{Random choice}: picking horizontal or vertical at random scores 50\%. LF3 gains 6.83 percentage points overall, or 32.64 if ties score zero. From 7 to 9 pixels, \syn{} ties on every image, while LF3 scores 50\% without ties.}
+\note{\textbf{Sources}\par benchmarks\_lf3.ipynb, section 03, output 40. Overall accuracy includes all 432 images. Tie-as-zero scores for \syn{}: benchmarks\_school04.ipynb, section 03, column Soft (0).}
+\end{frame}
+
+
+\begin{frame}[label=e04]{04. Object counting}
+\focus{Objective}\quad Count only the red circles to the left of the dashed line.
+
+\focus{Input}\quad Each $32\times32$ image contains ten shapes, including five red circles. At this resolution, small circles look like crosses.
+
+\focus{Output}\quad A count from 0 to 4. At least one red circle always stays on the right.
+\begin{center}\small
+\begin{tikzpicture}
+\foreach \x/\file/\heading/\desc in {0/scene0/Test A/Training colors and dark background,7/scene_stripes/Test B/Different shades and striped background}{
+  \node[inner sep=0] at (\x,0) {\includegraphics[width=2.85cm]{figure/\file.png}};
+  \draw[white,dashed,line width=.7pt] (\x,-1.425)--(\x,1.425);
+  \node[above] at (\x,1.44) {\focus{\heading}};
+  \node[below] at (\x,-1.44) {\textbf{Target 3}};
+  \node[below,font=\footnotesize] at (\x,-1.92) {\desc};
+}
+\end{tikzpicture}
+\end{center}
+\note{The dashed line is a slide annotation. Test A uses the first scene from simile and Test B uses the third from aspetto\_nuovo. The two sets contain different scenes. Both images have three red circles on the left and two on the right. The generator caps the left count at four. Sources: vision\_benchmark.py and vision\_review.}
+\end{frame}
+
+\begin{frame}{04. Object counting accuracy}
+\small
+The marked objects swap places. One more red circle ends up on the left.
+\par\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \offset/\prefix/\heading/\first/\second/\lx/\ly/\rx/\ry in {
+0/scene/{A. Training colors, dark background}/3/4/-.385/.315/.735/-.665,
+7/stripe_pair/{B. New shades, striped background}/0/1/-.805/-.595/.315/.875}{
+\begin{scope}[xshift=\offset cm]
+\node at (1.775,1.42) {\focus{\heading}};
+\foreach \x/\idx/\lbl/\val in {0/0/Before/\first,3.55/1/After/\second}{
+  \node[inner sep=0] at (\x,0) {\includegraphics[width=2.24cm]{figure/\prefix\idx.png}};
+  \draw[white,dashed,line width=.6pt] (\x,-1.12)--(\x,1.12);
+  \draw[giallo,line width=.8pt] (\x+\lx,\ly) circle (.226);
+  \draw[giallo,line width=.8pt] (\x+\rx,\ry) circle (.226);
+  \node[below] at (\x,-1.12) {\lbl\quad\textbf{\val}};
+}
+\draw[navy,line width=2.6mm,-{Stealth[length=4.5mm,width=5mm]},line cap=round] (1.34,0)--(2.34,0);
+\draw[arancio,line width=1.6mm,-{Stealth[length=3.6mm,width=3.9mm]},shorten >=.55mm,line cap=round] (1.34,0)--(2.34,0);
+\end{scope}}
+\end{tikzpicture}
+\par
+\begin{columns}[c,onlytextwidth]
+\column{.55\textwidth}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Exact count accuracy & Test A & Test B\\
+\midrule
+\syn{} &\higherror{34.38\%}&34.77\%\\
+1-NN &38.28\%&\higherror{31.25\%}\\
+CNN &\bestscore{98.96\%}&\bestscore{47.92\%}\\
+\bottomrule
+\end{tabular}
+\column{.43\textwidth}\raggedright\footnotesize
+Each test uses its own 128 pairs. We score each of the 256 images separately.\\[4pt]
+\syn{} gets 88 counts right in A and 89 in B. Neural network scores average three runs.
+\end{columns}
+\note{Training used 1,200 scenes and validation used 200. We show items 0 and 1 from each split. The test sets use independent scenes. See notebook experiment 04 and the supplied CNN weights.}
+\end{frame}
+
+\begin{frame}{04. Object counting on a larger grid}
+\small
+\focus{Input}\quad Each $64\times64$ image contains five red circles. We keep them in place and add other shapes, using the same colors and dark background as in Test A.
+
+\focus{Output}\quad Count the red circles on the left. The answer ranges from 0 to 4 because at least one red circle stays on the right.
+\begin{center}
+\includegraphics[width=\linewidth]{figure/crowding.png}
+\end{center}
+In this example, the correct count stays at 3. \syn{} answers 2, 3, 1 and 1, so only the second answer is correct.
+\note{The dashed line marks the midpoint. The four images illustrate the first scene in run 1. Each object count has its own training set. Source: count\_scale.py and count\_scale/comparison.csv.}
+\end{frame}
+
+\begin{frame}{04. Counting accuracy as the number of objects increases}
+\small
+We train each model separately on scenes with 10, 20, 50 or 64 objects. For each setting, we test 768 images across three runs of Test A. Each image contains five red circles.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Model & 10 objects & 20 objects & 50 objects & 64 objects\\
+\midrule
+\syn{} & 27.60\% & 27.60\% & \higherror{20.83\%} & 24.22\%\\
+1-NN & \higherror{25.39\%} & \higherror{23.05\%} & 22.79\% & \higherror{23.18\%}\\
+CNN & \bestscore{98.18\%} & \bestscore{93.23\%} & \bestscore{91.41\%} & \bestscore{85.03\%}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Random choice}: picking one of the five possible counts (0 to 4) at random scores 20\%. Always answering 2 scores 25\% in all four settings, because 192 of the 768 images have two red circles on the left.
+\note{We use 1,200 training and 200 validation scenes per run. Each pair starts with 0, 1, 2 or 3 red circles on the left, equally often. The second image adds one. See notebook experiment 04.}
+\end{frame}
+
+\begin{frame}{04. Object counting before and after a swap}
+\small
+We render each of 384 scenes before and after a swap. Moving one red circle from right to left raises the correct count by one.
+\par\medskip
+\begin{columns}[c,onlytextwidth]\column{.56\linewidth}
+{\centering
+\focus{25 red circles among 50 objects}\par
+\footnotesize 384 before + 384 after = 768 images\par\smallskip
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Model & Exact count & Unchanged pairs\\
+\midrule
+\syn{} & \higherror{8.20\%} & \higherror{294/384}\\
+1-NN & 8.98\% & 283/384\\
+CNN & \bestscore{27.08\%} & \bestscore{221/384}\\
+\bottomrule
+\end{tabular}\par}
+\column{.42\linewidth}\centering
+\includegraphics[width=\linewidth,height=3.45cm,keepaspectratio]{figure/comic-03-counting.png}
+\end{columns}
+\par\medskip
+\riquadro{giallo}{Is \syn{} really counting?}{With five red circles, \textbf{\syn{} repeats its answer} in 331 of 384 pairs. With 25 red circles, it still repeats its answer in 294 pairs. Even the CNN misses the change in 221 pairs.}
+\end{frame}
+
+% LF3 comparison 04
+\begin{frame}[label=lfcompare04]{04. Object counting under visual changes}
+\small
+Exact counts on the same test images. The first two rows use a 32 $\times$ 32 grid.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Test condition} & \textbf{\syn{}} & \textbf{\syn{} LF3} & \textbf{CNN}\\
+\midrule
+Original colors & 34.38\% & \higherror{28.52\%} & \bestscore{98.96\%}\\
+New colors and background & 34.77\% & \higherror{24.22\%} & \bestscore{47.92\%}\\
+20 objects, larger grid & 27.60\% & \higherror{20.57\%} & \bestscore{93.23\%}\\
+50 objects, larger grid & \higherror{20.83\%} & 22.92\% & \bestscore{91.41\%}\\
+64 objects, larger grid & 24.22\% & \higherror{22.40\%} & \bestscore{85.03\%}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{\textbf{Random choice}: picking one of the five possible counts (0 to 4) at random scores 20\%. With 50 objects, LF3 improves by 2.09 percentage points. At 20 and 64 objects, its accuracy falls below that of \syn{}.}
+\note{\textbf{Sources}\par benchmarks\_lf3.ipynb, section 04, outputs 42 to 45. Cached LF3 labels include 512 baseline queries and 3,840 larger-grid queries.}
+\end{frame}
+
+
+\begin{frame}[label=lfcost04]{04. Object counting runtime, RAM and file size}
+\small
+Same 1,200 training images and test images for all models. Each model ran in a fresh four-thread CPU process, one test image per request.
+\begin{center}
+\footnotesize
+\setlength{\fboxsep}{1.5pt}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{0.94}
+\begin{tabular*}{.99\linewidth}{@{}ll@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+& & \textbf{Training} & \textbf{Full test} & \textbf{Median} & \multicolumn{2}{c}{\textbf{Extra RAM (MiB)}} & \textbf{File}\\
+\cmidrule(lr){6-7}
+\textbf{Pixels} & \textbf{Model} & \textbf{(s)} & \textbf{(s)} & \textbf{(ms/image)} & \textbf{training} & \textbf{test} & \textbf{(MiB)}\\
+\midrule
+$32\times32$ & \syn{} & \bestscore{0.024} & 17.46 & 33.96 & 53.2 & 117.7 & \higherror{72.98}\\
+ & \syn{} LF3 & \higherror{131.40} & \higherror{138.40} & \higherror{167.55} & \higherror{309.5} & \higherror{197.7} & 56.47\\
+ & CNN & 8.38 & \bestscore{0.171} & \bestscore{0.27} & 67.2 & 67.6 & \bestscore{0.20}\\
+ & 1-NN & 0.335 & 1.45 & 1.85 & \bestscore{29.2} & \bestscore{31.8} & 28.13\\
+\midrule
+$64\times64$ & \syn{} & \bestscore{0.105} & 43.28 & 163.58 & 225.8 & 564.9 & \higherror{290.98}\\
+ & \syn{} LF3 & \higherror{665.75} & \higherror{191.83} & \higherror{742.20} & \higherror{1,146.3} & \higherror{814.1} & 225.43\\
+ & CNN & 21.84 & \bestscore{0.166} & \bestscore{0.38} & 243.6 & \bestscore{91.9} & \bestscore{0.20}\\
+ & 1-NN & 0.224 & 2.06 & 6.98 & \bestscore{113.5} & 116.3 & 112.51\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\footnotesize One seed (42): repeating every cost run with more seeds would have taken too long. \textbf{Full test}: 512 small or 256 large images. \textbf{Extra RAM}: peak process memory (RSS) minus the memory before training. \textbf{File}: School 04 JSON for \syn{}, uncompressed pickle for the others.
+\note{Sources: benchmarks\_lf3.ipynb (appendix), results/costs/04\_counting/20261218\_151206\_807455/summary.csv, seed 42, five red circles, 10 objects at 32 pixels and 64 at 64 pixels. Training time includes conversion and fit; data loading, view generation and serialization are excluded. One warm-up prediction on training data precedes the test. RSS is sampled every 5 ms, so very short peaks can be missed. With pickle for every model, the \syn{} files would be 28.19 and 112.57 MiB. 1-NN uses brute-force search on the same scaled pixels. This single-seed run gives 34.57, 26.37, 77.93 and 34.77 percent accuracy at 32 pixels and 24.61, 24.61, 93.36 and 24.61 percent at 64 pixels; the accuracy slides use the multi-seed means.}
+\end{frame}
+
+\begingroup
+\dataset{\href{https://www.robots.ox.ac.uk/~vgg/data/pets/}{Oxford-IIIT Pet Dataset} (Parkhi et al., 2012)}
+\begin{frame}[label=e05]{05. Cat and dog classification}
+\begin{columns}[c,onlytextwidth]
+\column{.55\textwidth}\small\raggedright
+\focus{Objective}\quad Predict whether the photo shows a cat or a dog.
+
+\medskip
+\focus{Input}\quad A $32\times32$ photo from Oxford-IIIT Pet. Training photos show 200 cats and 200 dogs.
+
+\medskip
+\focus{Output}\quad One label per photo, either cat or dog.
+\column{.43\textwidth}\centering\small
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=2.65cm]{figure/pet0.png}&\includegraphics[width=2.65cm]{figure/pet1.png}\\
+Target cat & Target dog\\
+Prediction cat & Prediction cat
+\end{tabular}
+\end{columns}
+\medskip
+\riquadro{verde}{Example}{\syn{} recognizes the cat but mistakes the dog for a cat.}
+\note{\textbf{Sources}\par Notebook experiment 05, baseline checkpoints.}
+\end{frame}
+\endgroup
+
+\begin{frame}[label=e05base]{05. Baseline accuracy by breed group}
+Each test uses new photos of 120 cats and 120 dogs. In Test A, the breeds also appear in the training photos. In Test B, all breeds are new to the models.
+\begin{center}\small
+\begin{tabular}{lrr}
+\toprule
+Accuracy & Test A (seen breeds) & Test B (unseen breeds)\\
+\midrule
+1-NN &\higherror{52.50\%}&\higherror{48.33\%}\\
+\syn{} &55.83\%&52.92\%\\
+CNN &\bestscore{65.14\%}&\bestscore{66.39\%}\\
+\bottomrule
+\end{tabular}\end{center}
+\smallprint{\textbf{Random choice}: picking cat or dog at random scores 50\%. We train the CNN from scratch on 400 photos at $32\times32$ pixels. The table shows its average accuracy over three runs.}
+\note{\textbf{Sources}\par Notebook experiment 05, baseline checkpoints.}
+\end{frame}
+
+\begin{frame}{05. Training set size and accuracy with augmentation}
+\small
+We make four copies of each $32\times32$ training photo using random flips, rotations, shifts, zoom and changes in brightness and contrast.
+\par\centering
+\includegraphics[width=.86\linewidth]{figure/pet_learning.png}
+\par\raggedright
+On unseen breeds, the CNN scores \focus{65.97\%, 65.00\% and 68.61\%} with 400, 800 and 1,600 training photos, respectively.
+\note{Each test has 120 cats and 120 dogs. The dashed line marks 50\%. Bars show one standard deviation over three runs. We flip, rotate, shift, zoom and adjust brightness and contrast. Each epoch samples one version per photo for the CNN. The other models store all five. The CNN uses dropout, weight decay, label smoothing and global average pooling. Notebook experiment 05, D, E and F.}
+\end{frame}
+
+\begin{frame}{05. Image resolution, accuracy and memory}
+\small
+We use the same 1,600 training photos at both resolutions. Accuracy measures how often each model identifies the correct species on \textbf{unseen breeds} (Test B).
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{\textbf{Accuracy}}&\multicolumn{2}{c}{\textbf{Memory}}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Model & $32\times32$ & $64\times64$ & $32\times32$ & $64\times64$\\
+\midrule
+1-NN & 51.11\% & 49.86\% & 187.56~MiB & 750.06~MiB\\
+\syn{} & 54.31\% & 51.11\% & 187.62~MiB & 750.12~MiB\\
+CNN & \bestscore{68.61\%} & \bestscore{77.50\%} & \bestscore{0.18~MiB} & \bestscore{0.18~MiB}\\
+\bottomrule
+\end{tabular}
+\end{center}
+1-NN and \syn{} store 8,000 images with their labels. Doubling both dimensions quadruples the number of pixels. The CNN keeps the same number of weights.
+
+\smallprint{Memory includes stored pixels (64-bit values) and labels or CNN weights and buffers. It excludes temporary working memory.}
+\note{Both settings use four variations per original. The CNN gains 8.89 percentage points in Test B. Memory measures the size of the stored arrays for inference. One MiB equals 1,048,576 bytes. Notebook experiment 05, F and I.}
+\end{frame}
+
+% LF3 comparison 05
+\begin{frame}[label=lfcompare05]{05. Cat and dog accuracy by breed group}
+\small
+Accuracy on 240 photos per breed group at 32 $\times$ 32 pixels, averaged over seeds 42--44.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Training photos and breeds} & \textbf{\syn{}} & \textbf{\syn{} LF3} & \textbf{CNN}\\
+\midrule
+400 photos, augmented, familiar breeds & 50.00\% & \higherror{49.72\%} & \bestscore{67.50\%}\\
+400 photos, augmented, unseen breeds & \higherror{50.42\%} & 50.83\% & \bestscore{65.97\%}\\
+800 photos, augmented, familiar breeds & 54.58\% & \higherror{50.97\%} & \bestscore{71.39\%}\\
+800 photos, augmented, unseen breeds & 54.72\% & \higherror{50.83\%} & \bestscore{65.00\%}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{\textbf{Augmented}: each photo is used once as it is and four times transformed, giving 2,000 and 4,000 training images. Without augmentation, \syn{} scores 55.83\% and 52.92\% (page~\pageref*{e05base}). \textbf{Random choice}: picking cat or dog at random scores 50\%. Doubling the training photos left LF3 accuracy at 50.83\% on unseen breeds. On familiar breeds, it rose by 1.25 percentage points.}
+\note{\textbf{Sources}\par data/05\_cats\_and\_dogs/results.csv, D and E. LF3 source: benchmarks\_lf3.ipynb, output 21. CNN scores from output 21. Mean LF3 times include 480 queries and cached measurements.}
+\end{frame}
+
+
+\begin{frame}[label=lfcost05]{05. Cat and dog classification costs at $32\times32$ pixels}
+\small
+\begin{center}
+\scriptsize
+\setlength{\fboxsep}{1.5pt}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{0.86}
+\begin{tabular*}{.99\linewidth}{@{}ll@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+& & \textbf{Training} & \textbf{Full test} & \textbf{Median} & \multicolumn{2}{c}{\textbf{Extra RAM (MiB)}} & \textbf{File}\\
+\cmidrule(lr){6-7}
+\textbf{Training set} & \textbf{Model} & \textbf{(s)} & \textbf{(s)} & \textbf{(ms/photo)} & \textbf{training} & \textbf{test} & \textbf{(MiB)}\\
+\midrule
+400 photos & \syn{} & \bestscore{0.008} & 4.79 & 9.90 & 19.6 & 47.2 & \higherror{23.45}\\
+ & \syn{} LF3 & \higherror{14.15} & \higherror{19.05} & \higherror{38.90} & \higherror{135.7} & \higherror{98.9} & 18.85\\
+ & CNN & 4.85 & \bestscore{0.126} & \bestscore{0.20} & 70.4 & 54.7 & \bestscore{0.19}\\
+ & 1-NN & 0.172 & 0.507 & 0.96 & \bestscore{10.0} & \bestscore{12.3} & 9.38\\
+\midrule
+400 photos, & \syn{} & \bestscore{0.033} & 35.15 & 71.59 & 94.5 & 236.0 & \higherror{115.55}\\
+augmented & \syn{} LF3 & \higherror{467.09} & \higherror{171.27} & \higherror{349.99} & \higherror{487.3} & \higherror{347.7} & 93.98\\
+(2,000 images) & CNN & 5.86 & \bestscore{0.285} & \bestscore{0.23} & 73.4 & 73.6 & \bestscore{0.19}\\
+ & 1-NN & 0.160 & 1.41 & 2.61 & \bestscore{53.3} & \bestscore{55.9} & 46.89\\
+\midrule
+800 photos, & \syn{} & \bestscore{0.075} & 82.90 & 170.73 & 188.4 & 470.9 & \higherror{231.25}\\
+augmented & \syn{} LF3 & \higherror{2,546.26} & \higherror{489.66} & \higherror{957.12} & \higherror{939.4} & \higherror{659.4} & 187.89\\
+(4,000 images) & CNN & 8.52 & \bestscore{0.144} & \bestscore{0.26} & 122.0 & \bestscore{58.8} & \bestscore{0.19}\\
+ & 1-NN & 0.195 & 2.77 & 5.21 & \bestscore{94.6} & 97.4 & 93.78\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\footnotesize Same photos for all models; 480 test photos, one per request. One seed (42): repeating every cost run with more seeds would have taken too long. \textbf{Extra RAM}: peak memory (RSS) minus the memory before training. \textbf{File}: School 04 JSON for \syn{}, pickle for the others.
+\note{Sources: benchmarks\_lf3.ipynb (appendix), results/costs/02\_05\_digits\_pets/20261218\_154008\_693934/summary.csv. Augmented sets use the original photo and four transformed copies. Both \syn{} versions and 1-NN store all five views; the CNN samples one view per photo in each epoch and uses 128 validation photos, so the training procedures differ. Extra RAM is the peak resident memory (RSS) of the process minus its RSS just before training, when libraries and data are already loaded; both phases use that same starting point. With pickle, the \syn{} files would be 9.39, 46.94 and 93.88 MiB. Accuracy in this single-seed run (familiar / unseen breeds, percent): 400 photos, \syn{} 55.83/52.92, LF3 53.75/49.17, CNN 66.25/67.50, 1-NN 52.50/48.33; 2,000 images, \syn{} 49.58/51.67, LF3 49.58/53.33, CNN 65.42/62.92, 1-NN 48.75/52.92; 4,000 images, \syn{} 55.83/55.42, LF3 50.42/47.50, CNN 65.42/61.25, 1-NN 50.42/46.67.}
+\end{frame}
+
+\begin{frame}[label=e06]{06. Binary parity (seven-bit XOR)}
+\focus{Objective}\quad Decide whether a bit string contains an even or an odd number of ones. This is the same as applying XOR to all seven bits.
+
+\medskip
+\focus{Input}\quad Seven bits. We use 112 of the 128 possible strings for training and the remaining 16 for testing.
+
+\medskip
+\focus{Output}\quad Return 0 for an even count and 1 for an odd count.
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+Input & Number of ones & XOR result\\
+\midrule
+$\mathtt{0000000}$ & 0 (even) & 0\\
+$\mathtt{0001111}$ & 4 (even) & 0\\
+$\mathtt{1111111}$ & 7 (odd) & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+\note{These are three of the 16 test strings. Source: structural\_stress.py and stress\_results/parity/predictions.csv.}
+\end{frame}
+
+\begin{frame}{06. Why does \syn{} predict 1 for 0000000?}
+\small
+\focus{Correct answer}\quad $\mathtt{0000000}$ contains zero ones. Zero is even, so the answer is \textbf{0}.
+
+\medskip
+\focus{Nearest training examples}\quad Changing any one bit gives a string with exactly one 1. All seven have the label \textbf{1}.
+\[
+\mathtt{1000000}\quad\mathtt{0100000}\quad\mathtt{0010000}\quad
+\mathtt{0001000}\quad\mathtt{0000100}\quad\mathtt{0000010}\quad\mathtt{0000001}
+\]
+\riquadro{giallo}{How \syn{} makes its prediction}{In soft mode, \syn{} gives more weight to similar training strings.}
+
+\note{In exact match mode the model abstains on every test string. The soft mode prediction was checked at seven temperatures. Source: structural\_stress.py.}
+\end{frame}
+
+\begin{frame}{06. Seven-bit XOR classification accuracy}
+\small
+Each run uses 112 training strings and 16 test strings. We repeat each experiment 30 times, changing the MLP's initial weights each time.
+
+\medskip
+\focus{Fixed split}\quad We reuse the same 16 test strings in every run.
+
+\focus{Random split}\quad We randomly select 16 test strings for each run.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Mean test accuracy & Fixed split & Random split\\
+\midrule
+\syn{} (soft mode) & 0\% & 0\%\\
+1-NN & 0\% & 0\%\\
+MLP (two hidden layers of 32 units) & \bestscore{73.33\%} & \bestscore{75.21\%}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\smallprint{Across the 30 random splits, every test string had at least three training examples that differed by just one bit. All such examples had the opposite label.}
+\note{The fixed split is the original seven-bit Hamming code test. The MLP scored 6/16 once and 16/16 once in 30 fixed runs. Random splits sample without replacement within each run. Each model sees the same split per run. Source: parity\_random.py and stress\_results/parity\_models/random\_counts.csv.}
+\end{frame}
+
+% LF3 comparison 06
+\begin{frame}[label=lfcompare06]{06. Seven-bit parity on unseen strings}
+\small
+Each run uses 112 training strings and 16 test strings. Scores average 30 runs.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Test accuracy} & \textbf{\syn{}} & \textbf{\syn{} LF3} & \textbf{MLP}\\
+\midrule
+Fixed split & \higherror{0.00\%} & \higherror{0.00\%} & \bestscore{73.33\%}\\
+Random splits & \higherror{0.00\%} & \higherror{0.00\%} & \bestscore{75.21\%}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{Both versions miss every test string. Each string has at least three training neighbors one bit away, all with the opposite parity.}
+\note{\textbf{Sources}\par models\_06.csv. LF3 source: benchmarks\_lf3.ipynb, output 23.}
+\end{frame}
+
+
+\begin{frame}[label=e07]{07. Sum threshold}
+\small
+\focus{Objective}\quad Decide whether eight numbers add up to at least 28.
+
+\focus{Input}\quad Each number is an integer from 0 to 7. We give \syn{} either one number at a time or all eight together. The MLP and logistic regression receive all eight together.
+
+\focus{Output}\quad Predict 0 if the sum is below 28 and 1 if it is 28 or higher.
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Input sequence & Sum & Correct output\\
+\midrule
+$3,\ 4,\ 2,\ 5,\ 3,\ 4,\ 3,\ \mathbf{3}$ & $24+3=27$ & \textbf{0}\\
+$3,\ 4,\ 2,\ 5,\ 3,\ 4,\ 3,\ \mathbf{4}$ & $24+4=28$ & \textbf{1}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\smallprint{The first seven numbers add up to 24 in both examples. Changing the last number from 3 to 4 brings the total to 28 and changes the answer from 0 to 1.}
+\note{The logic library applies rules to corresponding bits of two three-bit values. The model still learns from examples. Sources: sequence\_models.py and developmental.py.}
+\end{frame}
+
+\begin{frame}[fragile]{07. How \syn{} uses Boolean logic}
+\small
+We also gave \syn{} the ability to use Boolean logic.
+\begin{lstlisting}[style=slidePython]
+Developmental(symbolic_education(), horizon=8, logic=True)
+\end{lstlisting}
+
+\textbf{AND} gives 1 if both bits are 1. \textbf{OR} gives 1 if either or both are 1. \textbf{NOT} flips a bit.
+
+\medskip
+\syn{} builds ten rules from these operations. It applies each rule to matching bit positions in two numbers and uses validation data to choose a prediction rule.
+
+\riquadro{verde}{Example from a run with 128 training sequences}{If the last two numbers are 2 and 3, the selected rule gives \texttt{\textcolor{codeKey}{NOT} (\textcolor{codeString}{010} \textcolor{codeKey}{OR} \textcolor{codeString}{011}) = \textcolor{codeString}{100}}. The leading 1 tells us that both numbers are below 4.}
+\smallprint{When the last two numbers are both below 4, only 28\% of possible sequences reach 28, compared with 53\% overall.}
+\end{frame}
+
+\begin{frame}{07. Balanced accuracy by training set size}
+\small
+For all eight inputs together, \syn{} uses similarity scores. We choose the temperature on held-out training examples, then use the full training set.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+&\multicolumn{3}{c}{\textbf{Number of training sequences}}\\
+\cmidrule(lr){2-4}
+Model & 128 & 512 & 2,048\\
+\midrule
+\syn{} (sequential) &\higherror{54.47\%}&\higherror{60.09\%}&\higherror{60.91\%}\\
+\syn{} (sequential + logic) &55.57\%&62.81\%&64.27\%\\
+\syn{} (all eight together) &81.43\%&91.91\%&95.39\%\\
+MLP &62.23\%&95.36\%&98.81\%\\
+Logistic regression &\bestscore{92.80\%}&\bestscore{98.56\%}&\bestscore{99.92\%}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\focus{Balanced accuracy}\quad We score sums below 28 and sums of 28 or more separately, then average the two scores.
+
+\smallprint{\textbf{Ties count as errors.} We average five runs of 1024 test sequences each.}
+\note{We use the same test sequences for all models within each run. Seeds 42 to 46. Source: notebook experiment 07.}
+\end{frame}
+
+\begin{frame}{07. Effect of training set size}
+\centering
+\includegraphics[height=5.1cm,width=.98\linewidth,keepaspectratio]{figure/somma.png}
+\par\small With 2,048 examples, \syn{} scores 60.91\% sequentially and 95.39\% with all eight inputs together. Both the input format and the prediction method change.
+\note{\textbf{Sources}\par Notebook experiment 07}
+\end{frame}
+
+% LF3 comparison 07
+\begin{frame}[label=lfcompare07]{07. Sum threshold with all eight inputs together}
+\small
+Balanced accuracy across five seeds. Each seed has 1,024 test sequences. Ties count as errors.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Training examples} & \textbf{\syn{}} & \textbf{\syn{} LF3} & \textbf{Logistic regression}\\
+\midrule
+128 & 81.43\% & \higherror{80.53\%} & \bestscore{92.80\%}\\
+512 & 91.91\% & \higherror{85.09\%} & \bestscore{98.56\%}\\
+2,048 & 95.39\% & \higherror{88.46\%} & \bestscore{99.92\%}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{At 2,048 examples, LF3 trails \syn{} by 6.93 percentage points.}
+\note{\textbf{Sources}\par models\_07.csv, vector rows. LF3 source: benchmarks\_lf3.ipynb, output 24.}
+\end{frame}
+
+
+\begin{frame}[label=e08]{08. Noisy sequences}
+\small
+\focus{Objective}\quad Given the last two readings, predict what a simulated sensor will report next.
+
+\medskip
+The sensor normally repeats this pattern.
+\[
+\mathtt{2\quad 4\quad 3\quad 6\quad 5\quad 0\quad 1}
+\qquad
+\mathtt{2\quad 4\quad 3\quad 6\quad 5\quad 0\quad 1}\quad\ldots
+\]
+We simulate an intermittent fault. At each step, the sensor has an 8\% chance of reporting a random number from 0 to 6.
+
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Test example & Last two readings & Normal cycle & Sensor report\\
+\midrule
+Normal reading & $5,\ 0$ & 1 & \focus{1}\\
+Faulty reading & $1,\ 2$ & 4 & \focus{0}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\riquadro{verde}{Which answer counts as correct?}{We score the number the sensor actually reports. In the second example, the correct prediction is \textbf{0}, even though the normal cycle calls for 4.}
+\note{Seed 0, replacement probability 0.08. The targets at zero-based indices 384 and 470 are 1 and 0. The fault is a synthetic analogy. Sources: Lag\_XOR\_Rumore.ipynb and lag\_xor\_rumore/rumore.csv.}
+\end{frame}
+
+\begin{frame}{08. How \syn{} stores sensor readings}
+\small
+\syn{} learns from 384 sensor readings. It sees the numbers in order, with no indication of which readings are faulty.
+
+\medskip
+\focus{Training example}\quad The sensor reports $\mathtt{5,\ 0,\ 1}$. \syn{} stores this sequence in two linked memories, which the manual calls a \textbf{dyad}.
+\begin{columns}[T,onlytextwidth]
+\column{.47\textwidth}
+\riquadro{verde}{First memory, $B_1$}{Stores the consecutive pairs $(5,0)$ and $(0,1)$.}
+\column{.47\textwidth}
+\riquadro{giallo}{Second memory, $B_2$}{Links $(5,0)$ to $(0,1)$, recording that 1 followed the pair $(5,0)$.}
+\end{columns}
+\medskip
+
+The sensor also reported $\mathtt{5,\ 0,\ 4}$ during training. That is why \syn{} remembers 4 as another possible reading after $(5,0)$.
+\note{\textbf{Sources}\par lag\_xor\_rumore/rumore.csv}
+\end{frame}
+
+\begin{frame}{08. What follows 5 and 0?}
+\small
+In the first test example, the last two readings are $(5,0)$. The sensor reports \textbf{1} next.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Reading after $(5,0)$ & \focus{1} & 4 & 0 & 3\\
+\midrule
+Times seen in training & \focus{42} & 3 & 1 & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+\riquadro{rosso}{Hard matching returns a set}{The temporal probe finds all readings seen after $(5,0)$ and returns $\{0,1,3,4\}$. It includes the answer but \underline{does not choose one}.}
+\riquadro{verde}{Can soft matching choose a single reading?}{We give the same training sequence to a \syn{} classifier. It scores all seven readings by similarity. In this example, \textbf{1} gets the highest score.}
+\end{frame}
+
+\begin{frame}[fragile]{08. Soft matching with the original \syn{} core}
+\small
+The author of \syn{} designed the temporal probe to \underline{always use hard matching}. To test soft matching, we call the core directly.
+
+\medskip
+\focus{Input}\quad We pass the last two readings directly to the classifier. It gives more weight to training pairs that are numerically closer.
+
+\medskip
+\focus{Code}\quad Here, \texttt{a} and \texttt{b} are the last two sensor readings.
+\begin{lstlisting}[style=slidePython,literate={},basicstyle=\footnotesize\ttfamily\color{codeInk},emph={soft_memory,array,execute,plus_values}]
+memory = soft_memory(train)
+x = np.array([a, b], dtype=float)
+reply = core.execute(memory, minus=x, hard=False, temperature=0.1)
+scores = plus_values(reply)
+\end{lstlisting}
+\footnotesize\focus{Output}\quad One score for each class in $\{0,1,2,3,4,5,6\}$. The highest score wins. Ties count as errors.
+\end{frame}
+
+\begin{frame}{08. Hard and soft matching on the same readings}
+\small
+Suppose the sensor reports \textbf{1}. The set $\{0,1,3,4\}$ contains the answer. Only the set $\{1\}$ earns a point in the \textbf{Only correct answer} column.
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+&\multicolumn{2}{c}{\syn{} hard} & \syn{} soft\\
+\cmidrule(lr){2-3}
+Noise & Contains answer & Only correct answer & Correct choice\\
+\midrule
+0\% & 100\% & 100\% & 100\%\\
+1\% & 98.54\% & \higherror{60.83\%} & 98.96\%\\
+5\% & 90.00\% & \higherror{11.46\%} & 90.00\%\\
+8\% & 89.58\% & \higherror{2.50\%} & 86.25\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+\focus{At 8\% noise}\quad Of 480 questions, 433 get multiple candidates, 12 get none and 35 get one. Only \textbf{12 of those 35} are correct, so hard matching scores $12/480=2.50\%$. Soft matching gets \textbf{414 of 480} right.
+
+\smallprint{Each row covers 10 sequences with 384 training readings and 48 test questions each.}
+\end{frame}
+
+\begin{frame}{08. How sensor noise affects \syn{} predictions}
+\centering
+\includegraphics[height=5.1cm,width=.98\linewidth,keepaspectratio]{figure/rumore.png}
+\par\small At 30\% noise, 76.88\% of lists contain the answer. Only 1.67\% give it alone. Soft matching gets 54.17\% right.
+\note{\textbf{Sources}\par Notebook experiment 08}
+\end{frame}
+
+\begin{frame}{08. How Markov models predict the next reading}
+\small
+Given sensor readings $X_{t-1}=5$ and $X_t=0$, which reading $X_{t+1}$ is most likely?
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Model & Prediction & Training examples to count\\
+\midrule
+First-order Markov & $P(X_{t+1}\mid X_t)$ & What followed 0?\\
+Second-order Markov & $P(X_{t+1}\mid X_{t-1},X_t)$ & What followed the pair $(5,0)$?\\
+Hidden Markov (HMM) & $P(X_{t+1}\mid S_{t+1})$ & Which cycle position $S_{t+1}$ follows $(5,0)$?\\
+\bottomrule
+\end{tabular}
+\end{center}
+\note{The two count models use the most common training symbol if the context is missing. The HMM uses a uniform prior at the start of each query. Sources: Lag\_XOR\_Rumore.ipynb and markov\_check.py.}
+\end{frame}
+
+\begin{frame}{08. Next reading prediction with Markov models}
+\small
+Each column covers 480 questions. Only a single correct reading earns a point.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+&\multicolumn{4}{c}{\textbf{Replacement rate}}\\
+\cmidrule(lr){2-5}
+Method & 0\% & 1\% & 5\% & 8\%\\
+\midrule
+\syn{} hard & 100\% & \higherror{60.83\%} & \higherror{11.46\%} & \higherror{2.50\%}\\
+\syn{} soft & 100\% & \bestscore{98.96\%} & 90.00\% & 86.25\%\\
+First-order Markov & 100\% & 98.75\% & \bestscore{91.88\%} & \bestscore{86.88\%}\\
+Second-order Markov & 100\% & 98.54\% & 89.58\% & 85.42\%\\
+HMM (uniform start) & 100\% & \bestscore{98.96\%} & 90.83\% & 86.46\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+\riquadro{verde}{What if the pair never appeared in training?}{At 8\% noise, hard matching returns an empty set for 12 questions. Soft matching makes a prediction for all 12 and gets \textbf{2 right}.}
+\end{frame}
+
+% LF3 comparison 08
+\begin{frame}[label=lfcompare08]{08. Next-reading accuracy on noisy sequences}
+\small
+\focus{LF3 carries information from one reading to the next.} All three models keep their learned parameters fixed during testing.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Noise rate} & \textbf{\syn{}} & \textbf{\syn{} LF3} & \textbf{First-order Markov}\\
+\midrule
+0\% & \bestscore{100\%} & \bestscore{100\%} & \bestscore{100\%}\\
+8\% & \higherror{86.25\%} & \bestscore{91.46\%} & 86.88\%\\
+15\% & \higherror{77.08\%} & \bestscore{83.75\%} & 77.71\%\\
+30\% & \higherror{54.17\%} & \bestscore{64.17\%} & 55.62\%\\
+\midrule
+All 9 noise levels & \higherror{83.91\%} & \bestscore{88.82\%} & 84.58\%\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{At 30\% noise, LF3 predicted \focus{308 of 480} readings correctly, compared with 260 for \syn{}. Each prediction used only earlier readings.}
+\note{\textbf{Sources}\par models\_08.csv, soft predictions. LF3 source: benchmarks\_lf3.ipynb, output 27.}
+\end{frame}
+
+
+\begin{frame}[label=e09]{09. Delayed XOR}
+\focus{Objective}\quad Predict the next bit by comparing two earlier bits.
+
+\medskip
+\focus{Input}\quad The last $k$ bits form a window. Compare the first bit in the window with the second-to-last bit.
+
+\medskip
+\focus{Output}\quad Predict 1 if the bits differ and 0 if they match.
+
+\[
+\underbrace{\focus{1}\quad 0\quad 0\quad \focus{0}\quad 0}_{\text{Window of five bits}}
+\qquad\Longrightarrow\qquad
+1\oplus 0 = \focus{1}
+\]
+\note{\textbf{Sources}\par lag\_xor\_rumore/xor.csv, lag\_xor\_rumore/replica.csv}
+\end{frame}
+
+\begin{frame}{09. Delayed XOR on familiar and unseen windows}
+\small
+\begin{columns}[c,onlytextwidth]
+\column{.60\linewidth}\raggedright
+“Seen” means the full window appeared in training.
+\begin{center}\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+& & \multicolumn{3}{c}{Correct next bit}\\
+\cmidrule(lr){3-5}
+Window & Seen & \syn{} & LSTM & Transformer\\
+\midrule
+5 bits & 100\% & 100\% & 100\% & 97.71\%\\
+8 bits & 100\% & 100\% & 100\% & 95.42\%\\
+16 bits & 100\% & 100\% & 95.21\% & 84.38\%\\
+32 bits & 0\% & \higherror{0\%} & 53.54\% & 57.08\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+\column{.38\linewidth}\centering
+\includegraphics[width=\linewidth]{figure/comic-04-delayed-xor.png}
+\end{columns}
+\par\smallskip
+All 480 windows of 32 bits were new. \syn{} found no match in training and returned an \textbf{empty list} every time. It suggested neither 0 nor 1.
+\riquadro{giallo}{Did \syn{} learn the XOR rule or just memorize the sequences?}{The results suggest that \syn{} relies on exact matches in memory.}
+\note{\textbf{Sources}\par lag\_xor\_rumore/xor.csv, lag\_xor\_rumore/replica.csv}
+\end{frame}
+
+% LF3 comparison 09
+\begin{frame}[label=lfcompare09]{09. Delayed XOR on familiar and new windows}
+\small
+A correct prediction must give a single next bit. Each window size has 480 test cases.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Window size} & \textbf{\syn{}} & \textbf{\syn{} LF3} & \textbf{LSTM}\\
+\midrule
+5 bits & \bestscore{100\%} & \bestscore{100\%} & \bestscore{100\%}\\
+8 bits & \bestscore{100\%} & \bestscore{100\%} & \bestscore{100\%}\\
+16 bits & \bestscore{100\%} & \bestscore{100\%} & \higherror{95.21\%}\\
+32 bits & \higherror{0\%} & \higherror{0\%} & \bestscore{53.54\%}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{Both versions miss every new 32-bit window.}
+\note{\textbf{Sources}\par models\_09.csv. LF3 source: benchmarks\_lf3.ipynb, output 29.}
+\end{frame}
+
+
+\definecolor{chatTeal}{HTML}{006D79}
+\definecolor{chatSky}{HTML}{85D8E9}
+\definecolor{chatMint}{HTML}{A3EBD4}
+\newcommand{\supportphone}[6]{%
+\begin{scope}[xshift=#1cm]
+\fill[black!25,rounded corners=10pt] (-1.88,-3.39) rectangle (1.94,3.33);
+\fill[black,rounded corners=10pt] (-1.91,-3.35) rectangle (1.91,3.35);
+\begin{scope}
+\clip[rounded corners=8pt] (-1.82,-3.26) rectangle (1.82,3.26);
+\fill[white] (-1.83,-3.27) rectangle (1.83,3.27);
+\shade[left color=chatSky,right color=chatMint] (-1.83,2.39) rectangle (1.83,3.27);
+\end{scope}
+\fill[black,rounded corners=2pt] (-.45,2.94) rectangle (.45,3.17);
+\node[font=\fontsize{5}{5}\selectfont\bfseries] at (-1.29,3.05) {9:#2};
+\foreach \x/\h in {1/.04,1.08/.075,1.16/.11,1.24/.145} \fill[black] (\x,2.99) rectangle ++(.052,\h);
+\draw[black,rounded corners=.5pt] (1.39,3) rectangle (1.61,3.12);
+\fill[black] (1.41,3.02) rectangle (1.56,3.1);
+\node[font=\scriptsize\bfseries] at (0,2.64) {Alexa AI};
+\node at (-1.51,2.65) {$\equiv$};
+\node at (1.51,2.65) {$\times$};
+\node[ask] at (1.66,1.79) {#3};
+\node[reply] at (-1.27,.64) {#4};
+\node[ask] at (1.66,-.53) {#5};
+\node[reply] at (-1.27,-1.69) {#6};
+\foreach \y in {.64,-1.69} \draw[cyan,line width=1.1pt] (-1.55,\y) circle (.104);
+\draw[black!35,rounded corners=4pt] (-1.65,-2.91) rectangle (1.05,-2.41);
+\node[anchor=west,font=\tiny,text=black!48] at (-1.59,-2.65) {Message};
+\fill[chatTeal] (1.41,-2.66) circle (.23);
+\fill[white] (1.31,-2.56)--(1.55,-2.66)--(1.31,-2.76)--(1.36,-2.66)--cycle;
+\fill[black,rounded corners=1pt] (-.62,-3.15) rectangle (.62,-3.09);
+\end{scope}}
+\begin{frame}[label=e10]{10. Factual dialogue}
+\begin{columns}[c,onlytextwidth]
+\column{.54\textwidth}\small\raggedright
+\focus{Objective}\quad Can the bot recall a fact if we rephrase the question or correct the fact?
+
+\medskip
+\focus{Input}\quad We tell the bot where someone lives, then ask for their city. In some tests, we tell it the person has moved.
+
+\medskip
+\focus{Output}\quad The current city, or a message saying the bot lacks the information.
+
+\medskip
+\riquadro{verde}{What happened in our test?}{The bot knows Marta lives in Pisa. Change \emph{vive} to \emph{abita} and it can no longer understand the question.}
+\column{.43\textwidth}\centering
+\begin{tikzpicture}[scale=.86,transform shape,ask/.style={anchor=east,rounded corners=3pt,fill=chatTeal,text=white,align=left,font=\footnotesize,inner sep=3pt},
+reply/.style={anchor=west,rounded corners=3pt,fill=black!4,text=black,align=left,font=\footnotesize,inner sep=3pt}]
+\supportphone{0}{42}{Can I talk to\\a human?}{Sorry, I can't\\help with that.}{What should I type?}{For help,\\type “Help”.}
+\node[inner sep=0pt] at (2.6,-2.36) {\includegraphics[width=2.9cm]{figure/support-cut.png}};
+\end{tikzpicture}
+\par\scriptsize\emph{A fictional customer support chat}
+\end{columns}
+\note{\textbf{Sources}\par nlp\_results/italiano.csv, chatbot\_results/summary.json, gemma.json, qwen.json, gemma\_hybrid.json}
+\end{frame}
+
+\begin{frame}[fragile]{10. Two wordings of the same question}
+\small
+We call the chatbot directly from Python. Each question starts with a fresh memory and the same fact about Marta.
+\begin{lstlisting}[style=slidePython]
+for question in ("Dove vive Marta?", "Dove abita Marta?"):
+    m = Multi(BipolarOS())
+    m.load()
+    m.say("it", "Marta vive a Pisa.")
+    print(m.say("it", question)["reply"])
+\end{lstlisting}
+Both questions mean “Where does Marta live?” Only the verb changes.
+\riquadro{verde}{Dove vive Marta?}{The bot replies “Marta vive a pisa.”}
+\riquadro{rosso}{Dove abita Marta?}{The bot reports that its local grammar cannot parse the question.}
+\note{\textbf{Sources}\par nlp\_results/italiano.csv, chatbot\_results/summary.json, gemma.json, qwen.json, gemma\_hybrid.json}
+\end{frame}
+
+\begin{frame}{10. Local question answering}
+\small
+The \shellcmd{:ml-say} command calls the same Python method we used in the test. Both lines ask the same question.
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\focus{Python} & \texttt{m.\textcolor{codeCall}{say}(\textcolor{codeString}{"it"}, \textcolor{codeString}{"Dove vive Marta?"})}\\[3pt]
+\focus{Syn\textsuperscript{2}Pre console} & \shellcmd{:ml-say} \texttt{it \textcolor{codeString}{"Dove vive Marta?"}}
+\end{tabular}
+\end{center}
+The local grammar recognizes \emph{Dove vive} followed by a name. The bot then looks up the missing city in memory.
+\[
+ (\text{Marta},\ \text{lives in},\ \text{?})\qquad\longrightarrow\qquad\text{Pisa}
+\]
+\riquadro{giallo}{When does a local language model help?}{If the grammar cannot parse a question, \shellcmd{:ml-chat} can ask a local LLM for help. We used \textbf{Gemma 4 E4B} in the hybrid test. The Italian wording test ran without an LLM.}
+\note{\textbf{Sources}\par nlp\_results/italiano.csv, chatbot\_results/summary.json, gemma.json, qwen.json, gemma\_hybrid.json}
+\end{frame}
+
+\begin{frame}{10. Italian dialogue results}
+\small
+\textbf{Each row tests one sentence pattern 12 times.} Only the names and cities change.
+\par\smallskip
+\focus{“Marta vive a Pisa.”} We ask the same question six ways. The answer should be \textbf{Pisa}.
+\par\smallskip
+\renewcommand{\arraystretch}{0.97}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}ll@{}}
+\toprule
+\textbf{What changes} & \textbf{Question} & \textbf{Correct answers}\\
+\midrule
+Original wording & Dove vive Marta? & \cityscore{12}\\
+Uppercase & DOVE VIVE Marta? & \cityscore{12}\\
+Different verb & Dove abita Marta? & \cityscore{0}\\
+Different phrasing & In quale città vive Marta? & \cityscore{0}\\
+Pronoun & Dove vive lei? & \cityscore{0}\\
+Different word order & Marta dove vive? & \cityscore{0}\\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\focus{Marta moves to Parma.} We then ask “Dove vive Marta?” and expect \textbf{Parma}.
+\par\smallskip
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}ll@{}}
+\toprule
+\textbf{How we tell the bot} & \textbf{Bot's answer} & \textbf{Correct answers}\\
+\midrule
+We say “Marta si è trasferita da Pisa a Parma.” & \textcolor{rosso!75!black}{\textbf{Pisa}} & \cityscore{0}\\
+Our script replaces Pisa with Parma in memory. & \focus{Parma} & \cityscore{12}\\
+\bottomrule
+\end{tabular*}
+\note{\textbf{Sources}\par nlp\_results/italiano.csv, chatbot\_results/summary.json, gemma.json, qwen.json, gemma\_hybrid.json}
+\end{frame}
+
+\begin{frame}{10. Who updates the bot's memory?}
+\small
+In both tests, the bot starts with “Marta vive a Pisa.” After the update, we ask “Dove vive Marta?” The correct answer is \textbf{Parma}.
+
+\riquadro{rosso}{We tell the bot about the move \hfill 0/12 correct}{We say “Marta si è trasferita da Pisa a Parma.” The local grammar recognizes \emph{vive a} but has no rule for \emph{si è trasferita da \ldots{} a \ldots} The bot keeps the old fact and answers \textbf{Pisa}.}
+
+\riquadro{verde}{Our test script edits the memory directly \hfill 12/12 correct}{Our script calls \texttt{m.\textcolor{codeCall}{retract}()} to remove Pisa and \texttt{m.\textcolor{codeCall}{teach}()} to store Parma. The bot then answers \textbf{Parma}.}
+
+The 12 correct answers show that the bot can read a fact we replaced for it.
+\note{\textbf{Sources}\par nlp\_results/italiano.csv, chatbot\_results/summary.json, gemma.json, qwen.json, gemma\_hybrid.json}
+\end{frame}
+
+\begin{frame}{10. Dialogue, JSON extraction and arithmetic}
+\small
+We count correct answers out of \textbf{8 per task} across English, Italian and Spanish.\\For the first five examples, the bot knows that \textbf{Ada lives in Rome}.
+\par\smallskip\begingroup
+\footnotesize
+\setlength{\tabcolsep}{4pt}\setlength{\fboxsep}{1pt}
+\renewcommand{\arraystretch}{.86}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\textbf{Task} & \textbf{Example $\rightarrow$ expected answer} & \syn{} & + Gemma & Gemma & Qwen\\
+\midrule
+Direct question & Where does Ada live? $\to$ \focus{Rome} &\bestscore{8}&\bestscore{8}&\bestscore{8}&\bestscore{8}\\
+Paraphrase & Which city is Ada's home base? $\to$ \focus{Rome} &\higherror{0}&5&\bestscore{8}&\bestscore{8}\\
+Pronoun & Which city does \emph{she} call home? $\to$ \focus{Rome} &\higherror{0}&5&3&\bestscore{8}\\
+Correction & Ada moved to Paris. New city? $\to$ \focus{Paris} &\higherror{0}&\higherror{0}&\bestscore{8}&\bestscore{8}\\
+Missing fact & What does Ada speak? $\to$ \focus{Unknown} &\higherror{4}&5&\bestscore{8}&\bestscore{8}\\
+\midrule
+\multicolumn{2}{@{}l}{\textbf{Dialogue only (out of 40)}} &\higherror{12}&23&35&\bestscore{40}\\
+\midrule
+JSON extraction & \begin{tabular}[c]{@{}l@{}}“At 9 the tour starts in Oslo.”\\$\to$ \texttt{\{\textcolor{codeString}{"city":"Oslo"},\textcolor{codeString}{"hour":9}\}}\end{tabular} &\higherror{0}&\higherror{0}&\bestscore{8}&\bestscore{8}\\[2pt]
+Arithmetic & $(13\times17-6)/5 \to \focus{43}$ &\bestscore{8}&\bestscore{8}&3&\higherror{0}\\
+\midrule
+\multicolumn{2}{@{}l}{\textbf{Total out of 56}} &\higherror{20}&31&46&\bestscore{48}\\
+\bottomrule
+\end{tabular*}
+\par\endgroup\vspace{2pt}
+\smallprint{Both \syn{} versions used a Python calculator that bypasses CoreISA. “+ Gemma” adds help with parsing. Standalone Gemma 4 E4B and Qwen3.5 9B had no tools.}
+\note{\textbf{Sources}\par nlp\_results/italiano.csv, chatbot\_results/summary.json, gemma.json, qwen.json, gemma\_hybrid.json}
+\end{frame}
+
+\begin{frame}{10. Arithmetic mistakes and technical errors}
+\begin{center}
+\large $ (13\times17-6)/5=(221-6)/5=43 $
+\end{center}
+\riquadro{rosso}{Incorrect answer}{Both models answered \textbf{41}. Without a calculator, Gemma got \textbf{3 of 8} calculations right and Qwen got \textbf{0 of 8}. We requested only the exact result and set \texttt{enable\_thinking} to \texttt{\textcolor{codeKey}{False}}.}
+\riquadro{giallo}{Technical errors}{Only the bot with Gemma encounters technical errors in the 56 scored trials. One affects missing evidence and the other affects JSON output. Both count as failures.}
+\smallprint{We did not test the same models with and without a calculator, so we cannot tell how much tool access affected the scores.}
+\note{\textbf{Sources}\par nlp\_results/italiano.csv, chatbot\_results/summary.json, gemma.json, qwen.json, gemma\_hybrid.json}
+\end{frame}
+
+% LF3 comparison 10
+\begin{frame}[label=lfcompare10]{10. Factual dialogue and tool use}
+\small
+Correct answers across 56 tasks. Qwen has the highest overall score among the external models.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Task} & \textbf{\syn{}} & \textbf{\syn{} LF3} & \textbf{Qwen3.5 9B}\\
+\midrule
+Dialogue & \higherror{12 / 40} & \higherror{12 / 40} & \bestscore{40 / 40}\\
+JSON extraction & \higherror{0 / 8} & \higherror{0 / 8} & \bestscore{8 / 8}\\
+Arithmetic & \bestscore{8 / 8} & \bestscore{8 / 8} & \higherror{0 / 8}\\
+\midrule
+Total & \higherror{20 / 56} & \higherror{20 / 56} & \bestscore{48 / 56}\\
+Total without arithmetic & \higherror{12 / 48} & \higherror{12 / 48} & \bestscore{48 / 48}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{LF3 matches \syn{} in all seven task categories. Both use a calculator for arithmetic. Qwen has no tools.}
+\note{\textbf{Sources}\par data/10\_chatbot/english.csv. LF3 source: benchmarks\_lf3.ipynb, output 32.}
+\end{frame}
+
+
+\begingroup
+\dataset{\href{https://tatoeba.org/}{Tatoeba contributors} via \href{https://www.manythings.org/anki/}{ManyThings} (\href{https://creativecommons.org/licenses/by/2.0/}{CC BY 2.0}), Italian and English, Homework 3 split}
+\begin{frame}[label=e11]{11. Sentence retrieval}
+\small
+\focus{Objective}\quad Can \syn{} find the English translation of an Italian sentence?
+
+\medskip
+\focus{Input}\quad We test 1,864 Italian sentences, one at a time. The 15,040 Italian--English training pairs contain 13,982 distinct Italian sentences.
+
+\medskip
+\focus{Output}\quad We compare the translations found by the search with the answer the chatbot gives.
+
+\medskip
+\riquadro{verde}{Example}{%
+\begin{tabular}{@{}ll@{}}
+\textbf{We ask it to translate} & Tom dev'essere arrabbiato \focus{con me}.\\
+\textbf{Expected translation} & Tom must be angry \focus{with me}.\\
+\textbf{First search result} & Tom must be angry.\\
+\textbf{Chatbot reply} & “Non ho una risposta registrata.”\\
+\end{tabular}\par\smallskip
+The search found no exact match for the Italian sentence. The chatbot filters out similar examples, so it has no translation to show.}
+\note{\textbf{Sources}\par multilingual\_corpus.py, nlp\_results/recupero.csv}
+\end{frame}
+\endgroup
+
+\begin{frame}{11. When does \syn{} use SQLite for translation?}
+\small
+\focus{1. Check what the bot already knows.}\quad \syn{} first checks its saved translations and bilingual vocabulary. If neither gives an answer, it searches the sentence pairs in SQLite.
+
+\medskip
+\focus{2. Look for the full sentence.}\quad If SQLite finds an exact match for the Italian sentence, the bot returns the English translation stored with it.
+
+\medskip
+\focus{3. Look for similar sentences.}\quad If there is no exact match, SQLite FTS5 searches by keyword. BM25 ranks the matches. Python then compares the wording of up to 100 results with the original sentence and reorders them.
+
+\riquadro{giallo}{Why did the bot give no translation for Tom?}{The closest sentence was “Tom dev'essere arrabbiato.” It lacked \textbf{“con me”}. The bot filters out all approximate matches. SQLite and Python handle this search without CoreISA.}
+\note{Sources: multilingual.py, Multi.translate and Multi.say. multilingual\_corpus.py, query. The program selects up to eight rare terms and uses difflib.SequenceMatcher for reranking.}
+\end{frame}
+
+\begin{frame}{11. Was the expected translation available?}
+\small
+Each of the \textbf{1,864 Italian test sentences} has one or more accepted English translations. We checked whether any of them appeared anywhere in the training data.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Expected English translation & Count & \%\\
+\midrule
+Available in the training data & \focus{181} & 9.71\%\\
+Missing from the training data & \textbf{1,683} & 90.29\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+\focus{Available}\quad For “Sapete chi è lei?”, the training data included “Do you know who she is?” as the translation of a different Italian question.
+
+\medskip
+\focus{Missing}\quad The data included “Tom must be angry.” The expected sentence “Tom must be angry \textbf{with me}” was missing.
+
+\note{\textbf{Sources}\par multilingual\_corpus.py, nlp\_results/recupero.csv}
+\end{frame}
+
+\begin{frame}{11. Translation performance on the Homework 3 test set}
+\small
+We test 1,864 sentences. \textbf{Exact match} requires the same wording as an accepted translation. \textbf{chrF} rewards shared groups of characters on a scale from 0 to 100.
+\par\smallskip{\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Exact matches by availability} & \multicolumn{2}{c}{Overall}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & Present (181) & Absent (1,683) & Exact match & chrF\\
+\midrule
+\syn{} chatbot & 0 & 0 & 0.00\% & 0.04\\
+\syn{} first search result & \bestscore{143} & 0 & 7.67\% & 39.24\\
+Homework 3 Transformer & 39 & \bestscore{156} & \bestscore{10.46\%} & \bestscore{45.74}\\
+\bottomrule
+\end{tabular}
+\par}\smallskip
+\focus{Chatbot}\quad The bot hides approximate matches. Missing answers count as empty.\par
+\focus{First search result}\quad We score the top match even if the bot hides it.
+\riquadro{giallo}{Why can a good translation score zero on exact match?}{The reference says “I know what \textbf{Tom's} thinking.” The Transformer wrote “I know what \textbf{Tom is} thinking.” Both mean the same thing, but the wording differs.}
+\note{Sources: Homework 3 artifacts/manifest.json and metrics.csv, homework3\_results/metrics.json, artifacts\_extra/sparse\_attention/test\_translations\_k4.csv (Dense), nlp\_results/recupero.csv. Counts use normalized text and all accepted references. Other translations may also be valid.}
+\end{frame}
+
+% LF3 comparison 11
+\begin{frame}[label=lfcompare11]{11. Italian-to-English translation on 1,864 sentences}
+\small
+We compare the first search result with the Transformer. Any reference counts as a match.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Measure} & \textbf{\syn{}} & \textbf{\syn{} LF3} & \textbf{Transformer}\\
+\midrule
+Reference in training & \bestscore{143 / 181} & 95 / 181 & \higherror{39 / 181}\\
+Reference absent & \higherror{0 / 1,683} & \higherror{0 / 1,683} & \bestscore{156 / 1,683}\\
+Overall exact match & 7.67\% & \higherror{5.10\%} & \bestscore{10.46\%}\\
+Character overlap (chrF) & 39.24 & \higherror{31.85} & \bestscore{45.74}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{With the same candidate search, LF3 ranking yields 48 fewer exact matches. Both chatbots score zero when they suppress approximate results.}
+\note{\textbf{Sources}\par models\_11.csv, First rows. LF3 source: benchmarks\_lf3.ipynb, output 34.}
+\end{frame}
+
+
+\begingroup
+\dataset{Training data from \href{https://tatoeba.org/}{Tatoeba contributors} via \href{https://www.manythings.org/anki/}{ManyThings} (\href{https://creativecommons.org/licenses/by/2.0/}{CC BY 2.0})}
+\begin{frame}[label=e12]{12. Minimal pairs}
+\focus{Objective}\quad Test whether changing one detail of a sentence changes the translation.
+
+\medskip
+\focus{Input}\quad 100 pairs of Italian sentences. Each pair changes a negation, an added detail, a quantity or a semantic role.
+
+\medskip
+\focus{Output}\quad Two English sentences that preserve the difference in meaning. We count pairs with identical outputs.
+\medskip
+\riquadro{verde}{Example}{Adding \emph{non} reverses the meaning of the sentence about buying bread. For both sentences, the \syn{} search engine outputs the same English question as its first result.}
+\note{\textbf{Sources}\par homework3\_minimal\_pairs\_results/predictions.csv}
+\end{frame}
+\endgroup
+
+\begin{frame}{12. Negation in an Italian sentence pair}
+\textbf{Sentence A}\quad Mio padre ha comprato il pane.
+
+\textbf{Sentence B}\quad Mio padre \focus{non} ha comprato il pane.
+\riquadro{rosso}{First search result from \syn{} for both sentences}{“Where did you buy this bread?”\\
+The question changes the subject and loses the distinction between buying the bread and not buying it.}
+\riquadro{verde}{Expected translations}{My father bought the bread.\\
+My father \focus{did not} buy the bread.}
+\note{\textbf{Sources}\par homework3\_minimal\_pairs\_results/predictions.csv}
+\end{frame}
+
+\begin{frame}{12. Identical first results from \syn{} by type of change}
+\centering
+\includegraphics[height=5.1cm,width=.98\linewidth,keepaspectratio]{figure/coppie.png}
+\par\small \syn{} returned the same first result for 34 of 100 pairs, including 13 of the 25 pairs where we added \emph{non}.
+\note{\textbf{Sources}\par homework3\_minimal\_pairs\_results/predictions.csv}
+\end{frame}
+
+% LF3 comparison 12
+\begin{frame}[label=lfcompare12]{12. Identical outputs after a change in meaning}
+\small
+Each row counts pairs with identical English outputs. Lower counts indicate greater sensitivity.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Italian edit} & \textbf{\syn{}} & \textbf{\syn{} LF3} & \textbf{Transformer}\\
+\midrule
+Negation & 13 / 25 & \higherror{14 / 25} & \bestscore{0 / 25}\\
+Added detail & \higherror{12 / 25} & 8 / 25 & \bestscore{0 / 25}\\
+Quantity & \higherror{8 / 25} & 3 / 25 & \bestscore{0 / 25}\\
+Role reversal & 1 / 25 & \higherror{5 / 25} & \bestscore{0 / 25}\\
+\midrule
+Total & \higherror{34 / 100} & 30 / 100 & \bestscore{0 / 100}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{LF3 repeats fewer outputs overall but repeats more after role reversals. A change in wording alone does not establish that the translation is correct.}
+\note{\textbf{Sources}\par homework3\_minimal\_pairs\_results/predictions.csv. LF3 source: benchmarks\_lf3.ipynb, output 35.}
+\end{frame}
+
+
+\begin{frame}[label=e13]{13. Runtime and storage}
+\focus{Objective}\quad Measure how prediction time and model size change as the training set grows.
+
+\medskip
+\focus{Input}\quad Between 100 and one million training examples. Each example contains eight real numbers between 0 and 1.
+
+\medskip
+\focus{Output}\quad A class label, 1 if the sum reaches 4 and 0 otherwise. We record time, storage and correct answers on 64 queries.
+\medskip
+\riquadro{verde}{Example}{At one million examples, \syn{} takes about 190 ms per query and gets 60 of 64 answers right. Logistic regression takes 0.072 ms and gets all 64 right.}
+\note{\textbf{Sources}\par confronto\_school04/scalabilita.csv}
+\end{frame}
+
+\begin{frame}{13. Model size and prediction time}
+\small
+\syn{} stores the eight numbers and the correct label for every training example. Logistic regression learns eight weights and an intercept, so it can discard the examples.
+\begin{center}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{\syn{}} & \multicolumn{3}{c}{Logistic regression}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Examples & Size & Per query & Correct & Size & Per query & Correct\\
+\midrule
+100 &0.010 MiB&0.059 ms&60/64&731 bytes&0.079 ms&58/64\\
+1,000 &0.094 MiB&0.147 ms&60/64&731 bytes&0.082 ms&63/64\\
+10,000 &0.944 MiB&0.991 ms&60/64&731 bytes&0.097 ms&63/64\\
+100,000 &9.51 MiB&15.38 ms&60/64&731 bytes&0.100 ms&64/64\\
+1,000,000 &\higherror{96.20 MiB}&190.07 ms&60/64&\focus{731 bytes}&0.072 ms&64/64\\
+\bottomrule
+\end{tabular}
+\end{center}
+\smallprint{Same 64 test cases throughout. Sizes refer to saved models. Times come from one run in WSL.}
+\note{Source: confronto\_school04/scalabilita.csv. Lag\_XOR\_Rumore.ipynb uses pickle protocol 5.}
+\end{frame}
+
+\begin{frame}{13. Prediction time by training set size}
+\begin{columns}[c,onlytextwidth]
+\column{.52\linewidth}
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[x=1.30cm,y=.95cm,font=\footnotesize]
+\definecolor{synred}{HTML}{BE3823}
+\definecolor{nnblue}{HTML}{284F70}
+\foreach \x/\lab in {0/100,1/1k,2/10k,3/100k,4/1M}{
+ \draw[black!10] (\x,-1.45)--(\x,2.52);
+ \node[below] at (\x,-1.45) {\lab};}
+\foreach \y/\lab in {-1/0.1,0/1,1/10,2/100}{
+ \draw[black!12] (0,\y)--(4.1,\y);
+ \node[left] at (0,\y) {\lab};}
+\draw[navy] (0,2.52)--(0,-1.45)--(4.1,-1.45);
+\node at (2,-2.14) {Training examples};
+\node[rotate=90] at (-.93,.55) {Milliseconds per query};
+\foreach \c/\pos/\lab in {synred/2.34/{\syn{}},nnblue/1.94/{1-NN},teal/1.54/{Logistic regression}}{
+ \draw[\c,thick] (.13,\pos)--(.48,\pos);
+ \fill[\c] (.305,\pos) circle (1.7pt);
+ \node[anchor=west] at (.51,\pos) {\lab};}
+\draw[synred,line width=1pt] plot[mark=*,mark size=1.75pt] coordinates {(0,-1.230929) (1,-0.831939) (2,-0.003740) (3,1.187020) (4,2.278918)};
+\draw[nnblue,line width=1pt] plot[mark=*,mark size=1.75pt] coordinates {(0,-0.631189) (1,-0.643127) (2,-0.469279) (3,0.183270) (4,1.205008)};
+\draw[teal,line width=1pt] plot[mark=*,mark size=1.75pt] coordinates {(0,-1.103174) (1,-1.085894) (2,-1.012153) (3,-0.998100) (4,-1.140135)};
+\end{tikzpicture}}
+\column{.46\linewidth}\centering
+\includegraphics[width=\linewidth]{figure/comic-05-storage.png}
+\end{columns}
+\medskip
+\centering
+\par\small With a million examples, \syn{} takes 190~ms per query and 1-NN takes 16~ms.
+\note{\textbf{Sources}\par confronto\_school04/scalabilita.csv}
+\end{frame}
+
+% LF3 comparison 13
+\begin{frame}[label=lfcompare13]{13. Runtime and accuracy at 10,000 examples}
+\small
+The test uses 64 queries. Logistic regression leads the external models at this size.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{.98\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\textbf{Measure} & \textbf{\syn{}} & \textbf{\syn{} LF3} & \textbf{Logistic regression}\\
+\midrule
+Correct predictions & 60 / 64 & \higherror{52 / 64} & \bestscore{63 / 64}\\
+Training time & \bestscore{0.49 ms} & \higherror{94.21 s} & 6.88 ms\\
+Time per query & 0.99 ms & \higherror{11.39 ms} & \bestscore{0.10 ms}\\
+Saved model & 0.94 MiB & \higherror{2.44 MiB} & \bestscore{731 bytes}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\smallprint{LF3 answered 58 of 64 queries correctly at 1,000 training examples and 52 at 10,000.}
+\note{\textbf{Sources}\par data/13\_scalability/measurements.csv. LF3 source: benchmarks\_lf3.ipynb, output 36.}
+\end{frame}
+
+
+\begin{frame}[label=fine]{Which model would we choose?}
+\centering
+\renewcommand{\arraystretch}{1.55}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+\textbf{Task} & \textbf{Our choice}\\
+\midrule
+\hyperlink{e01}{\focus{01.}}\enspace Extend a straight line & \focus{Ridge ($\alpha=0$)}\\
+\hyperlink{e02}{\focus{02.}}\enspace Digit recognition & \focus{SVM / CNN}\\
+\hyperlink{e03}{\focus{03.}}\enspace Identify bar orientation at a new position & \focus{CNN}\\
+\hyperlink{e04}{\focus{04.}}\enspace Count red circles on the left & \focus{CNN}\\
+\hyperlink{e05}{\focus{05.}}\enspace Distinguish cats from dogs & \focus{CNN}\\
+\hyperlink{e06}{\focus{06.}}\enspace Predict binary parity & \focus{MLP}\\
+\bottomrule
+\end{tabular*}
+\end{frame}
+
+\begin{frame}{Which model would we choose? (continued)}
+\centering
+\renewcommand{\arraystretch}{1.55}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+\textbf{Task} & \textbf{Our choice}\\
+\midrule
+\hyperlink{e07}{\focus{07.}}\enspace Check if a sum reaches a threshold & \focus{Logistic regression}\\
+\hyperlink{e08}{\focus{08.}}\enspace Predict the next noisy sensor reading & \focus{\syn{} LF3}\\
+\hyperlink{e09}{\focus{09.}}\enspace Delayed XOR & \focus{Transformer / LSTM}\\
+\hyperlink{e10}{\focus{10.}}\enspace Answer factual questions in a chatbot & \focus{Qwen3.5 9B}\\
+\hyperlink{e11}{\focus{11.}}\enspace Translate Italian into English & \focus{Transformer}\\
+\bottomrule
+\end{tabular*}
+\end{frame}
+\begin{frame}[label=conclusion]{What did we learn about \syn{}?}
+\small
+\focus{Generalization}\quad \syn{} recognizes 97.2\% of the original MNIST digits. After a five-pixel horizontal shift, it scores 16.3\%. The CNN scores 52.2\%.
+
+\vspace{0mm}
+\focus{Making a decision}\quad At 8\% noise, hard matching gives multiple answers in 433 of 480 cases. Soft matching makes 414 correct predictions. 
+
+\vspace{0mm}
+\focus{Prediction cost}\quad Same pet photos. Time is the median of five predictions on one photo, RAM the extra peak while loading and testing, size the \syn{} JSON session vs.\ CNN weights.
+\par\vspace{.3mm}{\centering
+\footnotesize\renewcommand{\arraystretch}{.95}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Cats and dogs ($64\times64$) & \syn{} & CNN & Ratio (approx.)\\
+\midrule
+Time per image & 1599~ms & 0.396~ms & \higherror{$4040\times$}\\
+Extra peak RAM & 3796~MiB & 97.7~MiB & \higherror{$39\times$}\\
+Saved session / weights & 1844~MiB & 0.188~MiB & \higherror{$9790\times$}\\
+\bottomrule
+\end{tabular}\par}
+
+\riquadro{verde}{When would we use \syn{}?}{For recurring inputs in small collections (e.g., 200--300 examples). Task-specific models generally handled unfamiliar inputs better in our tests.}
+\end{frame}
+
+\begin{frame}[label=lfsummary]{Where does LF3 improve on \syn{}?}
+\small
+\focus{LF3 gains 6.83 percentage points on bars (32.64 if ties score zero) and 4.91 on noisy sequences.}
+\riquadro{giallo}{LF3 updates its state during the sensor test}{LF3 uses past readings to predict the next one. Its state changes after each reading. \textbf{All three models keep their learned parameters fixed.}}
+
+\textbf{\textcolor{rosso!72!black}{LF3 performs worse in seven experiments}}\par
+Regression error rises slightly. Accuracy falls on original MNIST digits, larger counting grids, cats and dogs (800 photos), the vector threshold task, translation (first result) and scaling (10,000 examples).
+
+\medskip
+\textbf{Training and prediction take longer.}\par
+LF3 files (pickle) are smaller than the \syn{} JSON sessions for counting and pet photos, but larger for MNIST (60.16 vs.\ 29.14 MiB). LF3 still stores examples.
+\note{Sources: reduced notebook sections 01 to 13. Compare interpolation RMSE, original MNIST accuracy, mean bar scores, mean accuracy on four larger grids with five red circles, mean accuracy on both breed groups with 800 photos, parity accuracy, vector accuracy at 2,048 examples, mean live sensor accuracy, exact delayed XOR scores, dialogue total, first-result exact match, repeated outputs and correct predictions at 10,000 rows. Scores refer to the indicated measures, not every condition.}
+\end{frame}
+
+\begin{frame}[label=lfconclusion]{What changes with LF3?}
+\riquadro{rosso}{Conclusion}{\large\hyphenpenalty=10000
+LF3 \textbf{predicts noisy sequences better} when it updates its state during the test (88.82\% vs.\ 83.91\%). With independent queries, \textbf{the gain disappears}. On delayed XOR, LF3 shows no gain. It \textbf{takes longer} than \syn{} to learn from new examples and make predictions. Across the tested tasks, \textbf{no consistent improvement in abstract reasoning} emerged.\par}
+\note{In experiment 08, LF3 reached 88.82\% with the previous readings available and 83.17\% with independent queries. The learned parameters stayed fixed. The conclusion about abstraction applies only to the tasks we tested.}
+\end{frame}
+
+\begin{frame}[plain]
+\centering
+{\fontsize{37}{43}\selectfont\bfseries\color{navy}Thank you!\par}
+\vspace{2mm}
+{\color{arancio}\rule{2.1cm}{1.2pt}\par}
+\vspace{4mm}
+{\Large\color{teal}Any questions?\par}
+\begin{tikzpicture}[remember picture,overlay]
+\node[anchor=south,text=navy,font=\small] at ([yshift=12mm]current page.south) {Michael Piccirilli};
+% Official Blossom from https://openai.com/brand/; Claude symbol from Wikimedia Commons (Claude_AI_symbol.svg, CC0, source anthropic.com)
+\node[anchor=south,text=muted,font=\footnotesize] at ([yshift=4mm]current page.south) {\raisebox{-.32\height}{\adjincludegraphics[trim={.2514\width} {.2514\height} {.2514\width} {.2514\height},clip,height=3.6mm]{figure/openai-blossom.png}\hspace{1.8mm}\includegraphics[height=3.6mm]{figure/claude-symbol.png}}\hspace{2mm}Benchmark development and presentation assisted by ChatGPT and Claude};
+\end{tikzpicture}
+\end{frame}
+
+\end{document}

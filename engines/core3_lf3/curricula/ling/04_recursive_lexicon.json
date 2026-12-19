@@ -1,0 +1,32 @@
+{
+  "lessons": [
+    [
+      "Alice",
+      [
+        "np",
+        "alice"
+      ]
+    ],
+    [
+      "Bob",
+      [
+        "np",
+        "bob"
+      ]
+    ],
+    [
+      "Book",
+      [
+        "np",
+        "book"
+      ]
+    ],
+    [
+      "Cup",
+      [
+        "np",
+        "cup"
+      ]
+    ]
+  ]
+}

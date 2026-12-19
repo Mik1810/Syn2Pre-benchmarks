@@ -1,0 +1,13 @@
+{
+  "release": "School 03 / CoreISA 0.1",
+  "base": "Syn2Pre_School_02.zip",
+  "patch_source": "SynPre_CoreISA_v01.zip",
+  "base_core_sha256": "c9e6fb3ffb81c0b143295774dcc260f580e4567cf7ff30d5305aa0cd2f74e3d4",
+  "installed": {
+    "synpre/core.py": "cf8fe8e0a75b701633c192ea75f70fe7bd7cf3c6bc583cb7089bd96263e6c108",
+    "synpre/primitives.py": "fb23b4074830c522d1971f9cc69545e903ee146e1456346d312c808588d8fcb5",
+    "synpre/os.py": "5a4b1404e6e49a790c7cedce6e35b502f748eff7ad66653c7c1dcea2a6bbfdf8",
+    "dyad.py": "ab7998f0f91a84c2471f24a9502290e700a5090664643f4068f1ec2b2508d3f4"
+  },
+  "note": "CoreISA source installed unmodified; OS and dyad unchanged. Legacy tests pin original hash, updated to pin new core and primitives hashes; archived evidence is historical."
+}

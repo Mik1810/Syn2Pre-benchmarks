@@ -1,0 +1,150 @@
+{
+  "status": "completed",
+  "completed": 6,
+  "error": null,
+  "results": [
+    {
+      "line": 1,
+      "command": ":new",
+      "result": "Newborn created"
+    },
+    {
+      "line": 2,
+      "command": ":educate edge 0->1 1->2 2->3 0->4 4->3",
+      "result": {
+        "name": "edge",
+        "witnesses": 5,
+        "dimensions": [
+          1,
+          1
+        ],
+        "provenance": {
+          "education": "paired examples"
+        }
+      }
+    },
+    {
+      "line": 3,
+      "command": ":compose edge edge path2",
+      "result": {
+        "name": "path2",
+        "witnesses": 3,
+        "dimensions": [
+          1,
+          1
+        ],
+        "provenance": {
+          "compose": [
+            "edge",
+            "edge"
+          ],
+          "tolerance": 0.0,
+          "pairs_examined": 25
+        }
+      }
+    },
+    {
+      "line": 4,
+      "command": ":compose path2 edge path3",
+      "result": {
+        "name": "path3",
+        "witnesses": 1,
+        "dimensions": [
+          1,
+          1
+        ],
+        "provenance": {
+          "compose": [
+            "path2",
+            "edge"
+          ],
+          "tolerance": 0.0,
+          "pairs_examined": 15
+        }
+      }
+    },
+    {
+      "line": 5,
+      "command": ":complete path3 minus=0 plus=?",
+      "result": {
+        "status": "compatible",
+        "support": [
+          [
+            [
+              "w0",
+              "w1"
+            ],
+            "w2"
+          ]
+        ],
+        "weights": [
+          1.0
+        ],
+        "selected": [
+          [
+            "w0",
+            "w1"
+          ],
+          "w2"
+        ],
+        "index": 0,
+        "minus": [
+          0.0
+        ],
+        "plus": [
+          3.0
+        ],
+        "map_minus": [
+          0.0
+        ],
+        "map_plus": [
+          3.0
+        ],
+        "energy": 0.0,
+        "work": 1,
+        "trace": [],
+        "exhaustive": true
+      }
+    },
+    {
+      "line": 6,
+      "command": ":inspect path3",
+      "result": {
+        "name": "path3",
+        "minus": [
+          [
+            0.0
+          ]
+        ],
+        "plus": [
+          [
+            3.0
+          ]
+        ],
+        "symbols": [
+          [
+            [
+              "w0",
+              "w1"
+            ],
+            "w2"
+          ]
+        ],
+        "mass": [
+          1.0
+        ],
+        "cost": [
+          0.0
+        ],
+        "provenance": {
+          "compose": [
+            "path2",
+            "edge"
+          ],
+          "tolerance": 0.0,
+          "pairs_examined": 15
+        }
+      }
+    }
+  ]
+}

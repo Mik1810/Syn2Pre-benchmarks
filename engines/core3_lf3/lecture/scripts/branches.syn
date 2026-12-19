@@ -1,0 +1,11 @@
+:new
+:relation branches r r
+:learn
+:read lecture/data/branches_train.csv header=true
+:freeze
+:inference temperature=0.1
+0 ?
+:inference readout=map
+0 ?
+:inference readout=mean
+? 2

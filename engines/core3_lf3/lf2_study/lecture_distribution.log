@@ -1,0 +1,7 @@
+part 1 complete
+wine 0.9705882352941176
+part 2 complete
+part 3 complete
+sequence 0.05663825756567962
+part 4 complete
+regression [{'name': 'Within train range', 'n': 20, 'rmse': 0.0051721524620778545}, {'name': 'Outside train range', 'n': 2, 'rmse': 0.7683223808964929}]

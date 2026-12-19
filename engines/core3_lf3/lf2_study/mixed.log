@@ -1,0 +1,24 @@
+{'kind': 'binary iid', 'seed': 0, 'mixed': False, 'B2': 8, 'distributed': 0, 'mass': 382.0, 'accuracy': 0.47368421052631576, 'logloss': np.float64(0.7075849557384732), 'coverage': 1.0}
+{'kind': 'binary iid', 'seed': 1, 'mixed': False, 'B2': 8, 'distributed': 0, 'mass': 382.0, 'accuracy': 0.5684210526315789, 'logloss': np.float64(0.6938778004655497), 'coverage': 1.0}
+{'kind': 'binary iid', 'seed': 2, 'mixed': False, 'B2': 8, 'distributed': 0, 'mass': 382.0, 'accuracy': 0.4421052631578947, 'logloss': np.float64(0.7018065149668394), 'coverage': 1.0}
+{'kind': 'binary iid', 'seed': 0, 'mixed': True, 'B2': 389, 'distributed': 381, 'mass': 765.0, 'accuracy': 0.47368421052631576, 'logloss': np.float64(0.7026604730044009), 'coverage': 1.0}
+{'kind': 'binary iid', 'seed': 1, 'mixed': True, 'B2': 391, 'distributed': 382, 'mass': 765.0, 'accuracy': 0.5052631578947369, 'logloss': np.float64(0.6949216636364145), 'coverage': 1.0}
+{'kind': 'periodic', 'seed': 0, 'mixed': False, 'B2': 7, 'distributed': 0, 'mass': 382.0, 'accuracy': 1.0, 'logloss': np.float64(0.0), 'coverage': 1.0}
+{'kind': 'periodic', 'seed': 1, 'mixed': False, 'B2': 7, 'distributed': 0, 'mass': 382.0, 'accuracy': 1.0, 'logloss': np.float64(0.0), 'coverage': 1.0}
+{'kind': 'binary iid', 'seed': 2, 'mixed': True, 'B2': 391, 'distributed': 382, 'mass': 765.0, 'accuracy': 0.4421052631578947, 'logloss': np.float64(0.6996761348709943), 'coverage': 1.0}
+{'kind': 'periodic', 'seed': 2, 'mixed': False, 'B2': 7, 'distributed': 0, 'mass': 382.0, 'accuracy': 1.0, 'logloss': np.float64(0.0), 'coverage': 1.0}
+{'kind': 'periodic', 'seed': 0, 'mixed': True, 'B2': 390, 'distributed': 382, 'mass': 765.0, 'accuracy': 1.0, 'logloss': np.float64(-1.1452826990870032e-16), 'coverage': 1.0}
+{'kind': 'Thue-Morse', 'seed': 0, 'mixed': False, 'B2': 6, 'distributed': 0, 'mass': 382.0, 'accuracy': 0.6736842105263158, 'logloss': np.float64(0.45959325503691434), 'coverage': 1.0}
+{'kind': 'periodic', 'seed': 1, 'mixed': True, 'B2': 390, 'distributed': 382, 'mass': 765.0, 'accuracy': 1.0, 'logloss': np.float64(1.6010584670910153e-16), 'coverage': 1.0}
+{'kind': 'Thue-Morse', 'seed': 1, 'mixed': False, 'B2': 6, 'distributed': 0, 'mass': 382.0, 'accuracy': 0.6736842105263158, 'logloss': np.float64(0.45246274110436896), 'coverage': 1.0}
+{'kind': 'periodic', 'seed': 2, 'mixed': True, 'B2': 390, 'distributed': 382, 'mass': 765.0, 'accuracy': 1.0, 'logloss': np.float64(4.7914888431190986e-17), 'coverage': 1.0}
+{'kind': 'Thue-Morse', 'seed': 2, 'mixed': False, 'B2': 6, 'distributed': 0, 'mass': 382.0, 'accuracy': 0.6631578947368421, 'logloss': np.float64(0.4597590272155263), 'coverage': 1.0}
+{'kind': 'Thue-Morse', 'seed': 0, 'mixed': True, 'B2': 389, 'distributed': 382, 'mass': 765.0, 'accuracy': 0.6736842105263158, 'logloss': np.float64(0.5201722355407319), 'coverage': 1.0}
+{'kind': 'Thue-Morse', 'seed': 1, 'mixed': True, 'B2': 389, 'distributed': 382, 'mass': 765.0, 'accuracy': 0.6631578947368421, 'logloss': np.float64(0.5170710657555269), 'coverage': 1.0}
+{'kind': 'switching process', 'seed': 0, 'mixed': False, 'B2': 9, 'distributed': 0, 'mass': 382.0, 'accuracy': 1.0, 'logloss': np.float64(0.0), 'coverage': 1.0}
+{'kind': 'switching process', 'seed': 1, 'mixed': False, 'B2': 9, 'distributed': 0, 'mass': 382.0, 'accuracy': 1.0, 'logloss': np.float64(0.0), 'coverage': 1.0}
+{'kind': 'Thue-Morse', 'seed': 2, 'mixed': True, 'B2': 389, 'distributed': 382, 'mass': 765.0, 'accuracy': 0.6631578947368421, 'logloss': np.float64(0.5218334289091447), 'coverage': 1.0}
+{'kind': 'switching process', 'seed': 2, 'mixed': False, 'B2': 9, 'distributed': 0, 'mass': 382.0, 'accuracy': 1.0, 'logloss': np.float64(0.0), 'coverage': 1.0}
+{'kind': 'switching process', 'seed': 0, 'mixed': True, 'B2': 392, 'distributed': 382, 'mass': 765.0, 'accuracy': 1.0, 'logloss': np.float64(5.258951169277058e-17), 'coverage': 1.0}
+{'kind': 'switching process', 'seed': 1, 'mixed': True, 'B2': 392, 'distributed': 382, 'mass': 765.0, 'accuracy': 1.0, 'logloss': np.float64(5.258951169277058e-17), 'coverage': 1.0}
+{'kind': 'switching process', 'seed': 2, 'mixed': True, 'B2': 392, 'distributed': 382, 'mass': 765.0, 'accuracy': 1.0, 'logloss': np.float64(5.258951169277058e-17), 'coverage': 1.0}

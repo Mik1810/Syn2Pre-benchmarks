@@ -1,0 +1,440 @@
+LF2 1 binary iid 0 True 4 8 0.5
+LF2 0 binary iid 0 False 4 8 0.5
+LF2 2 binary iid 1 False 4 8 0.9
+LF2 4 binary iid 2 False 4 8 0.4
+LF2 3 binary iid 1 True 4 8 0.9
+LF2 5 binary iid 2 True 4 8 0.4
+LF2 7 binary iid 3 True 4 8 0.4
+LF2 9 binary iid 4 True 4 8 0.5
+LF2 8 binary iid 4 False 4 8 0.8
+LF2 6 binary iid 3 False 4 8 0.8
+LF2 10 binary iid 5 False 4 8 0.4
+LF2 11 binary iid 5 True 4 8 0.4
+LF2 14 binary iid 7 False 4 8 0.5
+LF2 15 binary iid 7 True 4 8 0.4
+LF2 12 binary iid 6 False 4 8 0.9
+LF2 13 binary iid 6 True 4 8 0.9
+LF2 16 binary iid 8 False 4 8 0.5
+LF2 17 binary iid 8 True 4 8 0.4
+LF2 18 binary iid 9 False 4 8 1.0
+LF2 20 16-symbol iid 0 False 196 363 0.9
+LF2 19 binary iid 9 True 4 8 1.0
+LF2 21 16-symbol iid 0 True 204 363 0.8
+LF2 23 16-symbol iid 1 True 201 366 0.8
+LF2 24 16-symbol iid 2 False 201 366 0.9
+LF2 25 16-symbol iid 2 True 199 374 1.5
+LF2 22 16-symbol iid 1 False 202 366 1.6
+LF2 26 16-symbol iid 3 False 202 367 0.9
+LF2 27 16-symbol iid 3 True 210 370 0.8
+LF2 28 16-symbol iid 4 False 202 368 0.8
+LF2 31 16-symbol iid 5 True 199 361 0.8
+LF2 29 16-symbol iid 4 True 201 365 0.9
+LF2 30 16-symbol iid 5 False 201 368 0.9
+LF2 32 16-symbol iid 6 False 201 364 0.9
+LF2 33 16-symbol iid 6 True 196 359 0.8
+LF2 35 16-symbol iid 7 True 199 365 0.8
+LF2 34 16-symbol iid 7 False 204 364 0.8
+LF2 37 16-symbol iid 8 True 199 365 0.7
+LF2 38 16-symbol iid 9 False 199 367 0.6
+LF2 36 16-symbol iid 8 False 205 369 0.7
+LF2 39 16-symbol iid 9 True 194 363 0.7
+LF2 40 periodic 0 False 7 7 0.4
+LF2 42 periodic 1 False 7 7 0.4
+LF2 41 periodic 0 True 49 233 0.5
+LF2 43 periodic 1 True 49 237 0.5
+LF2 44 periodic 2 False 7 7 0.3
+LF2 46 periodic 3 False 7 7 0.2
+LF2 45 periodic 2 True 49 222 0.5
+LF2 48 periodic 4 False 7 7 0.3
+LF2 47 periodic 3 True 49 237 0.4
+LF2 49 periodic 4 True 49 243 0.4
+LF2 50 periodic 5 False 7 7 0.3
+LF2 52 periodic 6 False 7 7 0.3
+LF2 51 periodic 5 True 49 232 0.5
+LF2 54 periodic 7 False 7 7 0.3
+LF2 53 periodic 6 True 49 237 0.4
+LF2 56 periodic 8 False 7 7 0.3
+LF2 55 periodic 7 True 49 245 0.5
+LF2 58 periodic 9 False 7 7 0.3
+LF2 57 periodic 8 True 49 232 0.5
+LF2 60 noisy periodic 0 False 37 64 0.3
+LF2 59 periodic 9 True 49 232 0.4
+LF2 62 noisy periodic 1 False 37 68 0.4
+LF2 64 noisy periodic 2 False 35 59 0.3
+LF2 61 noisy periodic 0 True 49 227 0.5
+LF2 63 noisy periodic 1 True 49 232 0.5
+LF2 66 noisy periodic 3 False 36 58 0.3
+LF2 65 noisy periodic 2 True 49 227 0.4
+LF2 67 noisy periodic 3 True 49 242 0.4
+LF2 68 noisy periodic 4 False 32 55 0.3
+LF2 69 noisy periodic 4 True 49 234 0.4
+LF2 70 noisy periodic 5 False 39 77 0.3
+LF2 72 noisy periodic 6 False 36 68 0.3
+LF2 71 noisy periodic 5 True 49 226 0.4
+LF2 73 noisy periodic 6 True 49 232 0.4
+LF2 74 noisy periodic 7 False 38 69 0.5
+LF2 75 noisy periodic 7 True 49 239 0.5
+LF2 76 noisy periodic 8 False 34 61 0.4
+LF2 77 noisy periodic 8 True 49 224 0.4
+LF2 78 noisy periodic 9 False 35 64 0.4
+LF2 80 Markov 0 False 16 36 0.3
+LF2 79 noisy periodic 9 True 49 237 0.5
+LF2 81 Markov 0 True 16 64 0.4
+LF2 83 Markov 1 True 16 64 0.4
+LF2 82 Markov 1 False 16 29 0.4
+LF2 84 Markov 2 False 16 32 0.4
+LF2 85 Markov 2 True 16 64 0.4
+LF2 86 Markov 3 False 15 29 0.4
+LF2 87 Markov 3 True 16 64 0.4
+LF2 88 Markov 4 False 16 36 0.4
+LF2 89 Markov 4 True 16 64 0.3
+LF2 90 Markov 5 False 16 29 0.3
+LF2 91 Markov 5 True 16 64 0.3
+LF2 92 Markov 6 False 16 33 0.4
+LF2 94 Markov 7 False 16 31 0.3
+LF2 93 Markov 6 True 16 64 0.4
+LF2 95 Markov 7 True 16 64 0.4
+LF2 96 Markov 8 False 16 30 0.3
+LF2 97 Markov 8 True 16 64 0.3
+LF2 98 Markov 9 False 16 35 0.3
+LF2 99 Markov 9 True 16 64 0.3
+LF2 100 lag XOR 0 False 4 8 0.3
+LF2 103 lag XOR 1 True 4 8 0.3
+LF2 101 lag XOR 0 True 4 8 0.3
+LF2 102 lag XOR 1 False 4 8 0.3
+LF2 104 lag XOR 2 False 4 8 0.3
+LF2 105 lag XOR 2 True 4 8 0.3
+LF2 106 lag XOR 3 False 4 8 0.3
+LF2 107 lag XOR 3 True 4 8 0.3
+LF2 108 lag XOR 4 False 4 8 0.3
+LF2 109 lag XOR 4 True 4 8 0.3
+LF2 110 lag XOR 5 False 4 8 0.3
+LF2 111 lag XOR 5 True 4 8 0.3
+LF2 113 lag XOR 6 True 4 8 0.3
+LF2 114 lag XOR 7 False 4 8 0.3
+LF2 112 lag XOR 6 False 4 8 0.4
+LF2 115 lag XOR 7 True 4 8 0.3
+LF2 116 lag XOR 8 False 4 8 0.3
+LF2 117 lag XOR 8 True 4 8 0.3
+LF2 118 lag XOR 9 False 4 8 0.4
+LF2 119 lag XOR 9 True 4 8 0.3
+LF2 120 lag XOR delay5 0 False 31 31 0.4
+LF2 122 lag XOR delay5 1 False 31 31 0.4
+LF2 124 lag XOR delay5 2 False 31 31 0.3
+LF2 121 lag XOR delay5 0 True 321 378 0.8
+LF2 123 lag XOR delay5 1 True 329 381 0.8
+LF2 126 lag XOR delay5 3 False 31 31 0.5
+LF2 128 lag XOR delay5 4 False 31 31 0.3
+LF2 125 lag XOR delay5 2 True 329 382 0.9
+LF2 127 lag XOR delay5 3 True 319 376 0.8
+LF2 130 lag XOR delay5 5 False 31 31 0.5
+LF2 129 lag XOR delay5 4 True 312 380 0.8
+LF2 132 lag XOR delay5 6 False 31 31 0.5
+LF2 131 lag XOR delay5 5 True 310 381 1.0
+LF2 134 lag XOR delay5 7 False 31 31 0.5
+LF2 133 lag XOR delay5 6 True 329 380 0.9
+LF2 135 lag XOR delay5 7 True 324 379 0.8
+LF2 136 lag XOR delay5 8 False 31 31 0.5
+LF2 138 lag XOR delay5 9 False 31 31 0.4
+LF2 137 lag XOR delay5 8 True 329 382 0.8
+LF2 140 Thue-Morse 0 False 4 6 0.4
+LF2 141 Thue-Morse 0 True 4 8 0.3
+LF2 142 Thue-Morse 1 False 4 6 0.3
+LF2 139 lag XOR delay5 9 True 326 382 0.7
+LF2 143 Thue-Morse 1 True 4 8 0.4
+LF2 144 Thue-Morse 2 False 4 6 0.4
+LF2 145 Thue-Morse 2 True 4 8 0.4
+LF2 146 Thue-Morse 3 False 4 6 0.3
+LF2 147 Thue-Morse 3 True 4 8 0.4
+LF2 150 Thue-Morse 5 False 4 6 0.3
+LF2 148 Thue-Morse 4 False 4 6 0.4
+LF2 149 Thue-Morse 4 True 4 8 0.4
+LF2 151 Thue-Morse 5 True 4 8 0.4
+LF2 152 Thue-Morse 6 False 4 6 0.3
+LF2 154 Thue-Morse 7 False 4 6 0.3
+LF2 153 Thue-Morse 6 True 4 8 0.4
+LF2 155 Thue-Morse 7 True 4 8 0.3
+LF2 157 Thue-Morse 8 True 4 8 0.3
+LF2 156 Thue-Morse 8 False 4 6 0.4
+LF2 159 Thue-Morse 9 True 4 8 0.3
+LF2 158 Thue-Morse 9 False 4 6 0.4
+LF2 160 switching process 0 False 8 9 0.3
+LF2 161 switching process 0 True 16 64 0.3
+LF2 162 switching process 1 False 8 9 0.3
+LF2 163 switching process 1 True 16 64 0.3
+LF2 166 switching process 3 False 8 9 0.2
+LF2 164 switching process 2 False 8 9 0.3
+LF2 165 switching process 2 True 16 64 0.3
+LF2 167 switching process 3 True 16 64 0.4
+LF2 168 switching process 4 False 8 9 0.2
+LF2 169 switching process 4 True 16 64 0.3
+LF2 170 switching process 5 False 8 9 0.3
+LF2 172 switching process 6 False 8 9 0.2
+LF2 171 switching process 5 True 16 64 0.4
+LF2 173 switching process 6 True 16 64 0.4
+LF2 174 switching process 7 False 8 9 0.3
+LF2 175 switching process 7 True 16 64 0.4
+LF2 176 switching process 8 False 8 9 0.3
+LF2 178 switching process 9 False 8 9 0.3
+LF2 177 switching process 8 True 16 64 0.4
+LF2 179 switching process 9 True 16 64 0.3
+LF2 180 sine exact 0 False 360 378 0.7
+LF2 181 sine exact 0 True 383 382 0.6
+LF2 182 sine exact 1 False 357 372 0.7
+LF2 183 sine exact 1 True 383 382 0.6
+LF2 185 sine exact 2 True 383 382 0.5
+LF2 184 sine exact 2 False 363 375 0.7
+LF2 187 sine exact 3 True 383 382 0.6
+LF2 186 sine exact 3 False 366 377 0.9
+LF2 188 sine exact 4 False 365 376 0.9
+LF2 189 sine exact 4 True 383 382 0.8
+LF2 190 sine exact 5 False 366 378 0.9
+LF2 191 sine exact 5 True 383 382 0.9
+LF2 192 sine exact 6 False 367 374 0.8
+LF2 193 sine exact 6 True 383 382 0.9
+LF2 194 sine exact 7 False 362 374 0.8
+LF2 195 sine exact 7 True 383 382 0.8
+LF2 196 sine exact 8 False 367 378 0.8
+LF2 197 sine exact 8 True 383 382 0.8
+LF2 198 sine exact 9 False 361 375 0.9
+LF2 199 sine exact 9 True 382 382 0.7
+LF2 200 sine phase table 0 False 32 32 0.5
+LF2 201 sine phase table 0 True 308 381 0.6
+LF2 202 sine phase table 1 False 32 32 0.3
+LF2 204 sine phase table 2 False 32 32 0.4
+LF2 203 sine phase table 1 True 328 382 0.7
+LF2 206 sine phase table 3 False 32 32 0.4
+LF2 205 sine phase table 2 True 331 382 0.6
+LF2 208 sine phase table 4 False 32 32 0.4
+LF2 207 sine phase table 3 True 337 381 0.7
+LF2 210 sine phase table 5 False 32 32 0.4
+LF2 209 sine phase table 4 True 335 380 0.7
+LF2 212 sine phase table 6 False 32 32 0.3
+LF2 211 sine phase table 5 True 325 379 0.7
+LF2 214 sine phase table 7 False 32 32 0.5
+LF2 213 sine phase table 6 True 331 382 0.7
+LF2 215 sine phase table 7 True 326 381 0.5
+LF2 216 sine phase table 8 False 32 32 0.4
+LF2 218 sine phase table 9 False 32 32 0.3
+LF2 217 sine phase table 8 True 321 379 0.7
+LF2 220 sine binned 0 False 28 32 0.4
+LF2 219 sine phase table 9 True 321 379 0.6
+LF2 222 sine binned 1 False 28 32 0.3
+LF2 221 sine binned 0 True 149 350 0.5
+LF2 224 sine binned 2 False 30 32 0.3
+LF2 223 sine binned 1 True 196 355 0.5
+LF2 226 sine binned 3 False 28 30 0.4
+LF2 225 sine binned 2 True 202 361 0.5
+LF2 228 sine binned 4 False 28 30 0.4
+LF2 227 sine binned 3 True 191 354 0.7
+LF2 230 sine binned 5 False 28 30 0.4
+LF2 229 sine binned 4 True 184 356 0.6
+LF2 232 sine binned 6 False 28 30 0.4
+LF2 231 sine binned 5 True 170 353 0.5
+LF2 233 sine binned 6 True 162 349 0.6
+LF2 234 sine binned 7 False 28 30 0.4
+LF2 236 sine binned 8 False 28 30 0.3
+LF2 235 sine binned 7 True 177 349 0.6
+LF2 238 sine binned 9 False 28 32 0.4
+LF2 237 sine binned 8 True 194 362 0.5
+LF2 239 sine binned 9 True 186 357 0.5
+LF2 240 chirp 0 False 93 170 0.4
+LF2 242 chirp 1 False 97 173 0.4
+LF2 241 chirp 0 True 202 360 0.5
+LF2 243 chirp 1 True 189 360 0.5
+LF2 244 chirp 2 False 96 175 0.4
+LF2 246 chirp 3 False 93 171 0.4
+LF2 245 chirp 2 True 200 364 0.6
+LF2 248 chirp 4 False 96 171 0.4
+LF2 247 chirp 3 True 195 350 0.6
+LF2 249 chirp 4 True 195 360 0.5
+LF2 250 chirp 5 False 93 169 0.5
+LF2 251 chirp 5 True 198 361 0.5
+LF2 252 chirp 6 False 97 173 0.4
+LF2 254 chirp 7 False 93 165 0.5
+LF2 253 chirp 6 True 203 358 0.6
+LF2 256 chirp 8 False 96 174 0.5
+LF2 255 chirp 7 True 196 362 0.5
+LF2 258 chirp 9 False 99 181 0.4
+LF2 257 chirp 8 True 195 358 0.6
+LF2 259 chirp 9 True 201 365 0.5
+LF2 260 white noise 0 False 197 360 0.5
+LF2 261 white noise 0 True 190 361 0.6
+LF2 262 white noise 1 False 175 355 0.6
+LF2 263 white noise 1 True 181 353 0.6
+LF2 264 white noise 2 False 198 361 0.6
+LF2 265 white noise 2 True 193 361 0.6
+LF2 267 white noise 3 True 206 360 0.5
+LF2 266 white noise 3 False 197 356 0.6
+LF2 268 white noise 4 False 193 356 0.6
+LF2 269 white noise 4 True 194 357 0.6
+LF2 270 white noise 5 False 184 353 0.6
+LF2 272 white noise 6 False 192 353 0.6
+LF2 271 white noise 5 True 189 358 0.7
+LF2 273 white noise 6 True 193 369 0.5
+LF2 274 white noise 7 False 184 348 0.5
+LF2 276 white noise 8 False 194 354 0.5
+LF2 275 white noise 7 True 179 354 0.6
+LF2 277 white noise 8 True 208 358 0.6
+LF2 278 white noise 9 False 191 351 0.5
+LF2 280 AR1 0 False 104 265 0.6
+LF2 279 white noise 9 True 191 356 0.6
+LF2 281 AR1 0 True 157 342 0.5
+LF2 282 AR1 1 False 76 215 0.4
+LF2 283 AR1 1 True 104 298 0.6
+LF2 284 AR1 2 False 102 248 0.6
+LF2 286 AR1 3 False 105 273 0.5
+LF2 285 AR1 2 True 146 328 0.7
+LF2 288 AR1 4 False 113 267 0.4
+LF2 287 AR1 3 True 170 354 0.6
+LF2 289 AR1 4 True 169 353 0.6
+LF2 290 AR1 5 False 107 261 0.5
+LF2 291 AR1 5 True 180 354 0.7
+LF2 292 AR1 6 False 111 278 0.7
+LF2 294 AR1 7 False 107 250 0.5
+LF2 293 AR1 6 True 179 350 0.7
+LF2 295 AR1 7 True 165 340 0.6
+LF2 296 AR1 8 False 111 277 0.5
+LF2 298 AR1 9 False 108 269 0.5
+LF2 297 AR1 8 True 183 347 0.7
+LF2 299 AR1 9 True 177 351 0.5
+LF2 300 Lorenz 3D 0 False 312 356 0.8
+LF2 301 Lorenz 3D 0 True 382 382 0.8
+LF2 302 Lorenz 3D 1 False 327 362 0.8
+LF2 303 Lorenz 3D 1 True 382 382 0.7
+LF2 304 Lorenz 3D 2 False 323 363 0.7
+LF2 306 Lorenz 3D 3 False 261 312 0.6
+LF2 305 Lorenz 3D 2 True 381 382 0.7
+LF2 307 Lorenz 3D 3 True 376 382 0.6
+LF2 308 Lorenz 3D 4 False 298 335 0.8
+LF2 310 Lorenz 3D 5 False 258 285 0.9
+LF2 309 Lorenz 3D 4 True 381 382 1.0
+LF2 311 Lorenz 3D 5 True 379 382 0.9
+LF2 312 Lorenz 3D 6 False 312 351 0.8
+LF2 313 Lorenz 3D 6 True 382 382 0.7
+LF2 314 Lorenz 3D 7 False 303 345 0.7
+LF2 315 Lorenz 3D 7 True 382 382 0.7
+LF2 316 Lorenz 3D 8 False 306 348 0.6
+LF2 317 Lorenz 3D 8 True 381 382 0.7
+LF2 318 Lorenz 3D 9 False 340 368 0.7
+LF2 320 Italian text 0 False 56 73 0.3
+LF2 319 Lorenz 3D 9 True 383 382 0.7
+LF2 321 Italian text 0 True 185 346 0.4
+LF2 322 Italian text 1 False 103 148 0.4
+LF2 323 Italian text 1 True 202 353 0.6
+LF2 324 Italian text 2 False 89 128 0.5
+LF2 326 Italian text 3 False 93 138 0.4
+LF2 325 Italian text 2 True 203 358 0.5
+LF2 328 Italian text 4 False 65 112 0.4
+LF2 327 Italian text 3 True 190 356 0.6
+LF2 330 Italian text 5 False 67 97 0.4
+LF2 329 Italian text 4 True 173 344 0.7
+LF2 331 Italian text 5 True 193 350 0.6
+LF2 332 Italian text 6 False 91 134 0.4
+LF2 333 Italian text 6 True 209 358 0.6
+LF2 334 Italian text 7 False 98 146 0.4
+LF2 335 Italian text 7 True 209 361 0.5
+LF2 336 Italian text 8 False 100 153 0.4
+LF2 337 Italian text 8 True 206 356 0.5
+LF2 338 Italian text 9 False 75 104 0.4
+LF2 340 English text 0 False 58 71 0.3
+LF2 339 Italian text 9 True 204 359 0.5
+LF2 342 English text 1 False 66 79 0.3
+LF2 341 English text 0 True 201 358 0.6
+LF2 343 English text 1 True 187 345 0.5
+LF2 344 English text 2 False 62 78 0.4
+LF2 345 English text 2 True 192 352 0.5
+LF2 346 English text 3 False 71 89 0.3
+LF2 348 English text 4 False 74 90 0.3
+LF2 347 English text 3 True 196 349 0.5
+LF2 350 English text 5 False 37 46 0.3
+LF2 349 English text 4 True 235 369 0.6
+LF2 351 English text 5 True 170 348 0.5
+LF2 352 English text 6 False 62 88 0.4
+LF2 354 English text 7 False 91 116 0.3
+LF2 353 English text 6 True 181 339 0.5
+LF2 356 English text 8 False 52 61 0.4
+LF2 355 English text 7 True 186 337 0.5
+LF2 358 English text 9 False 54 67 0.4
+LF2 357 English text 8 True 193 351 0.6
+LF2 360 digit pixels 0 False 119 200 0.4
+LF2 359 English text 9 True 171 329 0.5
+LF2 361 digit pixels 0 True 112 221 0.4
+LF2 362 digit pixels 1 False 117 192 0.5
+LF2 363 digit pixels 1 True 99 208 0.4
+LF2 365 digit pixels 2 True 103 211 0.4
+LF2 364 digit pixels 2 False 122 197 0.5
+LF2 366 digit pixels 3 False 134 211 0.5
+LF2 367 digit pixels 3 True 130 232 0.5
+LF2 368 digit pixels 4 False 116 194 0.4
+LF2 369 digit pixels 4 True 107 214 0.5
+LF2 370 digit pixels 5 False 120 198 0.4
+LF2 372 digit pixels 6 False 125 202 0.4
+LF2 371 digit pixels 5 True 99 217 0.6
+LF2 374 digit pixels 7 False 120 198 0.4
+LF2 373 digit pixels 6 True 105 213 0.6
+LF2 375 digit pixels 7 True 113 229 0.5
+LF2 376 digit pixels 8 False 121 204 0.5
+LF2 377 digit pixels 8 True 112 223 0.4
+LF2 378 digit pixels 9 False 130 218 0.6
+LF2 379 digit pixels 9 True 113 230 0.4
+LF2 381 digit rows 0 True 383 382 0.6
+LF2 380 digit rows 0 False 383 382 0.8
+LF2 382 digit rows 1 False 383 382 0.7
+LF2 383 digit rows 1 True 383 382 0.7
+LF2 385 digit rows 2 True 383 382 0.7
+LF2 384 digit rows 2 False 383 382 0.8
+LF2 387 digit rows 3 True 383 382 0.6
+LF2 386 digit rows 3 False 383 382 0.7
+LF2 389 digit rows 4 True 383 382 0.7
+LF2 388 digit rows 4 False 383 382 0.8
+LF2 391 digit rows 5 True 383 382 0.7
+LF2 390 digit rows 5 False 383 382 0.8
+LF2 392 digit rows 6 False 383 382 0.7
+LF2 395 digit rows 7 True 383 382 0.7
+LF2 393 digit rows 6 True 383 382 0.9
+LF2 394 digit rows 7 False 383 382 0.7
+LF2 396 digit rows 8 False 383 382 0.7
+LF2 399 digit rows 9 True 383 382 0.6
+LF2 397 digit rows 8 True 383 382 0.7
+LF2 398 digit rows 9 False 383 382 0.8
+LF2 400 graph walk 0 False 14 19 0.4
+LF2 402 graph walk 1 False 14 19 0.4
+LF2 401 graph walk 0 True 87 290 0.6
+LF2 404 graph walk 2 False 14 19 0.4
+LF2 403 graph walk 1 True 90 297 0.6
+LF2 405 graph walk 2 True 91 289 0.5
+LF2 406 graph walk 3 False 14 19 0.3
+LF2 408 graph walk 4 False 14 19 0.4
+LF2 407 graph walk 3 True 84 277 0.4
+LF2 410 graph walk 5 False 14 19 0.4
+LF2 409 graph walk 4 True 92 296 0.5
+LF2 412 graph walk 6 False 14 19 0.3
+LF2 411 graph walk 5 True 92 309 0.6
+LF2 414 graph walk 7 False 14 19 0.3
+LF2 413 graph walk 6 True 89 289 0.5
+LF2 416 graph walk 8 False 14 19 0.4
+LF2 418 graph walk 9 False 14 19 0.3
+LF2 415 graph walk 7 True 95 298 0.6
+LF2 417 graph walk 8 True 93 305 0.5
+LF2 419 graph walk 9 True 93 293 0.5
+LF2 421 nested trees 0 True 48 185 0.4
+LF2 420 nested trees 0 False 44 115 0.5
+LF2 422 nested trees 1 False 45 113 0.5
+LF2 423 nested trees 1 True 47 192 0.5
+LF2 425 nested trees 2 True 48 201 0.4
+LF2 424 nested trees 2 False 42 110 0.4
+LF2 426 nested trees 3 False 44 115 0.3
+LF2 427 nested trees 3 True 49 189 0.4
+LF2 428 nested trees 4 False 43 110 0.3
+LF2 429 nested trees 4 True 48 193 0.4
+LF2 430 nested trees 5 False 45 113 0.4
+LF2 432 nested trees 6 False 45 110 0.4
+LF2 431 nested trees 5 True 49 191 0.6
+LF2 433 nested trees 6 True 48 194 0.4
+LF2 434 nested trees 7 False 45 112 0.5
+LF2 435 nested trees 7 True 49 188 0.5
+LF2 436 nested trees 8 False 43 111 0.4
+LF2 438 nested trees 9 False 43 103 0.4
+LF2 437 nested trees 8 True 48 196 0.5
+LF2 439 nested trees 9 True 49 185 0.4

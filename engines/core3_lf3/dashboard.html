@@ -1,0 +1,413 @@
+<!doctype html><meta charset="utf-8"><title>SynPre 2.0 — verification</title><style>body{font:16px system-ui;max-width:900px;margin:40px auto;padding:15px;color:#17252e}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:10px;border-bottom:1px solid #cbd6db}pre{white-space:pre-wrap;background:#f1f5f6;padding:14px}.big{font-size:36px;color:#176b80}</style><h1>SynPre 2.0 · Architectural examination</h1><p>Archived results. Use browser.py for a live console.</p><h2>Compositional education</h2><p class="big">48/48</p><p>Held-out forward completions, 12 independent finite worlds.</p><h2>Second-generation education</h2><p>Acquired instruction reused: invented → A. Held-out: 2/2.</p><h2>Regulated completion</h2><table><tr><th>Mode</th><th>Hidden MSE ↓</th><th>Candidate evaluations ↓</th></tr><tr><td>direct</td><td>1.6685</td><td>1.00</td></tr><tr><td>one</td><td>1.1356</td><td>5.00</td></tr><tr><td>four</td><td>1.0707</td><td>17.00</td></tr><tr><td>exact</td><td>0.5143</td><td>16.00</td></tr><tr><td>regulated</td><td>0.8973</td><td>9.92</td></tr></table><p>Eight worlds, 400 online test episodes each. Candidate counts exclude meta-selection cost.</p><h2>Semantic checks</h2><pre>{
+  &quot;quotient_and_assimilation_cases&quot;: 18,
+  &quot;local_exact_cases&quot;: 100,
+  &quot;void&quot;: true,
+  &quot;contradiction&quot;: true,
+  &quot;bidirectional&quot;: true,
+  &quot;regulatory_choice&quot;: true,
+  &quot;checkpoint_pending_feedback&quot;: true,
+  &quot;raw_paths&quot;: 5,
+  &quot;quotient_witnesses&quot;: 4,
+  &quot;assimilation_max_error&quot;: 6.111107175854613e-10
+}</pre><details><summary>All raw records</summary><pre>{
+  &quot;semantics&quot;: {
+    &quot;quotient_and_assimilation_cases&quot;: 18,
+    &quot;local_exact_cases&quot;: 100,
+    &quot;void&quot;: true,
+    &quot;contradiction&quot;: true,
+    &quot;bidirectional&quot;: true,
+    &quot;regulatory_choice&quot;: true,
+    &quot;checkpoint_pending_feedback&quot;: true,
+    &quot;raw_paths&quot;: 5,
+    &quot;quotient_witnesses&quot;: 4,
+    &quot;assimilation_max_error&quot;: 6.111107175854613e-10
+  },
+  &quot;composition&quot;: [
+    {
+      &quot;seed&quot;: 0,
+      &quot;program&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;correct&quot;: 4,
+      &quot;reverse_correct&quot;: 4,
+      &quot;test&quot;: 4,
+      &quot;examined&quot;: 14,
+      &quot;seconds&quot;: 0.010494370999992952,
+      &quot;sequential_fused_equal&quot;: 12,
+      &quot;domain&quot;: 12,
+      &quot;assimilation_error&quot;: 2.0370360953592126e-10
+    },
+    {
+      &quot;seed&quot;: 1,
+      &quot;program&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;correct&quot;: 4,
+      &quot;reverse_correct&quot;: 4,
+      &quot;test&quot;: 4,
+      &quot;examined&quot;: 14,
+      &quot;seconds&quot;: 0.008738680999982762,
+      &quot;sequential_fused_equal&quot;: 12,
+      &quot;domain&quot;: 12,
+      &quot;assimilation_error&quot;: 2.0370360953592126e-10
+    },
+    {
+      &quot;seed&quot;: 2,
+      &quot;program&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;correct&quot;: 4,
+      &quot;reverse_correct&quot;: 4,
+      &quot;test&quot;: 4,
+      &quot;examined&quot;: 14,
+      &quot;seconds&quot;: 0.009552058999986457,
+      &quot;sequential_fused_equal&quot;: 12,
+      &quot;domain&quot;: 12,
+      &quot;assimilation_error&quot;: 2.0370360953592126e-10
+    },
+    {
+      &quot;seed&quot;: 3,
+      &quot;program&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;correct&quot;: 4,
+      &quot;reverse_correct&quot;: 4,
+      &quot;test&quot;: 4,
+      &quot;examined&quot;: 14,
+      &quot;seconds&quot;: 0.00912157999999863,
+      &quot;sequential_fused_equal&quot;: 12,
+      &quot;domain&quot;: 12,
+      &quot;assimilation_error&quot;: 2.0370360953592126e-10
+    },
+    {
+      &quot;seed&quot;: 4,
+      &quot;program&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;correct&quot;: 4,
+      &quot;reverse_correct&quot;: 4,
+      &quot;test&quot;: 4,
+      &quot;examined&quot;: 14,
+      &quot;seconds&quot;: 0.00912166000000525,
+      &quot;sequential_fused_equal&quot;: 12,
+      &quot;domain&quot;: 12,
+      &quot;assimilation_error&quot;: 2.0370360953592126e-10
+    },
+    {
+      &quot;seed&quot;: 5,
+      &quot;program&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;correct&quot;: 4,
+      &quot;reverse_correct&quot;: 4,
+      &quot;test&quot;: 4,
+      &quot;examined&quot;: 14,
+      &quot;seconds&quot;: 0.008920520000003762,
+      &quot;sequential_fused_equal&quot;: 12,
+      &quot;domain&quot;: 12,
+      &quot;assimilation_error&quot;: 2.0370360953592126e-10
+    },
+    {
+      &quot;seed&quot;: 6,
+      &quot;program&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;correct&quot;: 4,
+      &quot;reverse_correct&quot;: 4,
+      &quot;test&quot;: 4,
+      &quot;examined&quot;: 14,
+      &quot;seconds&quot;: 0.008675056000015502,
+      &quot;sequential_fused_equal&quot;: 12,
+      &quot;domain&quot;: 12,
+      &quot;assimilation_error&quot;: 2.0370360953592126e-10
+    },
+    {
+      &quot;seed&quot;: 7,
+      &quot;program&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;correct&quot;: 4,
+      &quot;reverse_correct&quot;: 4,
+      &quot;test&quot;: 4,
+      &quot;examined&quot;: 14,
+      &quot;seconds&quot;: 0.009472321000004058,
+      &quot;sequential_fused_equal&quot;: 12,
+      &quot;domain&quot;: 12,
+      &quot;assimilation_error&quot;: 2.0370360953592126e-10
+    },
+    {
+      &quot;seed&quot;: 8,
+      &quot;program&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;correct&quot;: 4,
+      &quot;reverse_correct&quot;: 4,
+      &quot;test&quot;: 4,
+      &quot;examined&quot;: 14,
+      &quot;seconds&quot;: 0.009056391999990865,
+      &quot;sequential_fused_equal&quot;: 12,
+      &quot;domain&quot;: 12,
+      &quot;assimilation_error&quot;: 2.0370360953592126e-10
+    },
+    {
+      &quot;seed&quot;: 9,
+      &quot;program&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;correct&quot;: 4,
+      &quot;reverse_correct&quot;: 4,
+      &quot;test&quot;: 4,
+      &quot;examined&quot;: 14,
+      &quot;seconds&quot;: 0.008728826000009349,
+      &quot;sequential_fused_equal&quot;: 12,
+      &quot;domain&quot;: 12,
+      &quot;assimilation_error&quot;: 2.0370360953592126e-10
+    },
+    {
+      &quot;seed&quot;: 10,
+      &quot;program&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;correct&quot;: 4,
+      &quot;reverse_correct&quot;: 4,
+      &quot;test&quot;: 4,
+      &quot;examined&quot;: 14,
+      &quot;seconds&quot;: 0.009365882999986752,
+      &quot;sequential_fused_equal&quot;: 12,
+      &quot;domain&quot;: 12,
+      &quot;assimilation_error&quot;: 2.0370360953592126e-10
+    },
+    {
+      &quot;seed&quot;: 11,
+      &quot;program&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;correct&quot;: 4,
+      &quot;reverse_correct&quot;: 4,
+      &quot;test&quot;: 4,
+      &quot;examined&quot;: 14,
+      &quot;seconds&quot;: 0.008774953999989066,
+      &quot;sequential_fused_equal&quot;: 12,
+      &quot;domain&quot;: 12,
+      &quot;assimilation_error&quot;: 2.0370360953592126e-10
+    }
+  ],
+  &quot;regulation&quot;: [
+    {
+      &quot;seed&quot;: 0,
+      &quot;loss&quot;: {
+        &quot;direct&quot;: 1.5220642738556973,
+        &quot;one&quot;: 1.1902463022262317,
+        &quot;four&quot;: 1.1859760611383345,
+        &quot;exact&quot;: 0.6507471796362608,
+        &quot;regulated&quot;: 1.1058200447240243
+      },
+      &quot;work&quot;: {
+        &quot;direct&quot;: 1.0,
+        &quot;one&quot;: 5.0,
+        &quot;four&quot;: 17.0,
+        &quot;exact&quot;: 16.0,
+        &quot;regulated&quot;: 7.735
+      },
+      &quot;selected&quot;: {
+        &quot;direct&quot;: 155,
+        &quot;one&quot;: 114,
+        &quot;four&quot;: 28,
+        &quot;exact&quot;: 103
+      },
+      &quot;test&quot;: 400
+    },
+    {
+      &quot;seed&quot;: 1,
+      &quot;loss&quot;: {
+        &quot;direct&quot;: 1.3863578905704383,
+        &quot;one&quot;: 1.1032267899884818,
+        &quot;four&quot;: 1.03199611938864,
+        &quot;exact&quot;: 0.5591365831859416,
+        &quot;regulated&quot;: 0.8945347584267216
+      },
+      &quot;work&quot;: {
+        &quot;direct&quot;: 1.0,
+        &quot;one&quot;: 5.0,
+        &quot;four&quot;: 17.0,
+        &quot;exact&quot;: 16.0,
+        &quot;regulated&quot;: 9.1625
+      },
+      &quot;selected&quot;: {
+        &quot;direct&quot;: 119,
+        &quot;one&quot;: 114,
+        &quot;four&quot;: 23,
+        &quot;exact&quot;: 144
+      },
+      &quot;test&quot;: 400
+    },
+    {
+      &quot;seed&quot;: 2,
+      &quot;loss&quot;: {
+        &quot;direct&quot;: 2.0478631134571015,
+        &quot;one&quot;: 1.4225735174538374,
+        &quot;four&quot;: 1.3406708780732992,
+        &quot;exact&quot;: 0.6057195287096786,
+        &quot;regulated&quot;: 1.038906485527278
+      },
+      &quot;work&quot;: {
+        &quot;direct&quot;: 1.0,
+        &quot;one&quot;: 5.0,
+        &quot;four&quot;: 17.0,
+        &quot;exact&quot;: 16.0,
+        &quot;regulated&quot;: 12.66
+      },
+      &quot;selected&quot;: {
+        &quot;direct&quot;: 54,
+        &quot;one&quot;: 83,
+        &quot;four&quot;: 41,
+        &quot;exact&quot;: 222
+      },
+      &quot;test&quot;: 400
+    },
+    {
+      &quot;seed&quot;: 3,
+      &quot;loss&quot;: {
+        &quot;direct&quot;: 1.0997222179131947,
+        &quot;one&quot;: 0.8971879190558605,
+        &quot;four&quot;: 0.8627550170042031,
+        &quot;exact&quot;: 0.24374027818188143,
+        &quot;regulated&quot;: 0.5823988963120756
+      },
+      &quot;work&quot;: {
+        &quot;direct&quot;: 1.0,
+        &quot;one&quot;: 5.0,
+        &quot;four&quot;: 17.0,
+        &quot;exact&quot;: 16.0,
+        &quot;regulated&quot;: 10.17
+      },
+      &quot;selected&quot;: {
+        &quot;direct&quot;: 107,
+        &quot;one&quot;: 93,
+        &quot;four&quot;: 3,
+        &quot;exact&quot;: 197
+      },
+      &quot;test&quot;: 400
+    },
+    {
+      &quot;seed&quot;: 4,
+      &quot;loss&quot;: {
+        &quot;direct&quot;: 1.8304193026790865,
+        &quot;one&quot;: 1.4641828757712994,
+        &quot;four&quot;: 1.403746883437676,
+        &quot;exact&quot;: 0.8084640089004602,
+        &quot;regulated&quot;: 1.273212790583579
+      },
+      &quot;work&quot;: {
+        &quot;direct&quot;: 1.0,
+        &quot;one&quot;: 5.0,
+        &quot;four&quot;: 17.0,
+        &quot;exact&quot;: 16.0,
+        &quot;regulated&quot;: 10.405
+      },
+      &quot;selected&quot;: {
+        &quot;direct&quot;: 109,
+        &quot;one&quot;: 86,
+        &quot;four&quot;: 52,
+        &quot;exact&quot;: 153
+      },
+      &quot;test&quot;: 400
+    },
+    {
+      &quot;seed&quot;: 5,
+      &quot;loss&quot;: {
+        &quot;direct&quot;: 1.7371532100741416,
+        &quot;one&quot;: 0.7399949191683938,
+        &quot;four&quot;: 0.6428619894815816,
+        &quot;exact&quot;: 0.3263302181176745,
+        &quot;regulated&quot;: 0.6276384000553125
+      },
+      &quot;work&quot;: {
+        &quot;direct&quot;: 1.0,
+        &quot;one&quot;: 5.0,
+        &quot;four&quot;: 17.0,
+        &quot;exact&quot;: 16.0,
+        &quot;regulated&quot;: 9.495
+      },
+      &quot;selected&quot;: {
+        &quot;direct&quot;: 78,
+        &quot;one&quot;: 161,
+        &quot;four&quot;: 17,
+        &quot;exact&quot;: 144
+      },
+      &quot;test&quot;: 400
+    },
+    {
+      &quot;seed&quot;: 6,
+      &quot;loss&quot;: {
+        &quot;direct&quot;: 1.5902420337486052,
+        &quot;one&quot;: 1.1394278123901196,
+        &quot;four&quot;: 1.0522854703843516,
+        &quot;exact&quot;: 0.4374260006104573,
+        &quot;regulated&quot;: 0.7924254659428551
+      },
+      &quot;work&quot;: {
+        &quot;direct&quot;: 1.0,
+        &quot;one&quot;: 5.0,
+        &quot;four&quot;: 17.0,
+        &quot;exact&quot;: 16.0,
+        &quot;regulated&quot;: 9.0475
+      },
+      &quot;selected&quot;: {
+        &quot;direct&quot;: 122,
+        &quot;one&quot;: 113,
+        &quot;four&quot;: 14,
+        &quot;exact&quot;: 151
+      },
+      &quot;test&quot;: 400
+    },
+    {
+      &quot;seed&quot;: 7,
+      &quot;loss&quot;: {
+        &quot;direct&quot;: 2.1344963191496706,
+        &quot;one&quot;: 1.1282500594482967,
+        &quot;four&quot;: 1.0456841009209423,
+        &quot;exact&quot;: 0.48251925303906146,
+        &quot;regulated&quot;: 0.8637610094053367
+      },
+      &quot;work&quot;: {
+        &quot;direct&quot;: 1.0,
+        &quot;one&quot;: 5.0,
+        &quot;four&quot;: 17.0,
+        &quot;exact&quot;: 16.0,
+        &quot;regulated&quot;: 10.705
+      },
+      &quot;selected&quot;: {
+        &quot;direct&quot;: 73,
+        &quot;one&quot;: 126,
+        &quot;four&quot;: 36,
+        &quot;exact&quot;: 165
+      },
+      &quot;test&quot;: 400
+    }
+  ]
+}</pre></details>

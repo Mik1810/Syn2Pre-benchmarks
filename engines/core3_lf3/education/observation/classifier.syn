@@ -1,0 +1,3 @@
+# Numeric sample of any fixed dimension; first labelled row establishes its dimension.
+:relation classifier r* s
+:learn

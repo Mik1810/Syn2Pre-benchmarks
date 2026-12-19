@@ -1,0 +1,11 @@
+:new
+:relation sine r r
+:learn
+:read school/experiments/data/sine_train.csv header=true
+:freeze
+:inference temperature=0.01
+:test school/experiments/data/sine_validation.csv header=true
+:inference temperature=0.1
+:test school/experiments/data/sine_validation.csv header=true
+:inference temperature=1
+:test school/experiments/data/sine_validation.csv header=true

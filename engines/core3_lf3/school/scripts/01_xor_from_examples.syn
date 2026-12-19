@@ -1,0 +1,8 @@
+# Each paired episode is one labeled sample. No adjacency between samples.
+:school-episode lesson.xor paired 0,0->0 1,0->0
+:school-episode lesson.xor paired 0,0->1 1,1->1
+:school-episode lesson.xor paired 0,1->1 1,0->1
+:school-episode lesson.xor paired 0,1->0 1,1->0
+:dyad-pair lesson.xor 0,1->* 1,0->*
+:cycle 1
+:converge

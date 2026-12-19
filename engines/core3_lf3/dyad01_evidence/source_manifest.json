@@ -1,0 +1,20 @@
+{
+  "synpre/core.py": "48431cc1d9c52124150e3f5db6d7b07ef31ea2bb5420dc92394a0ebe9cadb74d",
+  "synpre/core_legacy.py": "cf8fe8e0a75b701633c192ea75f70fe7bd7cf3c6bc583cb7089bd96263e6c108",
+  "synpre/coupled.py": "80ea64e7a702db60c5907b56ecc41ca6d57794b549d9cd6779534291a28b345c",
+  "synpre/primitives.py": "fb23b4074830c522d1971f9cc69545e903ee146e1456346d312c808588d8fcb5",
+  "synpre/os.py": "5a4b1404e6e49a790c7cedce6e35b502f748eff7ad66653c7c1dcea2a6bbfdf8",
+  "dyad.py": "ab7998f0f91a84c2471f24a9502290e700a5090664643f4068f1ec2b2508d3f4",
+  "observations.py": "fab8ed83a5416bda01c498b845ef1f9cefb168e445b59b33d55e6b130362f4f2",
+  "observations_legacy.py": "e0224c9e8e520bc65546f2a0908ce13937463a0621e4008f901f5dc69e99c2f7",
+  "lecture/live.py": "cc83455d5125cfc48d5ce82eab31069efc0d0a3616435eeae464c7f47426bc5d",
+  "lecture/live.html": "896f8155ff9235f4ecf8ffeb8970dad42a852503476f49676e31e498fab26486",
+  "launch.sh": "5201cc7719f0bda0390eb7d168fe9be3dc033dd7fb646fc6cb36337b537ebd55",
+  "launch_dyad.sh": "1423e8b5081d3673a4339d0393771202ce3aebc5e165a12d893cb2ce8c3066e2",
+  "launch_reference.sh": "66694e5ee129cf21139485896651cdb0f17e5e6a54ad8386bdf494b0ce0b9cee",
+  "school/script_batch.py": "e055ae08bec0e52d654a6dc6d902e0b693bc696884d98948d1c5151e46f60dc7",
+  "verify_dyad_core.py": "63556dbf238899a61119b323948d0b64311a3aa0a120ddeb80b6ffb90ef789c4",
+  "verify_legacy_interface.py": "f8baaa4b6878b6e28447768d92305aa3fb6ae589f0f0637b9da5013656af016d",
+  "dyad_compare.py": "6a3aba5abd85079713cb7d8cdf1a8c6a4c6c025284ea60f0b8cd6e6f8ae7c91e",
+  "lecture/scripts/wine_raw_dyad.syn": "c1f3e641b41cb6fb7cbf7779344c63b3cc612e2313d5bc92fa8f14ac96cc4ba0"
+}

@@ -1,0 +1,6 @@
+:school-clique C5 20
+:inspect school.clique.C5.positive
+:inspect school.clique.C5.negative
+:school-clique-educate color
+:inspect clique.color
+:school-clique-solve C5 color

@@ -1,0 +1,3457 @@
+model,seed,split,sample,target,prediction
+SynPre soft,,upper,0,0,0
+SynPre soft,,upper,1,1,1
+SynPre soft,,upper,2,0,0
+SynPre soft,,upper,3,1,1
+SynPre soft,,upper,4,0,0
+SynPre soft,,upper,5,1,1
+SynPre soft,,upper,6,0,0
+SynPre soft,,upper,7,1,1
+SynPre soft,,upper,8,0,0
+SynPre soft,,upper,9,1,1
+SynPre soft,,upper,10,0,0
+SynPre soft,,upper,11,1,1
+SynPre soft,,upper,12,0,0
+SynPre soft,,upper,13,1,1
+SynPre soft,,upper,14,0,0
+SynPre soft,,upper,15,1,1
+SynPre soft,,upper,16,0,0
+SynPre soft,,upper,17,1,1
+SynPre soft,,upper,18,0,0
+SynPre soft,,upper,19,1,1
+SynPre soft,,upper,20,0,0
+SynPre soft,,upper,21,1,1
+SynPre soft,,upper,22,0,0
+SynPre soft,,upper,23,1,1
+SynPre soft,,upper,24,0,0
+SynPre soft,,upper,25,1,1
+SynPre soft,,upper,26,0,0
+SynPre soft,,upper,27,1,1
+SynPre soft,,upper,28,0,0
+SynPre soft,,upper,29,1,1
+SynPre soft,,upper,30,0,0
+SynPre soft,,upper,31,1,1
+SynPre soft,,upper,32,0,0
+SynPre soft,,upper,33,1,1
+SynPre soft,,upper,34,0,0
+SynPre soft,,upper,35,1,1
+SynPre soft,,upper,36,0,0
+SynPre soft,,upper,37,1,1
+SynPre soft,,upper,38,0,0
+SynPre soft,,upper,39,1,1
+SynPre soft,,upper,40,0,0
+SynPre soft,,upper,41,1,1
+SynPre soft,,upper,42,0,0
+SynPre soft,,upper,43,1,1
+SynPre soft,,upper,44,0,0
+SynPre soft,,upper,45,1,1
+SynPre soft,,upper,46,0,0
+SynPre soft,,upper,47,1,1
+SynPre soft,,lower,0,0,0
+SynPre soft,,lower,1,1,0
+SynPre soft,,lower,2,0,0
+SynPre soft,,lower,3,1,0
+SynPre soft,,lower,4,0,0
+SynPre soft,,lower,5,1,0
+SynPre soft,,lower,6,0,0
+SynPre soft,,lower,7,1,0
+SynPre soft,,lower,8,0,0
+SynPre soft,,lower,9,1,0
+SynPre soft,,lower,10,0,0
+SynPre soft,,lower,11,1,0
+SynPre soft,,lower,12,0,0
+SynPre soft,,lower,13,1,0
+SynPre soft,,lower,14,0,0
+SynPre soft,,lower,15,1,0
+SynPre soft,,lower,16,0,0
+SynPre soft,,lower,17,1,0
+SynPre soft,,lower,18,0,0
+SynPre soft,,lower,19,1,0
+SynPre soft,,lower,20,0,0
+SynPre soft,,lower,21,1,0
+SynPre soft,,lower,22,0,0
+SynPre soft,,lower,23,1,0
+SynPre soft,,lower,24,0,0
+SynPre soft,,lower,25,1,0
+SynPre soft,,lower,26,0,0
+SynPre soft,,lower,27,1,0
+SynPre soft,,lower,28,0,0
+SynPre soft,,lower,29,1,0
+SynPre soft,,lower,30,0,0
+SynPre soft,,lower,31,1,0
+SynPre soft,,lower,32,0,0
+SynPre soft,,lower,33,1,0
+SynPre soft,,lower,34,0,0
+SynPre soft,,lower,35,1,0
+SynPre soft,,lower,36,0,0
+SynPre soft,,lower,37,1,0
+SynPre soft,,lower,38,0,0
+SynPre soft,,lower,39,1,0
+SynPre soft,,lower,40,0,0
+SynPre soft,,lower,41,1,0
+SynPre soft,,lower,42,0,0
+SynPre soft,,lower,43,1,0
+SynPre soft,,lower,44,0,0
+SynPre soft,,lower,45,1,0
+SynPre soft,,lower,46,0,0
+SynPre soft,,lower,47,1,0
+SynPre soft,,lower,48,0,0
+SynPre soft,,lower,49,1,0
+SynPre soft,,lower,50,0,0
+SynPre soft,,lower,51,1,0
+SynPre soft,,lower,52,0,0
+SynPre soft,,lower,53,1,0
+SynPre soft,,lower,54,0,0
+SynPre soft,,lower,55,1,0
+SynPre soft,,lower,56,0,0
+SynPre soft,,lower,57,1,0
+SynPre soft,,lower,58,0,0
+SynPre soft,,lower,59,1,0
+SynPre soft,,lower,60,0,0
+SynPre soft,,lower,61,1,0
+SynPre soft,,lower,62,0,0
+SynPre soft,,lower,63,1,0
+SynPre soft,,lower,64,0,0
+SynPre soft,,lower,65,1,0
+SynPre soft,,lower,66,0,0
+SynPre soft,,lower,67,1,0
+SynPre soft,,lower,68,0,0
+SynPre soft,,lower,69,1,0
+SynPre soft,,lower,70,0,0
+SynPre soft,,lower,71,1,0
+SynPre soft,,lower,72,0,0
+SynPre soft,,lower,73,1,0
+SynPre soft,,lower,74,0,0
+SynPre soft,,lower,75,1,0
+SynPre soft,,lower,76,0,0
+SynPre soft,,lower,77,1,0
+SynPre soft,,lower,78,0,0
+SynPre soft,,lower,79,1,0
+SynPre soft,,lower,80,0,0
+SynPre soft,,lower,81,1,0
+SynPre soft,,lower,82,0,0
+SynPre soft,,lower,83,1,0
+SynPre soft,,lower,84,0,0
+SynPre soft,,lower,85,1,0
+SynPre soft,,lower,86,0,0
+SynPre soft,,lower,87,1,0
+SynPre soft,,lower,88,0,0
+SynPre soft,,lower,89,1,0
+SynPre soft,,lower,90,0,0
+SynPre soft,,lower,91,1,0
+SynPre soft,,lower,92,0,0
+SynPre soft,,lower,93,1,0
+SynPre soft,,lower,94,0,0
+SynPre soft,,lower,95,1,0
+SynPre soft,,lower,96,0,0
+SynPre soft,,lower,97,1,0
+SynPre soft,,lower,98,0,0
+SynPre soft,,lower,99,1,0
+SynPre soft,,lower,100,0,0
+SynPre soft,,lower,101,1,0
+SynPre soft,,lower,102,0,0
+SynPre soft,,lower,103,1,0
+SynPre soft,,lower,104,0,0
+SynPre soft,,lower,105,1,0
+SynPre soft,,lower,106,0,0
+SynPre soft,,lower,107,1,0
+SynPre soft,,lower,108,0,0
+SynPre soft,,lower,109,1,0
+SynPre soft,,lower,110,0,0
+SynPre soft,,lower,111,1,0
+SynPre soft,,lower,112,0,0
+SynPre soft,,lower,113,1,0
+SynPre soft,,lower,114,0,0
+SynPre soft,,lower,115,1,0
+SynPre soft,,lower,116,0,0
+SynPre soft,,lower,117,1,0
+SynPre soft,,lower,118,0,0
+SynPre soft,,lower,119,1,0
+SynPre soft,,lower,120,0,0
+SynPre soft,,lower,121,1,0
+SynPre soft,,lower,122,0,0
+SynPre soft,,lower,123,1,0
+SynPre soft,,lower,124,0,0
+SynPre soft,,lower,125,1,0
+SynPre soft,,lower,126,0,0
+SynPre soft,,lower,127,1,0
+SynPre soft,,lower,128,0,0
+SynPre soft,,lower,129,1,0
+SynPre soft,,lower,130,0,0
+SynPre soft,,lower,131,1,0
+SynPre soft,,lower,132,0,0
+SynPre soft,,lower,133,1,0
+SynPre soft,,lower,134,0,0
+SynPre soft,,lower,135,1,0
+SynPre soft,,lower,136,0,0
+SynPre soft,,lower,137,1,0
+SynPre soft,,lower,138,0,0
+SynPre soft,,lower,139,1,0
+SynPre soft,,lower,140,0,0
+SynPre soft,,lower,141,1,0
+SynPre soft,,lower,142,0,0
+SynPre soft,,lower,143,1,0
+SynPre soft,,lower,144,0,0
+SynPre soft,,lower,145,1,0
+SynPre soft,,lower,146,0,0
+SynPre soft,,lower,147,1,0
+SynPre soft,,lower,148,0,0
+SynPre soft,,lower,149,1,0
+SynPre soft,,lower,150,0,0
+SynPre soft,,lower,151,1,0
+SynPre soft,,lower,152,0,0
+SynPre soft,,lower,153,1,0
+SynPre soft,,lower,154,0,0
+SynPre soft,,lower,155,1,0
+SynPre soft,,lower,156,0,0
+SynPre soft,,lower,157,1,0
+SynPre soft,,lower,158,0,0
+SynPre soft,,lower,159,1,0
+SynPre soft,,lower,160,0,0
+SynPre soft,,lower,161,1,0
+SynPre soft,,lower,162,0,0
+SynPre soft,,lower,163,1,0
+SynPre soft,,lower,164,0,0
+SynPre soft,,lower,165,1,0
+SynPre soft,,lower,166,0,0
+SynPre soft,,lower,167,1,0
+SynPre soft,,lower,168,0,0
+SynPre soft,,lower,169,1,0
+SynPre soft,,lower,170,0,0
+SynPre soft,,lower,171,1,0
+SynPre soft,,lower,172,0,0
+SynPre soft,,lower,173,1,0
+SynPre soft,,lower,174,0,0
+SynPre soft,,lower,175,1,0
+SynPre soft,,lower,176,0,0
+SynPre soft,,lower,177,1,0
+SynPre soft,,lower,178,0,0
+SynPre soft,,lower,179,1,0
+SynPre soft,,lower,180,0,0
+SynPre soft,,lower,181,1,0
+SynPre soft,,lower,182,0,0
+SynPre soft,,lower,183,1,0
+SynPre soft,,lower,184,0,0
+SynPre soft,,lower,185,1,0
+SynPre soft,,lower,186,0,0
+SynPre soft,,lower,187,1,0
+SynPre soft,,lower,188,0,0
+SynPre soft,,lower,189,1,0
+SynPre soft,,lower,190,0,0
+SynPre soft,,lower,191,1,0
+SynPre soft,,lower,192,0,0
+SynPre soft,,lower,193,1,0
+SynPre soft,,lower,194,0,0
+SynPre soft,,lower,195,1,0
+SynPre soft,,lower,196,0,0
+SynPre soft,,lower,197,1,0
+SynPre soft,,lower,198,0,0
+SynPre soft,,lower,199,1,0
+SynPre soft,,lower,200,0,0
+SynPre soft,,lower,201,1,0
+SynPre soft,,lower,202,0,0
+SynPre soft,,lower,203,1,0
+SynPre soft,,lower,204,0,0
+SynPre soft,,lower,205,1,0
+SynPre soft,,lower,206,0,0
+SynPre soft,,lower,207,1,0
+SynPre soft,,lower,208,0,0
+SynPre soft,,lower,209,1,0
+SynPre soft,,lower,210,0,0
+SynPre soft,,lower,211,1,0
+SynPre soft,,lower,212,0,0
+SynPre soft,,lower,213,1,0
+SynPre soft,,lower,214,0,0
+SynPre soft,,lower,215,1,0
+SynPre soft,,lower,216,0,0
+SynPre soft,,lower,217,1,0
+SynPre soft,,lower,218,0,0
+SynPre soft,,lower,219,1,0
+SynPre soft,,lower,220,0,0
+SynPre soft,,lower,221,1,0
+SynPre soft,,lower,222,0,0
+SynPre soft,,lower,223,1,0
+SynPre soft,,lower,224,0,0
+SynPre soft,,lower,225,1,0
+SynPre soft,,lower,226,0,0
+SynPre soft,,lower,227,1,0
+SynPre soft,,lower,228,0,0
+SynPre soft,,lower,229,1,0
+SynPre soft,,lower,230,0,0
+SynPre soft,,lower,231,1,0
+SynPre soft,,lower,232,0,0
+SynPre soft,,lower,233,1,0
+SynPre soft,,lower,234,0,0
+SynPre soft,,lower,235,1,0
+SynPre soft,,lower,236,0,0
+SynPre soft,,lower,237,1,0
+SynPre soft,,lower,238,0,0
+SynPre soft,,lower,239,1,0
+SynPre soft,,lower,240,0,0
+SynPre soft,,lower,241,1,0
+SynPre soft,,lower,242,0,0
+SynPre soft,,lower,243,1,0
+SynPre soft,,lower,244,0,0
+SynPre soft,,lower,245,1,0
+SynPre soft,,lower,246,0,0
+SynPre soft,,lower,247,1,0
+SynPre soft,,lower,248,0,0
+SynPre soft,,lower,249,1,0
+SynPre soft,,lower,250,0,0
+SynPre soft,,lower,251,1,0
+SynPre soft,,lower,252,0,0
+SynPre soft,,lower,253,1,0
+SynPre soft,,lower,254,0,0
+SynPre soft,,lower,255,1,0
+SynPre soft,,lower,256,0,0
+SynPre soft,,lower,257,1,0
+SynPre soft,,lower,258,0,0
+SynPre soft,,lower,259,1,0
+SynPre soft,,lower,260,0,0
+SynPre soft,,lower,261,1,0
+SynPre soft,,lower,262,0,0
+SynPre soft,,lower,263,1,0
+SynPre soft,,lower,264,0,0
+SynPre soft,,lower,265,1,0
+SynPre soft,,lower,266,0,0
+SynPre soft,,lower,267,1,0
+SynPre soft,,lower,268,0,0
+SynPre soft,,lower,269,1,0
+SynPre soft,,lower,270,0,0
+SynPre soft,,lower,271,1,0
+SynPre soft,,lower,272,0,0
+SynPre soft,,lower,273,1,0
+SynPre soft,,lower,274,0,0
+SynPre soft,,lower,275,1,0
+SynPre soft,,lower,276,0,0
+SynPre soft,,lower,277,1,0
+SynPre soft,,lower,278,0,0
+SynPre soft,,lower,279,1,0
+SynPre soft,,lower,280,0,0
+SynPre soft,,lower,281,1,0
+SynPre soft,,lower,282,0,0
+SynPre soft,,lower,283,1,0
+SynPre soft,,lower,284,0,0
+SynPre soft,,lower,285,1,0
+SynPre soft,,lower,286,0,0
+SynPre soft,,lower,287,1,0
+SynPre soft,,lower,288,0,0
+SynPre soft,,lower,289,1,0
+SynPre soft,,lower,290,0,0
+SynPre soft,,lower,291,1,0
+SynPre soft,,lower,292,0,0
+SynPre soft,,lower,293,1,0
+SynPre soft,,lower,294,0,0
+SynPre soft,,lower,295,1,0
+SynPre soft,,lower,296,0,0
+SynPre soft,,lower,297,1,0
+SynPre soft,,lower,298,0,0
+SynPre soft,,lower,299,1,0
+SynPre soft,,lower,300,0,0
+SynPre soft,,lower,301,1,0
+SynPre soft,,lower,302,0,0
+SynPre soft,,lower,303,1,0
+SynPre soft,,lower,304,0,0
+SynPre soft,,lower,305,1,0
+SynPre soft,,lower,306,0,0
+SynPre soft,,lower,307,1,0
+SynPre soft,,lower,308,0,0
+SynPre soft,,lower,309,1,0
+SynPre soft,,lower,310,0,0
+SynPre soft,,lower,311,1,0
+SynPre soft,,lower,312,0,0
+SynPre soft,,lower,313,1,0
+SynPre soft,,lower,314,0,0
+SynPre soft,,lower,315,1,0
+SynPre soft,,lower,316,0,0
+SynPre soft,,lower,317,1,0
+SynPre soft,,lower,318,0,0
+SynPre soft,,lower,319,1,0
+SynPre soft,,lower,320,0,0
+SynPre soft,,lower,321,1,0
+SynPre soft,,lower,322,0,0
+SynPre soft,,lower,323,1,0
+SynPre soft,,lower,324,0,0
+SynPre soft,,lower,325,1,0
+SynPre soft,,lower,326,0,0
+SynPre soft,,lower,327,1,0
+SynPre soft,,lower,328,0,0
+SynPre soft,,lower,329,1,0
+SynPre soft,,lower,330,0,0
+SynPre soft,,lower,331,1,0
+SynPre soft,,lower,332,0,0
+SynPre soft,,lower,333,1,0
+SynPre soft,,lower,334,0,0
+SynPre soft,,lower,335,1,0
+SynPre soft,,lower,336,0,0
+SynPre soft,,lower,337,1,0
+SynPre soft,,lower,338,0,0
+SynPre soft,,lower,339,1,0
+SynPre soft,,lower,340,0,0
+SynPre soft,,lower,341,1,0
+SynPre soft,,lower,342,0,0
+SynPre soft,,lower,343,1,0
+SynPre soft,,lower,344,0,0
+SynPre soft,,lower,345,1,0
+SynPre soft,,lower,346,0,0
+SynPre soft,,lower,347,1,0
+SynPre soft,,lower,348,0,0
+SynPre soft,,lower,349,1,0
+SynPre soft,,lower,350,0,0
+SynPre soft,,lower,351,1,0
+SynPre soft,,lower,352,0,0
+SynPre soft,,lower,353,1,0
+SynPre soft,,lower,354,0,0
+SynPre soft,,lower,355,1,0
+SynPre soft,,lower,356,0,0
+SynPre soft,,lower,357,1,0
+SynPre soft,,lower,358,0,0
+SynPre soft,,lower,359,1,0
+SynPre soft,,lower,360,0,0
+SynPre soft,,lower,361,1,0
+SynPre soft,,lower,362,0,0
+SynPre soft,,lower,363,1,0
+SynPre soft,,lower,364,0,0
+SynPre soft,,lower,365,1,0
+SynPre soft,,lower,366,0,0
+SynPre soft,,lower,367,1,0
+SynPre soft,,lower,368,0,0
+SynPre soft,,lower,369,1,0
+SynPre soft,,lower,370,0,0
+SynPre soft,,lower,371,1,0
+SynPre soft,,lower,372,0,0
+SynPre soft,,lower,373,1,0
+SynPre soft,,lower,374,0,0
+SynPre soft,,lower,375,1,0
+SynPre soft,,lower,376,0,0
+SynPre soft,,lower,377,1,0
+SynPre soft,,lower,378,0,0
+SynPre soft,,lower,379,1,0
+SynPre soft,,lower,380,0,0
+SynPre soft,,lower,381,1,0
+SynPre soft,,lower,382,0,0
+SynPre soft,,lower,383,1,0
+1-NN,,upper,0,0,0
+1-NN,,upper,1,1,1
+1-NN,,upper,2,0,0
+1-NN,,upper,3,1,1
+1-NN,,upper,4,0,0
+1-NN,,upper,5,1,1
+1-NN,,upper,6,0,0
+1-NN,,upper,7,1,1
+1-NN,,upper,8,0,0
+1-NN,,upper,9,1,1
+1-NN,,upper,10,0,0
+1-NN,,upper,11,1,1
+1-NN,,upper,12,0,0
+1-NN,,upper,13,1,1
+1-NN,,upper,14,0,0
+1-NN,,upper,15,1,1
+1-NN,,upper,16,0,0
+1-NN,,upper,17,1,1
+1-NN,,upper,18,0,0
+1-NN,,upper,19,1,1
+1-NN,,upper,20,0,0
+1-NN,,upper,21,1,1
+1-NN,,upper,22,0,0
+1-NN,,upper,23,1,1
+1-NN,,upper,24,0,0
+1-NN,,upper,25,1,1
+1-NN,,upper,26,0,0
+1-NN,,upper,27,1,1
+1-NN,,upper,28,0,0
+1-NN,,upper,29,1,1
+1-NN,,upper,30,0,0
+1-NN,,upper,31,1,1
+1-NN,,upper,32,0,0
+1-NN,,upper,33,1,1
+1-NN,,upper,34,0,0
+1-NN,,upper,35,1,1
+1-NN,,upper,36,0,0
+1-NN,,upper,37,1,1
+1-NN,,upper,38,0,0
+1-NN,,upper,39,1,1
+1-NN,,upper,40,0,0
+1-NN,,upper,41,1,1
+1-NN,,upper,42,0,0
+1-NN,,upper,43,1,1
+1-NN,,upper,44,0,0
+1-NN,,upper,45,1,1
+1-NN,,upper,46,0,0
+1-NN,,upper,47,1,1
+1-NN,,lower,0,0,0
+1-NN,,lower,1,1,0
+1-NN,,lower,2,0,0
+1-NN,,lower,3,1,0
+1-NN,,lower,4,0,0
+1-NN,,lower,5,1,0
+1-NN,,lower,6,0,0
+1-NN,,lower,7,1,0
+1-NN,,lower,8,0,0
+1-NN,,lower,9,1,0
+1-NN,,lower,10,0,0
+1-NN,,lower,11,1,0
+1-NN,,lower,12,0,0
+1-NN,,lower,13,1,0
+1-NN,,lower,14,0,0
+1-NN,,lower,15,1,0
+1-NN,,lower,16,0,0
+1-NN,,lower,17,1,0
+1-NN,,lower,18,0,0
+1-NN,,lower,19,1,0
+1-NN,,lower,20,0,0
+1-NN,,lower,21,1,0
+1-NN,,lower,22,0,0
+1-NN,,lower,23,1,0
+1-NN,,lower,24,0,0
+1-NN,,lower,25,1,0
+1-NN,,lower,26,0,0
+1-NN,,lower,27,1,0
+1-NN,,lower,28,0,0
+1-NN,,lower,29,1,0
+1-NN,,lower,30,0,0
+1-NN,,lower,31,1,0
+1-NN,,lower,32,0,0
+1-NN,,lower,33,1,0
+1-NN,,lower,34,0,0
+1-NN,,lower,35,1,0
+1-NN,,lower,36,0,0
+1-NN,,lower,37,1,0
+1-NN,,lower,38,0,0
+1-NN,,lower,39,1,0
+1-NN,,lower,40,0,0
+1-NN,,lower,41,1,0
+1-NN,,lower,42,0,0
+1-NN,,lower,43,1,0
+1-NN,,lower,44,0,0
+1-NN,,lower,45,1,0
+1-NN,,lower,46,0,0
+1-NN,,lower,47,1,0
+1-NN,,lower,48,0,0
+1-NN,,lower,49,1,0
+1-NN,,lower,50,0,0
+1-NN,,lower,51,1,0
+1-NN,,lower,52,0,0
+1-NN,,lower,53,1,0
+1-NN,,lower,54,0,0
+1-NN,,lower,55,1,0
+1-NN,,lower,56,0,0
+1-NN,,lower,57,1,0
+1-NN,,lower,58,0,0
+1-NN,,lower,59,1,0
+1-NN,,lower,60,0,0
+1-NN,,lower,61,1,0
+1-NN,,lower,62,0,0
+1-NN,,lower,63,1,0
+1-NN,,lower,64,0,0
+1-NN,,lower,65,1,0
+1-NN,,lower,66,0,0
+1-NN,,lower,67,1,0
+1-NN,,lower,68,0,0
+1-NN,,lower,69,1,0
+1-NN,,lower,70,0,0
+1-NN,,lower,71,1,0
+1-NN,,lower,72,0,0
+1-NN,,lower,73,1,0
+1-NN,,lower,74,0,0
+1-NN,,lower,75,1,0
+1-NN,,lower,76,0,0
+1-NN,,lower,77,1,0
+1-NN,,lower,78,0,0
+1-NN,,lower,79,1,0
+1-NN,,lower,80,0,0
+1-NN,,lower,81,1,0
+1-NN,,lower,82,0,0
+1-NN,,lower,83,1,0
+1-NN,,lower,84,0,0
+1-NN,,lower,85,1,0
+1-NN,,lower,86,0,0
+1-NN,,lower,87,1,0
+1-NN,,lower,88,0,0
+1-NN,,lower,89,1,0
+1-NN,,lower,90,0,0
+1-NN,,lower,91,1,0
+1-NN,,lower,92,0,0
+1-NN,,lower,93,1,0
+1-NN,,lower,94,0,0
+1-NN,,lower,95,1,0
+1-NN,,lower,96,0,0
+1-NN,,lower,97,1,0
+1-NN,,lower,98,0,0
+1-NN,,lower,99,1,0
+1-NN,,lower,100,0,0
+1-NN,,lower,101,1,0
+1-NN,,lower,102,0,0
+1-NN,,lower,103,1,0
+1-NN,,lower,104,0,0
+1-NN,,lower,105,1,0
+1-NN,,lower,106,0,0
+1-NN,,lower,107,1,0
+1-NN,,lower,108,0,0
+1-NN,,lower,109,1,0
+1-NN,,lower,110,0,0
+1-NN,,lower,111,1,0
+1-NN,,lower,112,0,0
+1-NN,,lower,113,1,0
+1-NN,,lower,114,0,0
+1-NN,,lower,115,1,0
+1-NN,,lower,116,0,0
+1-NN,,lower,117,1,0
+1-NN,,lower,118,0,0
+1-NN,,lower,119,1,0
+1-NN,,lower,120,0,0
+1-NN,,lower,121,1,0
+1-NN,,lower,122,0,0
+1-NN,,lower,123,1,0
+1-NN,,lower,124,0,0
+1-NN,,lower,125,1,0
+1-NN,,lower,126,0,0
+1-NN,,lower,127,1,0
+1-NN,,lower,128,0,0
+1-NN,,lower,129,1,0
+1-NN,,lower,130,0,0
+1-NN,,lower,131,1,0
+1-NN,,lower,132,0,0
+1-NN,,lower,133,1,0
+1-NN,,lower,134,0,0
+1-NN,,lower,135,1,0
+1-NN,,lower,136,0,0
+1-NN,,lower,137,1,0
+1-NN,,lower,138,0,0
+1-NN,,lower,139,1,0
+1-NN,,lower,140,0,0
+1-NN,,lower,141,1,0
+1-NN,,lower,142,0,0
+1-NN,,lower,143,1,0
+1-NN,,lower,144,0,0
+1-NN,,lower,145,1,0
+1-NN,,lower,146,0,0
+1-NN,,lower,147,1,0
+1-NN,,lower,148,0,0
+1-NN,,lower,149,1,0
+1-NN,,lower,150,0,0
+1-NN,,lower,151,1,0
+1-NN,,lower,152,0,0
+1-NN,,lower,153,1,0
+1-NN,,lower,154,0,0
+1-NN,,lower,155,1,0
+1-NN,,lower,156,0,0
+1-NN,,lower,157,1,0
+1-NN,,lower,158,0,0
+1-NN,,lower,159,1,0
+1-NN,,lower,160,0,0
+1-NN,,lower,161,1,0
+1-NN,,lower,162,0,0
+1-NN,,lower,163,1,0
+1-NN,,lower,164,0,0
+1-NN,,lower,165,1,0
+1-NN,,lower,166,0,0
+1-NN,,lower,167,1,0
+1-NN,,lower,168,0,0
+1-NN,,lower,169,1,0
+1-NN,,lower,170,0,0
+1-NN,,lower,171,1,0
+1-NN,,lower,172,0,0
+1-NN,,lower,173,1,0
+1-NN,,lower,174,0,0
+1-NN,,lower,175,1,0
+1-NN,,lower,176,0,0
+1-NN,,lower,177,1,0
+1-NN,,lower,178,0,0
+1-NN,,lower,179,1,0
+1-NN,,lower,180,0,0
+1-NN,,lower,181,1,0
+1-NN,,lower,182,0,0
+1-NN,,lower,183,1,0
+1-NN,,lower,184,0,0
+1-NN,,lower,185,1,0
+1-NN,,lower,186,0,0
+1-NN,,lower,187,1,0
+1-NN,,lower,188,0,0
+1-NN,,lower,189,1,0
+1-NN,,lower,190,0,0
+1-NN,,lower,191,1,0
+1-NN,,lower,192,0,0
+1-NN,,lower,193,1,0
+1-NN,,lower,194,0,0
+1-NN,,lower,195,1,0
+1-NN,,lower,196,0,0
+1-NN,,lower,197,1,0
+1-NN,,lower,198,0,0
+1-NN,,lower,199,1,0
+1-NN,,lower,200,0,0
+1-NN,,lower,201,1,0
+1-NN,,lower,202,0,0
+1-NN,,lower,203,1,0
+1-NN,,lower,204,0,0
+1-NN,,lower,205,1,0
+1-NN,,lower,206,0,0
+1-NN,,lower,207,1,0
+1-NN,,lower,208,0,0
+1-NN,,lower,209,1,0
+1-NN,,lower,210,0,0
+1-NN,,lower,211,1,0
+1-NN,,lower,212,0,0
+1-NN,,lower,213,1,0
+1-NN,,lower,214,0,0
+1-NN,,lower,215,1,0
+1-NN,,lower,216,0,0
+1-NN,,lower,217,1,0
+1-NN,,lower,218,0,0
+1-NN,,lower,219,1,0
+1-NN,,lower,220,0,0
+1-NN,,lower,221,1,0
+1-NN,,lower,222,0,0
+1-NN,,lower,223,1,0
+1-NN,,lower,224,0,0
+1-NN,,lower,225,1,0
+1-NN,,lower,226,0,0
+1-NN,,lower,227,1,0
+1-NN,,lower,228,0,0
+1-NN,,lower,229,1,0
+1-NN,,lower,230,0,0
+1-NN,,lower,231,1,0
+1-NN,,lower,232,0,0
+1-NN,,lower,233,1,0
+1-NN,,lower,234,0,0
+1-NN,,lower,235,1,0
+1-NN,,lower,236,0,0
+1-NN,,lower,237,1,0
+1-NN,,lower,238,0,0
+1-NN,,lower,239,1,0
+1-NN,,lower,240,0,0
+1-NN,,lower,241,1,0
+1-NN,,lower,242,0,0
+1-NN,,lower,243,1,0
+1-NN,,lower,244,0,0
+1-NN,,lower,245,1,0
+1-NN,,lower,246,0,0
+1-NN,,lower,247,1,0
+1-NN,,lower,248,0,0
+1-NN,,lower,249,1,0
+1-NN,,lower,250,0,0
+1-NN,,lower,251,1,0
+1-NN,,lower,252,0,0
+1-NN,,lower,253,1,0
+1-NN,,lower,254,0,0
+1-NN,,lower,255,1,0
+1-NN,,lower,256,0,0
+1-NN,,lower,257,1,0
+1-NN,,lower,258,0,0
+1-NN,,lower,259,1,0
+1-NN,,lower,260,0,0
+1-NN,,lower,261,1,0
+1-NN,,lower,262,0,0
+1-NN,,lower,263,1,0
+1-NN,,lower,264,0,0
+1-NN,,lower,265,1,0
+1-NN,,lower,266,0,0
+1-NN,,lower,267,1,0
+1-NN,,lower,268,0,0
+1-NN,,lower,269,1,0
+1-NN,,lower,270,0,0
+1-NN,,lower,271,1,0
+1-NN,,lower,272,0,0
+1-NN,,lower,273,1,0
+1-NN,,lower,274,0,0
+1-NN,,lower,275,1,0
+1-NN,,lower,276,0,0
+1-NN,,lower,277,1,0
+1-NN,,lower,278,0,0
+1-NN,,lower,279,1,0
+1-NN,,lower,280,0,0
+1-NN,,lower,281,1,0
+1-NN,,lower,282,0,0
+1-NN,,lower,283,1,0
+1-NN,,lower,284,0,0
+1-NN,,lower,285,1,0
+1-NN,,lower,286,0,0
+1-NN,,lower,287,1,0
+1-NN,,lower,288,0,0
+1-NN,,lower,289,1,0
+1-NN,,lower,290,0,0
+1-NN,,lower,291,1,0
+1-NN,,lower,292,0,0
+1-NN,,lower,293,1,0
+1-NN,,lower,294,0,0
+1-NN,,lower,295,1,0
+1-NN,,lower,296,0,0
+1-NN,,lower,297,1,0
+1-NN,,lower,298,0,0
+1-NN,,lower,299,1,0
+1-NN,,lower,300,0,0
+1-NN,,lower,301,1,0
+1-NN,,lower,302,0,0
+1-NN,,lower,303,1,0
+1-NN,,lower,304,0,0
+1-NN,,lower,305,1,0
+1-NN,,lower,306,0,0
+1-NN,,lower,307,1,0
+1-NN,,lower,308,0,0
+1-NN,,lower,309,1,0
+1-NN,,lower,310,0,0
+1-NN,,lower,311,1,0
+1-NN,,lower,312,0,0
+1-NN,,lower,313,1,0
+1-NN,,lower,314,0,0
+1-NN,,lower,315,1,0
+1-NN,,lower,316,0,0
+1-NN,,lower,317,1,0
+1-NN,,lower,318,0,0
+1-NN,,lower,319,1,0
+1-NN,,lower,320,0,0
+1-NN,,lower,321,1,0
+1-NN,,lower,322,0,0
+1-NN,,lower,323,1,0
+1-NN,,lower,324,0,0
+1-NN,,lower,325,1,0
+1-NN,,lower,326,0,0
+1-NN,,lower,327,1,0
+1-NN,,lower,328,0,0
+1-NN,,lower,329,1,0
+1-NN,,lower,330,0,0
+1-NN,,lower,331,1,0
+1-NN,,lower,332,0,0
+1-NN,,lower,333,1,0
+1-NN,,lower,334,0,0
+1-NN,,lower,335,1,0
+1-NN,,lower,336,0,0
+1-NN,,lower,337,1,0
+1-NN,,lower,338,0,0
+1-NN,,lower,339,1,0
+1-NN,,lower,340,0,0
+1-NN,,lower,341,1,0
+1-NN,,lower,342,0,0
+1-NN,,lower,343,1,0
+1-NN,,lower,344,0,0
+1-NN,,lower,345,1,0
+1-NN,,lower,346,0,0
+1-NN,,lower,347,1,0
+1-NN,,lower,348,0,0
+1-NN,,lower,349,1,0
+1-NN,,lower,350,0,0
+1-NN,,lower,351,1,0
+1-NN,,lower,352,0,0
+1-NN,,lower,353,1,0
+1-NN,,lower,354,0,0
+1-NN,,lower,355,1,0
+1-NN,,lower,356,0,0
+1-NN,,lower,357,1,0
+1-NN,,lower,358,0,0
+1-NN,,lower,359,1,0
+1-NN,,lower,360,0,0
+1-NN,,lower,361,1,0
+1-NN,,lower,362,0,0
+1-NN,,lower,363,1,0
+1-NN,,lower,364,0,0
+1-NN,,lower,365,1,0
+1-NN,,lower,366,0,0
+1-NN,,lower,367,1,0
+1-NN,,lower,368,0,0
+1-NN,,lower,369,1,0
+1-NN,,lower,370,0,0
+1-NN,,lower,371,1,0
+1-NN,,lower,372,0,0
+1-NN,,lower,373,1,0
+1-NN,,lower,374,0,0
+1-NN,,lower,375,1,0
+1-NN,,lower,376,0,0
+1-NN,,lower,377,1,0
+1-NN,,lower,378,0,0
+1-NN,,lower,379,1,0
+1-NN,,lower,380,0,0
+1-NN,,lower,381,1,0
+1-NN,,lower,382,0,0
+1-NN,,lower,383,1,0
+CNN pooling globale,42,upper,0,0,0
+CNN pooling globale,42,upper,1,1,1
+CNN pooling globale,42,upper,2,0,0
+CNN pooling globale,42,upper,3,1,1
+CNN pooling globale,42,upper,4,0,0
+CNN pooling globale,42,upper,5,1,1
+CNN pooling globale,42,upper,6,0,0
+CNN pooling globale,42,upper,7,1,1
+CNN pooling globale,42,upper,8,0,0
+CNN pooling globale,42,upper,9,1,1
+CNN pooling globale,42,upper,10,0,0
+CNN pooling globale,42,upper,11,1,1
+CNN pooling globale,42,upper,12,0,0
+CNN pooling globale,42,upper,13,1,1
+CNN pooling globale,42,upper,14,0,0
+CNN pooling globale,42,upper,15,1,1
+CNN pooling globale,42,upper,16,0,0
+CNN pooling globale,42,upper,17,1,1
+CNN pooling globale,42,upper,18,0,0
+CNN pooling globale,42,upper,19,1,1
+CNN pooling globale,42,upper,20,0,0
+CNN pooling globale,42,upper,21,1,1
+CNN pooling globale,42,upper,22,0,0
+CNN pooling globale,42,upper,23,1,1
+CNN pooling globale,42,upper,24,0,0
+CNN pooling globale,42,upper,25,1,1
+CNN pooling globale,42,upper,26,0,0
+CNN pooling globale,42,upper,27,1,1
+CNN pooling globale,42,upper,28,0,0
+CNN pooling globale,42,upper,29,1,1
+CNN pooling globale,42,upper,30,0,0
+CNN pooling globale,42,upper,31,1,1
+CNN pooling globale,42,upper,32,0,0
+CNN pooling globale,42,upper,33,1,1
+CNN pooling globale,42,upper,34,0,0
+CNN pooling globale,42,upper,35,1,1
+CNN pooling globale,42,upper,36,0,0
+CNN pooling globale,42,upper,37,1,1
+CNN pooling globale,42,upper,38,0,0
+CNN pooling globale,42,upper,39,1,1
+CNN pooling globale,42,upper,40,0,0
+CNN pooling globale,42,upper,41,1,1
+CNN pooling globale,42,upper,42,0,0
+CNN pooling globale,42,upper,43,1,1
+CNN pooling globale,42,upper,44,0,0
+CNN pooling globale,42,upper,45,1,1
+CNN pooling globale,42,upper,46,0,0
+CNN pooling globale,42,upper,47,1,1
+CNN pooling globale,42,lower,0,0,0
+CNN pooling globale,42,lower,1,1,1
+CNN pooling globale,42,lower,2,0,0
+CNN pooling globale,42,lower,3,1,1
+CNN pooling globale,42,lower,4,0,0
+CNN pooling globale,42,lower,5,1,1
+CNN pooling globale,42,lower,6,0,0
+CNN pooling globale,42,lower,7,1,1
+CNN pooling globale,42,lower,8,0,0
+CNN pooling globale,42,lower,9,1,1
+CNN pooling globale,42,lower,10,0,0
+CNN pooling globale,42,lower,11,1,1
+CNN pooling globale,42,lower,12,0,0
+CNN pooling globale,42,lower,13,1,1
+CNN pooling globale,42,lower,14,0,0
+CNN pooling globale,42,lower,15,1,1
+CNN pooling globale,42,lower,16,0,0
+CNN pooling globale,42,lower,17,1,1
+CNN pooling globale,42,lower,18,0,0
+CNN pooling globale,42,lower,19,1,1
+CNN pooling globale,42,lower,20,0,0
+CNN pooling globale,42,lower,21,1,1
+CNN pooling globale,42,lower,22,0,0
+CNN pooling globale,42,lower,23,1,1
+CNN pooling globale,42,lower,24,0,0
+CNN pooling globale,42,lower,25,1,1
+CNN pooling globale,42,lower,26,0,0
+CNN pooling globale,42,lower,27,1,1
+CNN pooling globale,42,lower,28,0,0
+CNN pooling globale,42,lower,29,1,1
+CNN pooling globale,42,lower,30,0,0
+CNN pooling globale,42,lower,31,1,1
+CNN pooling globale,42,lower,32,0,0
+CNN pooling globale,42,lower,33,1,1
+CNN pooling globale,42,lower,34,0,0
+CNN pooling globale,42,lower,35,1,1
+CNN pooling globale,42,lower,36,0,0
+CNN pooling globale,42,lower,37,1,1
+CNN pooling globale,42,lower,38,0,0
+CNN pooling globale,42,lower,39,1,1
+CNN pooling globale,42,lower,40,0,0
+CNN pooling globale,42,lower,41,1,1
+CNN pooling globale,42,lower,42,0,0
+CNN pooling globale,42,lower,43,1,1
+CNN pooling globale,42,lower,44,0,0
+CNN pooling globale,42,lower,45,1,1
+CNN pooling globale,42,lower,46,0,0
+CNN pooling globale,42,lower,47,1,1
+CNN pooling globale,42,lower,48,0,0
+CNN pooling globale,42,lower,49,1,1
+CNN pooling globale,42,lower,50,0,0
+CNN pooling globale,42,lower,51,1,1
+CNN pooling globale,42,lower,52,0,0
+CNN pooling globale,42,lower,53,1,1
+CNN pooling globale,42,lower,54,0,0
+CNN pooling globale,42,lower,55,1,1
+CNN pooling globale,42,lower,56,0,0
+CNN pooling globale,42,lower,57,1,1
+CNN pooling globale,42,lower,58,0,0
+CNN pooling globale,42,lower,59,1,1
+CNN pooling globale,42,lower,60,0,0
+CNN pooling globale,42,lower,61,1,1
+CNN pooling globale,42,lower,62,0,0
+CNN pooling globale,42,lower,63,1,1
+CNN pooling globale,42,lower,64,0,0
+CNN pooling globale,42,lower,65,1,1
+CNN pooling globale,42,lower,66,0,0
+CNN pooling globale,42,lower,67,1,1
+CNN pooling globale,42,lower,68,0,0
+CNN pooling globale,42,lower,69,1,1
+CNN pooling globale,42,lower,70,0,0
+CNN pooling globale,42,lower,71,1,1
+CNN pooling globale,42,lower,72,0,0
+CNN pooling globale,42,lower,73,1,1
+CNN pooling globale,42,lower,74,0,0
+CNN pooling globale,42,lower,75,1,1
+CNN pooling globale,42,lower,76,0,0
+CNN pooling globale,42,lower,77,1,1
+CNN pooling globale,42,lower,78,0,0
+CNN pooling globale,42,lower,79,1,1
+CNN pooling globale,42,lower,80,0,0
+CNN pooling globale,42,lower,81,1,1
+CNN pooling globale,42,lower,82,0,0
+CNN pooling globale,42,lower,83,1,1
+CNN pooling globale,42,lower,84,0,0
+CNN pooling globale,42,lower,85,1,1
+CNN pooling globale,42,lower,86,0,0
+CNN pooling globale,42,lower,87,1,1
+CNN pooling globale,42,lower,88,0,0
+CNN pooling globale,42,lower,89,1,1
+CNN pooling globale,42,lower,90,0,0
+CNN pooling globale,42,lower,91,1,1
+CNN pooling globale,42,lower,92,0,0
+CNN pooling globale,42,lower,93,1,1
+CNN pooling globale,42,lower,94,0,0
+CNN pooling globale,42,lower,95,1,1
+CNN pooling globale,42,lower,96,0,0
+CNN pooling globale,42,lower,97,1,1
+CNN pooling globale,42,lower,98,0,0
+CNN pooling globale,42,lower,99,1,1
+CNN pooling globale,42,lower,100,0,0
+CNN pooling globale,42,lower,101,1,1
+CNN pooling globale,42,lower,102,0,0
+CNN pooling globale,42,lower,103,1,1
+CNN pooling globale,42,lower,104,0,0
+CNN pooling globale,42,lower,105,1,1
+CNN pooling globale,42,lower,106,0,0
+CNN pooling globale,42,lower,107,1,1
+CNN pooling globale,42,lower,108,0,0
+CNN pooling globale,42,lower,109,1,1
+CNN pooling globale,42,lower,110,0,0
+CNN pooling globale,42,lower,111,1,1
+CNN pooling globale,42,lower,112,0,0
+CNN pooling globale,42,lower,113,1,1
+CNN pooling globale,42,lower,114,0,0
+CNN pooling globale,42,lower,115,1,1
+CNN pooling globale,42,lower,116,0,0
+CNN pooling globale,42,lower,117,1,1
+CNN pooling globale,42,lower,118,0,0
+CNN pooling globale,42,lower,119,1,1
+CNN pooling globale,42,lower,120,0,0
+CNN pooling globale,42,lower,121,1,1
+CNN pooling globale,42,lower,122,0,0
+CNN pooling globale,42,lower,123,1,1
+CNN pooling globale,42,lower,124,0,0
+CNN pooling globale,42,lower,125,1,1
+CNN pooling globale,42,lower,126,0,0
+CNN pooling globale,42,lower,127,1,1
+CNN pooling globale,42,lower,128,0,0
+CNN pooling globale,42,lower,129,1,1
+CNN pooling globale,42,lower,130,0,0
+CNN pooling globale,42,lower,131,1,1
+CNN pooling globale,42,lower,132,0,0
+CNN pooling globale,42,lower,133,1,1
+CNN pooling globale,42,lower,134,0,0
+CNN pooling globale,42,lower,135,1,1
+CNN pooling globale,42,lower,136,0,0
+CNN pooling globale,42,lower,137,1,1
+CNN pooling globale,42,lower,138,0,0
+CNN pooling globale,42,lower,139,1,1
+CNN pooling globale,42,lower,140,0,0
+CNN pooling globale,42,lower,141,1,1
+CNN pooling globale,42,lower,142,0,0
+CNN pooling globale,42,lower,143,1,1
+CNN pooling globale,42,lower,144,0,0
+CNN pooling globale,42,lower,145,1,1
+CNN pooling globale,42,lower,146,0,0
+CNN pooling globale,42,lower,147,1,1
+CNN pooling globale,42,lower,148,0,0
+CNN pooling globale,42,lower,149,1,1
+CNN pooling globale,42,lower,150,0,0
+CNN pooling globale,42,lower,151,1,1
+CNN pooling globale,42,lower,152,0,0
+CNN pooling globale,42,lower,153,1,1
+CNN pooling globale,42,lower,154,0,0
+CNN pooling globale,42,lower,155,1,1
+CNN pooling globale,42,lower,156,0,0
+CNN pooling globale,42,lower,157,1,1
+CNN pooling globale,42,lower,158,0,0
+CNN pooling globale,42,lower,159,1,1
+CNN pooling globale,42,lower,160,0,0
+CNN pooling globale,42,lower,161,1,1
+CNN pooling globale,42,lower,162,0,0
+CNN pooling globale,42,lower,163,1,1
+CNN pooling globale,42,lower,164,0,0
+CNN pooling globale,42,lower,165,1,1
+CNN pooling globale,42,lower,166,0,0
+CNN pooling globale,42,lower,167,1,1
+CNN pooling globale,42,lower,168,0,0
+CNN pooling globale,42,lower,169,1,1
+CNN pooling globale,42,lower,170,0,0
+CNN pooling globale,42,lower,171,1,1
+CNN pooling globale,42,lower,172,0,0
+CNN pooling globale,42,lower,173,1,1
+CNN pooling globale,42,lower,174,0,0
+CNN pooling globale,42,lower,175,1,1
+CNN pooling globale,42,lower,176,0,0
+CNN pooling globale,42,lower,177,1,1
+CNN pooling globale,42,lower,178,0,0
+CNN pooling globale,42,lower,179,1,1
+CNN pooling globale,42,lower,180,0,0
+CNN pooling globale,42,lower,181,1,1
+CNN pooling globale,42,lower,182,0,0
+CNN pooling globale,42,lower,183,1,1
+CNN pooling globale,42,lower,184,0,0
+CNN pooling globale,42,lower,185,1,1
+CNN pooling globale,42,lower,186,0,0
+CNN pooling globale,42,lower,187,1,1
+CNN pooling globale,42,lower,188,0,0
+CNN pooling globale,42,lower,189,1,1
+CNN pooling globale,42,lower,190,0,0
+CNN pooling globale,42,lower,191,1,1
+CNN pooling globale,42,lower,192,0,0
+CNN pooling globale,42,lower,193,1,1
+CNN pooling globale,42,lower,194,0,0
+CNN pooling globale,42,lower,195,1,1
+CNN pooling globale,42,lower,196,0,0
+CNN pooling globale,42,lower,197,1,1
+CNN pooling globale,42,lower,198,0,0
+CNN pooling globale,42,lower,199,1,1
+CNN pooling globale,42,lower,200,0,0
+CNN pooling globale,42,lower,201,1,1
+CNN pooling globale,42,lower,202,0,0
+CNN pooling globale,42,lower,203,1,1
+CNN pooling globale,42,lower,204,0,0
+CNN pooling globale,42,lower,205,1,1
+CNN pooling globale,42,lower,206,0,0
+CNN pooling globale,42,lower,207,1,1
+CNN pooling globale,42,lower,208,0,0
+CNN pooling globale,42,lower,209,1,1
+CNN pooling globale,42,lower,210,0,0
+CNN pooling globale,42,lower,211,1,1
+CNN pooling globale,42,lower,212,0,0
+CNN pooling globale,42,lower,213,1,1
+CNN pooling globale,42,lower,214,0,0
+CNN pooling globale,42,lower,215,1,1
+CNN pooling globale,42,lower,216,0,0
+CNN pooling globale,42,lower,217,1,1
+CNN pooling globale,42,lower,218,0,0
+CNN pooling globale,42,lower,219,1,1
+CNN pooling globale,42,lower,220,0,0
+CNN pooling globale,42,lower,221,1,1
+CNN pooling globale,42,lower,222,0,0
+CNN pooling globale,42,lower,223,1,1
+CNN pooling globale,42,lower,224,0,0
+CNN pooling globale,42,lower,225,1,1
+CNN pooling globale,42,lower,226,0,0
+CNN pooling globale,42,lower,227,1,1
+CNN pooling globale,42,lower,228,0,0
+CNN pooling globale,42,lower,229,1,1
+CNN pooling globale,42,lower,230,0,0
+CNN pooling globale,42,lower,231,1,1
+CNN pooling globale,42,lower,232,0,0
+CNN pooling globale,42,lower,233,1,1
+CNN pooling globale,42,lower,234,0,0
+CNN pooling globale,42,lower,235,1,1
+CNN pooling globale,42,lower,236,0,0
+CNN pooling globale,42,lower,237,1,1
+CNN pooling globale,42,lower,238,0,0
+CNN pooling globale,42,lower,239,1,1
+CNN pooling globale,42,lower,240,0,0
+CNN pooling globale,42,lower,241,1,1
+CNN pooling globale,42,lower,242,0,0
+CNN pooling globale,42,lower,243,1,1
+CNN pooling globale,42,lower,244,0,0
+CNN pooling globale,42,lower,245,1,1
+CNN pooling globale,42,lower,246,0,0
+CNN pooling globale,42,lower,247,1,1
+CNN pooling globale,42,lower,248,0,0
+CNN pooling globale,42,lower,249,1,1
+CNN pooling globale,42,lower,250,0,0
+CNN pooling globale,42,lower,251,1,1
+CNN pooling globale,42,lower,252,0,0
+CNN pooling globale,42,lower,253,1,1
+CNN pooling globale,42,lower,254,0,0
+CNN pooling globale,42,lower,255,1,1
+CNN pooling globale,42,lower,256,0,0
+CNN pooling globale,42,lower,257,1,1
+CNN pooling globale,42,lower,258,0,0
+CNN pooling globale,42,lower,259,1,1
+CNN pooling globale,42,lower,260,0,0
+CNN pooling globale,42,lower,261,1,1
+CNN pooling globale,42,lower,262,0,0
+CNN pooling globale,42,lower,263,1,1
+CNN pooling globale,42,lower,264,0,0
+CNN pooling globale,42,lower,265,1,1
+CNN pooling globale,42,lower,266,0,0
+CNN pooling globale,42,lower,267,1,1
+CNN pooling globale,42,lower,268,0,0
+CNN pooling globale,42,lower,269,1,1
+CNN pooling globale,42,lower,270,0,0
+CNN pooling globale,42,lower,271,1,1
+CNN pooling globale,42,lower,272,0,0
+CNN pooling globale,42,lower,273,1,1
+CNN pooling globale,42,lower,274,0,0
+CNN pooling globale,42,lower,275,1,1
+CNN pooling globale,42,lower,276,0,0
+CNN pooling globale,42,lower,277,1,1
+CNN pooling globale,42,lower,278,0,0
+CNN pooling globale,42,lower,279,1,1
+CNN pooling globale,42,lower,280,0,0
+CNN pooling globale,42,lower,281,1,1
+CNN pooling globale,42,lower,282,0,0
+CNN pooling globale,42,lower,283,1,1
+CNN pooling globale,42,lower,284,0,0
+CNN pooling globale,42,lower,285,1,1
+CNN pooling globale,42,lower,286,0,0
+CNN pooling globale,42,lower,287,1,1
+CNN pooling globale,42,lower,288,0,0
+CNN pooling globale,42,lower,289,1,1
+CNN pooling globale,42,lower,290,0,0
+CNN pooling globale,42,lower,291,1,1
+CNN pooling globale,42,lower,292,0,0
+CNN pooling globale,42,lower,293,1,1
+CNN pooling globale,42,lower,294,0,0
+CNN pooling globale,42,lower,295,1,1
+CNN pooling globale,42,lower,296,0,0
+CNN pooling globale,42,lower,297,1,1
+CNN pooling globale,42,lower,298,0,0
+CNN pooling globale,42,lower,299,1,1
+CNN pooling globale,42,lower,300,0,0
+CNN pooling globale,42,lower,301,1,1
+CNN pooling globale,42,lower,302,0,0
+CNN pooling globale,42,lower,303,1,1
+CNN pooling globale,42,lower,304,0,0
+CNN pooling globale,42,lower,305,1,1
+CNN pooling globale,42,lower,306,0,0
+CNN pooling globale,42,lower,307,1,1
+CNN pooling globale,42,lower,308,0,0
+CNN pooling globale,42,lower,309,1,1
+CNN pooling globale,42,lower,310,0,0
+CNN pooling globale,42,lower,311,1,1
+CNN pooling globale,42,lower,312,0,0
+CNN pooling globale,42,lower,313,1,1
+CNN pooling globale,42,lower,314,0,0
+CNN pooling globale,42,lower,315,1,1
+CNN pooling globale,42,lower,316,0,0
+CNN pooling globale,42,lower,317,1,1
+CNN pooling globale,42,lower,318,0,0
+CNN pooling globale,42,lower,319,1,1
+CNN pooling globale,42,lower,320,0,0
+CNN pooling globale,42,lower,321,1,1
+CNN pooling globale,42,lower,322,0,0
+CNN pooling globale,42,lower,323,1,1
+CNN pooling globale,42,lower,324,0,0
+CNN pooling globale,42,lower,325,1,1
+CNN pooling globale,42,lower,326,0,0
+CNN pooling globale,42,lower,327,1,1
+CNN pooling globale,42,lower,328,0,0
+CNN pooling globale,42,lower,329,1,1
+CNN pooling globale,42,lower,330,0,0
+CNN pooling globale,42,lower,331,1,1
+CNN pooling globale,42,lower,332,0,0
+CNN pooling globale,42,lower,333,1,1
+CNN pooling globale,42,lower,334,0,0
+CNN pooling globale,42,lower,335,1,1
+CNN pooling globale,42,lower,336,0,0
+CNN pooling globale,42,lower,337,1,1
+CNN pooling globale,42,lower,338,0,0
+CNN pooling globale,42,lower,339,1,1
+CNN pooling globale,42,lower,340,0,0
+CNN pooling globale,42,lower,341,1,1
+CNN pooling globale,42,lower,342,0,0
+CNN pooling globale,42,lower,343,1,1
+CNN pooling globale,42,lower,344,0,0
+CNN pooling globale,42,lower,345,1,1
+CNN pooling globale,42,lower,346,0,0
+CNN pooling globale,42,lower,347,1,1
+CNN pooling globale,42,lower,348,0,0
+CNN pooling globale,42,lower,349,1,1
+CNN pooling globale,42,lower,350,0,0
+CNN pooling globale,42,lower,351,1,1
+CNN pooling globale,42,lower,352,0,0
+CNN pooling globale,42,lower,353,1,1
+CNN pooling globale,42,lower,354,0,0
+CNN pooling globale,42,lower,355,1,1
+CNN pooling globale,42,lower,356,0,0
+CNN pooling globale,42,lower,357,1,1
+CNN pooling globale,42,lower,358,0,0
+CNN pooling globale,42,lower,359,1,1
+CNN pooling globale,42,lower,360,0,0
+CNN pooling globale,42,lower,361,1,1
+CNN pooling globale,42,lower,362,0,0
+CNN pooling globale,42,lower,363,1,1
+CNN pooling globale,42,lower,364,0,0
+CNN pooling globale,42,lower,365,1,1
+CNN pooling globale,42,lower,366,0,0
+CNN pooling globale,42,lower,367,1,1
+CNN pooling globale,42,lower,368,0,0
+CNN pooling globale,42,lower,369,1,1
+CNN pooling globale,42,lower,370,0,0
+CNN pooling globale,42,lower,371,1,1
+CNN pooling globale,42,lower,372,0,0
+CNN pooling globale,42,lower,373,1,1
+CNN pooling globale,42,lower,374,0,0
+CNN pooling globale,42,lower,375,1,1
+CNN pooling globale,42,lower,376,0,0
+CNN pooling globale,42,lower,377,1,1
+CNN pooling globale,42,lower,378,0,0
+CNN pooling globale,42,lower,379,1,1
+CNN pooling globale,42,lower,380,0,0
+CNN pooling globale,42,lower,381,1,1
+CNN pooling globale,42,lower,382,0,0
+CNN pooling globale,42,lower,383,1,1
+CNN pooling globale,43,upper,0,0,0
+CNN pooling globale,43,upper,1,1,1
+CNN pooling globale,43,upper,2,0,0
+CNN pooling globale,43,upper,3,1,1
+CNN pooling globale,43,upper,4,0,0
+CNN pooling globale,43,upper,5,1,1
+CNN pooling globale,43,upper,6,0,0
+CNN pooling globale,43,upper,7,1,1
+CNN pooling globale,43,upper,8,0,0
+CNN pooling globale,43,upper,9,1,1
+CNN pooling globale,43,upper,10,0,0
+CNN pooling globale,43,upper,11,1,1
+CNN pooling globale,43,upper,12,0,0
+CNN pooling globale,43,upper,13,1,1
+CNN pooling globale,43,upper,14,0,0
+CNN pooling globale,43,upper,15,1,1
+CNN pooling globale,43,upper,16,0,0
+CNN pooling globale,43,upper,17,1,1
+CNN pooling globale,43,upper,18,0,0
+CNN pooling globale,43,upper,19,1,1
+CNN pooling globale,43,upper,20,0,0
+CNN pooling globale,43,upper,21,1,1
+CNN pooling globale,43,upper,22,0,0
+CNN pooling globale,43,upper,23,1,1
+CNN pooling globale,43,upper,24,0,0
+CNN pooling globale,43,upper,25,1,1
+CNN pooling globale,43,upper,26,0,0
+CNN pooling globale,43,upper,27,1,1
+CNN pooling globale,43,upper,28,0,0
+CNN pooling globale,43,upper,29,1,1
+CNN pooling globale,43,upper,30,0,0
+CNN pooling globale,43,upper,31,1,1
+CNN pooling globale,43,upper,32,0,0
+CNN pooling globale,43,upper,33,1,1
+CNN pooling globale,43,upper,34,0,0
+CNN pooling globale,43,upper,35,1,1
+CNN pooling globale,43,upper,36,0,0
+CNN pooling globale,43,upper,37,1,1
+CNN pooling globale,43,upper,38,0,0
+CNN pooling globale,43,upper,39,1,1
+CNN pooling globale,43,upper,40,0,0
+CNN pooling globale,43,upper,41,1,1
+CNN pooling globale,43,upper,42,0,0
+CNN pooling globale,43,upper,43,1,1
+CNN pooling globale,43,upper,44,0,0
+CNN pooling globale,43,upper,45,1,1
+CNN pooling globale,43,upper,46,0,0
+CNN pooling globale,43,upper,47,1,1
+CNN pooling globale,43,lower,0,0,0
+CNN pooling globale,43,lower,1,1,1
+CNN pooling globale,43,lower,2,0,0
+CNN pooling globale,43,lower,3,1,1
+CNN pooling globale,43,lower,4,0,0
+CNN pooling globale,43,lower,5,1,1
+CNN pooling globale,43,lower,6,0,0
+CNN pooling globale,43,lower,7,1,1
+CNN pooling globale,43,lower,8,0,0
+CNN pooling globale,43,lower,9,1,1
+CNN pooling globale,43,lower,10,0,0
+CNN pooling globale,43,lower,11,1,1
+CNN pooling globale,43,lower,12,0,0
+CNN pooling globale,43,lower,13,1,1
+CNN pooling globale,43,lower,14,0,0
+CNN pooling globale,43,lower,15,1,1
+CNN pooling globale,43,lower,16,0,0
+CNN pooling globale,43,lower,17,1,1
+CNN pooling globale,43,lower,18,0,0
+CNN pooling globale,43,lower,19,1,1
+CNN pooling globale,43,lower,20,0,0
+CNN pooling globale,43,lower,21,1,1
+CNN pooling globale,43,lower,22,0,0
+CNN pooling globale,43,lower,23,1,1
+CNN pooling globale,43,lower,24,0,0
+CNN pooling globale,43,lower,25,1,1
+CNN pooling globale,43,lower,26,0,0
+CNN pooling globale,43,lower,27,1,1
+CNN pooling globale,43,lower,28,0,0
+CNN pooling globale,43,lower,29,1,1
+CNN pooling globale,43,lower,30,0,0
+CNN pooling globale,43,lower,31,1,1
+CNN pooling globale,43,lower,32,0,0
+CNN pooling globale,43,lower,33,1,1
+CNN pooling globale,43,lower,34,0,0
+CNN pooling globale,43,lower,35,1,1
+CNN pooling globale,43,lower,36,0,0
+CNN pooling globale,43,lower,37,1,1
+CNN pooling globale,43,lower,38,0,0
+CNN pooling globale,43,lower,39,1,1
+CNN pooling globale,43,lower,40,0,0
+CNN pooling globale,43,lower,41,1,1
+CNN pooling globale,43,lower,42,0,0
+CNN pooling globale,43,lower,43,1,1
+CNN pooling globale,43,lower,44,0,0
+CNN pooling globale,43,lower,45,1,1
+CNN pooling globale,43,lower,46,0,0
+CNN pooling globale,43,lower,47,1,1
+CNN pooling globale,43,lower,48,0,0
+CNN pooling globale,43,lower,49,1,1
+CNN pooling globale,43,lower,50,0,0
+CNN pooling globale,43,lower,51,1,1
+CNN pooling globale,43,lower,52,0,0
+CNN pooling globale,43,lower,53,1,1
+CNN pooling globale,43,lower,54,0,0
+CNN pooling globale,43,lower,55,1,1
+CNN pooling globale,43,lower,56,0,0
+CNN pooling globale,43,lower,57,1,1
+CNN pooling globale,43,lower,58,0,0
+CNN pooling globale,43,lower,59,1,1
+CNN pooling globale,43,lower,60,0,0
+CNN pooling globale,43,lower,61,1,1
+CNN pooling globale,43,lower,62,0,0
+CNN pooling globale,43,lower,63,1,1
+CNN pooling globale,43,lower,64,0,0
+CNN pooling globale,43,lower,65,1,1
+CNN pooling globale,43,lower,66,0,0
+CNN pooling globale,43,lower,67,1,1
+CNN pooling globale,43,lower,68,0,0
+CNN pooling globale,43,lower,69,1,1
+CNN pooling globale,43,lower,70,0,0
+CNN pooling globale,43,lower,71,1,1
+CNN pooling globale,43,lower,72,0,0
+CNN pooling globale,43,lower,73,1,1
+CNN pooling globale,43,lower,74,0,0
+CNN pooling globale,43,lower,75,1,1
+CNN pooling globale,43,lower,76,0,0
+CNN pooling globale,43,lower,77,1,1
+CNN pooling globale,43,lower,78,0,0
+CNN pooling globale,43,lower,79,1,1
+CNN pooling globale,43,lower,80,0,0
+CNN pooling globale,43,lower,81,1,1
+CNN pooling globale,43,lower,82,0,0
+CNN pooling globale,43,lower,83,1,1
+CNN pooling globale,43,lower,84,0,0
+CNN pooling globale,43,lower,85,1,1
+CNN pooling globale,43,lower,86,0,0
+CNN pooling globale,43,lower,87,1,1
+CNN pooling globale,43,lower,88,0,0
+CNN pooling globale,43,lower,89,1,1
+CNN pooling globale,43,lower,90,0,0
+CNN pooling globale,43,lower,91,1,1
+CNN pooling globale,43,lower,92,0,0
+CNN pooling globale,43,lower,93,1,1
+CNN pooling globale,43,lower,94,0,0
+CNN pooling globale,43,lower,95,1,1
+CNN pooling globale,43,lower,96,0,0
+CNN pooling globale,43,lower,97,1,1
+CNN pooling globale,43,lower,98,0,0
+CNN pooling globale,43,lower,99,1,1
+CNN pooling globale,43,lower,100,0,0
+CNN pooling globale,43,lower,101,1,1
+CNN pooling globale,43,lower,102,0,0
+CNN pooling globale,43,lower,103,1,1
+CNN pooling globale,43,lower,104,0,0
+CNN pooling globale,43,lower,105,1,1
+CNN pooling globale,43,lower,106,0,0
+CNN pooling globale,43,lower,107,1,1
+CNN pooling globale,43,lower,108,0,0
+CNN pooling globale,43,lower,109,1,1
+CNN pooling globale,43,lower,110,0,0
+CNN pooling globale,43,lower,111,1,1
+CNN pooling globale,43,lower,112,0,0
+CNN pooling globale,43,lower,113,1,1
+CNN pooling globale,43,lower,114,0,0
+CNN pooling globale,43,lower,115,1,1
+CNN pooling globale,43,lower,116,0,0
+CNN pooling globale,43,lower,117,1,1
+CNN pooling globale,43,lower,118,0,0
+CNN pooling globale,43,lower,119,1,1
+CNN pooling globale,43,lower,120,0,0
+CNN pooling globale,43,lower,121,1,1
+CNN pooling globale,43,lower,122,0,0
+CNN pooling globale,43,lower,123,1,1
+CNN pooling globale,43,lower,124,0,0
+CNN pooling globale,43,lower,125,1,1
+CNN pooling globale,43,lower,126,0,0
+CNN pooling globale,43,lower,127,1,1
+CNN pooling globale,43,lower,128,0,0
+CNN pooling globale,43,lower,129,1,1
+CNN pooling globale,43,lower,130,0,0
+CNN pooling globale,43,lower,131,1,1
+CNN pooling globale,43,lower,132,0,0
+CNN pooling globale,43,lower,133,1,1
+CNN pooling globale,43,lower,134,0,0
+CNN pooling globale,43,lower,135,1,1
+CNN pooling globale,43,lower,136,0,0
+CNN pooling globale,43,lower,137,1,1
+CNN pooling globale,43,lower,138,0,0
+CNN pooling globale,43,lower,139,1,1
+CNN pooling globale,43,lower,140,0,0
+CNN pooling globale,43,lower,141,1,1
+CNN pooling globale,43,lower,142,0,0
+CNN pooling globale,43,lower,143,1,1
+CNN pooling globale,43,lower,144,0,0
+CNN pooling globale,43,lower,145,1,1
+CNN pooling globale,43,lower,146,0,0
+CNN pooling globale,43,lower,147,1,1
+CNN pooling globale,43,lower,148,0,0
+CNN pooling globale,43,lower,149,1,1
+CNN pooling globale,43,lower,150,0,0
+CNN pooling globale,43,lower,151,1,1
+CNN pooling globale,43,lower,152,0,0
+CNN pooling globale,43,lower,153,1,1
+CNN pooling globale,43,lower,154,0,0
+CNN pooling globale,43,lower,155,1,1
+CNN pooling globale,43,lower,156,0,0
+CNN pooling globale,43,lower,157,1,1
+CNN pooling globale,43,lower,158,0,0
+CNN pooling globale,43,lower,159,1,1
+CNN pooling globale,43,lower,160,0,0
+CNN pooling globale,43,lower,161,1,1
+CNN pooling globale,43,lower,162,0,0
+CNN pooling globale,43,lower,163,1,1
+CNN pooling globale,43,lower,164,0,0
+CNN pooling globale,43,lower,165,1,1
+CNN pooling globale,43,lower,166,0,0
+CNN pooling globale,43,lower,167,1,1
+CNN pooling globale,43,lower,168,0,0
+CNN pooling globale,43,lower,169,1,1
+CNN pooling globale,43,lower,170,0,0
+CNN pooling globale,43,lower,171,1,1
+CNN pooling globale,43,lower,172,0,0
+CNN pooling globale,43,lower,173,1,1
+CNN pooling globale,43,lower,174,0,0
+CNN pooling globale,43,lower,175,1,1
+CNN pooling globale,43,lower,176,0,0
+CNN pooling globale,43,lower,177,1,1
+CNN pooling globale,43,lower,178,0,0
+CNN pooling globale,43,lower,179,1,1
+CNN pooling globale,43,lower,180,0,0
+CNN pooling globale,43,lower,181,1,1
+CNN pooling globale,43,lower,182,0,0
+CNN pooling globale,43,lower,183,1,1
+CNN pooling globale,43,lower,184,0,0
+CNN pooling globale,43,lower,185,1,1
+CNN pooling globale,43,lower,186,0,0
+CNN pooling globale,43,lower,187,1,1
+CNN pooling globale,43,lower,188,0,0
+CNN pooling globale,43,lower,189,1,1
+CNN pooling globale,43,lower,190,0,0
+CNN pooling globale,43,lower,191,1,1
+CNN pooling globale,43,lower,192,0,0
+CNN pooling globale,43,lower,193,1,1
+CNN pooling globale,43,lower,194,0,0
+CNN pooling globale,43,lower,195,1,1
+CNN pooling globale,43,lower,196,0,0
+CNN pooling globale,43,lower,197,1,1
+CNN pooling globale,43,lower,198,0,0
+CNN pooling globale,43,lower,199,1,1
+CNN pooling globale,43,lower,200,0,0
+CNN pooling globale,43,lower,201,1,1
+CNN pooling globale,43,lower,202,0,0
+CNN pooling globale,43,lower,203,1,1
+CNN pooling globale,43,lower,204,0,0
+CNN pooling globale,43,lower,205,1,1
+CNN pooling globale,43,lower,206,0,0
+CNN pooling globale,43,lower,207,1,1
+CNN pooling globale,43,lower,208,0,0
+CNN pooling globale,43,lower,209,1,1
+CNN pooling globale,43,lower,210,0,0
+CNN pooling globale,43,lower,211,1,1
+CNN pooling globale,43,lower,212,0,0
+CNN pooling globale,43,lower,213,1,1
+CNN pooling globale,43,lower,214,0,0
+CNN pooling globale,43,lower,215,1,1
+CNN pooling globale,43,lower,216,0,0
+CNN pooling globale,43,lower,217,1,1
+CNN pooling globale,43,lower,218,0,0
+CNN pooling globale,43,lower,219,1,1
+CNN pooling globale,43,lower,220,0,0
+CNN pooling globale,43,lower,221,1,1
+CNN pooling globale,43,lower,222,0,0
+CNN pooling globale,43,lower,223,1,1
+CNN pooling globale,43,lower,224,0,0
+CNN pooling globale,43,lower,225,1,1
+CNN pooling globale,43,lower,226,0,0
+CNN pooling globale,43,lower,227,1,1
+CNN pooling globale,43,lower,228,0,0
+CNN pooling globale,43,lower,229,1,1
+CNN pooling globale,43,lower,230,0,0
+CNN pooling globale,43,lower,231,1,1
+CNN pooling globale,43,lower,232,0,0
+CNN pooling globale,43,lower,233,1,1
+CNN pooling globale,43,lower,234,0,0
+CNN pooling globale,43,lower,235,1,1
+CNN pooling globale,43,lower,236,0,0
+CNN pooling globale,43,lower,237,1,1
+CNN pooling globale,43,lower,238,0,0
+CNN pooling globale,43,lower,239,1,1
+CNN pooling globale,43,lower,240,0,0
+CNN pooling globale,43,lower,241,1,1
+CNN pooling globale,43,lower,242,0,0
+CNN pooling globale,43,lower,243,1,1
+CNN pooling globale,43,lower,244,0,0
+CNN pooling globale,43,lower,245,1,1
+CNN pooling globale,43,lower,246,0,0
+CNN pooling globale,43,lower,247,1,1
+CNN pooling globale,43,lower,248,0,0
+CNN pooling globale,43,lower,249,1,1
+CNN pooling globale,43,lower,250,0,0
+CNN pooling globale,43,lower,251,1,1
+CNN pooling globale,43,lower,252,0,0
+CNN pooling globale,43,lower,253,1,1
+CNN pooling globale,43,lower,254,0,0
+CNN pooling globale,43,lower,255,1,1
+CNN pooling globale,43,lower,256,0,0
+CNN pooling globale,43,lower,257,1,1
+CNN pooling globale,43,lower,258,0,0
+CNN pooling globale,43,lower,259,1,1
+CNN pooling globale,43,lower,260,0,0
+CNN pooling globale,43,lower,261,1,1
+CNN pooling globale,43,lower,262,0,0
+CNN pooling globale,43,lower,263,1,1
+CNN pooling globale,43,lower,264,0,0
+CNN pooling globale,43,lower,265,1,1
+CNN pooling globale,43,lower,266,0,0
+CNN pooling globale,43,lower,267,1,1
+CNN pooling globale,43,lower,268,0,0
+CNN pooling globale,43,lower,269,1,1
+CNN pooling globale,43,lower,270,0,0
+CNN pooling globale,43,lower,271,1,1
+CNN pooling globale,43,lower,272,0,0
+CNN pooling globale,43,lower,273,1,1
+CNN pooling globale,43,lower,274,0,0
+CNN pooling globale,43,lower,275,1,1
+CNN pooling globale,43,lower,276,0,0
+CNN pooling globale,43,lower,277,1,1
+CNN pooling globale,43,lower,278,0,0
+CNN pooling globale,43,lower,279,1,1
+CNN pooling globale,43,lower,280,0,0
+CNN pooling globale,43,lower,281,1,1
+CNN pooling globale,43,lower,282,0,0
+CNN pooling globale,43,lower,283,1,1
+CNN pooling globale,43,lower,284,0,0
+CNN pooling globale,43,lower,285,1,1
+CNN pooling globale,43,lower,286,0,0
+CNN pooling globale,43,lower,287,1,1
+CNN pooling globale,43,lower,288,0,0
+CNN pooling globale,43,lower,289,1,1
+CNN pooling globale,43,lower,290,0,0
+CNN pooling globale,43,lower,291,1,1
+CNN pooling globale,43,lower,292,0,0
+CNN pooling globale,43,lower,293,1,1
+CNN pooling globale,43,lower,294,0,0
+CNN pooling globale,43,lower,295,1,1
+CNN pooling globale,43,lower,296,0,0
+CNN pooling globale,43,lower,297,1,1
+CNN pooling globale,43,lower,298,0,0
+CNN pooling globale,43,lower,299,1,1
+CNN pooling globale,43,lower,300,0,0
+CNN pooling globale,43,lower,301,1,1
+CNN pooling globale,43,lower,302,0,0
+CNN pooling globale,43,lower,303,1,1
+CNN pooling globale,43,lower,304,0,0
+CNN pooling globale,43,lower,305,1,1
+CNN pooling globale,43,lower,306,0,0
+CNN pooling globale,43,lower,307,1,1
+CNN pooling globale,43,lower,308,0,0
+CNN pooling globale,43,lower,309,1,1
+CNN pooling globale,43,lower,310,0,0
+CNN pooling globale,43,lower,311,1,1
+CNN pooling globale,43,lower,312,0,0
+CNN pooling globale,43,lower,313,1,1
+CNN pooling globale,43,lower,314,0,0
+CNN pooling globale,43,lower,315,1,1
+CNN pooling globale,43,lower,316,0,0
+CNN pooling globale,43,lower,317,1,1
+CNN pooling globale,43,lower,318,0,0
+CNN pooling globale,43,lower,319,1,1
+CNN pooling globale,43,lower,320,0,0
+CNN pooling globale,43,lower,321,1,1
+CNN pooling globale,43,lower,322,0,0
+CNN pooling globale,43,lower,323,1,1
+CNN pooling globale,43,lower,324,0,0
+CNN pooling globale,43,lower,325,1,1
+CNN pooling globale,43,lower,326,0,0
+CNN pooling globale,43,lower,327,1,1
+CNN pooling globale,43,lower,328,0,0
+CNN pooling globale,43,lower,329,1,1
+CNN pooling globale,43,lower,330,0,0
+CNN pooling globale,43,lower,331,1,1
+CNN pooling globale,43,lower,332,0,0
+CNN pooling globale,43,lower,333,1,1
+CNN pooling globale,43,lower,334,0,0
+CNN pooling globale,43,lower,335,1,1
+CNN pooling globale,43,lower,336,0,0
+CNN pooling globale,43,lower,337,1,1
+CNN pooling globale,43,lower,338,0,0
+CNN pooling globale,43,lower,339,1,1
+CNN pooling globale,43,lower,340,0,0
+CNN pooling globale,43,lower,341,1,1
+CNN pooling globale,43,lower,342,0,0
+CNN pooling globale,43,lower,343,1,1
+CNN pooling globale,43,lower,344,0,0
+CNN pooling globale,43,lower,345,1,1
+CNN pooling globale,43,lower,346,0,0
+CNN pooling globale,43,lower,347,1,1
+CNN pooling globale,43,lower,348,0,0
+CNN pooling globale,43,lower,349,1,1
+CNN pooling globale,43,lower,350,0,0
+CNN pooling globale,43,lower,351,1,1
+CNN pooling globale,43,lower,352,0,0
+CNN pooling globale,43,lower,353,1,1
+CNN pooling globale,43,lower,354,0,0
+CNN pooling globale,43,lower,355,1,1
+CNN pooling globale,43,lower,356,0,0
+CNN pooling globale,43,lower,357,1,1
+CNN pooling globale,43,lower,358,0,0
+CNN pooling globale,43,lower,359,1,1
+CNN pooling globale,43,lower,360,0,0
+CNN pooling globale,43,lower,361,1,1
+CNN pooling globale,43,lower,362,0,0
+CNN pooling globale,43,lower,363,1,1
+CNN pooling globale,43,lower,364,0,0
+CNN pooling globale,43,lower,365,1,1
+CNN pooling globale,43,lower,366,0,0
+CNN pooling globale,43,lower,367,1,1
+CNN pooling globale,43,lower,368,0,0
+CNN pooling globale,43,lower,369,1,1
+CNN pooling globale,43,lower,370,0,0
+CNN pooling globale,43,lower,371,1,1
+CNN pooling globale,43,lower,372,0,0
+CNN pooling globale,43,lower,373,1,1
+CNN pooling globale,43,lower,374,0,0
+CNN pooling globale,43,lower,375,1,1
+CNN pooling globale,43,lower,376,0,0
+CNN pooling globale,43,lower,377,1,1
+CNN pooling globale,43,lower,378,0,0
+CNN pooling globale,43,lower,379,1,1
+CNN pooling globale,43,lower,380,0,0
+CNN pooling globale,43,lower,381,1,1
+CNN pooling globale,43,lower,382,0,0
+CNN pooling globale,43,lower,383,1,1
+CNN pooling globale,44,upper,0,0,0
+CNN pooling globale,44,upper,1,1,1
+CNN pooling globale,44,upper,2,0,0
+CNN pooling globale,44,upper,3,1,1
+CNN pooling globale,44,upper,4,0,0
+CNN pooling globale,44,upper,5,1,1
+CNN pooling globale,44,upper,6,0,0
+CNN pooling globale,44,upper,7,1,1
+CNN pooling globale,44,upper,8,0,0
+CNN pooling globale,44,upper,9,1,1
+CNN pooling globale,44,upper,10,0,0
+CNN pooling globale,44,upper,11,1,1
+CNN pooling globale,44,upper,12,0,0
+CNN pooling globale,44,upper,13,1,1
+CNN pooling globale,44,upper,14,0,0
+CNN pooling globale,44,upper,15,1,1
+CNN pooling globale,44,upper,16,0,0
+CNN pooling globale,44,upper,17,1,1
+CNN pooling globale,44,upper,18,0,0
+CNN pooling globale,44,upper,19,1,1
+CNN pooling globale,44,upper,20,0,0
+CNN pooling globale,44,upper,21,1,1
+CNN pooling globale,44,upper,22,0,0
+CNN pooling globale,44,upper,23,1,1
+CNN pooling globale,44,upper,24,0,0
+CNN pooling globale,44,upper,25,1,1
+CNN pooling globale,44,upper,26,0,0
+CNN pooling globale,44,upper,27,1,1
+CNN pooling globale,44,upper,28,0,0
+CNN pooling globale,44,upper,29,1,1
+CNN pooling globale,44,upper,30,0,0
+CNN pooling globale,44,upper,31,1,1
+CNN pooling globale,44,upper,32,0,0
+CNN pooling globale,44,upper,33,1,1
+CNN pooling globale,44,upper,34,0,0
+CNN pooling globale,44,upper,35,1,1
+CNN pooling globale,44,upper,36,0,0
+CNN pooling globale,44,upper,37,1,1
+CNN pooling globale,44,upper,38,0,0
+CNN pooling globale,44,upper,39,1,1
+CNN pooling globale,44,upper,40,0,0
+CNN pooling globale,44,upper,41,1,1
+CNN pooling globale,44,upper,42,0,0
+CNN pooling globale,44,upper,43,1,1
+CNN pooling globale,44,upper,44,0,0
+CNN pooling globale,44,upper,45,1,1
+CNN pooling globale,44,upper,46,0,0
+CNN pooling globale,44,upper,47,1,1
+CNN pooling globale,44,lower,0,0,0
+CNN pooling globale,44,lower,1,1,1
+CNN pooling globale,44,lower,2,0,0
+CNN pooling globale,44,lower,3,1,1
+CNN pooling globale,44,lower,4,0,0
+CNN pooling globale,44,lower,5,1,1
+CNN pooling globale,44,lower,6,0,0
+CNN pooling globale,44,lower,7,1,1
+CNN pooling globale,44,lower,8,0,0
+CNN pooling globale,44,lower,9,1,1
+CNN pooling globale,44,lower,10,0,0
+CNN pooling globale,44,lower,11,1,1
+CNN pooling globale,44,lower,12,0,0
+CNN pooling globale,44,lower,13,1,1
+CNN pooling globale,44,lower,14,0,0
+CNN pooling globale,44,lower,15,1,1
+CNN pooling globale,44,lower,16,0,0
+CNN pooling globale,44,lower,17,1,1
+CNN pooling globale,44,lower,18,0,0
+CNN pooling globale,44,lower,19,1,1
+CNN pooling globale,44,lower,20,0,0
+CNN pooling globale,44,lower,21,1,1
+CNN pooling globale,44,lower,22,0,0
+CNN pooling globale,44,lower,23,1,1
+CNN pooling globale,44,lower,24,0,0
+CNN pooling globale,44,lower,25,1,1
+CNN pooling globale,44,lower,26,0,0
+CNN pooling globale,44,lower,27,1,1
+CNN pooling globale,44,lower,28,0,0
+CNN pooling globale,44,lower,29,1,1
+CNN pooling globale,44,lower,30,0,0
+CNN pooling globale,44,lower,31,1,1
+CNN pooling globale,44,lower,32,0,0
+CNN pooling globale,44,lower,33,1,1
+CNN pooling globale,44,lower,34,0,0
+CNN pooling globale,44,lower,35,1,1
+CNN pooling globale,44,lower,36,0,0
+CNN pooling globale,44,lower,37,1,1
+CNN pooling globale,44,lower,38,0,0
+CNN pooling globale,44,lower,39,1,1
+CNN pooling globale,44,lower,40,0,0
+CNN pooling globale,44,lower,41,1,1
+CNN pooling globale,44,lower,42,0,0
+CNN pooling globale,44,lower,43,1,1
+CNN pooling globale,44,lower,44,0,0
+CNN pooling globale,44,lower,45,1,1
+CNN pooling globale,44,lower,46,0,0
+CNN pooling globale,44,lower,47,1,1
+CNN pooling globale,44,lower,48,0,0
+CNN pooling globale,44,lower,49,1,1
+CNN pooling globale,44,lower,50,0,0
+CNN pooling globale,44,lower,51,1,1
+CNN pooling globale,44,lower,52,0,0
+CNN pooling globale,44,lower,53,1,1
+CNN pooling globale,44,lower,54,0,0
+CNN pooling globale,44,lower,55,1,1
+CNN pooling globale,44,lower,56,0,0
+CNN pooling globale,44,lower,57,1,1
+CNN pooling globale,44,lower,58,0,0
+CNN pooling globale,44,lower,59,1,1
+CNN pooling globale,44,lower,60,0,0
+CNN pooling globale,44,lower,61,1,1
+CNN pooling globale,44,lower,62,0,0
+CNN pooling globale,44,lower,63,1,1
+CNN pooling globale,44,lower,64,0,0
+CNN pooling globale,44,lower,65,1,1
+CNN pooling globale,44,lower,66,0,0
+CNN pooling globale,44,lower,67,1,1
+CNN pooling globale,44,lower,68,0,0
+CNN pooling globale,44,lower,69,1,1
+CNN pooling globale,44,lower,70,0,0
+CNN pooling globale,44,lower,71,1,1
+CNN pooling globale,44,lower,72,0,0
+CNN pooling globale,44,lower,73,1,1
+CNN pooling globale,44,lower,74,0,0
+CNN pooling globale,44,lower,75,1,1
+CNN pooling globale,44,lower,76,0,0
+CNN pooling globale,44,lower,77,1,1
+CNN pooling globale,44,lower,78,0,0
+CNN pooling globale,44,lower,79,1,1
+CNN pooling globale,44,lower,80,0,0
+CNN pooling globale,44,lower,81,1,1
+CNN pooling globale,44,lower,82,0,0
+CNN pooling globale,44,lower,83,1,1
+CNN pooling globale,44,lower,84,0,0
+CNN pooling globale,44,lower,85,1,1
+CNN pooling globale,44,lower,86,0,0
+CNN pooling globale,44,lower,87,1,1
+CNN pooling globale,44,lower,88,0,0
+CNN pooling globale,44,lower,89,1,1
+CNN pooling globale,44,lower,90,0,0
+CNN pooling globale,44,lower,91,1,1
+CNN pooling globale,44,lower,92,0,0
+CNN pooling globale,44,lower,93,1,1
+CNN pooling globale,44,lower,94,0,0
+CNN pooling globale,44,lower,95,1,1
+CNN pooling globale,44,lower,96,0,0
+CNN pooling globale,44,lower,97,1,1
+CNN pooling globale,44,lower,98,0,0
+CNN pooling globale,44,lower,99,1,1
+CNN pooling globale,44,lower,100,0,0
+CNN pooling globale,44,lower,101,1,1
+CNN pooling globale,44,lower,102,0,0
+CNN pooling globale,44,lower,103,1,1
+CNN pooling globale,44,lower,104,0,0
+CNN pooling globale,44,lower,105,1,1
+CNN pooling globale,44,lower,106,0,0
+CNN pooling globale,44,lower,107,1,1
+CNN pooling globale,44,lower,108,0,0
+CNN pooling globale,44,lower,109,1,1
+CNN pooling globale,44,lower,110,0,0
+CNN pooling globale,44,lower,111,1,1
+CNN pooling globale,44,lower,112,0,0
+CNN pooling globale,44,lower,113,1,1
+CNN pooling globale,44,lower,114,0,0
+CNN pooling globale,44,lower,115,1,1
+CNN pooling globale,44,lower,116,0,0
+CNN pooling globale,44,lower,117,1,1
+CNN pooling globale,44,lower,118,0,0
+CNN pooling globale,44,lower,119,1,1
+CNN pooling globale,44,lower,120,0,0
+CNN pooling globale,44,lower,121,1,1
+CNN pooling globale,44,lower,122,0,0
+CNN pooling globale,44,lower,123,1,1
+CNN pooling globale,44,lower,124,0,0
+CNN pooling globale,44,lower,125,1,1
+CNN pooling globale,44,lower,126,0,0
+CNN pooling globale,44,lower,127,1,1
+CNN pooling globale,44,lower,128,0,0
+CNN pooling globale,44,lower,129,1,1
+CNN pooling globale,44,lower,130,0,0
+CNN pooling globale,44,lower,131,1,1
+CNN pooling globale,44,lower,132,0,0
+CNN pooling globale,44,lower,133,1,1
+CNN pooling globale,44,lower,134,0,0
+CNN pooling globale,44,lower,135,1,1
+CNN pooling globale,44,lower,136,0,0
+CNN pooling globale,44,lower,137,1,1
+CNN pooling globale,44,lower,138,0,0
+CNN pooling globale,44,lower,139,1,1
+CNN pooling globale,44,lower,140,0,0
+CNN pooling globale,44,lower,141,1,1
+CNN pooling globale,44,lower,142,0,0
+CNN pooling globale,44,lower,143,1,1
+CNN pooling globale,44,lower,144,0,0
+CNN pooling globale,44,lower,145,1,1
+CNN pooling globale,44,lower,146,0,0
+CNN pooling globale,44,lower,147,1,1
+CNN pooling globale,44,lower,148,0,0
+CNN pooling globale,44,lower,149,1,1
+CNN pooling globale,44,lower,150,0,0
+CNN pooling globale,44,lower,151,1,1
+CNN pooling globale,44,lower,152,0,0
+CNN pooling globale,44,lower,153,1,1
+CNN pooling globale,44,lower,154,0,0
+CNN pooling globale,44,lower,155,1,1
+CNN pooling globale,44,lower,156,0,0
+CNN pooling globale,44,lower,157,1,1
+CNN pooling globale,44,lower,158,0,0
+CNN pooling globale,44,lower,159,1,1
+CNN pooling globale,44,lower,160,0,0
+CNN pooling globale,44,lower,161,1,1
+CNN pooling globale,44,lower,162,0,0
+CNN pooling globale,44,lower,163,1,1
+CNN pooling globale,44,lower,164,0,0
+CNN pooling globale,44,lower,165,1,1
+CNN pooling globale,44,lower,166,0,0
+CNN pooling globale,44,lower,167,1,1
+CNN pooling globale,44,lower,168,0,0
+CNN pooling globale,44,lower,169,1,1
+CNN pooling globale,44,lower,170,0,0
+CNN pooling globale,44,lower,171,1,1
+CNN pooling globale,44,lower,172,0,0
+CNN pooling globale,44,lower,173,1,1
+CNN pooling globale,44,lower,174,0,0
+CNN pooling globale,44,lower,175,1,1
+CNN pooling globale,44,lower,176,0,0
+CNN pooling globale,44,lower,177,1,1
+CNN pooling globale,44,lower,178,0,0
+CNN pooling globale,44,lower,179,1,1
+CNN pooling globale,44,lower,180,0,0
+CNN pooling globale,44,lower,181,1,1
+CNN pooling globale,44,lower,182,0,0
+CNN pooling globale,44,lower,183,1,1
+CNN pooling globale,44,lower,184,0,0
+CNN pooling globale,44,lower,185,1,1
+CNN pooling globale,44,lower,186,0,0
+CNN pooling globale,44,lower,187,1,1
+CNN pooling globale,44,lower,188,0,0
+CNN pooling globale,44,lower,189,1,1
+CNN pooling globale,44,lower,190,0,0
+CNN pooling globale,44,lower,191,1,1
+CNN pooling globale,44,lower,192,0,0
+CNN pooling globale,44,lower,193,1,1
+CNN pooling globale,44,lower,194,0,0
+CNN pooling globale,44,lower,195,1,1
+CNN pooling globale,44,lower,196,0,0
+CNN pooling globale,44,lower,197,1,1
+CNN pooling globale,44,lower,198,0,0
+CNN pooling globale,44,lower,199,1,1
+CNN pooling globale,44,lower,200,0,0
+CNN pooling globale,44,lower,201,1,1
+CNN pooling globale,44,lower,202,0,0
+CNN pooling globale,44,lower,203,1,1
+CNN pooling globale,44,lower,204,0,0
+CNN pooling globale,44,lower,205,1,1
+CNN pooling globale,44,lower,206,0,0
+CNN pooling globale,44,lower,207,1,1
+CNN pooling globale,44,lower,208,0,0
+CNN pooling globale,44,lower,209,1,1
+CNN pooling globale,44,lower,210,0,0
+CNN pooling globale,44,lower,211,1,1
+CNN pooling globale,44,lower,212,0,0
+CNN pooling globale,44,lower,213,1,1
+CNN pooling globale,44,lower,214,0,0
+CNN pooling globale,44,lower,215,1,1
+CNN pooling globale,44,lower,216,0,0
+CNN pooling globale,44,lower,217,1,1
+CNN pooling globale,44,lower,218,0,0
+CNN pooling globale,44,lower,219,1,1
+CNN pooling globale,44,lower,220,0,0
+CNN pooling globale,44,lower,221,1,1
+CNN pooling globale,44,lower,222,0,0
+CNN pooling globale,44,lower,223,1,1
+CNN pooling globale,44,lower,224,0,0
+CNN pooling globale,44,lower,225,1,1
+CNN pooling globale,44,lower,226,0,0
+CNN pooling globale,44,lower,227,1,1
+CNN pooling globale,44,lower,228,0,0
+CNN pooling globale,44,lower,229,1,1
+CNN pooling globale,44,lower,230,0,0
+CNN pooling globale,44,lower,231,1,1
+CNN pooling globale,44,lower,232,0,0
+CNN pooling globale,44,lower,233,1,1
+CNN pooling globale,44,lower,234,0,0
+CNN pooling globale,44,lower,235,1,1
+CNN pooling globale,44,lower,236,0,0
+CNN pooling globale,44,lower,237,1,1
+CNN pooling globale,44,lower,238,0,0
+CNN pooling globale,44,lower,239,1,1
+CNN pooling globale,44,lower,240,0,0
+CNN pooling globale,44,lower,241,1,1
+CNN pooling globale,44,lower,242,0,0
+CNN pooling globale,44,lower,243,1,1
+CNN pooling globale,44,lower,244,0,0
+CNN pooling globale,44,lower,245,1,1
+CNN pooling globale,44,lower,246,0,0
+CNN pooling globale,44,lower,247,1,1
+CNN pooling globale,44,lower,248,0,0
+CNN pooling globale,44,lower,249,1,1
+CNN pooling globale,44,lower,250,0,0
+CNN pooling globale,44,lower,251,1,1
+CNN pooling globale,44,lower,252,0,0
+CNN pooling globale,44,lower,253,1,1
+CNN pooling globale,44,lower,254,0,0
+CNN pooling globale,44,lower,255,1,1
+CNN pooling globale,44,lower,256,0,0
+CNN pooling globale,44,lower,257,1,1
+CNN pooling globale,44,lower,258,0,0
+CNN pooling globale,44,lower,259,1,1
+CNN pooling globale,44,lower,260,0,0
+CNN pooling globale,44,lower,261,1,1
+CNN pooling globale,44,lower,262,0,0
+CNN pooling globale,44,lower,263,1,1
+CNN pooling globale,44,lower,264,0,0
+CNN pooling globale,44,lower,265,1,1
+CNN pooling globale,44,lower,266,0,0
+CNN pooling globale,44,lower,267,1,1
+CNN pooling globale,44,lower,268,0,0
+CNN pooling globale,44,lower,269,1,1
+CNN pooling globale,44,lower,270,0,0
+CNN pooling globale,44,lower,271,1,1
+CNN pooling globale,44,lower,272,0,0
+CNN pooling globale,44,lower,273,1,1
+CNN pooling globale,44,lower,274,0,0
+CNN pooling globale,44,lower,275,1,1
+CNN pooling globale,44,lower,276,0,0
+CNN pooling globale,44,lower,277,1,1
+CNN pooling globale,44,lower,278,0,0
+CNN pooling globale,44,lower,279,1,1
+CNN pooling globale,44,lower,280,0,0
+CNN pooling globale,44,lower,281,1,1
+CNN pooling globale,44,lower,282,0,0
+CNN pooling globale,44,lower,283,1,1
+CNN pooling globale,44,lower,284,0,0
+CNN pooling globale,44,lower,285,1,1
+CNN pooling globale,44,lower,286,0,0
+CNN pooling globale,44,lower,287,1,1
+CNN pooling globale,44,lower,288,0,0
+CNN pooling globale,44,lower,289,1,1
+CNN pooling globale,44,lower,290,0,0
+CNN pooling globale,44,lower,291,1,1
+CNN pooling globale,44,lower,292,0,0
+CNN pooling globale,44,lower,293,1,1
+CNN pooling globale,44,lower,294,0,0
+CNN pooling globale,44,lower,295,1,1
+CNN pooling globale,44,lower,296,0,0
+CNN pooling globale,44,lower,297,1,1
+CNN pooling globale,44,lower,298,0,0
+CNN pooling globale,44,lower,299,1,1
+CNN pooling globale,44,lower,300,0,0
+CNN pooling globale,44,lower,301,1,1
+CNN pooling globale,44,lower,302,0,0
+CNN pooling globale,44,lower,303,1,1
+CNN pooling globale,44,lower,304,0,0
+CNN pooling globale,44,lower,305,1,1
+CNN pooling globale,44,lower,306,0,0
+CNN pooling globale,44,lower,307,1,1
+CNN pooling globale,44,lower,308,0,0
+CNN pooling globale,44,lower,309,1,1
+CNN pooling globale,44,lower,310,0,0
+CNN pooling globale,44,lower,311,1,1
+CNN pooling globale,44,lower,312,0,0
+CNN pooling globale,44,lower,313,1,1
+CNN pooling globale,44,lower,314,0,0
+CNN pooling globale,44,lower,315,1,1
+CNN pooling globale,44,lower,316,0,0
+CNN pooling globale,44,lower,317,1,1
+CNN pooling globale,44,lower,318,0,0
+CNN pooling globale,44,lower,319,1,1
+CNN pooling globale,44,lower,320,0,0
+CNN pooling globale,44,lower,321,1,1
+CNN pooling globale,44,lower,322,0,0
+CNN pooling globale,44,lower,323,1,1
+CNN pooling globale,44,lower,324,0,0
+CNN pooling globale,44,lower,325,1,1
+CNN pooling globale,44,lower,326,0,0
+CNN pooling globale,44,lower,327,1,1
+CNN pooling globale,44,lower,328,0,0
+CNN pooling globale,44,lower,329,1,1
+CNN pooling globale,44,lower,330,0,0
+CNN pooling globale,44,lower,331,1,1
+CNN pooling globale,44,lower,332,0,0
+CNN pooling globale,44,lower,333,1,1
+CNN pooling globale,44,lower,334,0,0
+CNN pooling globale,44,lower,335,1,1
+CNN pooling globale,44,lower,336,0,0
+CNN pooling globale,44,lower,337,1,1
+CNN pooling globale,44,lower,338,0,0
+CNN pooling globale,44,lower,339,1,1
+CNN pooling globale,44,lower,340,0,0
+CNN pooling globale,44,lower,341,1,1
+CNN pooling globale,44,lower,342,0,0
+CNN pooling globale,44,lower,343,1,1
+CNN pooling globale,44,lower,344,0,0
+CNN pooling globale,44,lower,345,1,1
+CNN pooling globale,44,lower,346,0,0
+CNN pooling globale,44,lower,347,1,1
+CNN pooling globale,44,lower,348,0,0
+CNN pooling globale,44,lower,349,1,1
+CNN pooling globale,44,lower,350,0,0
+CNN pooling globale,44,lower,351,1,1
+CNN pooling globale,44,lower,352,0,0
+CNN pooling globale,44,lower,353,1,1
+CNN pooling globale,44,lower,354,0,0
+CNN pooling globale,44,lower,355,1,1
+CNN pooling globale,44,lower,356,0,0
+CNN pooling globale,44,lower,357,1,1
+CNN pooling globale,44,lower,358,0,0
+CNN pooling globale,44,lower,359,1,1
+CNN pooling globale,44,lower,360,0,0
+CNN pooling globale,44,lower,361,1,1
+CNN pooling globale,44,lower,362,0,0
+CNN pooling globale,44,lower,363,1,1
+CNN pooling globale,44,lower,364,0,0
+CNN pooling globale,44,lower,365,1,1
+CNN pooling globale,44,lower,366,0,0
+CNN pooling globale,44,lower,367,1,1
+CNN pooling globale,44,lower,368,0,0
+CNN pooling globale,44,lower,369,1,1
+CNN pooling globale,44,lower,370,0,0
+CNN pooling globale,44,lower,371,1,1
+CNN pooling globale,44,lower,372,0,0
+CNN pooling globale,44,lower,373,1,1
+CNN pooling globale,44,lower,374,0,0
+CNN pooling globale,44,lower,375,1,1
+CNN pooling globale,44,lower,376,0,0
+CNN pooling globale,44,lower,377,1,1
+CNN pooling globale,44,lower,378,0,0
+CNN pooling globale,44,lower,379,1,1
+CNN pooling globale,44,lower,380,0,0
+CNN pooling globale,44,lower,381,1,1
+CNN pooling globale,44,lower,382,0,0
+CNN pooling globale,44,lower,383,1,1
+ViT patch,42,upper,0,0,0
+ViT patch,42,upper,1,1,1
+ViT patch,42,upper,2,0,0
+ViT patch,42,upper,3,1,1
+ViT patch,42,upper,4,0,0
+ViT patch,42,upper,5,1,1
+ViT patch,42,upper,6,0,0
+ViT patch,42,upper,7,1,1
+ViT patch,42,upper,8,0,0
+ViT patch,42,upper,9,1,1
+ViT patch,42,upper,10,0,0
+ViT patch,42,upper,11,1,1
+ViT patch,42,upper,12,0,0
+ViT patch,42,upper,13,1,1
+ViT patch,42,upper,14,0,0
+ViT patch,42,upper,15,1,1
+ViT patch,42,upper,16,0,0
+ViT patch,42,upper,17,1,1
+ViT patch,42,upper,18,0,0
+ViT patch,42,upper,19,1,1
+ViT patch,42,upper,20,0,0
+ViT patch,42,upper,21,1,1
+ViT patch,42,upper,22,0,0
+ViT patch,42,upper,23,1,1
+ViT patch,42,upper,24,0,0
+ViT patch,42,upper,25,1,1
+ViT patch,42,upper,26,0,0
+ViT patch,42,upper,27,1,1
+ViT patch,42,upper,28,0,0
+ViT patch,42,upper,29,1,1
+ViT patch,42,upper,30,0,0
+ViT patch,42,upper,31,1,1
+ViT patch,42,upper,32,0,0
+ViT patch,42,upper,33,1,1
+ViT patch,42,upper,34,0,0
+ViT patch,42,upper,35,1,1
+ViT patch,42,upper,36,0,0
+ViT patch,42,upper,37,1,1
+ViT patch,42,upper,38,0,0
+ViT patch,42,upper,39,1,1
+ViT patch,42,upper,40,0,0
+ViT patch,42,upper,41,1,1
+ViT patch,42,upper,42,0,0
+ViT patch,42,upper,43,1,1
+ViT patch,42,upper,44,0,0
+ViT patch,42,upper,45,1,1
+ViT patch,42,upper,46,0,0
+ViT patch,42,upper,47,1,1
+ViT patch,42,lower,0,0,0
+ViT patch,42,lower,1,1,1
+ViT patch,42,lower,2,0,0
+ViT patch,42,lower,3,1,1
+ViT patch,42,lower,4,0,0
+ViT patch,42,lower,5,1,1
+ViT patch,42,lower,6,0,0
+ViT patch,42,lower,7,1,1
+ViT patch,42,lower,8,0,0
+ViT patch,42,lower,9,1,1
+ViT patch,42,lower,10,0,0
+ViT patch,42,lower,11,1,1
+ViT patch,42,lower,12,0,0
+ViT patch,42,lower,13,1,1
+ViT patch,42,lower,14,0,0
+ViT patch,42,lower,15,1,1
+ViT patch,42,lower,16,0,0
+ViT patch,42,lower,17,1,1
+ViT patch,42,lower,18,0,0
+ViT patch,42,lower,19,1,1
+ViT patch,42,lower,20,0,0
+ViT patch,42,lower,21,1,1
+ViT patch,42,lower,22,0,0
+ViT patch,42,lower,23,1,1
+ViT patch,42,lower,24,0,0
+ViT patch,42,lower,25,1,1
+ViT patch,42,lower,26,0,0
+ViT patch,42,lower,27,1,1
+ViT patch,42,lower,28,0,0
+ViT patch,42,lower,29,1,1
+ViT patch,42,lower,30,0,0
+ViT patch,42,lower,31,1,1
+ViT patch,42,lower,32,0,0
+ViT patch,42,lower,33,1,1
+ViT patch,42,lower,34,0,0
+ViT patch,42,lower,35,1,1
+ViT patch,42,lower,36,0,0
+ViT patch,42,lower,37,1,1
+ViT patch,42,lower,38,0,0
+ViT patch,42,lower,39,1,1
+ViT patch,42,lower,40,0,0
+ViT patch,42,lower,41,1,1
+ViT patch,42,lower,42,0,0
+ViT patch,42,lower,43,1,1
+ViT patch,42,lower,44,0,0
+ViT patch,42,lower,45,1,1
+ViT patch,42,lower,46,0,0
+ViT patch,42,lower,47,1,1
+ViT patch,42,lower,48,0,0
+ViT patch,42,lower,49,1,1
+ViT patch,42,lower,50,0,0
+ViT patch,42,lower,51,1,1
+ViT patch,42,lower,52,0,0
+ViT patch,42,lower,53,1,1
+ViT patch,42,lower,54,0,0
+ViT patch,42,lower,55,1,1
+ViT patch,42,lower,56,0,0
+ViT patch,42,lower,57,1,1
+ViT patch,42,lower,58,0,0
+ViT patch,42,lower,59,1,1
+ViT patch,42,lower,60,0,0
+ViT patch,42,lower,61,1,1
+ViT patch,42,lower,62,0,0
+ViT patch,42,lower,63,1,1
+ViT patch,42,lower,64,0,0
+ViT patch,42,lower,65,1,1
+ViT patch,42,lower,66,0,0
+ViT patch,42,lower,67,1,1
+ViT patch,42,lower,68,0,0
+ViT patch,42,lower,69,1,1
+ViT patch,42,lower,70,0,0
+ViT patch,42,lower,71,1,1
+ViT patch,42,lower,72,0,0
+ViT patch,42,lower,73,1,1
+ViT patch,42,lower,74,0,0
+ViT patch,42,lower,75,1,1
+ViT patch,42,lower,76,0,0
+ViT patch,42,lower,77,1,1
+ViT patch,42,lower,78,0,0
+ViT patch,42,lower,79,1,1
+ViT patch,42,lower,80,0,0
+ViT patch,42,lower,81,1,1
+ViT patch,42,lower,82,0,0
+ViT patch,42,lower,83,1,1
+ViT patch,42,lower,84,0,0
+ViT patch,42,lower,85,1,1
+ViT patch,42,lower,86,0,0
+ViT patch,42,lower,87,1,1
+ViT patch,42,lower,88,0,0
+ViT patch,42,lower,89,1,1
+ViT patch,42,lower,90,0,0
+ViT patch,42,lower,91,1,1
+ViT patch,42,lower,92,0,0
+ViT patch,42,lower,93,1,1
+ViT patch,42,lower,94,0,0
+ViT patch,42,lower,95,1,1
+ViT patch,42,lower,96,0,0
+ViT patch,42,lower,97,1,1
+ViT patch,42,lower,98,0,0
+ViT patch,42,lower,99,1,1
+ViT patch,42,lower,100,0,0
+ViT patch,42,lower,101,1,1
+ViT patch,42,lower,102,0,0
+ViT patch,42,lower,103,1,1
+ViT patch,42,lower,104,0,0
+ViT patch,42,lower,105,1,1
+ViT patch,42,lower,106,0,0
+ViT patch,42,lower,107,1,1
+ViT patch,42,lower,108,0,0
+ViT patch,42,lower,109,1,1
+ViT patch,42,lower,110,0,0
+ViT patch,42,lower,111,1,1
+ViT patch,42,lower,112,0,0
+ViT patch,42,lower,113,1,1
+ViT patch,42,lower,114,0,0
+ViT patch,42,lower,115,1,1
+ViT patch,42,lower,116,0,0
+ViT patch,42,lower,117,1,1
+ViT patch,42,lower,118,0,0
+ViT patch,42,lower,119,1,1
+ViT patch,42,lower,120,0,0
+ViT patch,42,lower,121,1,1
+ViT patch,42,lower,122,0,0
+ViT patch,42,lower,123,1,1
+ViT patch,42,lower,124,0,0
+ViT patch,42,lower,125,1,1
+ViT patch,42,lower,126,0,0
+ViT patch,42,lower,127,1,1
+ViT patch,42,lower,128,0,0
+ViT patch,42,lower,129,1,1
+ViT patch,42,lower,130,0,0
+ViT patch,42,lower,131,1,1
+ViT patch,42,lower,132,0,0
+ViT patch,42,lower,133,1,1
+ViT patch,42,lower,134,0,0
+ViT patch,42,lower,135,1,1
+ViT patch,42,lower,136,0,0
+ViT patch,42,lower,137,1,1
+ViT patch,42,lower,138,0,0
+ViT patch,42,lower,139,1,1
+ViT patch,42,lower,140,0,0
+ViT patch,42,lower,141,1,1
+ViT patch,42,lower,142,0,0
+ViT patch,42,lower,143,1,1
+ViT patch,42,lower,144,0,0
+ViT patch,42,lower,145,1,1
+ViT patch,42,lower,146,0,0
+ViT patch,42,lower,147,1,1
+ViT patch,42,lower,148,0,0
+ViT patch,42,lower,149,1,1
+ViT patch,42,lower,150,0,0
+ViT patch,42,lower,151,1,1
+ViT patch,42,lower,152,0,0
+ViT patch,42,lower,153,1,1
+ViT patch,42,lower,154,0,0
+ViT patch,42,lower,155,1,1
+ViT patch,42,lower,156,0,0
+ViT patch,42,lower,157,1,1
+ViT patch,42,lower,158,0,0
+ViT patch,42,lower,159,1,1
+ViT patch,42,lower,160,0,0
+ViT patch,42,lower,161,1,1
+ViT patch,42,lower,162,0,0
+ViT patch,42,lower,163,1,1
+ViT patch,42,lower,164,0,0
+ViT patch,42,lower,165,1,1
+ViT patch,42,lower,166,0,0
+ViT patch,42,lower,167,1,1
+ViT patch,42,lower,168,0,0
+ViT patch,42,lower,169,1,1
+ViT patch,42,lower,170,0,0
+ViT patch,42,lower,171,1,1
+ViT patch,42,lower,172,0,0
+ViT patch,42,lower,173,1,1
+ViT patch,42,lower,174,0,0
+ViT patch,42,lower,175,1,1
+ViT patch,42,lower,176,0,0
+ViT patch,42,lower,177,1,1
+ViT patch,42,lower,178,0,0
+ViT patch,42,lower,179,1,1
+ViT patch,42,lower,180,0,0
+ViT patch,42,lower,181,1,1
+ViT patch,42,lower,182,0,0
+ViT patch,42,lower,183,1,1
+ViT patch,42,lower,184,0,0
+ViT patch,42,lower,185,1,1
+ViT patch,42,lower,186,0,0
+ViT patch,42,lower,187,1,1
+ViT patch,42,lower,188,0,0
+ViT patch,42,lower,189,1,1
+ViT patch,42,lower,190,0,0
+ViT patch,42,lower,191,1,1
+ViT patch,42,lower,192,0,0
+ViT patch,42,lower,193,1,1
+ViT patch,42,lower,194,0,0
+ViT patch,42,lower,195,1,1
+ViT patch,42,lower,196,0,0
+ViT patch,42,lower,197,1,1
+ViT patch,42,lower,198,0,0
+ViT patch,42,lower,199,1,1
+ViT patch,42,lower,200,0,0
+ViT patch,42,lower,201,1,1
+ViT patch,42,lower,202,0,0
+ViT patch,42,lower,203,1,1
+ViT patch,42,lower,204,0,0
+ViT patch,42,lower,205,1,1
+ViT patch,42,lower,206,0,0
+ViT patch,42,lower,207,1,1
+ViT patch,42,lower,208,0,0
+ViT patch,42,lower,209,1,1
+ViT patch,42,lower,210,0,0
+ViT patch,42,lower,211,1,1
+ViT patch,42,lower,212,0,0
+ViT patch,42,lower,213,1,1
+ViT patch,42,lower,214,0,0
+ViT patch,42,lower,215,1,1
+ViT patch,42,lower,216,0,0
+ViT patch,42,lower,217,1,1
+ViT patch,42,lower,218,0,0
+ViT patch,42,lower,219,1,1
+ViT patch,42,lower,220,0,0
+ViT patch,42,lower,221,1,1
+ViT patch,42,lower,222,0,0
+ViT patch,42,lower,223,1,1
+ViT patch,42,lower,224,0,0
+ViT patch,42,lower,225,1,1
+ViT patch,42,lower,226,0,0
+ViT patch,42,lower,227,1,1
+ViT patch,42,lower,228,0,0
+ViT patch,42,lower,229,1,1
+ViT patch,42,lower,230,0,0
+ViT patch,42,lower,231,1,1
+ViT patch,42,lower,232,0,0
+ViT patch,42,lower,233,1,1
+ViT patch,42,lower,234,0,0
+ViT patch,42,lower,235,1,1
+ViT patch,42,lower,236,0,0
+ViT patch,42,lower,237,1,1
+ViT patch,42,lower,238,0,0
+ViT patch,42,lower,239,1,1
+ViT patch,42,lower,240,0,0
+ViT patch,42,lower,241,1,1
+ViT patch,42,lower,242,0,0
+ViT patch,42,lower,243,1,1
+ViT patch,42,lower,244,0,0
+ViT patch,42,lower,245,1,1
+ViT patch,42,lower,246,0,0
+ViT patch,42,lower,247,1,1
+ViT patch,42,lower,248,0,0
+ViT patch,42,lower,249,1,1
+ViT patch,42,lower,250,0,0
+ViT patch,42,lower,251,1,1
+ViT patch,42,lower,252,0,0
+ViT patch,42,lower,253,1,1
+ViT patch,42,lower,254,0,0
+ViT patch,42,lower,255,1,1
+ViT patch,42,lower,256,0,0
+ViT patch,42,lower,257,1,1
+ViT patch,42,lower,258,0,0
+ViT patch,42,lower,259,1,1
+ViT patch,42,lower,260,0,0
+ViT patch,42,lower,261,1,1
+ViT patch,42,lower,262,0,0
+ViT patch,42,lower,263,1,1
+ViT patch,42,lower,264,0,0
+ViT patch,42,lower,265,1,1
+ViT patch,42,lower,266,0,0
+ViT patch,42,lower,267,1,1
+ViT patch,42,lower,268,0,0
+ViT patch,42,lower,269,1,1
+ViT patch,42,lower,270,0,0
+ViT patch,42,lower,271,1,1
+ViT patch,42,lower,272,0,0
+ViT patch,42,lower,273,1,1
+ViT patch,42,lower,274,0,0
+ViT patch,42,lower,275,1,1
+ViT patch,42,lower,276,0,0
+ViT patch,42,lower,277,1,1
+ViT patch,42,lower,278,0,0
+ViT patch,42,lower,279,1,1
+ViT patch,42,lower,280,0,0
+ViT patch,42,lower,281,1,1
+ViT patch,42,lower,282,0,0
+ViT patch,42,lower,283,1,1
+ViT patch,42,lower,284,0,0
+ViT patch,42,lower,285,1,1
+ViT patch,42,lower,286,0,0
+ViT patch,42,lower,287,1,1
+ViT patch,42,lower,288,0,0
+ViT patch,42,lower,289,1,1
+ViT patch,42,lower,290,0,0
+ViT patch,42,lower,291,1,1
+ViT patch,42,lower,292,0,0
+ViT patch,42,lower,293,1,1
+ViT patch,42,lower,294,0,0
+ViT patch,42,lower,295,1,1
+ViT patch,42,lower,296,0,0
+ViT patch,42,lower,297,1,1
+ViT patch,42,lower,298,0,0
+ViT patch,42,lower,299,1,1
+ViT patch,42,lower,300,0,0
+ViT patch,42,lower,301,1,1
+ViT patch,42,lower,302,0,0
+ViT patch,42,lower,303,1,1
+ViT patch,42,lower,304,0,0
+ViT patch,42,lower,305,1,1
+ViT patch,42,lower,306,0,0
+ViT patch,42,lower,307,1,1
+ViT patch,42,lower,308,0,0
+ViT patch,42,lower,309,1,1
+ViT patch,42,lower,310,0,0
+ViT patch,42,lower,311,1,1
+ViT patch,42,lower,312,0,0
+ViT patch,42,lower,313,1,1
+ViT patch,42,lower,314,0,0
+ViT patch,42,lower,315,1,1
+ViT patch,42,lower,316,0,0
+ViT patch,42,lower,317,1,1
+ViT patch,42,lower,318,0,0
+ViT patch,42,lower,319,1,1
+ViT patch,42,lower,320,0,0
+ViT patch,42,lower,321,1,1
+ViT patch,42,lower,322,0,0
+ViT patch,42,lower,323,1,0
+ViT patch,42,lower,324,0,0
+ViT patch,42,lower,325,1,1
+ViT patch,42,lower,326,0,0
+ViT patch,42,lower,327,1,1
+ViT patch,42,lower,328,0,0
+ViT patch,42,lower,329,1,1
+ViT patch,42,lower,330,0,0
+ViT patch,42,lower,331,1,1
+ViT patch,42,lower,332,0,0
+ViT patch,42,lower,333,1,1
+ViT patch,42,lower,334,0,0
+ViT patch,42,lower,335,1,1
+ViT patch,42,lower,336,0,0
+ViT patch,42,lower,337,1,1
+ViT patch,42,lower,338,0,0
+ViT patch,42,lower,339,1,1
+ViT patch,42,lower,340,0,0
+ViT patch,42,lower,341,1,1
+ViT patch,42,lower,342,0,0
+ViT patch,42,lower,343,1,1
+ViT patch,42,lower,344,0,0
+ViT patch,42,lower,345,1,1
+ViT patch,42,lower,346,0,0
+ViT patch,42,lower,347,1,1
+ViT patch,42,lower,348,0,0
+ViT patch,42,lower,349,1,1
+ViT patch,42,lower,350,0,0
+ViT patch,42,lower,351,1,1
+ViT patch,42,lower,352,0,0
+ViT patch,42,lower,353,1,1
+ViT patch,42,lower,354,0,0
+ViT patch,42,lower,355,1,1
+ViT patch,42,lower,356,0,0
+ViT patch,42,lower,357,1,1
+ViT patch,42,lower,358,0,0
+ViT patch,42,lower,359,1,1
+ViT patch,42,lower,360,0,0
+ViT patch,42,lower,361,1,1
+ViT patch,42,lower,362,0,0
+ViT patch,42,lower,363,1,1
+ViT patch,42,lower,364,0,0
+ViT patch,42,lower,365,1,1
+ViT patch,42,lower,366,0,0
+ViT patch,42,lower,367,1,1
+ViT patch,42,lower,368,0,0
+ViT patch,42,lower,369,1,1
+ViT patch,42,lower,370,0,0
+ViT patch,42,lower,371,1,1
+ViT patch,42,lower,372,0,0
+ViT patch,42,lower,373,1,1
+ViT patch,42,lower,374,0,0
+ViT patch,42,lower,375,1,1
+ViT patch,42,lower,376,0,0
+ViT patch,42,lower,377,1,1
+ViT patch,42,lower,378,0,0
+ViT patch,42,lower,379,1,1
+ViT patch,42,lower,380,0,0
+ViT patch,42,lower,381,1,1
+ViT patch,42,lower,382,0,0
+ViT patch,42,lower,383,1,1
+ViT patch,43,upper,0,0,0
+ViT patch,43,upper,1,1,1
+ViT patch,43,upper,2,0,0
+ViT patch,43,upper,3,1,1
+ViT patch,43,upper,4,0,0
+ViT patch,43,upper,5,1,1
+ViT patch,43,upper,6,0,0
+ViT patch,43,upper,7,1,1
+ViT patch,43,upper,8,0,0
+ViT patch,43,upper,9,1,1
+ViT patch,43,upper,10,0,0
+ViT patch,43,upper,11,1,1
+ViT patch,43,upper,12,0,0
+ViT patch,43,upper,13,1,1
+ViT patch,43,upper,14,0,0
+ViT patch,43,upper,15,1,1
+ViT patch,43,upper,16,0,0
+ViT patch,43,upper,17,1,1
+ViT patch,43,upper,18,0,0
+ViT patch,43,upper,19,1,1
+ViT patch,43,upper,20,0,0
+ViT patch,43,upper,21,1,1
+ViT patch,43,upper,22,0,0
+ViT patch,43,upper,23,1,1
+ViT patch,43,upper,24,0,0
+ViT patch,43,upper,25,1,1
+ViT patch,43,upper,26,0,0
+ViT patch,43,upper,27,1,1
+ViT patch,43,upper,28,0,0
+ViT patch,43,upper,29,1,1
+ViT patch,43,upper,30,0,0
+ViT patch,43,upper,31,1,1
+ViT patch,43,upper,32,0,0
+ViT patch,43,upper,33,1,1
+ViT patch,43,upper,34,0,0
+ViT patch,43,upper,35,1,1
+ViT patch,43,upper,36,0,0
+ViT patch,43,upper,37,1,1
+ViT patch,43,upper,38,0,0
+ViT patch,43,upper,39,1,1
+ViT patch,43,upper,40,0,0
+ViT patch,43,upper,41,1,1
+ViT patch,43,upper,42,0,0
+ViT patch,43,upper,43,1,1
+ViT patch,43,upper,44,0,0
+ViT patch,43,upper,45,1,1
+ViT patch,43,upper,46,0,0
+ViT patch,43,upper,47,1,1
+ViT patch,43,lower,0,0,0
+ViT patch,43,lower,1,1,1
+ViT patch,43,lower,2,0,0
+ViT patch,43,lower,3,1,1
+ViT patch,43,lower,4,0,0
+ViT patch,43,lower,5,1,1
+ViT patch,43,lower,6,0,0
+ViT patch,43,lower,7,1,1
+ViT patch,43,lower,8,0,0
+ViT patch,43,lower,9,1,1
+ViT patch,43,lower,10,0,0
+ViT patch,43,lower,11,1,1
+ViT patch,43,lower,12,0,0
+ViT patch,43,lower,13,1,1
+ViT patch,43,lower,14,0,0
+ViT patch,43,lower,15,1,1
+ViT patch,43,lower,16,0,0
+ViT patch,43,lower,17,1,1
+ViT patch,43,lower,18,0,0
+ViT patch,43,lower,19,1,1
+ViT patch,43,lower,20,0,0
+ViT patch,43,lower,21,1,1
+ViT patch,43,lower,22,0,0
+ViT patch,43,lower,23,1,1
+ViT patch,43,lower,24,0,0
+ViT patch,43,lower,25,1,1
+ViT patch,43,lower,26,0,0
+ViT patch,43,lower,27,1,1
+ViT patch,43,lower,28,0,0
+ViT patch,43,lower,29,1,1
+ViT patch,43,lower,30,0,0
+ViT patch,43,lower,31,1,1
+ViT patch,43,lower,32,0,0
+ViT patch,43,lower,33,1,1
+ViT patch,43,lower,34,0,0
+ViT patch,43,lower,35,1,1
+ViT patch,43,lower,36,0,0
+ViT patch,43,lower,37,1,1
+ViT patch,43,lower,38,0,0
+ViT patch,43,lower,39,1,1
+ViT patch,43,lower,40,0,0
+ViT patch,43,lower,41,1,1
+ViT patch,43,lower,42,0,0
+ViT patch,43,lower,43,1,1
+ViT patch,43,lower,44,0,0
+ViT patch,43,lower,45,1,1
+ViT patch,43,lower,46,0,0
+ViT patch,43,lower,47,1,1
+ViT patch,43,lower,48,0,0
+ViT patch,43,lower,49,1,1
+ViT patch,43,lower,50,0,0
+ViT patch,43,lower,51,1,1
+ViT patch,43,lower,52,0,0
+ViT patch,43,lower,53,1,1
+ViT patch,43,lower,54,0,0
+ViT patch,43,lower,55,1,1
+ViT patch,43,lower,56,0,0
+ViT patch,43,lower,57,1,1
+ViT patch,43,lower,58,0,0
+ViT patch,43,lower,59,1,1
+ViT patch,43,lower,60,0,0
+ViT patch,43,lower,61,1,1
+ViT patch,43,lower,62,0,0
+ViT patch,43,lower,63,1,1
+ViT patch,43,lower,64,0,0
+ViT patch,43,lower,65,1,1
+ViT patch,43,lower,66,0,0
+ViT patch,43,lower,67,1,1
+ViT patch,43,lower,68,0,0
+ViT patch,43,lower,69,1,1
+ViT patch,43,lower,70,0,0
+ViT patch,43,lower,71,1,1
+ViT patch,43,lower,72,0,0
+ViT patch,43,lower,73,1,1
+ViT patch,43,lower,74,0,0
+ViT patch,43,lower,75,1,1
+ViT patch,43,lower,76,0,0
+ViT patch,43,lower,77,1,1
+ViT patch,43,lower,78,0,0
+ViT patch,43,lower,79,1,1
+ViT patch,43,lower,80,0,0
+ViT patch,43,lower,81,1,1
+ViT patch,43,lower,82,0,0
+ViT patch,43,lower,83,1,1
+ViT patch,43,lower,84,0,0
+ViT patch,43,lower,85,1,1
+ViT patch,43,lower,86,0,0
+ViT patch,43,lower,87,1,1
+ViT patch,43,lower,88,0,0
+ViT patch,43,lower,89,1,1
+ViT patch,43,lower,90,0,0
+ViT patch,43,lower,91,1,1
+ViT patch,43,lower,92,0,0
+ViT patch,43,lower,93,1,1
+ViT patch,43,lower,94,0,0
+ViT patch,43,lower,95,1,1
+ViT patch,43,lower,96,0,0
+ViT patch,43,lower,97,1,1
+ViT patch,43,lower,98,0,0
+ViT patch,43,lower,99,1,1
+ViT patch,43,lower,100,0,0
+ViT patch,43,lower,101,1,1
+ViT patch,43,lower,102,0,0
+ViT patch,43,lower,103,1,1
+ViT patch,43,lower,104,0,0
+ViT patch,43,lower,105,1,1
+ViT patch,43,lower,106,0,0
+ViT patch,43,lower,107,1,1
+ViT patch,43,lower,108,0,0
+ViT patch,43,lower,109,1,1
+ViT patch,43,lower,110,0,0
+ViT patch,43,lower,111,1,1
+ViT patch,43,lower,112,0,0
+ViT patch,43,lower,113,1,1
+ViT patch,43,lower,114,0,0
+ViT patch,43,lower,115,1,1
+ViT patch,43,lower,116,0,0
+ViT patch,43,lower,117,1,1
+ViT patch,43,lower,118,0,0
+ViT patch,43,lower,119,1,1
+ViT patch,43,lower,120,0,0
+ViT patch,43,lower,121,1,1
+ViT patch,43,lower,122,0,0
+ViT patch,43,lower,123,1,1
+ViT patch,43,lower,124,0,0
+ViT patch,43,lower,125,1,1
+ViT patch,43,lower,126,0,0
+ViT patch,43,lower,127,1,1
+ViT patch,43,lower,128,0,0
+ViT patch,43,lower,129,1,1
+ViT patch,43,lower,130,0,0
+ViT patch,43,lower,131,1,1
+ViT patch,43,lower,132,0,0
+ViT patch,43,lower,133,1,1
+ViT patch,43,lower,134,0,0
+ViT patch,43,lower,135,1,1
+ViT patch,43,lower,136,0,0
+ViT patch,43,lower,137,1,1
+ViT patch,43,lower,138,0,0
+ViT patch,43,lower,139,1,1
+ViT patch,43,lower,140,0,0
+ViT patch,43,lower,141,1,1
+ViT patch,43,lower,142,0,0
+ViT patch,43,lower,143,1,1
+ViT patch,43,lower,144,0,0
+ViT patch,43,lower,145,1,1
+ViT patch,43,lower,146,0,0
+ViT patch,43,lower,147,1,1
+ViT patch,43,lower,148,0,0
+ViT patch,43,lower,149,1,1
+ViT patch,43,lower,150,0,0
+ViT patch,43,lower,151,1,1
+ViT patch,43,lower,152,0,0
+ViT patch,43,lower,153,1,1
+ViT patch,43,lower,154,0,0
+ViT patch,43,lower,155,1,1
+ViT patch,43,lower,156,0,0
+ViT patch,43,lower,157,1,1
+ViT patch,43,lower,158,0,0
+ViT patch,43,lower,159,1,1
+ViT patch,43,lower,160,0,0
+ViT patch,43,lower,161,1,1
+ViT patch,43,lower,162,0,0
+ViT patch,43,lower,163,1,1
+ViT patch,43,lower,164,0,0
+ViT patch,43,lower,165,1,1
+ViT patch,43,lower,166,0,0
+ViT patch,43,lower,167,1,1
+ViT patch,43,lower,168,0,0
+ViT patch,43,lower,169,1,1
+ViT patch,43,lower,170,0,0
+ViT patch,43,lower,171,1,1
+ViT patch,43,lower,172,0,0
+ViT patch,43,lower,173,1,1
+ViT patch,43,lower,174,0,0
+ViT patch,43,lower,175,1,1
+ViT patch,43,lower,176,0,0
+ViT patch,43,lower,177,1,1
+ViT patch,43,lower,178,0,0
+ViT patch,43,lower,179,1,1
+ViT patch,43,lower,180,0,0
+ViT patch,43,lower,181,1,1
+ViT patch,43,lower,182,0,0
+ViT patch,43,lower,183,1,1
+ViT patch,43,lower,184,0,0
+ViT patch,43,lower,185,1,1
+ViT patch,43,lower,186,0,0
+ViT patch,43,lower,187,1,1
+ViT patch,43,lower,188,0,0
+ViT patch,43,lower,189,1,1
+ViT patch,43,lower,190,0,0
+ViT patch,43,lower,191,1,1
+ViT patch,43,lower,192,0,0
+ViT patch,43,lower,193,1,1
+ViT patch,43,lower,194,0,0
+ViT patch,43,lower,195,1,1
+ViT patch,43,lower,196,0,0
+ViT patch,43,lower,197,1,1
+ViT patch,43,lower,198,0,0
+ViT patch,43,lower,199,1,1
+ViT patch,43,lower,200,0,0
+ViT patch,43,lower,201,1,1
+ViT patch,43,lower,202,0,0
+ViT patch,43,lower,203,1,1
+ViT patch,43,lower,204,0,0
+ViT patch,43,lower,205,1,1
+ViT patch,43,lower,206,0,0
+ViT patch,43,lower,207,1,1
+ViT patch,43,lower,208,0,0
+ViT patch,43,lower,209,1,1
+ViT patch,43,lower,210,0,0
+ViT patch,43,lower,211,1,1
+ViT patch,43,lower,212,0,0
+ViT patch,43,lower,213,1,1
+ViT patch,43,lower,214,0,0
+ViT patch,43,lower,215,1,1
+ViT patch,43,lower,216,0,0
+ViT patch,43,lower,217,1,1
+ViT patch,43,lower,218,0,0
+ViT patch,43,lower,219,1,1
+ViT patch,43,lower,220,0,0
+ViT patch,43,lower,221,1,1
+ViT patch,43,lower,222,0,0
+ViT patch,43,lower,223,1,1
+ViT patch,43,lower,224,0,0
+ViT patch,43,lower,225,1,1
+ViT patch,43,lower,226,0,0
+ViT patch,43,lower,227,1,1
+ViT patch,43,lower,228,0,0
+ViT patch,43,lower,229,1,1
+ViT patch,43,lower,230,0,0
+ViT patch,43,lower,231,1,1
+ViT patch,43,lower,232,0,0
+ViT patch,43,lower,233,1,1
+ViT patch,43,lower,234,0,0
+ViT patch,43,lower,235,1,1
+ViT patch,43,lower,236,0,0
+ViT patch,43,lower,237,1,1
+ViT patch,43,lower,238,0,0
+ViT patch,43,lower,239,1,1
+ViT patch,43,lower,240,0,0
+ViT patch,43,lower,241,1,1
+ViT patch,43,lower,242,0,0
+ViT patch,43,lower,243,1,1
+ViT patch,43,lower,244,0,0
+ViT patch,43,lower,245,1,1
+ViT patch,43,lower,246,0,0
+ViT patch,43,lower,247,1,1
+ViT patch,43,lower,248,0,0
+ViT patch,43,lower,249,1,1
+ViT patch,43,lower,250,0,0
+ViT patch,43,lower,251,1,1
+ViT patch,43,lower,252,0,0
+ViT patch,43,lower,253,1,1
+ViT patch,43,lower,254,0,0
+ViT patch,43,lower,255,1,1
+ViT patch,43,lower,256,0,0
+ViT patch,43,lower,257,1,1
+ViT patch,43,lower,258,0,0
+ViT patch,43,lower,259,1,1
+ViT patch,43,lower,260,0,0
+ViT patch,43,lower,261,1,1
+ViT patch,43,lower,262,0,0
+ViT patch,43,lower,263,1,1
+ViT patch,43,lower,264,0,0
+ViT patch,43,lower,265,1,1
+ViT patch,43,lower,266,0,0
+ViT patch,43,lower,267,1,1
+ViT patch,43,lower,268,0,0
+ViT patch,43,lower,269,1,1
+ViT patch,43,lower,270,0,0
+ViT patch,43,lower,271,1,1
+ViT patch,43,lower,272,0,0
+ViT patch,43,lower,273,1,1
+ViT patch,43,lower,274,0,0
+ViT patch,43,lower,275,1,1
+ViT patch,43,lower,276,0,0
+ViT patch,43,lower,277,1,1
+ViT patch,43,lower,278,0,0
+ViT patch,43,lower,279,1,1
+ViT patch,43,lower,280,0,0
+ViT patch,43,lower,281,1,1
+ViT patch,43,lower,282,0,0
+ViT patch,43,lower,283,1,1
+ViT patch,43,lower,284,0,0
+ViT patch,43,lower,285,1,1
+ViT patch,43,lower,286,0,0
+ViT patch,43,lower,287,1,1
+ViT patch,43,lower,288,0,0
+ViT patch,43,lower,289,1,1
+ViT patch,43,lower,290,0,0
+ViT patch,43,lower,291,1,1
+ViT patch,43,lower,292,0,0
+ViT patch,43,lower,293,1,1
+ViT patch,43,lower,294,0,0
+ViT patch,43,lower,295,1,1
+ViT patch,43,lower,296,0,0
+ViT patch,43,lower,297,1,1
+ViT patch,43,lower,298,0,0
+ViT patch,43,lower,299,1,1
+ViT patch,43,lower,300,0,0
+ViT patch,43,lower,301,1,1
+ViT patch,43,lower,302,0,0
+ViT patch,43,lower,303,1,1
+ViT patch,43,lower,304,0,0
+ViT patch,43,lower,305,1,1
+ViT patch,43,lower,306,0,0
+ViT patch,43,lower,307,1,1
+ViT patch,43,lower,308,0,0
+ViT patch,43,lower,309,1,1
+ViT patch,43,lower,310,0,0
+ViT patch,43,lower,311,1,1
+ViT patch,43,lower,312,0,0
+ViT patch,43,lower,313,1,1
+ViT patch,43,lower,314,0,0
+ViT patch,43,lower,315,1,1
+ViT patch,43,lower,316,0,0
+ViT patch,43,lower,317,1,1
+ViT patch,43,lower,318,0,0
+ViT patch,43,lower,319,1,1
+ViT patch,43,lower,320,0,0
+ViT patch,43,lower,321,1,1
+ViT patch,43,lower,322,0,0
+ViT patch,43,lower,323,1,1
+ViT patch,43,lower,324,0,0
+ViT patch,43,lower,325,1,1
+ViT patch,43,lower,326,0,0
+ViT patch,43,lower,327,1,1
+ViT patch,43,lower,328,0,0
+ViT patch,43,lower,329,1,1
+ViT patch,43,lower,330,0,0
+ViT patch,43,lower,331,1,1
+ViT patch,43,lower,332,0,0
+ViT patch,43,lower,333,1,1
+ViT patch,43,lower,334,0,0
+ViT patch,43,lower,335,1,1
+ViT patch,43,lower,336,0,0
+ViT patch,43,lower,337,1,1
+ViT patch,43,lower,338,0,0
+ViT patch,43,lower,339,1,1
+ViT patch,43,lower,340,0,0
+ViT patch,43,lower,341,1,1
+ViT patch,43,lower,342,0,0
+ViT patch,43,lower,343,1,1
+ViT patch,43,lower,344,0,0
+ViT patch,43,lower,345,1,1
+ViT patch,43,lower,346,0,0
+ViT patch,43,lower,347,1,1
+ViT patch,43,lower,348,0,0
+ViT patch,43,lower,349,1,1
+ViT patch,43,lower,350,0,0
+ViT patch,43,lower,351,1,1
+ViT patch,43,lower,352,0,0
+ViT patch,43,lower,353,1,1
+ViT patch,43,lower,354,0,0
+ViT patch,43,lower,355,1,1
+ViT patch,43,lower,356,0,0
+ViT patch,43,lower,357,1,1
+ViT patch,43,lower,358,0,0
+ViT patch,43,lower,359,1,1
+ViT patch,43,lower,360,0,0
+ViT patch,43,lower,361,1,1
+ViT patch,43,lower,362,0,0
+ViT patch,43,lower,363,1,1
+ViT patch,43,lower,364,0,0
+ViT patch,43,lower,365,1,1
+ViT patch,43,lower,366,0,0
+ViT patch,43,lower,367,1,1
+ViT patch,43,lower,368,0,0
+ViT patch,43,lower,369,1,1
+ViT patch,43,lower,370,0,0
+ViT patch,43,lower,371,1,1
+ViT patch,43,lower,372,0,0
+ViT patch,43,lower,373,1,1
+ViT patch,43,lower,374,0,0
+ViT patch,43,lower,375,1,1
+ViT patch,43,lower,376,0,0
+ViT patch,43,lower,377,1,1
+ViT patch,43,lower,378,0,0
+ViT patch,43,lower,379,1,1
+ViT patch,43,lower,380,0,0
+ViT patch,43,lower,381,1,1
+ViT patch,43,lower,382,0,0
+ViT patch,43,lower,383,1,1
+ViT patch,44,upper,0,0,0
+ViT patch,44,upper,1,1,1
+ViT patch,44,upper,2,0,0
+ViT patch,44,upper,3,1,1
+ViT patch,44,upper,4,0,0
+ViT patch,44,upper,5,1,1
+ViT patch,44,upper,6,0,0
+ViT patch,44,upper,7,1,1
+ViT patch,44,upper,8,0,0
+ViT patch,44,upper,9,1,1
+ViT patch,44,upper,10,0,0
+ViT patch,44,upper,11,1,1
+ViT patch,44,upper,12,0,0
+ViT patch,44,upper,13,1,1
+ViT patch,44,upper,14,0,0
+ViT patch,44,upper,15,1,1
+ViT patch,44,upper,16,0,0
+ViT patch,44,upper,17,1,1
+ViT patch,44,upper,18,0,0
+ViT patch,44,upper,19,1,1
+ViT patch,44,upper,20,0,0
+ViT patch,44,upper,21,1,1
+ViT patch,44,upper,22,0,0
+ViT patch,44,upper,23,1,1
+ViT patch,44,upper,24,0,0
+ViT patch,44,upper,25,1,1
+ViT patch,44,upper,26,0,0
+ViT patch,44,upper,27,1,1
+ViT patch,44,upper,28,0,0
+ViT patch,44,upper,29,1,1
+ViT patch,44,upper,30,0,0
+ViT patch,44,upper,31,1,1
+ViT patch,44,upper,32,0,0
+ViT patch,44,upper,33,1,1
+ViT patch,44,upper,34,0,0
+ViT patch,44,upper,35,1,1
+ViT patch,44,upper,36,0,0
+ViT patch,44,upper,37,1,1
+ViT patch,44,upper,38,0,0
+ViT patch,44,upper,39,1,1
+ViT patch,44,upper,40,0,0
+ViT patch,44,upper,41,1,1
+ViT patch,44,upper,42,0,0
+ViT patch,44,upper,43,1,1
+ViT patch,44,upper,44,0,0
+ViT patch,44,upper,45,1,1
+ViT patch,44,upper,46,0,0
+ViT patch,44,upper,47,1,1
+ViT patch,44,lower,0,0,0
+ViT patch,44,lower,1,1,1
+ViT patch,44,lower,2,0,0
+ViT patch,44,lower,3,1,1
+ViT patch,44,lower,4,0,0
+ViT patch,44,lower,5,1,1
+ViT patch,44,lower,6,0,0
+ViT patch,44,lower,7,1,1
+ViT patch,44,lower,8,0,0
+ViT patch,44,lower,9,1,1
+ViT patch,44,lower,10,0,0
+ViT patch,44,lower,11,1,1
+ViT patch,44,lower,12,0,0
+ViT patch,44,lower,13,1,1
+ViT patch,44,lower,14,0,0
+ViT patch,44,lower,15,1,1
+ViT patch,44,lower,16,0,0
+ViT patch,44,lower,17,1,1
+ViT patch,44,lower,18,0,0
+ViT patch,44,lower,19,1,1
+ViT patch,44,lower,20,0,0
+ViT patch,44,lower,21,1,1
+ViT patch,44,lower,22,0,0
+ViT patch,44,lower,23,1,1
+ViT patch,44,lower,24,0,0
+ViT patch,44,lower,25,1,1
+ViT patch,44,lower,26,0,0
+ViT patch,44,lower,27,1,1
+ViT patch,44,lower,28,0,0
+ViT patch,44,lower,29,1,1
+ViT patch,44,lower,30,0,0
+ViT patch,44,lower,31,1,1
+ViT patch,44,lower,32,0,0
+ViT patch,44,lower,33,1,1
+ViT patch,44,lower,34,0,0
+ViT patch,44,lower,35,1,1
+ViT patch,44,lower,36,0,0
+ViT patch,44,lower,37,1,1
+ViT patch,44,lower,38,0,0
+ViT patch,44,lower,39,1,1
+ViT patch,44,lower,40,0,0
+ViT patch,44,lower,41,1,1
+ViT patch,44,lower,42,0,0
+ViT patch,44,lower,43,1,1
+ViT patch,44,lower,44,0,0
+ViT patch,44,lower,45,1,1
+ViT patch,44,lower,46,0,0
+ViT patch,44,lower,47,1,1
+ViT patch,44,lower,48,0,0
+ViT patch,44,lower,49,1,1
+ViT patch,44,lower,50,0,0
+ViT patch,44,lower,51,1,1
+ViT patch,44,lower,52,0,0
+ViT patch,44,lower,53,1,1
+ViT patch,44,lower,54,0,0
+ViT patch,44,lower,55,1,1
+ViT patch,44,lower,56,0,0
+ViT patch,44,lower,57,1,1
+ViT patch,44,lower,58,0,0
+ViT patch,44,lower,59,1,1
+ViT patch,44,lower,60,0,0
+ViT patch,44,lower,61,1,1
+ViT patch,44,lower,62,0,0
+ViT patch,44,lower,63,1,1
+ViT patch,44,lower,64,0,0
+ViT patch,44,lower,65,1,1
+ViT patch,44,lower,66,0,0
+ViT patch,44,lower,67,1,1
+ViT patch,44,lower,68,0,0
+ViT patch,44,lower,69,1,1
+ViT patch,44,lower,70,0,0
+ViT patch,44,lower,71,1,1
+ViT patch,44,lower,72,0,0
+ViT patch,44,lower,73,1,1
+ViT patch,44,lower,74,0,0
+ViT patch,44,lower,75,1,1
+ViT patch,44,lower,76,0,0
+ViT patch,44,lower,77,1,1
+ViT patch,44,lower,78,0,0
+ViT patch,44,lower,79,1,1
+ViT patch,44,lower,80,0,0
+ViT patch,44,lower,81,1,1
+ViT patch,44,lower,82,0,0
+ViT patch,44,lower,83,1,1
+ViT patch,44,lower,84,0,0
+ViT patch,44,lower,85,1,1
+ViT patch,44,lower,86,0,0
+ViT patch,44,lower,87,1,1
+ViT patch,44,lower,88,0,0
+ViT patch,44,lower,89,1,1
+ViT patch,44,lower,90,0,0
+ViT patch,44,lower,91,1,1
+ViT patch,44,lower,92,0,0
+ViT patch,44,lower,93,1,1
+ViT patch,44,lower,94,0,0
+ViT patch,44,lower,95,1,1
+ViT patch,44,lower,96,0,0
+ViT patch,44,lower,97,1,1
+ViT patch,44,lower,98,0,0
+ViT patch,44,lower,99,1,1
+ViT patch,44,lower,100,0,0
+ViT patch,44,lower,101,1,1
+ViT patch,44,lower,102,0,0
+ViT patch,44,lower,103,1,1
+ViT patch,44,lower,104,0,0
+ViT patch,44,lower,105,1,1
+ViT patch,44,lower,106,0,0
+ViT patch,44,lower,107,1,1
+ViT patch,44,lower,108,0,0
+ViT patch,44,lower,109,1,1
+ViT patch,44,lower,110,0,0
+ViT patch,44,lower,111,1,1
+ViT patch,44,lower,112,0,0
+ViT patch,44,lower,113,1,1
+ViT patch,44,lower,114,0,0
+ViT patch,44,lower,115,1,1
+ViT patch,44,lower,116,0,0
+ViT patch,44,lower,117,1,1
+ViT patch,44,lower,118,0,0
+ViT patch,44,lower,119,1,1
+ViT patch,44,lower,120,0,0
+ViT patch,44,lower,121,1,1
+ViT patch,44,lower,122,0,0
+ViT patch,44,lower,123,1,1
+ViT patch,44,lower,124,0,0
+ViT patch,44,lower,125,1,1
+ViT patch,44,lower,126,0,0
+ViT patch,44,lower,127,1,1
+ViT patch,44,lower,128,0,0
+ViT patch,44,lower,129,1,1
+ViT patch,44,lower,130,0,0
+ViT patch,44,lower,131,1,1
+ViT patch,44,lower,132,0,0
+ViT patch,44,lower,133,1,1
+ViT patch,44,lower,134,0,0
+ViT patch,44,lower,135,1,1
+ViT patch,44,lower,136,0,0
+ViT patch,44,lower,137,1,1
+ViT patch,44,lower,138,0,0
+ViT patch,44,lower,139,1,1
+ViT patch,44,lower,140,0,0
+ViT patch,44,lower,141,1,1
+ViT patch,44,lower,142,0,0
+ViT patch,44,lower,143,1,1
+ViT patch,44,lower,144,0,0
+ViT patch,44,lower,145,1,1
+ViT patch,44,lower,146,0,0
+ViT patch,44,lower,147,1,1
+ViT patch,44,lower,148,0,0
+ViT patch,44,lower,149,1,1
+ViT patch,44,lower,150,0,0
+ViT patch,44,lower,151,1,1
+ViT patch,44,lower,152,0,0
+ViT patch,44,lower,153,1,1
+ViT patch,44,lower,154,0,0
+ViT patch,44,lower,155,1,1
+ViT patch,44,lower,156,0,0
+ViT patch,44,lower,157,1,1
+ViT patch,44,lower,158,0,0
+ViT patch,44,lower,159,1,1
+ViT patch,44,lower,160,0,0
+ViT patch,44,lower,161,1,1
+ViT patch,44,lower,162,0,0
+ViT patch,44,lower,163,1,1
+ViT patch,44,lower,164,0,0
+ViT patch,44,lower,165,1,1
+ViT patch,44,lower,166,0,0
+ViT patch,44,lower,167,1,1
+ViT patch,44,lower,168,0,0
+ViT patch,44,lower,169,1,1
+ViT patch,44,lower,170,0,0
+ViT patch,44,lower,171,1,1
+ViT patch,44,lower,172,0,0
+ViT patch,44,lower,173,1,1
+ViT patch,44,lower,174,0,0
+ViT patch,44,lower,175,1,1
+ViT patch,44,lower,176,0,0
+ViT patch,44,lower,177,1,1
+ViT patch,44,lower,178,0,0
+ViT patch,44,lower,179,1,1
+ViT patch,44,lower,180,0,0
+ViT patch,44,lower,181,1,1
+ViT patch,44,lower,182,0,0
+ViT patch,44,lower,183,1,1
+ViT patch,44,lower,184,0,0
+ViT patch,44,lower,185,1,1
+ViT patch,44,lower,186,0,0
+ViT patch,44,lower,187,1,1
+ViT patch,44,lower,188,0,0
+ViT patch,44,lower,189,1,1
+ViT patch,44,lower,190,0,0
+ViT patch,44,lower,191,1,1
+ViT patch,44,lower,192,0,0
+ViT patch,44,lower,193,1,1
+ViT patch,44,lower,194,0,0
+ViT patch,44,lower,195,1,1
+ViT patch,44,lower,196,0,0
+ViT patch,44,lower,197,1,1
+ViT patch,44,lower,198,0,0
+ViT patch,44,lower,199,1,1
+ViT patch,44,lower,200,0,0
+ViT patch,44,lower,201,1,1
+ViT patch,44,lower,202,0,0
+ViT patch,44,lower,203,1,1
+ViT patch,44,lower,204,0,0
+ViT patch,44,lower,205,1,1
+ViT patch,44,lower,206,0,0
+ViT patch,44,lower,207,1,1
+ViT patch,44,lower,208,0,0
+ViT patch,44,lower,209,1,1
+ViT patch,44,lower,210,0,0
+ViT patch,44,lower,211,1,1
+ViT patch,44,lower,212,0,0
+ViT patch,44,lower,213,1,1
+ViT patch,44,lower,214,0,0
+ViT patch,44,lower,215,1,1
+ViT patch,44,lower,216,0,0
+ViT patch,44,lower,217,1,1
+ViT patch,44,lower,218,0,0
+ViT patch,44,lower,219,1,1
+ViT patch,44,lower,220,0,0
+ViT patch,44,lower,221,1,1
+ViT patch,44,lower,222,0,0
+ViT patch,44,lower,223,1,1
+ViT patch,44,lower,224,0,0
+ViT patch,44,lower,225,1,1
+ViT patch,44,lower,226,0,0
+ViT patch,44,lower,227,1,1
+ViT patch,44,lower,228,0,0
+ViT patch,44,lower,229,1,1
+ViT patch,44,lower,230,0,0
+ViT patch,44,lower,231,1,1
+ViT patch,44,lower,232,0,0
+ViT patch,44,lower,233,1,1
+ViT patch,44,lower,234,0,0
+ViT patch,44,lower,235,1,1
+ViT patch,44,lower,236,0,0
+ViT patch,44,lower,237,1,1
+ViT patch,44,lower,238,0,0
+ViT patch,44,lower,239,1,1
+ViT patch,44,lower,240,0,0
+ViT patch,44,lower,241,1,1
+ViT patch,44,lower,242,0,0
+ViT patch,44,lower,243,1,1
+ViT patch,44,lower,244,0,0
+ViT patch,44,lower,245,1,1
+ViT patch,44,lower,246,0,0
+ViT patch,44,lower,247,1,1
+ViT patch,44,lower,248,0,0
+ViT patch,44,lower,249,1,1
+ViT patch,44,lower,250,0,0
+ViT patch,44,lower,251,1,1
+ViT patch,44,lower,252,0,0
+ViT patch,44,lower,253,1,1
+ViT patch,44,lower,254,0,0
+ViT patch,44,lower,255,1,1
+ViT patch,44,lower,256,0,0
+ViT patch,44,lower,257,1,1
+ViT patch,44,lower,258,0,0
+ViT patch,44,lower,259,1,1
+ViT patch,44,lower,260,0,0
+ViT patch,44,lower,261,1,1
+ViT patch,44,lower,262,0,0
+ViT patch,44,lower,263,1,1
+ViT patch,44,lower,264,0,0
+ViT patch,44,lower,265,1,1
+ViT patch,44,lower,266,0,0
+ViT patch,44,lower,267,1,1
+ViT patch,44,lower,268,0,0
+ViT patch,44,lower,269,1,1
+ViT patch,44,lower,270,0,0
+ViT patch,44,lower,271,1,1
+ViT patch,44,lower,272,0,0
+ViT patch,44,lower,273,1,1
+ViT patch,44,lower,274,0,0
+ViT patch,44,lower,275,1,1
+ViT patch,44,lower,276,0,0
+ViT patch,44,lower,277,1,1
+ViT patch,44,lower,278,0,0
+ViT patch,44,lower,279,1,1
+ViT patch,44,lower,280,0,0
+ViT patch,44,lower,281,1,1
+ViT patch,44,lower,282,0,0
+ViT patch,44,lower,283,1,1
+ViT patch,44,lower,284,0,0
+ViT patch,44,lower,285,1,1
+ViT patch,44,lower,286,0,0
+ViT patch,44,lower,287,1,1
+ViT patch,44,lower,288,0,0
+ViT patch,44,lower,289,1,1
+ViT patch,44,lower,290,0,0
+ViT patch,44,lower,291,1,1
+ViT patch,44,lower,292,0,0
+ViT patch,44,lower,293,1,1
+ViT patch,44,lower,294,0,0
+ViT patch,44,lower,295,1,1
+ViT patch,44,lower,296,0,0
+ViT patch,44,lower,297,1,1
+ViT patch,44,lower,298,0,0
+ViT patch,44,lower,299,1,1
+ViT patch,44,lower,300,0,0
+ViT patch,44,lower,301,1,1
+ViT patch,44,lower,302,0,0
+ViT patch,44,lower,303,1,1
+ViT patch,44,lower,304,0,0
+ViT patch,44,lower,305,1,1
+ViT patch,44,lower,306,0,0
+ViT patch,44,lower,307,1,1
+ViT patch,44,lower,308,0,0
+ViT patch,44,lower,309,1,1
+ViT patch,44,lower,310,0,0
+ViT patch,44,lower,311,1,1
+ViT patch,44,lower,312,0,0
+ViT patch,44,lower,313,1,1
+ViT patch,44,lower,314,0,0
+ViT patch,44,lower,315,1,1
+ViT patch,44,lower,316,0,0
+ViT patch,44,lower,317,1,1
+ViT patch,44,lower,318,0,0
+ViT patch,44,lower,319,1,1
+ViT patch,44,lower,320,0,0
+ViT patch,44,lower,321,1,1
+ViT patch,44,lower,322,0,0
+ViT patch,44,lower,323,1,1
+ViT patch,44,lower,324,0,0
+ViT patch,44,lower,325,1,1
+ViT patch,44,lower,326,0,0
+ViT patch,44,lower,327,1,1
+ViT patch,44,lower,328,0,0
+ViT patch,44,lower,329,1,1
+ViT patch,44,lower,330,0,0
+ViT patch,44,lower,331,1,1
+ViT patch,44,lower,332,0,0
+ViT patch,44,lower,333,1,1
+ViT patch,44,lower,334,0,0
+ViT patch,44,lower,335,1,1
+ViT patch,44,lower,336,0,0
+ViT patch,44,lower,337,1,1
+ViT patch,44,lower,338,0,0
+ViT patch,44,lower,339,1,1
+ViT patch,44,lower,340,0,0
+ViT patch,44,lower,341,1,1
+ViT patch,44,lower,342,0,0
+ViT patch,44,lower,343,1,1
+ViT patch,44,lower,344,0,0
+ViT patch,44,lower,345,1,1
+ViT patch,44,lower,346,0,0
+ViT patch,44,lower,347,1,1
+ViT patch,44,lower,348,0,0
+ViT patch,44,lower,349,1,1
+ViT patch,44,lower,350,0,0
+ViT patch,44,lower,351,1,1
+ViT patch,44,lower,352,0,0
+ViT patch,44,lower,353,1,1
+ViT patch,44,lower,354,0,0
+ViT patch,44,lower,355,1,1
+ViT patch,44,lower,356,0,0
+ViT patch,44,lower,357,1,1
+ViT patch,44,lower,358,0,0
+ViT patch,44,lower,359,1,1
+ViT patch,44,lower,360,0,0
+ViT patch,44,lower,361,1,1
+ViT patch,44,lower,362,0,0
+ViT patch,44,lower,363,1,1
+ViT patch,44,lower,364,0,0
+ViT patch,44,lower,365,1,1
+ViT patch,44,lower,366,0,0
+ViT patch,44,lower,367,1,1
+ViT patch,44,lower,368,0,0
+ViT patch,44,lower,369,1,1
+ViT patch,44,lower,370,0,0
+ViT patch,44,lower,371,1,1
+ViT patch,44,lower,372,0,0
+ViT patch,44,lower,373,1,1
+ViT patch,44,lower,374,0,0
+ViT patch,44,lower,375,1,1
+ViT patch,44,lower,376,0,0
+ViT patch,44,lower,377,1,1
+ViT patch,44,lower,378,0,0
+ViT patch,44,lower,379,1,1
+ViT patch,44,lower,380,0,0
+ViT patch,44,lower,381,1,1
+ViT patch,44,lower,382,0,0
+ViT patch,44,lower,383,1,1

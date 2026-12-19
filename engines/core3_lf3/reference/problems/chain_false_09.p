@@ -1,0 +1,11 @@
+fof(a0,axiom,(![X]:(p7(X)=>p1(f(X))))).
+fof(a1,axiom,(![X]:(p5(X)=>p9(f(X))))).
+fof(a2,axiom,(![X]:(p3(X)=>p8(f(X))))).
+fof(a3,axiom,(![X]:(p0(X)=>p5(f(X))))).
+fof(a4,axiom,(![X]:(p4(X)=>p0(f(X))))).
+fof(a5,axiom,(![X]:(p2(X)=>p3(f(X))))).
+fof(a6,axiom,(![X]:(p9(X)=>p7(f(X))))).
+fof(a7,axiom,(![X]:(p1(X)=>p6(f(X))))).
+fof(a8,axiom,(![X]:(p6(X)=>p2(f(X))))).
+fof(a9,axiom,(p4(a))).
+fof(goal,conjecture,(unrelated(a))).

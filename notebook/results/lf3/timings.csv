@@ -1,0 +1,6 @@
+job,train,queries,B1,B2,fit_s,peak_RSS_MiB,state_MiB,ms_per_query,temporal_hits,cached,origin,resumed_queries
+05-images,400,480,400,400,12.873104496999986,454.4765625,18.95421028137207,47.741173424999296,0,True,/mnt/c/Users/micha/Desktop/Machine Learning - Caianiello 2/final_project/notebook/results_lf3/cache/05-images-6e6f2da1b713c61293dc.npz,
+05-D-42,2000,480,2000,2000,439.35165929600043,1386.32421875,94.14496040344238,385.3870730395859,0,True,/mnt/c/Users/micha/Desktop/Machine Learning - Caianiello 2/final_project/notebook/results_lf3_benchmarks/cache/05-D-42-0efacbadbef173f7cb0e.npz,0.0
+05-D-43,2000,480,2000,2000,437.10043549400143,1385.27734375,94.14496040344238,379.161630587502,0,True,/mnt/c/Users/micha/Desktop/Machine Learning - Caianiello 2/final_project/notebook/results_lf3_benchmarks/cache/05-D-43-39f51fb2b7f5c7629acc.npz,0.0
+05-D-44,2000,480,2000,2000,438.3613968259997,1402.03515625,94.14495658874512,380.56887728124974,0,True,/mnt/c/Users/micha/Desktop/Machine Learning - Caianiello 2/final_project/notebook/results_lf3_benchmarks/cache/05-D-44-91124d76c8eaf9f31903.npz,0.0
+05-E-42,4000,480,4000,4000,2453.980295276,1886.17578125,188.13908576965332,989.637034129161,0,True,/mnt/c/Users/micha/Desktop/Machine Learning - Caianiello 2/final_project/notebook/results_lf3_benchmarks/cache/05-E-42-b06df1fc775e01ad345f.npz,0.0

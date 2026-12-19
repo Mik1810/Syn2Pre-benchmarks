@@ -1,0 +1,18 @@
+test,condition,metric,route,School04,current,gemma,gemma_hybrid,qwen
+10,Aggiornamento esplicito,Accuracy %,Compatibility,100.0,100.0,,,
+10,DOVE VIVE {}?,Accuracy %,Compatibility,100.0,100.0,,,
+10,Dove abita {}?,Accuracy %,Compatibility,0.0,0.0,,,
+10,Dove vive lei?,Accuracy %,Compatibility,0.0,0.0,,,
+10,Dove vive {}?,Accuracy %,Compatibility,100.0,100.0,,,
+10,In quale città vive {}?,Accuracy %,Compatibility,0.0,0.0,,,
+10,Trasferimento,Accuracy %,Compatibility,0.0,0.0,,,
+10,{} dove vive?,Accuracy %,Compatibility,0.0,0.0,,,
+10,Coreference,Accuracy %,Compatibility,0.0,0.0,37.5,62.5,100.0
+10,Correction,Accuracy %,Compatibility,0.0,0.0,100.0,0.0,100.0
+10,Exact arithmetic,Accuracy %,Compatibility,100.0,100.0,37.5,100.0,0.0
+10,Instruction following,Accuracy %,Compatibility,0.0,0.0,100.0,0.0,100.0
+10,Missing evidence,Accuracy %,Compatibility,50.0,50.0,100.0,62.5,100.0
+10,Paraphrase,Accuracy %,Compatibility,0.0,0.0,100.0,62.5,100.0
+10,Template,Accuracy %,Compatibility,100.0,100.0,100.0,100.0,100.0
+10,English total,Accuracy %,Compatibility,35.714285714285715,35.714285714285715,82.14285714285714,55.35714285714286,85.71428571428571
+10,Dialogue only,Accuracy %,Compatibility,30.0,30.0,87.5,57.49999999999999,100.0

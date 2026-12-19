@@ -1,0 +1,8 @@
+test,condition,metric,route,School04,current,CNN,MLP,SVM-RBF,1-NN
+02,full,Accuracy %,LF3,99.0,97.33333333333334,96.33,96.07,99.0,99.0
+02,left,Accuracy %,LF3,53.333333333333336,21.0,49.0,38.8,46.67,53.0
+02,right,Accuracy %,LF3,59.333333333333336,35.66666666666667,51.0,40.0,50.33,59.33
+02,checkerboard,Accuracy %,LF3,95.0,93.0,92.27,91.47,96.0,94.33
+02,Canvas -10,Accuracy %,LF3,40.0,50.0,,,,
+02,Canvas +0,Accuracy %,LF3,90.0,80.0,,,,
+02,Canvas +10,Accuracy %,LF3,50.0,60.0,,,,

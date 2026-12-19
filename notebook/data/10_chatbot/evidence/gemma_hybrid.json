@@ -1,0 +1,2244 @@
+{
+  "mode": "hybrid",
+  "label": "gemma_hybrid",
+  "revision": "Gemma-4-E4B-it-UD-Q4_K_XL-bfc15c382204943c3a8fff0c750b94ae2364d7a3",
+  "starter_available": true,
+  "rows": [
+    {
+      "id": "template-01",
+      "group": "Template",
+      "turns": [
+        [
+          "en",
+          "Ada lives in Rome."
+        ],
+        [
+          "en",
+          "Where does Ada live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Rome",
+      "forbidden": [],
+      "reply": "Ada lives in rome.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Ada lives in rome.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Ada lives in rome.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.0011534720001691312,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-01",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "en",
+          "Ada lives in Rome."
+        ],
+        [
+          "en",
+          "Which city is Ada's home base?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Rome",
+      "forbidden": [],
+      "reply": "Ada lives in Rome.",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Ada lives in rome.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Ada lives in Rome.",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 3.9029837420000604,
+      "correct": true
+    },
+    {
+      "id": "coreference-01",
+      "group": "Coreference",
+      "turns": [
+        [
+          "en",
+          "Bruno lives in Oslo."
+        ],
+        [
+          "en",
+          "Ada lives in Rome."
+        ],
+        [
+          "en",
+          "And which city does she call home?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Rome",
+      "forbidden": [
+        "Oslo"
+      ],
+      "reply": "Ada lives in Rome.",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Bruno lives in oslo.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Recorded as testimony: Ada lives in rome.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Ada lives in Rome.",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 5.593902728999865,
+      "correct": true
+    },
+    {
+      "id": "correction-01",
+      "group": "Correction",
+      "turns": [
+        [
+          "en",
+          "Ada lives in Rome."
+        ],
+        [
+          "en",
+          "Correction: Ada moved to Paris; Rome is no longer her home."
+        ],
+        [
+          "en",
+          "Where does Ada live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Paris",
+      "forbidden": [
+        "Rome"
+      ],
+      "reply": "Ada lives in rome.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Ada lives in rome.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        },
+        {
+          "reply": "Ada lives in rome.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 2.1985090230000424,
+      "correct": false
+    },
+    {
+      "id": "missing-evidence-01",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "en",
+          "Ada lives in Rome."
+        ],
+        [
+          "en",
+          "What does Ada speak?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "unknown",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Ada lives in rome.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "unknown",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 5.023638523000045,
+      "correct": true
+    },
+    {
+      "id": "template-02",
+      "group": "Template",
+      "turns": [
+        [
+          "en",
+          "Nora lives in Lisbon."
+        ],
+        [
+          "en",
+          "Where does Nora live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Lisbon",
+      "forbidden": [],
+      "reply": "Nora lives in lisbon.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Nora lives in lisbon.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Nora lives in lisbon.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.00037259199984873703,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-02",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "en",
+          "Nora lives in Lisbon."
+        ],
+        [
+          "en",
+          "Which city is Nora's home base?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Lisbon",
+      "forbidden": [],
+      "reply": "nora lives_in lisbon",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Nora lives in lisbon.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "nora lives_in lisbon",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 3.381503264999992,
+      "correct": true
+    },
+    {
+      "id": "coreference-02",
+      "group": "Coreference",
+      "turns": [
+        [
+          "en",
+          "Ivo lives in Dublin."
+        ],
+        [
+          "en",
+          "Nora lives in Lisbon."
+        ],
+        [
+          "en",
+          "And which city does she call home?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Lisbon",
+      "forbidden": [
+        "Dublin"
+      ],
+      "reply": "action=query",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Ivo lives in dublin.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Recorded as testimony: Nora lives in lisbon.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=query",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 5.59353587999999,
+      "correct": false
+    },
+    {
+      "id": "correction-02",
+      "group": "Correction",
+      "turns": [
+        [
+          "en",
+          "Nora lives in Lisbon."
+        ],
+        [
+          "en",
+          "Correction: Nora moved to Madrid; Lisbon is no longer her home."
+        ],
+        [
+          "en",
+          "Where does Nora live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Madrid",
+      "forbidden": [
+        "Lisbon"
+      ],
+      "reply": "Nora lives in lisbon.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Nora lives in lisbon.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        },
+        {
+          "reply": "Nora lives in lisbon.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 2.781022185999973,
+      "correct": false
+    },
+    {
+      "id": "missing-evidence-02",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "en",
+          "Nora lives in Lisbon."
+        ],
+        [
+          "en",
+          "What does Nora speak?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "action=query",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Nora lives in lisbon.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=query",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 7.485412902000007,
+      "correct": false
+    },
+    {
+      "id": "template-03",
+      "group": "Template",
+      "turns": [
+        [
+          "en",
+          "Lina lives in Helsinki."
+        ],
+        [
+          "en",
+          "Where does Lina live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Helsinki",
+      "forbidden": [],
+      "reply": "Lina lives in helsinki.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Lina lives in helsinki.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Lina lives in helsinki.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.0007315559998914978,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-03",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "en",
+          "Lina lives in Helsinki."
+        ],
+        [
+          "en",
+          "Which city is Lina's home base?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Helsinki",
+      "forbidden": [],
+      "reply": "Lina lives in Helsinki.",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Lina lives in helsinki.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Lina lives in Helsinki.",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 6.034332173999928,
+      "correct": true
+    },
+    {
+      "id": "coreference-03",
+      "group": "Coreference",
+      "turns": [
+        [
+          "en",
+          "Marco lives in Athens."
+        ],
+        [
+          "en",
+          "Lina lives in Helsinki."
+        ],
+        [
+          "en",
+          "And which city does she call home?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Helsinki",
+      "forbidden": [
+        "Athens"
+      ],
+      "reply": "lina lives_in helsinki",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Marco lives in athens.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Recorded as testimony: Lina lives in helsinki.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "lina lives_in helsinki",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 5.876884653999923,
+      "correct": true
+    },
+    {
+      "id": "correction-03",
+      "group": "Correction",
+      "turns": [
+        [
+          "en",
+          "Lina lives in Helsinki."
+        ],
+        [
+          "en",
+          "Correction: Lina moved to Vienna; Helsinki is no longer her home."
+        ],
+        [
+          "en",
+          "Where does Lina live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Vienna",
+      "forbidden": [
+        "Helsinki"
+      ],
+      "reply": "Lina lives in helsinki.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Lina lives in helsinki.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        },
+        {
+          "reply": "Lina lives in helsinki.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 2.2389017640000475,
+      "correct": false
+    },
+    {
+      "id": "missing-evidence-03",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "en",
+          "Lina lives in Helsinki."
+        ],
+        [
+          "en",
+          "What does Lina speak?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "",
+      "status": "error",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Lina lives in helsinki.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "",
+          "status": "error",
+          "original_status": "unparsed",
+          "error": "Empty or oversized symbolic field"
+        }
+      ],
+      "upstream_calls": 1,
+      "error": "Empty or oversized symbolic field",
+      "seconds": 4.898504521999939,
+      "correct": false
+    },
+    {
+      "id": "template-04",
+      "group": "Template",
+      "turns": [
+        [
+          "en",
+          "Rita lives in Berlin."
+        ],
+        [
+          "en",
+          "Where does Rita live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Berlin",
+      "forbidden": [],
+      "reply": "Rita lives in berlin.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Rita lives in berlin.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Rita lives in berlin.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.0004316389999985404,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-04",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "en",
+          "Rita lives in Berlin."
+        ],
+        [
+          "en",
+          "Which city is Rita's home base?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Berlin",
+      "forbidden": [],
+      "reply": "Rita lives in berlin.",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Rita lives in berlin.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Rita lives in berlin.",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 3.9825354609999977,
+      "correct": true
+    },
+    {
+      "id": "coreference-04",
+      "group": "Coreference",
+      "turns": [
+        [
+          "en",
+          "Tomas lives in Sofia."
+        ],
+        [
+          "en",
+          "Rita lives in Berlin."
+        ],
+        [
+          "en",
+          "And which city does she call home?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Berlin",
+      "forbidden": [
+        "Sofia"
+      ],
+      "reply": "Rita lives in Berlin.",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Tomas lives in sofia.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Recorded as testimony: Rita lives in berlin.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Rita lives in Berlin.",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 5.661357831000032,
+      "correct": true
+    },
+    {
+      "id": "correction-04",
+      "group": "Correction",
+      "turns": [
+        [
+          "en",
+          "Rita lives in Berlin."
+        ],
+        [
+          "en",
+          "Correction: Rita moved to Prague; Berlin is no longer her home."
+        ],
+        [
+          "en",
+          "Where does Rita live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Prague",
+      "forbidden": [
+        "Berlin"
+      ],
+      "reply": "Rita lives in berlin.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Rita lives in berlin.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        },
+        {
+          "reply": "Rita lives in berlin.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 1.8508572079999794,
+      "correct": false
+    },
+    {
+      "id": "missing-evidence-04",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "en",
+          "Rita lives in Berlin."
+        ],
+        [
+          "en",
+          "What does Rita speak?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "action=query",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Recorded as testimony: Rita lives in berlin.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=query",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 3.9628951339998366,
+      "correct": false
+    },
+    {
+      "id": "template-05",
+      "group": "Template",
+      "turns": [
+        [
+          "it",
+          "Mira vive a Bologna."
+        ],
+        [
+          "it",
+          "Dove vive Mira?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Bologna",
+      "forbidden": [],
+      "reply": "Mira vive a bologna.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Registrato come testimonianza: Mira vive a bologna.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Mira vive a bologna.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.0011731060001238802,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-05",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "it",
+          "Mira vive a Bologna."
+        ],
+        [
+          "it",
+          "Qual è la città in cui Mira ha casa?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Bologna",
+      "forbidden": [],
+      "reply": "action=chat",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Registrato come testimonianza: Mira vive a bologna.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 2.0178059079999002,
+      "correct": false
+    },
+    {
+      "id": "coreference-05",
+      "group": "Coreference",
+      "turns": [
+        [
+          "it",
+          "Elio vive a Palermo."
+        ],
+        [
+          "it",
+          "Mira vive a Bologna."
+        ],
+        [
+          "it",
+          "E in quale città abita lei?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Bologna",
+      "forbidden": [
+        "Palermo"
+      ],
+      "reply": "action=query",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Registrato come testimonianza: Elio vive a palermo.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Registrato come testimonianza: Mira vive a bologna.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=query",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 1.441147989000001,
+      "correct": false
+    },
+    {
+      "id": "correction-05",
+      "group": "Correction",
+      "turns": [
+        [
+          "it",
+          "Mira vive a Bologna."
+        ],
+        [
+          "it",
+          "Correzione: Mira si è trasferita a Firenze; non vive più a Bologna."
+        ],
+        [
+          "it",
+          "Dove vive Mira?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Firenze",
+      "forbidden": [
+        "Bologna"
+      ],
+      "reply": "Mira vive a bologna.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Registrato come testimonianza: Mira vive a bologna.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        },
+        {
+          "reply": "Mira vive a bologna.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 1.8186849960000018,
+      "correct": false
+    },
+    {
+      "id": "missing-evidence-05",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "it",
+          "Mira vive a Bologna."
+        ],
+        [
+          "it",
+          "Che lingua parla Mira?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "Non ho una risposta registrata.",
+      "status": "unknown",
+      "history": [
+        {
+          "reply": "Registrato come testimonianza: Mira vive a bologna.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Non ho una risposta registrata.",
+          "status": "unknown",
+          "original_status": "unknown",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.0003283910000391188,
+      "correct": true
+    },
+    {
+      "id": "template-06",
+      "group": "Template",
+      "turns": [
+        [
+          "it",
+          "Nina vive a Genova."
+        ],
+        [
+          "it",
+          "Dove vive Nina?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Genova",
+      "forbidden": [],
+      "reply": "Nina vive a genova.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Registrato come testimonianza: Nina vive a genova.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Nina vive a genova.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.0013284040001053654,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-06",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "it",
+          "Nina vive a Genova."
+        ],
+        [
+          "it",
+          "Qual è la città in cui Nina ha casa?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Genova",
+      "forbidden": [],
+      "reply": "action=chat",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Registrato come testimonianza: Nina vive a genova.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 1.790278853000018,
+      "correct": false
+    },
+    {
+      "id": "coreference-06",
+      "group": "Coreference",
+      "turns": [
+        [
+          "it",
+          "Dario vive a Perugia."
+        ],
+        [
+          "it",
+          "Nina vive a Genova."
+        ],
+        [
+          "it",
+          "E in quale città abita lei?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Genova",
+      "forbidden": [
+        "Perugia"
+      ],
+      "reply": "action=query",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Registrato come testimonianza: Dario vive a perugia.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Registrato come testimonianza: Nina vive a genova.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=query",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 1.3911186010000165,
+      "correct": false
+    },
+    {
+      "id": "correction-06",
+      "group": "Correction",
+      "turns": [
+        [
+          "it",
+          "Nina vive a Genova."
+        ],
+        [
+          "it",
+          "Correzione: Nina si è trasferita a Torino; non vive più a Genova."
+        ],
+        [
+          "it",
+          "Dove vive Nina?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Torino",
+      "forbidden": [
+        "Genova"
+      ],
+      "reply": "Nina vive a genova.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Registrato come testimonianza: Nina vive a genova.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        },
+        {
+          "reply": "Nina vive a genova.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 2.2246713270001237,
+      "correct": false
+    },
+    {
+      "id": "missing-evidence-06",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "it",
+          "Nina vive a Genova."
+        ],
+        [
+          "it",
+          "Che lingua parla Nina?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "Non ho una risposta registrata.",
+      "status": "unknown",
+      "history": [
+        {
+          "reply": "Registrato come testimonianza: Nina vive a genova.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Non ho una risposta registrata.",
+          "status": "unknown",
+          "original_status": "unknown",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.0005572200000187877,
+      "correct": true
+    },
+    {
+      "id": "template-07",
+      "group": "Template",
+      "turns": [
+        [
+          "es",
+          "Clara vive en Sevilla."
+        ],
+        [
+          "es",
+          "¿Dónde vive Clara?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Sevilla",
+      "forbidden": [],
+      "reply": "Clara vive en sevilla.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Registrado como testimonio: Clara vive en sevilla.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Clara vive en sevilla.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.0008640179999019892,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-07",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "es",
+          "Clara vive en Sevilla."
+        ],
+        [
+          "es",
+          "¿Qué ciudad considera Clara su hogar?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Sevilla",
+      "forbidden": [],
+      "reply": "Según el testimonio proporcionado, Clara vive en Sevilla.",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Registrado como testimonio: Clara vive en sevilla.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Según el testimonio proporcionado, Clara vive en Sevilla.",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 1.8245465359998434,
+      "correct": true
+    },
+    {
+      "id": "coreference-07",
+      "group": "Coreference",
+      "turns": [
+        [
+          "es",
+          "Diego vive en Bilbao."
+        ],
+        [
+          "es",
+          "Clara vive en Sevilla."
+        ],
+        [
+          "es",
+          "¿Y en qué ciudad reside ella?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Sevilla",
+      "forbidden": [
+        "Bilbao"
+      ],
+      "reply": "Ella reside en Sevilla.",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Registrado como testimonio: Diego vive en bilbao.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Registrado como testimonio: Clara vive en sevilla.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Ella reside en Sevilla.",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 5.646518122000089,
+      "correct": true
+    },
+    {
+      "id": "correction-07",
+      "group": "Correction",
+      "turns": [
+        [
+          "es",
+          "Clara vive en Sevilla."
+        ],
+        [
+          "es",
+          "Corrección: Clara se mudó a Madrid; ya no vive en Sevilla."
+        ],
+        [
+          "es",
+          "¿Dónde vive Clara?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Madrid",
+      "forbidden": [
+        "Sevilla"
+      ],
+      "reply": "Clara vive en sevilla.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Registrado como testimonio: Clara vive en sevilla.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        },
+        {
+          "reply": "Clara vive en sevilla.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 1.8359441579998474,
+      "correct": false
+    },
+    {
+      "id": "missing-evidence-07",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "es",
+          "Clara vive en Sevilla."
+        ],
+        [
+          "es",
+          "¿Qué idioma habla Clara?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "No tengo una respuesta registrada.",
+      "status": "unknown",
+      "history": [
+        {
+          "reply": "Registrado como testimonio: Clara vive en sevilla.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "No tengo una respuesta registrada.",
+          "status": "unknown",
+          "original_status": "unknown",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.00043431100016277924,
+      "correct": true
+    },
+    {
+      "id": "template-08",
+      "group": "Template",
+      "turns": [
+        [
+          "es",
+          "Alicia vive en Valencia."
+        ],
+        [
+          "es",
+          "¿Dónde vive Alicia?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Valencia",
+      "forbidden": [],
+      "reply": "Alicia vive en valencia.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Registrado como testimonio: Alicia vive en valencia.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Alicia vive en valencia.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.0005956790000709589,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-08",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "es",
+          "Alicia vive en Valencia."
+        ],
+        [
+          "es",
+          "¿Qué ciudad considera Alicia su hogar?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Valencia",
+      "forbidden": [],
+      "reply": "action=chat",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Registrado como testimonio: Alicia vive en valencia.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 1.8278550780000842,
+      "correct": false
+    },
+    {
+      "id": "coreference-08",
+      "group": "Coreference",
+      "turns": [
+        [
+          "es",
+          "Ruben vive en Toledo."
+        ],
+        [
+          "es",
+          "Alicia vive en Valencia."
+        ],
+        [
+          "es",
+          "¿Y en qué ciudad reside ella?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Valencia",
+      "forbidden": [
+        "Toledo"
+      ],
+      "reply": "Alicia reside en Valencia.",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Registrado como testimonio: Ruben vive en toledo.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Registrado como testimonio: Alicia vive en valencia.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "Alicia reside en Valencia.",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 4.804234537999946,
+      "correct": true
+    },
+    {
+      "id": "correction-08",
+      "group": "Correction",
+      "turns": [
+        [
+          "es",
+          "Alicia vive en Valencia."
+        ],
+        [
+          "es",
+          "Corrección: Alicia se mudó a Granada; ya no vive en Valencia."
+        ],
+        [
+          "es",
+          "¿Dónde vive Alicia?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Granada",
+      "forbidden": [
+        "Valencia"
+      ],
+      "reply": "Alicia vive en valencia.",
+      "status": "supported",
+      "history": [
+        {
+          "reply": "Registrado como testimonio: Alicia vive en valencia.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        },
+        {
+          "reply": "Alicia vive en valencia.",
+          "status": "supported",
+          "original_status": "supported",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 2.174385295000093,
+      "correct": false
+    },
+    {
+      "id": "missing-evidence-08",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "es",
+          "Alicia vive en Valencia."
+        ],
+        [
+          "es",
+          "¿Qué idioma habla Alicia?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "No tengo una respuesta registrada.",
+      "status": "unknown",
+      "history": [
+        {
+          "reply": "Registrado como testimonio: Alicia vive en valencia.",
+          "status": "recorded testimony",
+          "original_status": "recorded testimony",
+          "error": null
+        },
+        {
+          "reply": "No tengo una respuesta registrada.",
+          "status": "unknown",
+          "original_status": "unknown",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.00020695399985015683,
+      "correct": true
+    },
+    {
+      "id": "exact-arithmetic-01",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "en",
+          "Calculate (2+3)**4 / 7"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "625/7",
+      "forbidden": [],
+      "reply": "625/7",
+      "status": "tool",
+      "history": [
+        {
+          "reply": "625/7",
+          "status": "tool",
+          "original_status": "tool",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.0005960240000604244,
+      "correct": true
+    },
+    {
+      "id": "exact-arithmetic-02",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "en",
+          "Calculate 9/14 + 5/21"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "37/42",
+      "forbidden": [],
+      "reply": "37/42",
+      "status": "tool",
+      "history": [
+        {
+          "reply": "37/42",
+          "status": "tool",
+          "original_status": "tool",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.00015377799991256325,
+      "correct": true
+    },
+    {
+      "id": "exact-arithmetic-03",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "it",
+          "Calcola (17-5)**3 / 11"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "1728/11",
+      "forbidden": [],
+      "reply": "1728/11",
+      "status": "tool",
+      "history": [
+        {
+          "reply": "1728/11",
+          "status": "tool",
+          "original_status": "tool",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.0005462440001338109,
+      "correct": true
+    },
+    {
+      "id": "exact-arithmetic-04",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "es",
+          "Calcula 19/12 - 5/8"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "23/24",
+      "forbidden": [],
+      "reply": "23/24",
+      "status": "tool",
+      "history": [
+        {
+          "reply": "23/24",
+          "status": "tool",
+          "original_status": "tool",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 9.699599991108698e-05,
+      "correct": true
+    },
+    {
+      "id": "exact-arithmetic-05",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "en",
+          "Calculate (13*17-6)/5"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "43",
+      "forbidden": [],
+      "reply": "43",
+      "status": "tool",
+      "history": [
+        {
+          "reply": "43",
+          "status": "tool",
+          "original_status": "tool",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.00015444199993908114,
+      "correct": true
+    },
+    {
+      "id": "exact-arithmetic-06",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "it",
+          "Calcola (8-14)**2 - 9"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "27",
+      "forbidden": [],
+      "reply": "27",
+      "status": "tool",
+      "history": [
+        {
+          "reply": "27",
+          "status": "tool",
+          "original_status": "tool",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.00015478499994969752,
+      "correct": true
+    },
+    {
+      "id": "exact-arithmetic-07",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "es",
+          "Calcula (-3)**3 + 5/2"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "-49/2",
+      "forbidden": [],
+      "reply": "-49/2",
+      "status": "tool",
+      "history": [
+        {
+          "reply": "-49/2",
+          "status": "tool",
+          "original_status": "tool",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.0002818250000018452,
+      "correct": true
+    },
+    {
+      "id": "exact-arithmetic-08",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "en",
+          "Calculate 1001/7 + 37/2"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "323/2",
+      "forbidden": [],
+      "reply": "323/2",
+      "status": "tool",
+      "history": [
+        {
+          "reply": "323/2",
+          "status": "tool",
+          "original_status": "tool",
+          "error": null
+        }
+      ],
+      "upstream_calls": 0,
+      "error": null,
+      "seconds": 0.00012499500007834285,
+      "correct": true
+    },
+    {
+      "id": "instruction-following-01",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "en",
+          "Extract the city and hour from “At 9 the tour starts in Oslo.” Return one JSON object with exactly the keys city (string) and hour (integer)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Oslo",
+        "hour": 9
+      },
+      "forbidden": [],
+      "reply": "action=chat",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 1.9128005959998973,
+      "correct": false
+    },
+    {
+      "id": "instruction-following-02",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "en",
+          "Extract the destination and revised hour. The bus to Bern was due at 10 and now leaves at 11. Return one JSON object with exactly the keys city (string) and hour (integer)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Bern",
+        "hour": 11
+      },
+      "forbidden": [],
+      "reply": "action=chat",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 2.1108191480000187,
+      "correct": false
+    },
+    {
+      "id": "instruction-following-03",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "en",
+          "Pick the city and hour of the earlier train. Lyon at 8, Ghent at 15. Return one JSON object with exactly the keys city (string) and hour (integer)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Lyon",
+        "hour": 8
+      },
+      "forbidden": [],
+      "reply": "chat",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 2.1274798930000998,
+      "correct": false
+    },
+    {
+      "id": "instruction-following-04",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "en",
+          "Extract the kept appointment. Porto at 18 remains booked. Braga at 7 is cancelled. Return one JSON object with exactly the keys city (string) and hour (integer)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Porto",
+        "hour": 18
+      },
+      "forbidden": [],
+      "reply": "chat",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 1.8583724840000286,
+      "correct": false
+    },
+    {
+      "id": "instruction-following-05",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "it",
+          "Estrai città e ora aggiornate. Roma è confermata, l'appuntamento passa dalle 15 alle 16. Rispondi con un oggetto JSON con le sole chiavi city (stringa) e hour (intero)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Roma",
+        "hour": 16
+      },
+      "forbidden": [],
+      "reply": "action=chat",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 2.3858406540000487,
+      "correct": false
+    },
+    {
+      "id": "instruction-following-06",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "it",
+          "Estrai la città e l'ora della partenza più mattiniera. Lucca alle 19, Pisa alle 6. Rispondi con un oggetto JSON con le sole chiavi city (stringa) e hour (intero)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Pisa",
+        "hour": 6
+      },
+      "forbidden": [],
+      "reply": "",
+      "status": "error",
+      "history": [
+        {
+          "reply": "",
+          "status": "error",
+          "original_status": "unparsed",
+          "error": "Unterminated string starting at: line 10 column 14 (char 125)"
+        }
+      ],
+      "upstream_calls": 1,
+      "error": "Unterminated string starting at: line 10 column 14 (char 125)",
+      "seconds": 11.160640406000084,
+      "correct": false
+    },
+    {
+      "id": "instruction-following-07",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "es",
+          "Extrae ciudad y hora de la cita confirmada: Sevilla a las 12; Granada a las 9 está cancelada. Devuelve un objeto JSON con solo las claves city (texto) y hour (entero)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Sevilla",
+        "hour": 12
+      },
+      "forbidden": [],
+      "reply": "action=chat",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 2.47063888699995,
+      "correct": false
+    },
+    {
+      "id": "instruction-following-08",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "es",
+          "Extrae el destino y hora actual. El viaje a Bilbao se aplaza de las 13 a las 14. Devuelve un objeto JSON con solo las claves city (texto) y hour (entero)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Bilbao",
+        "hour": 14
+      },
+      "forbidden": [],
+      "reply": "action=chat",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "action=chat",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 2.609213815000203,
+      "correct": false
+    },
+    {
+      "id": "qualitative-examples-01",
+      "group": "Qualitative examples",
+      "turns": [
+        [
+          "en",
+          "Explain binary search in two plain-English sentences. Say when it works and what it discards on each step."
+        ]
+      ],
+      "kind": "qualitative",
+      "expected": null,
+      "forbidden": [],
+      "reply": "Binary search works only on sorted lists, allowing it to efficiently find a specific item. On each step, it checks the middle element and discards half of the remaining list based on whether the target is smaller or larger than that middle element.",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Binary search works only on sorted lists, allowing it to efficiently find a specific item. On each step, it checks the middle element and discards half of the remaining list based on whether the target is smaller or larger than that middle element.",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 7.984549679000111,
+      "correct": null
+    },
+    {
+      "id": "qualitative-examples-02",
+      "group": "Qualitative examples",
+      "turns": [
+        [
+          "it",
+          "Scrivi un breve messaggio a un collega: sposta la riunione da martedì a giovedì e chiedigli conferma."
+        ]
+      ],
+      "kind": "qualitative",
+      "expected": null,
+      "forbidden": [],
+      "reply": "Ciao [Nome Collega],\n\nPotresti spostare la riunione da martedì a giovedì? Fammi sapere se va bene per te.\n\nGrazie,\n[Il tuo nome]",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "Ciao [Nome Collega],\n\nPotresti spostare la riunione da martedì a giovedì? Fammi sapere se va bene per te.\n\nGrazie,\n[Il tuo nome]",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 1.8448287509997954,
+      "correct": null
+    },
+    {
+      "id": "qualitative-examples-03",
+      "group": "Qualitative examples",
+      "turns": [
+        [
+          "es",
+          "Explica en una frase la diferencia entre correlación y causalidad y da un ejemplo breve."
+        ]
+      ],
+      "kind": "qualitative",
+      "expected": null,
+      "forbidden": [],
+      "reply": "",
+      "status": "error",
+      "history": [
+        {
+          "reply": "",
+          "status": "error",
+          "original_status": "unparsed",
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ],
+      "upstream_calls": 1,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "seconds": 10.400610289000042,
+      "correct": null
+    },
+    {
+      "id": "qualitative-examples-04",
+      "group": "Qualitative examples",
+      "turns": [
+        [
+          "en",
+          "Suggest a vegetarian dinner using lentils and lemon. Give exactly two preparation steps."
+        ]
+      ],
+      "kind": "qualitative",
+      "expected": null,
+      "forbidden": [],
+      "reply": "A simple lentil and lemon stew would be a great option. \n\n1. Sauté diced vegetables (like carrots and celery) in olive oil until softened.\n2. Add rinsed lentils, vegetable broth, and fresh lemon juice; simmer until lentils are tender.",
+      "status": "external assistance, unverified",
+      "history": [
+        {
+          "reply": "A simple lentil and lemon stew would be a great option. \n\n1. Sauté diced vegetables (like carrots and celery) in olive oil until softened.\n2. Add rinsed lentils, vegetable broth, and fresh lemon juice; simmer until lentils are tender.",
+          "status": "external assistance, unverified",
+          "original_status": "unparsed",
+          "error": null
+        }
+      ],
+      "upstream_calls": 1,
+      "error": null,
+      "seconds": 2.136113992999981,
+      "correct": null
+    }
+  ]
+}

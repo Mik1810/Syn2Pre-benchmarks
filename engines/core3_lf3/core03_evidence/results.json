@@ -1,0 +1,249 @@
+{
+  "school_jobs": [
+    [
+      "classification",
+      "completed"
+    ],
+    [
+      "iris",
+      "completed"
+    ],
+    [
+      "xor",
+      "completed"
+    ],
+    [
+      "regression",
+      "completed"
+    ],
+    [
+      "sequence",
+      "completed"
+    ],
+    [
+      "recurrence",
+      "completed"
+    ],
+    [
+      "transition",
+      "completed"
+    ],
+    [
+      "digits",
+      "completed"
+    ],
+    [
+      "composition",
+      "completed"
+    ]
+  ],
+  "school_metrics": {
+    "iris": [
+      {
+        "command": ":test school/experiments/data/iris_validation.csv header=true",
+        "accuracy": 0.9666666666666667,
+        "rmse": null
+      },
+      {
+        "command": ":test school/experiments/data/iris_test.csv header=true",
+        "accuracy": 0.9666666666666667,
+        "rmse": null
+      }
+    ],
+    "digits": [
+      {
+        "command": ":test school/experiments/data/digits_validation.csv header=true",
+        "accuracy": 0.965,
+        "rmse": null
+      },
+      {
+        "command": ":test school/experiments/data/digits_test.csv header=true",
+        "accuracy": 0.96,
+        "rmse": null
+      },
+      {
+        "command": ":test school/experiments/data/digits_test_masked.csv header=true",
+        "accuracy": 0.9333333333333333,
+        "rmse": null
+      }
+    ],
+    "regression": [
+      {
+        "command": ":test school/experiments/data/sine_test.csv header=true",
+        "accuracy": null,
+        "rmse": 0.2321997535793369
+      }
+    ]
+  },
+  "lecture": {
+    "wine_accuracy": 0.9705882352941176,
+    "mixed_completed": [
+      "a",
+      "x",
+      "b",
+      33.0,
+      4.1,
+      8.21145586307311,
+      "z",
+      3.0,
+      "C"
+    ],
+    "numeric_sequence_rmse": 0.05773355538231435,
+    "symbolic_streams": [
+      [
+        "iid",
+        0.1761006289308176
+      ],
+      [
+        "periodic",
+        1.0
+      ],
+      [
+        "markov",
+        0.8679245283018868
+      ]
+    ],
+    "regression_rmse": 0.2321997535793369,
+    "regions": [
+      {
+        "name": "Within train range",
+        "n": 20,
+        "rmse": 0.012742517578256724
+      },
+      {
+        "name": "Outside train range",
+        "n": 2,
+        "rmse": 0.769064538022025
+      }
+    ]
+  },
+  "actuality": {
+    "runs": [
+      {
+        "seed": 0,
+        "cases": 298,
+        "live_accuracy": 0.9429530201342282,
+        "independent_accuracy": 0.41946308724832215,
+        "temporal_coverage": 1.0,
+        "live_logloss": 0.23694473812996913,
+        "independent_logloss": 0.8355331170102189,
+        "temporal_objects": 8
+      },
+      {
+        "seed": 1,
+        "cases": 298,
+        "live_accuracy": 0.9295302013422819,
+        "independent_accuracy": 0.5369127516778524,
+        "temporal_coverage": 1.0,
+        "live_logloss": 0.26194760461654065,
+        "independent_logloss": 0.6923561453634686,
+        "temporal_objects": 8
+      },
+      {
+        "seed": 2,
+        "cases": 298,
+        "live_accuracy": 0.912751677852349,
+        "independent_accuracy": 0.47651006711409394,
+        "temporal_coverage": 1.0,
+        "live_logloss": 0.3028621769596496,
+        "independent_logloss": 0.6988719463998495,
+        "temporal_objects": 8
+      }
+    ],
+    "mean": {
+      "live_accuracy": 0.9284116331096198,
+      "independent_accuracy": 0.4776286353467561,
+      "temporal_coverage": 1.0,
+      "live_logloss": 0.2672515065687198,
+      "independent_logloss": 0.7422537362578456
+    },
+    "checks": {
+      "checkpoint": true,
+      "probe_nonmutation": true,
+      "context_reset_preserves_edges": true,
+      "b2_marginal_equals_b1": true,
+      "independent_records_no_temporal_edges": true,
+      "frozen_live_input_advances": true
+    }
+  },
+  "inherited_verification": {
+    "legacy_semantics": {
+      "quotient_and_assimilation_cases": 18,
+      "local_exact_cases": 100,
+      "void": true,
+      "contradiction": true,
+      "bidirectional": true,
+      "regulatory_choice": true,
+      "checkpoint_pending_feedback": true,
+      "raw_paths": 5,
+      "quotient_witnesses": 4,
+      "assimilation_max_error": 6.111107175854613e-10
+    },
+    "legacy structural, grid and pending-feedback checks": true,
+    "legacy_composition_correct": 48,
+    "legacy 12 composition trials": true,
+    "legacy_development": {
+      "program": [
+        "invented",
+        "A"
+      ],
+      "correct": 2,
+      "test": 2,
+      "examined": 12
+    },
+    "legacy developmental curriculum": true,
+    "newborn acquired B1 and B2": true,
+    "categorical expansion retains prior connections": true,
+    "hard exact compatibility and contradiction": true,
+    "both psi fields evolve": true,
+    "temperature invariant graded execution": true,
+    "B2 causally changes B1 activation": true,
+    "changed B1 actuality acts back on B2": true,
+    "B2 erasure equals passive B1 for fixed acquired B1": true,
+    "frozen queries preserve both acquired states": true,
+    "raw_wine": {
+      "coupled_accuracy": 0.9705882352941176,
+      "passive_accuracy": 0.9705882352941176,
+      "erased_accuracy": 0.9705882352941176,
+      "mean_b1_feedback_l1": 0.16599189494002137,
+      "max_b1_feedback_l1": 0.6020146067450225,
+      "mean_b2_reentry_l1": 0.00018285375186210848,
+      "B1": 110,
+      "B2": 32,
+      "passive_acquisition_and_inference_accuracy": 0.9705882352941176,
+      "acquired_psi1_max_difference": 0.0145864946286472
+    },
+    "B2 changes acquisition, not only inference": true,
+    "unit_change_max_activation_difference": 2.1094237467877974e-15,
+    "unit change invariance": true,
+    "checkpoint restores identical graded activation and B2 state": true,
+    "reverse transports both learned maps": true,
+    "unclamped": {
+      "coupled_trace_l1": [
+        1.973092180796114,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "difference_from_passive": 0.3854255125346678
+    },
+    "unclamped internal alternation depends on B2": true,
+    "uncommitted internal probe preserves state": true,
+    "committed actuality persists": true,
+    "adaptive quotient explicitly marked legacy": true
+  },
+  "long_runs_completed": 2,
+  "long_runs_requested": 5,
+  "long_run_log": "{'seed': 0, 'cases': 1598, 'live_accuracy': 0.9242803504380476, 'independent_accuracy': 0.4762202753441802, 'temporal_coverage': 1.0, 'live_logloss': np.float64(0.2690930556067424), 'independent_logloss': np.float64(0.6956178303684278), 'temporal_objects': 8}\n{'seed': 1, 'cases': 1598, 'live_accuracy': 0.918648310387985, 'independent_accuracy': 0.4549436795994994, 'temporal_coverage': 1.0, 'live_logloss': np.float64(0.283406739511949), 'independent_logloss': np.float64(0.7006582394189701), 'temporal_objects': 8}\n",
+  "limitations": [
+    "Two-instruction entry points; inherited arithmetic not eliminated",
+    "Independent benchmark probes do not advance live actuality",
+    "Sparse exact temporal B2 family, not yet unified graded B2 plasticity",
+    "Inherited window order, numerical two-cycle budget and competitive scale",
+    "Long run stopped by execution limit; short suite completed"
+  ]
+}

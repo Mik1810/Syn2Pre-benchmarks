@@ -1,0 +1,9 @@
+test,condition,metric,route,School04,current,Transformer
+11,First all,Accuracy %,Compatibility,7.671673819742489,7.671673819742489,10.46137339055794
+11,First available,Accuracy %,Compatibility,79.00552486187846,79.00552486187846,21.54696132596685
+11,First absent,Accuracy %,Compatibility,0.0,0.0,9.269162210338681
+11,First all,chrF,Compatibility,39.24141811718309,39.24141811718309,45.74
+11,Chat all,Accuracy %,Compatibility,0.0,0.0,10.46137339055794
+11,Chat available,Accuracy %,Compatibility,0.0,0.0,21.54696132596685
+11,Chat absent,Accuracy %,Compatibility,0.0,0.0,9.269162210338681
+11,Chat all,chrF,Compatibility,0.04450988070237607,0.04450988070237607,45.74

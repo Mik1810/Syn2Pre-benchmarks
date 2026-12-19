@@ -1,0 +1,576 @@
+{
+  "lecture": {
+    "legacy": {
+      "1": {
+        "accuracy": 0.9705882352941176,
+        "validation": [
+          {
+            "T": 0.1,
+            "value": 0.9117647058823529
+          },
+          {
+            "T": 0.3,
+            "value": 0.9117647058823529
+          },
+          {
+            "T": 1.0,
+            "value": 0.9411764705882353
+          },
+          {
+            "T": 3.0,
+            "value": 0.9411764705882353
+          }
+        ],
+        "selected": {
+          "T": 1.0,
+          "value": 0.9411764705882353
+        },
+        "seconds": 0.09300148599868407
+      },
+      "2": {
+        "completed": [
+          "a",
+          "x",
+          "b",
+          33.0,
+          4.1,
+          8.227039631031605,
+          "z",
+          3.0,
+          "C"
+        ],
+        "entropy": 4.469991070228931,
+        "seconds": 0.042738996000480256
+      },
+      "3": {
+        "real_rmse": 0.05653082447269833,
+        "real_validation": [
+          {
+            "T": 0.001,
+            "value": 0.06093073552550607
+          },
+          {
+            "T": 0.01,
+            "value": 0.0590593639799548
+          },
+          {
+            "T": 0.1,
+            "value": 0.1730423324266657
+          }
+        ],
+        "streams": [
+          {
+            "name": "iid",
+            "accuracy": 0.1761006289308176,
+            "h": 1
+          },
+          {
+            "name": "periodic",
+            "accuracy": 1.0,
+            "h": 2
+          },
+          {
+            "name": "markov",
+            "accuracy": 0.8679245283018868,
+            "h": 1
+          }
+        ],
+        "seconds": 0.8339504119994672
+      },
+      "4": {
+        "rmse": 0.23165393310528953,
+        "regions": [
+          {
+            "name": "Within train range",
+            "n": 20,
+            "rmse": 0.004499391350797474
+          },
+          {
+            "name": "Outside train range",
+            "n": 2,
+            "rmse": 0.7681774187838205
+          }
+        ],
+        "validation": [
+          {
+            "T": 0.01,
+            "value": 0.0046730095931491016
+          },
+          {
+            "T": 0.1,
+            "value": 0.03210215225444633
+          },
+          {
+            "T": 1.0,
+            "value": 0.25120127459176006
+          }
+        ],
+        "branches_mean": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03920930699860037
+      }
+    },
+    "dyad": {
+      "1": {
+        "accuracy": 0.9705882352941176,
+        "validation": [
+          {
+            "T": 0.1,
+            "value": 0.9411764705882353
+          },
+          {
+            "T": 0.3,
+            "value": 0.9411764705882353
+          },
+          {
+            "T": 1.0,
+            "value": 0.9411764705882353
+          },
+          {
+            "T": 3.0,
+            "value": 0.9411764705882353
+          }
+        ],
+        "selected": {
+          "T": 0.1,
+          "value": 0.9411764705882353
+        },
+        "seconds": 0.636628545998974,
+        "B1": 110,
+        "B2": 32,
+        "events": 110,
+        "psi1_spread": 0.002193606134911655,
+        "psi2_spread": 0.7426336270783316
+      },
+      "2": {
+        "completed": [
+          "a",
+          "x",
+          "b",
+          33.0,
+          4.1,
+          8.159134312656267,
+          "z",
+          3.0,
+          "C"
+        ],
+        "entropy": 4.608158967622243,
+        "seconds": 0.2783863759996166,
+        "B1": 72,
+        "B2": 32,
+        "events": 72,
+        "psi1_spread": 0.0023207440463122882,
+        "psi2_spread": 0.9770608552285015
+      },
+      "3": {
+        "real_rmse": 0.24328690326336486,
+        "real_validation": [
+          {
+            "T": 0.001,
+            "value": 0.24688738427463275
+          },
+          {
+            "T": 0.01,
+            "value": 0.24688738427463275
+          },
+          {
+            "T": 0.1,
+            "value": 0.24688738427463275
+          }
+        ],
+        "streams": [
+          {
+            "name": "iid",
+            "accuracy": 0.1761006289308176,
+            "h": 1
+          },
+          {
+            "name": "periodic",
+            "accuracy": 1.0,
+            "h": 2
+          },
+          {
+            "name": "markov",
+            "accuracy": 0.8679245283018868,
+            "h": 1
+          }
+        ],
+        "seconds": 10.89378911699896,
+        "B1": 297,
+        "B2": 32,
+        "events": 297,
+        "psi1_spread": 0.0056123852898891545,
+        "psi2_spread": 0.6024644851471075
+      },
+      "4": {
+        "rmse": 0.4243161085967558,
+        "regions": [
+          {
+            "name": "Within train range",
+            "n": 20,
+            "rmse": 0.3923092301201576
+          },
+          {
+            "name": "Outside train range",
+            "n": 2,
+            "rmse": 0.6643947921130364
+          }
+        ],
+        "validation": [
+          {
+            "T": 0.01,
+            "value": 0.3912918104860492
+          },
+          {
+            "T": 0.1,
+            "value": 0.3912918104860492
+          },
+          {
+            "T": 1.0,
+            "value": 0.3912918104860492
+          }
+        ],
+        "branches_mean": [
+          0.0,
+          -0.24662478546847222
+        ],
+        "seconds": 0.25568870000097377,
+        "B1": 21,
+        "B2": 19,
+        "events": 21,
+        "psi1_spread": 0.00891542679881188,
+        "psi2_spread": 1.0384739791153303
+      }
+    }
+  },
+  "verification": {
+    "legacy_semantics": {
+      "quotient_and_assimilation_cases": 18,
+      "local_exact_cases": 100,
+      "void": true,
+      "contradiction": true,
+      "bidirectional": true,
+      "regulatory_choice": true,
+      "checkpoint_pending_feedback": true,
+      "raw_paths": 5,
+      "quotient_witnesses": 4,
+      "assimilation_max_error": 6.111107175854613e-10
+    },
+    "legacy structural, grid and pending-feedback checks": true,
+    "legacy_composition_correct": 48,
+    "legacy 12 composition trials": true,
+    "legacy_development": {
+      "program": [
+        "invented",
+        "A"
+      ],
+      "correct": 2,
+      "test": 2,
+      "examined": 12
+    },
+    "legacy developmental curriculum": true,
+    "newborn acquired B1 and B2": true,
+    "categorical expansion retains prior connections": true,
+    "hard exact compatibility and contradiction": true,
+    "both psi fields evolve": true,
+    "temperature invariant graded execution": true,
+    "B2 causally changes B1 activation": true,
+    "changed B1 actuality acts back on B2": true,
+    "B2 erasure equals passive B1 for fixed acquired B1": true,
+    "frozen queries preserve both acquired states": true,
+    "raw_wine": {
+      "coupled_accuracy": 0.9705882352941176,
+      "passive_accuracy": 0.9705882352941176,
+      "erased_accuracy": 0.9705882352941176,
+      "mean_b1_feedback_l1": 0.20018852488522185,
+      "max_b1_feedback_l1": 0.37485688292110786,
+      "mean_b2_reentry_l1": 0.00028655428868585154,
+      "B1": 110,
+      "B2": 32,
+      "passive_acquisition_and_inference_accuracy": 0.9705882352941176,
+      "acquired_psi1_max_difference": 0.007805371599660887
+    },
+    "B2 changes acquisition, not only inference": true,
+    "unit_change_max_activation_difference": 1.2212453270876722e-15,
+    "unit change invariance": true,
+    "checkpoint restores identical graded activation and B2 state": true,
+    "reverse transports both learned maps": true,
+    "unclamped": {
+      "coupled_trace_l1": [
+        1.495313854839844,
+        1.0814353963110174e-06,
+        6.270380915884832e-12,
+        4.683753385137379e-17,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "difference_from_passive": 0.20879812462227457
+    },
+    "unclamped internal alternation depends on B2": true,
+    "uncommitted internal probe preserves state": true,
+    "committed actuality persists": true,
+    "adaptive quotient explicitly marked legacy": true
+  },
+  "school_batch": {
+    "legacy": {
+      "jobs": [
+        {
+          "id": "classification",
+          "status": "completed",
+          "seconds": 0.017054,
+          "tests": []
+        },
+        {
+          "id": "iris",
+          "status": "completed",
+          "seconds": 0.04203,
+          "tests": [
+            {
+              "command": ":test school/experiments/data/iris_validation.csv header=true",
+              "cases": 30,
+              "accuracy": 0.9666666666666667,
+              "rmse_on_covered": null,
+              "categorical_covered": 30,
+              "numeric_covered": 0
+            },
+            {
+              "command": ":test school/experiments/data/iris_test.csv header=true",
+              "cases": 30,
+              "accuracy": 0.9666666666666667,
+              "rmse_on_covered": null,
+              "categorical_covered": 30,
+              "numeric_covered": 0
+            }
+          ]
+        },
+        {
+          "id": "xor",
+          "status": "completed",
+          "seconds": 0.025265,
+          "tests": []
+        },
+        {
+          "id": "regression",
+          "status": "completed",
+          "seconds": 0.016417,
+          "tests": [
+            {
+              "command": ":test school/experiments/data/sine_test.csv header=true",
+              "cases": 22,
+              "accuracy": null,
+              "rmse_on_covered": 0.23571615750257993,
+              "categorical_covered": 0,
+              "numeric_covered": 22
+            }
+          ]
+        },
+        {
+          "id": "sequence",
+          "status": "completed",
+          "seconds": 0.016935,
+          "tests": []
+        },
+        {
+          "id": "recurrence",
+          "status": "completed",
+          "seconds": 0.075856,
+          "tests": [
+            {
+              "command": ":test school/experiments/data/recurrence_test.txt episodes=true",
+              "cases": 250,
+              "accuracy": 1.0,
+              "rmse_on_covered": null,
+              "categorical_covered": 250,
+              "numeric_covered": 0
+            }
+          ]
+        },
+        {
+          "id": "transition",
+          "status": "completed",
+          "seconds": 0.008738,
+          "tests": []
+        },
+        {
+          "id": "digits",
+          "status": "completed",
+          "seconds": 0.810059,
+          "tests": [
+            {
+              "command": ":test school/experiments/data/digits_validation.csv header=true",
+              "cases": 200,
+              "accuracy": 0.985,
+              "rmse_on_covered": null,
+              "categorical_covered": 200,
+              "numeric_covered": 0
+            },
+            {
+              "command": ":test school/experiments/data/digits_test.csv header=true",
+              "cases": 300,
+              "accuracy": 0.9733333333333334,
+              "rmse_on_covered": null,
+              "categorical_covered": 300,
+              "numeric_covered": 0
+            },
+            {
+              "command": ":test school/experiments/data/digits_test_masked.csv header=true",
+              "cases": 300,
+              "accuracy": 0.9433333333333334,
+              "rmse_on_covered": null,
+              "categorical_covered": 300,
+              "numeric_covered": 0
+            }
+          ]
+        },
+        {
+          "id": "composition",
+          "status": "completed",
+          "seconds": 0.005549,
+          "tests": []
+        }
+      ],
+      "source_sha256_at_execution": {
+        "synpre/core.py": "f5f9526c2d62cb1f44f3a2a9778ab2aef56c0a253a2296638781d564fce3194b",
+        "synpre/coupled.py": "80ea64e7a702db60c5907b56ecc41ca6d57794b549d9cd6779534291a28b345c",
+        "synpre/primitives.py": "fb23b4074830c522d1971f9cc69545e903ee146e1456346d312c808588d8fcb5",
+        "synpre/os.py": "5a4b1404e6e49a790c7cedce6e35b502f748eff7ad66653c7c1dcea2a6bbfdf8",
+        "observations.py": "8d6b4364a0da424828fd30a9ad002a0a87f091f6bc4a7fc8cdce94f587ce6d9c",
+        "unified_lab.py": "fe7ffe35c1e68b9fc905a3220e2af13b91ca19d3e2d37262037d9f572fe03ea4",
+        "syn2lab.py": "1bb1cb19aa28b84352afc221f49fc535f86e5c73864ef217ae04b9afe3936370"
+      }
+    },
+    "dyad": {
+      "jobs": [
+        {
+          "id": "classification",
+          "status": "completed",
+          "seconds": 0.023254,
+          "tests": []
+        },
+        {
+          "id": "iris",
+          "status": "completed",
+          "seconds": 0.326691,
+          "tests": [
+            {
+              "command": ":test school/experiments/data/iris_validation.csv header=true",
+              "cases": 30,
+              "accuracy": 0.8333333333333334,
+              "rmse_on_covered": null,
+              "categorical_covered": 30,
+              "numeric_covered": 0
+            },
+            {
+              "command": ":test school/experiments/data/iris_test.csv header=true",
+              "cases": 30,
+              "accuracy": 0.7666666666666667,
+              "rmse_on_covered": null,
+              "categorical_covered": 30,
+              "numeric_covered": 0
+            }
+          ]
+        },
+        {
+          "id": "xor",
+          "status": "completed",
+          "seconds": 0.014215,
+          "tests": []
+        },
+        {
+          "id": "regression",
+          "status": "completed",
+          "seconds": 0.075861,
+          "tests": [
+            {
+              "command": ":test school/experiments/data/sine_test.csv header=true",
+              "cases": 22,
+              "accuracy": null,
+              "rmse_on_covered": 0.4243161085967558,
+              "categorical_covered": 0,
+              "numeric_covered": 22
+            }
+          ]
+        },
+        {
+          "id": "sequence",
+          "status": "completed",
+          "seconds": 0.025725,
+          "tests": []
+        },
+        {
+          "id": "recurrence",
+          "status": "completed",
+          "seconds": 0.396658,
+          "tests": [
+            {
+              "command": ":test school/experiments/data/recurrence_test.txt episodes=true",
+              "cases": 250,
+              "accuracy": 1.0,
+              "rmse_on_covered": null,
+              "categorical_covered": 250,
+              "numeric_covered": 0
+            }
+          ]
+        },
+        {
+          "id": "transition",
+          "status": "completed",
+          "seconds": 0.015605,
+          "tests": []
+        },
+        {
+          "id": "digits",
+          "status": "completed",
+          "seconds": 7.735854,
+          "tests": [
+            {
+              "command": ":test school/experiments/data/digits_validation.csv header=true",
+              "cases": 200,
+              "accuracy": 0.97,
+              "rmse_on_covered": null,
+              "categorical_covered": 200,
+              "numeric_covered": 0
+            },
+            {
+              "command": ":test school/experiments/data/digits_test.csv header=true",
+              "cases": 300,
+              "accuracy": 0.9566666666666667,
+              "rmse_on_covered": null,
+              "categorical_covered": 300,
+              "numeric_covered": 0
+            },
+            {
+              "command": ":test school/experiments/data/digits_test_masked.csv header=true",
+              "cases": 300,
+              "accuracy": 0.92,
+              "rmse_on_covered": null,
+              "categorical_covered": 300,
+              "numeric_covered": 0
+            }
+          ]
+        },
+        {
+          "id": "composition",
+          "status": "completed",
+          "seconds": 0.00724,
+          "tests": []
+        }
+      ],
+      "source_sha256_at_execution": {
+        "synpre/core.py": "f5f9526c2d62cb1f44f3a2a9778ab2aef56c0a253a2296638781d564fce3194b",
+        "synpre/primitives.py": "fb23b4074830c522d1971f9cc69545e903ee146e1456346d312c808588d8fcb5",
+        "synpre/os.py": "5a4b1404e6e49a790c7cedce6e35b502f748eff7ad66653c7c1dcea2a6bbfdf8",
+        "observations.py": "a9ddb2c10b90ced2d4a05e344991cd10485bfb8828123bd1f9fcf7994d358fbe",
+        "unified_lab.py": "fe7ffe35c1e68b9fc905a3220e2af13b91ca19d3e2d37262037d9f572fe03ea4",
+        "syn2lab.py": "1bb1cb19aa28b84352afc221f49fc535f86e5c73864ef217ae04b9afe3936370"
+      }
+    }
+  },
+  "legacy_interface": "PASS: all original School 04 behavioural assertions in legacy mode; archived reference hash checked in place of branch hash",
+  "http": "PASS: native School HTTP and lecture HTTP round trip; JS syntax checked, no browser screenshot recaptured",
+  "note": "The graded dyad path is temperature-independent. Legacy T entries in lecture output are compatibility commands, not selected hyperparameters of the dyad. Symbolic hard and structural compatibility paths do not exercise the new graded dyad."
+}

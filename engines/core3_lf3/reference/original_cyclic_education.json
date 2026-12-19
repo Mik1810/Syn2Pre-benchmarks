@@ -1,0 +1,8 @@
+{
+  "inputs": ["L", "R", "P"],
+  "operations": ["union", "intersection", "difference"],
+  "max_size": 5,
+  "question": "Construct a clause representing existential elimination of a shared Boolean coordinate from the conjunction of two clauses with opposite designated occurrences.",
+  "cycle": ["generate compositions", "realize on examples", "measure residual", "quotient by observed behavior", "select via bipolar core", "reify or continue"],
+  "scope": "finite clause sets; opposite designated pivots, neither premise tautological; exact semantic examples"
+}

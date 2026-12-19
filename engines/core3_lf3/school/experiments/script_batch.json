@@ -1,0 +1,38 @@
+[
+  {
+    "id": "classification",
+    "script": "school/experiments/records/classification.syn"
+  },
+  {
+    "id": "iris",
+    "script": "school/experiments/records/iris.syn"
+  },
+  {
+    "id": "xor",
+    "script": "school/experiments/records/xor.syn"
+  },
+  {
+    "id": "regression",
+    "script": "school/experiments/records/regression.syn"
+  },
+  {
+    "id": "sequence",
+    "script": "school/experiments/records/sequence.syn"
+  },
+  {
+    "id": "recurrence",
+    "script": "school/experiments/records/recurrence.syn"
+  },
+  {
+    "id": "transition",
+    "script": "school/experiments/records/transition.syn"
+  },
+  {
+    "id": "digits",
+    "script": "school/experiments/records/digits.syn"
+  },
+  {
+    "id": "composition",
+    "script": "school/experiments/records/composition.syn"
+  }
+]

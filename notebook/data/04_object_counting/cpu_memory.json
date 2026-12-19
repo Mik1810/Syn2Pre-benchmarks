@@ -1,0 +1,66 @@
+[
+  {
+    "model_bytes": 194420,
+    "baseline_KiB": 203756,
+    "peak_KiB": 334220,
+    "extra_MiB": 127.40625,
+    "disk_bytes": 203401,
+    "key": "04/64_5_42",
+    "model": "CNN",
+    "correct": 239
+  },
+  {
+    "model_bytes": 117984000,
+    "baseline_KiB": 203252,
+    "peak_KiB": 352520,
+    "extra_MiB": 145.76953125,
+    "disk_bytes": 117984756,
+    "key": "04/64_5_42",
+    "model": "1-NN",
+    "correct": 63
+  },
+  {
+    "model_bytes": 118032000,
+    "baseline_KiB": 203336,
+    "peak_KiB": 804680,
+    "extra_MiB": 587.25,
+    "disk_bytes": 305119518,
+    "key": "04/64_5_42",
+    "model": "Syn²Pre",
+    "correct": 63,
+    "instruction_sha256": "4592259e2cfe92084434b11c78f9856ad62a9fe028c74644f61e8e95c93e674f",
+    "file_format": "School 04 :save JSON"
+  },
+  {
+    "model_bytes": 194420,
+    "baseline_KiB": 203268,
+    "peak_KiB": 249656,
+    "extra_MiB": 45.30078125,
+    "disk_bytes": 203401,
+    "key": "04/base_42",
+    "model": "CNN",
+    "correct": 399
+  },
+  {
+    "model_bytes": 29510400,
+    "baseline_KiB": 203264,
+    "peak_KiB": 249236,
+    "extra_MiB": 44.89453125,
+    "disk_bytes": 29511156,
+    "key": "04/base_42",
+    "model": "1-NN",
+    "correct": 178
+  },
+  {
+    "model_bytes": 29558400,
+    "baseline_KiB": 203464,
+    "peak_KiB": 359832,
+    "extra_MiB": 152.703125,
+    "disk_bytes": 76529457,
+    "key": "04/base_42",
+    "model": "Syn²Pre",
+    "correct": 177,
+    "instruction_sha256": "b4c3bc1b3cba7aab524e64401460317ec0619bb9b731315d35a383570c31822f",
+    "file_format": "School 04 :save JSON"
+  }
+]

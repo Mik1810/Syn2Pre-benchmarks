@@ -1,0 +1,4 @@
+test,condition,metric,route,School04,current,1-NN,Logistic regression
+13,100,Accuracy %,LF3,93.75,89.0625,87.5,90.625
+13,1000,Accuracy %,LF3,93.75,90.625,87.5,98.4375
+13,10000,Accuracy %,LF3,93.75,81.25,81.25,98.4375

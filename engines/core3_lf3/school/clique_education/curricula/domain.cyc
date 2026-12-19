@@ -1,0 +1,12 @@
+# A clique's permissible extension set is intersected with N(v).
+# Branch into exclusion and inclusion, exhaustively and disjointly.
+branch.begin * pack split_kind v event branch.record
+branch.record * push proof event - branch.remove
+branch.remove * difference pending v rest branch.exclude
+branch.exclude * pack current rest exclude branch.push0
+branch.push0 * push frontier exclude - branch.include
+branch.include * union current v enlarged branch.lookup
+branch.lookup * lookup relation v neighbors branch.intersect
+branch.intersect * intersect rest neighbors reduced branch.state
+branch.state * pack enlarged reduced include branch.push1
+branch.push1 * push frontier include - search.fetch

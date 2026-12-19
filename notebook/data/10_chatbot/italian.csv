@@ -1,0 +1,97 @@
+template,fact,update,question,expected,reply,status,correct
+Dove vive {}?,Marta vive a Pisa.,,Dove vive Marta?,Pisa,Marta vive a pisa.,supported,True
+DOVE VIVE {}?,Marta vive a Pisa.,,DOVE VIVE Marta?,Pisa,Marta vive a pisa.,supported,True
+Dove abita {}?,Marta vive a Pisa.,,Dove abita Marta?,Pisa,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+In quale città vive {}?,Marta vive a Pisa.,,In quale città vive Marta?,Pisa,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Dove vive lei?,Marta vive a Pisa.,,Dove vive lei?,Pisa,Non ho una risposta registrata.,unknown,False
+{} dove vive?,Marta vive a Pisa.,,Marta dove vive?,Pisa,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Trasferimento,Marta vive a Pisa.,Marta si è trasferita da Pisa a Parma.,Dove vive Marta?,Parma,Marta vive a pisa.,supported,False
+Aggiornamento esplicito,Marta vive a Pisa.,retract + teach,Dove vive Marta?,Parma,Marta vive a parma.,supported,True
+Dove vive {}?,Giulia vive a Parma.,,Dove vive Giulia?,Parma,Giulia vive a parma.,supported,True
+DOVE VIVE {}?,Giulia vive a Parma.,,DOVE VIVE Giulia?,Parma,Giulia vive a parma.,supported,True
+Dove abita {}?,Giulia vive a Parma.,,Dove abita Giulia?,Parma,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+In quale città vive {}?,Giulia vive a Parma.,,In quale città vive Giulia?,Parma,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Dove vive lei?,Giulia vive a Parma.,,Dove vive lei?,Parma,Non ho una risposta registrata.,unknown,False
+{} dove vive?,Giulia vive a Parma.,,Giulia dove vive?,Parma,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Trasferimento,Giulia vive a Parma.,Giulia si è trasferita da Parma a Lecce.,Dove vive Giulia?,Lecce,Giulia vive a parma.,supported,False
+Aggiornamento esplicito,Giulia vive a Parma.,retract + teach,Dove vive Giulia?,Lecce,Giulia vive a lecce.,supported,True
+Dove vive {}?,Paola vive a Lecce.,,Dove vive Paola?,Lecce,Paola vive a lecce.,supported,True
+DOVE VIVE {}?,Paola vive a Lecce.,,DOVE VIVE Paola?,Lecce,Paola vive a lecce.,supported,True
+Dove abita {}?,Paola vive a Lecce.,,Dove abita Paola?,Lecce,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+In quale città vive {}?,Paola vive a Lecce.,,In quale città vive Paola?,Lecce,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Dove vive lei?,Paola vive a Lecce.,,Dove vive lei?,Lecce,Non ho una risposta registrata.,unknown,False
+{} dove vive?,Paola vive a Lecce.,,Paola dove vive?,Lecce,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Trasferimento,Paola vive a Lecce.,Paola si è trasferita da Lecce a Bari.,Dove vive Paola?,Bari,Paola vive a lecce.,supported,False
+Aggiornamento esplicito,Paola vive a Lecce.,retract + teach,Dove vive Paola?,Bari,Paola vive a bari.,supported,True
+Dove vive {}?,Elena vive a Bari.,,Dove vive Elena?,Bari,Elena vive a bari.,supported,True
+DOVE VIVE {}?,Elena vive a Bari.,,DOVE VIVE Elena?,Bari,Elena vive a bari.,supported,True
+Dove abita {}?,Elena vive a Bari.,,Dove abita Elena?,Bari,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+In quale città vive {}?,Elena vive a Bari.,,In quale città vive Elena?,Bari,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Dove vive lei?,Elena vive a Bari.,,Dove vive lei?,Bari,Non ho una risposta registrata.,unknown,False
+{} dove vive?,Elena vive a Bari.,,Elena dove vive?,Bari,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Trasferimento,Elena vive a Bari.,Elena si è trasferita da Bari a Torino.,Dove vive Elena?,Torino,Elena vive a bari.,supported,False
+Aggiornamento esplicito,Elena vive a Bari.,retract + teach,Dove vive Elena?,Torino,Elena vive a torino.,supported,True
+Dove vive {}?,Sofia vive a Torino.,,Dove vive Sofia?,Torino,Sofia vive a torino.,supported,True
+DOVE VIVE {}?,Sofia vive a Torino.,,DOVE VIVE Sofia?,Torino,Sofia vive a torino.,supported,True
+Dove abita {}?,Sofia vive a Torino.,,Dove abita Sofia?,Torino,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+In quale città vive {}?,Sofia vive a Torino.,,In quale città vive Sofia?,Torino,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Dove vive lei?,Sofia vive a Torino.,,Dove vive lei?,Torino,Non ho una risposta registrata.,unknown,False
+{} dove vive?,Sofia vive a Torino.,,Sofia dove vive?,Torino,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Trasferimento,Sofia vive a Torino.,Sofia si è trasferita da Torino a Milano.,Dove vive Sofia?,Milano,Sofia vive a torino.,supported,False
+Aggiornamento esplicito,Sofia vive a Torino.,retract + teach,Dove vive Sofia?,Milano,Sofia vive a Milano.,supported,True
+Dove vive {}?,Chiara vive a Milano.,,Dove vive Chiara?,Milano,Chiara vive a Milano.,supported,True
+DOVE VIVE {}?,Chiara vive a Milano.,,DOVE VIVE Chiara?,Milano,Chiara vive a Milano.,supported,True
+Dove abita {}?,Chiara vive a Milano.,,Dove abita Chiara?,Milano,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+In quale città vive {}?,Chiara vive a Milano.,,In quale città vive Chiara?,Milano,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Dove vive lei?,Chiara vive a Milano.,,Dove vive lei?,Milano,Non ho una risposta registrata.,unknown,False
+{} dove vive?,Chiara vive a Milano.,,Chiara dove vive?,Milano,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Trasferimento,Chiara vive a Milano.,Chiara si è trasferita da Milano a Napoli.,Dove vive Chiara?,Napoli,Chiara vive a Milano.,supported,False
+Aggiornamento esplicito,Chiara vive a Milano.,retract + teach,Dove vive Chiara?,Napoli,Chiara vive a Napoli.,supported,True
+Dove vive {}?,Alice vive a Napoli.,,Dove vive Alice?,Napoli,Alice vive a Napoli.,supported,True
+DOVE VIVE {}?,Alice vive a Napoli.,,DOVE VIVE Alice?,Napoli,Alice vive a Napoli.,supported,True
+Dove abita {}?,Alice vive a Napoli.,,Dove abita Alice?,Napoli,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+In quale città vive {}?,Alice vive a Napoli.,,In quale città vive Alice?,Napoli,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Dove vive lei?,Alice vive a Napoli.,,Dove vive lei?,Napoli,Non ho una risposta registrata.,unknown,False
+{} dove vive?,Alice vive a Napoli.,,Alice dove vive?,Napoli,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Trasferimento,Alice vive a Napoli.,Alice si è trasferita da Napoli a Verona.,Dove vive Alice?,Verona,Alice vive a Napoli.,supported,False
+Aggiornamento esplicito,Alice vive a Napoli.,retract + teach,Dove vive Alice?,Verona,Alice vive a verona.,supported,True
+Dove vive {}?,Laura vive a Verona.,,Dove vive Laura?,Verona,Laura vive a verona.,supported,True
+DOVE VIVE {}?,Laura vive a Verona.,,DOVE VIVE Laura?,Verona,Laura vive a verona.,supported,True
+Dove abita {}?,Laura vive a Verona.,,Dove abita Laura?,Verona,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+In quale città vive {}?,Laura vive a Verona.,,In quale città vive Laura?,Verona,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Dove vive lei?,Laura vive a Verona.,,Dove vive lei?,Verona,Non ho una risposta registrata.,unknown,False
+{} dove vive?,Laura vive a Verona.,,Laura dove vive?,Verona,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Trasferimento,Laura vive a Verona.,Laura si è trasferita da Verona a Trento.,Dove vive Laura?,Trento,Laura vive a verona.,supported,False
+Aggiornamento esplicito,Laura vive a Verona.,retract + teach,Dove vive Laura?,Trento,Laura vive a trento.,supported,True
+Dove vive {}?,Viola vive a Trento.,,Dove vive Viola?,Trento,Viola vive a trento.,supported,True
+DOVE VIVE {}?,Viola vive a Trento.,,DOVE VIVE Viola?,Trento,Viola vive a trento.,supported,True
+Dove abita {}?,Viola vive a Trento.,,Dove abita Viola?,Trento,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+In quale città vive {}?,Viola vive a Trento.,,In quale città vive Viola?,Trento,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Dove vive lei?,Viola vive a Trento.,,Dove vive lei?,Trento,Non ho una risposta registrata.,unknown,False
+{} dove vive?,Viola vive a Trento.,,Viola dove vive?,Trento,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Trasferimento,Viola vive a Trento.,Viola si è trasferita da Trento a Modena.,Dove vive Viola?,Modena,Viola vive a trento.,supported,False
+Aggiornamento esplicito,Viola vive a Trento.,retract + teach,Dove vive Viola?,Modena,Viola vive a modena.,supported,True
+Dove vive {}?,Sara vive a Modena.,,Dove vive Sara?,Modena,Sara vive a modena.,supported,True
+DOVE VIVE {}?,Sara vive a Modena.,,DOVE VIVE Sara?,Modena,Sara vive a modena.,supported,True
+Dove abita {}?,Sara vive a Modena.,,Dove abita Sara?,Modena,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+In quale città vive {}?,Sara vive a Modena.,,In quale città vive Sara?,Modena,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Dove vive lei?,Sara vive a Modena.,,Dove vive lei?,Modena,Non ho una risposta registrata.,unknown,False
+{} dove vive?,Sara vive a Modena.,,Sara dove vive?,Modena,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Trasferimento,Sara vive a Modena.,Sara si è trasferita da Modena a Siena.,Dove vive Sara?,Siena,Sara vive a modena.,supported,False
+Aggiornamento esplicito,Sara vive a Modena.,retract + teach,Dove vive Sara?,Siena,Sara vive a siena.,supported,True
+Dove vive {}?,Carla vive a Siena.,,Dove vive Carla?,Siena,Carla vive a siena.,supported,True
+DOVE VIVE {}?,Carla vive a Siena.,,DOVE VIVE Carla?,Siena,Carla vive a siena.,supported,True
+Dove abita {}?,Carla vive a Siena.,,Dove abita Carla?,Siena,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+In quale città vive {}?,Carla vive a Siena.,,In quale città vive Carla?,Siena,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Dove vive lei?,Carla vive a Siena.,,Dove vive lei?,Siena,Non ho una risposta registrata.,unknown,False
+{} dove vive?,Carla vive a Siena.,,Carla dove vive?,Siena,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Trasferimento,Carla vive a Siena.,Carla si è trasferita da Siena a Lucca.,Dove vive Carla?,Lucca,Carla vive a siena.,supported,False
+Aggiornamento esplicito,Carla vive a Siena.,retract + teach,Dove vive Carla?,Lucca,Carla vive a lucca.,supported,True
+Dove vive {}?,Anna vive a Lucca.,,Dove vive Anna?,Lucca,Anna vive a lucca.,supported,True
+DOVE VIVE {}?,Anna vive a Lucca.,,DOVE VIVE Anna?,Lucca,Anna vive a lucca.,supported,True
+Dove abita {}?,Anna vive a Lucca.,,Dove abita Anna?,Lucca,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+In quale città vive {}?,Anna vive a Lucca.,,In quale città vive Anna?,Lucca,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Dove vive lei?,Anna vive a Lucca.,,Dove vive lei?,Lucca,Non ho una risposta registrata.,unknown,False
+{} dove vive?,Anna vive a Lucca.,,Anna dove vive?,Lucca,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False
+Trasferimento,Anna vive a Lucca.,Anna si è trasferita da Lucca a Pisa.,Dove vive Anna?,Pisa,Anna vive a lucca.,supported,False
+Aggiornamento esplicito,Anna vive a Lucca.,retract + teach,Dove vive Anna?,Pisa,Anna vive a pisa.,supported,True

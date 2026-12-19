@@ -1,0 +1,7 @@
+:new
+:relation mixed s,s,s,r,r,r,s,r s
+:learn
+:read lecture/data/mixed_train.csv header=true
+:freeze
+:inference temperature=0.1
+a x ? 33 4.1 ? ? 3 ?

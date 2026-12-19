@@ -1,0 +1,2401 @@
+scenario,split,model,seed,budget_s,item,label,prediction
+pet_breed_holdout,seen,SynPre soft,,,0,1,1
+pet_breed_holdout,seen,SynPre soft,,,1,1,0
+pet_breed_holdout,seen,SynPre soft,,,2,1,0
+pet_breed_holdout,seen,SynPre soft,,,3,0,0
+pet_breed_holdout,seen,SynPre soft,,,4,0,0
+pet_breed_holdout,seen,SynPre soft,,,5,1,1
+pet_breed_holdout,seen,SynPre soft,,,6,0,0
+pet_breed_holdout,seen,SynPre soft,,,7,1,1
+pet_breed_holdout,seen,SynPre soft,,,8,0,1
+pet_breed_holdout,seen,SynPre soft,,,9,1,1
+pet_breed_holdout,seen,SynPre soft,,,10,1,1
+pet_breed_holdout,seen,SynPre soft,,,11,0,1
+pet_breed_holdout,seen,SynPre soft,,,12,1,0
+pet_breed_holdout,seen,SynPre soft,,,13,1,1
+pet_breed_holdout,seen,SynPre soft,,,14,0,1
+pet_breed_holdout,seen,SynPre soft,,,15,0,0
+pet_breed_holdout,seen,SynPre soft,,,16,0,1
+pet_breed_holdout,seen,SynPre soft,,,17,1,1
+pet_breed_holdout,seen,SynPre soft,,,18,1,1
+pet_breed_holdout,seen,SynPre soft,,,19,1,1
+pet_breed_holdout,seen,SynPre soft,,,20,0,1
+pet_breed_holdout,seen,SynPre soft,,,21,0,1
+pet_breed_holdout,seen,SynPre soft,,,22,0,1
+pet_breed_holdout,seen,SynPre soft,,,23,1,0
+pet_breed_holdout,seen,SynPre soft,,,24,1,0
+pet_breed_holdout,seen,SynPre soft,,,25,0,0
+pet_breed_holdout,seen,SynPre soft,,,26,0,1
+pet_breed_holdout,seen,SynPre soft,,,27,0,1
+pet_breed_holdout,seen,SynPre soft,,,28,0,1
+pet_breed_holdout,seen,SynPre soft,,,29,1,1
+pet_breed_holdout,seen,SynPre soft,,,30,1,1
+pet_breed_holdout,seen,SynPre soft,,,31,0,1
+pet_breed_holdout,seen,SynPre soft,,,32,1,1
+pet_breed_holdout,seen,SynPre soft,,,33,1,1
+pet_breed_holdout,seen,SynPre soft,,,34,0,1
+pet_breed_holdout,seen,SynPre soft,,,35,0,0
+pet_breed_holdout,seen,SynPre soft,,,36,1,1
+pet_breed_holdout,seen,SynPre soft,,,37,1,1
+pet_breed_holdout,seen,SynPre soft,,,38,0,1
+pet_breed_holdout,seen,SynPre soft,,,39,0,0
+pet_breed_holdout,seen,SynPre soft,,,40,1,1
+pet_breed_holdout,seen,SynPre soft,,,41,1,0
+pet_breed_holdout,seen,SynPre soft,,,42,1,1
+pet_breed_holdout,seen,SynPre soft,,,43,1,1
+pet_breed_holdout,seen,SynPre soft,,,44,0,0
+pet_breed_holdout,seen,SynPre soft,,,45,1,1
+pet_breed_holdout,seen,SynPre soft,,,46,1,1
+pet_breed_holdout,seen,SynPre soft,,,47,0,0
+pet_breed_holdout,seen,SynPre soft,,,48,0,0
+pet_breed_holdout,seen,SynPre soft,,,49,0,1
+pet_breed_holdout,seen,SynPre soft,,,50,1,1
+pet_breed_holdout,seen,SynPre soft,,,51,1,1
+pet_breed_holdout,seen,SynPre soft,,,52,1,1
+pet_breed_holdout,seen,SynPre soft,,,53,1,1
+pet_breed_holdout,seen,SynPre soft,,,54,1,1
+pet_breed_holdout,seen,SynPre soft,,,55,0,1
+pet_breed_holdout,seen,SynPre soft,,,56,0,1
+pet_breed_holdout,seen,SynPre soft,,,57,0,1
+pet_breed_holdout,seen,SynPre soft,,,58,1,1
+pet_breed_holdout,seen,SynPre soft,,,59,1,0
+pet_breed_holdout,seen,SynPre soft,,,60,1,1
+pet_breed_holdout,seen,SynPre soft,,,61,1,1
+pet_breed_holdout,seen,SynPre soft,,,62,1,1
+pet_breed_holdout,seen,SynPre soft,,,63,0,1
+pet_breed_holdout,seen,SynPre soft,,,64,1,1
+pet_breed_holdout,seen,SynPre soft,,,65,1,1
+pet_breed_holdout,seen,SynPre soft,,,66,0,0
+pet_breed_holdout,seen,SynPre soft,,,67,0,1
+pet_breed_holdout,seen,SynPre soft,,,68,0,1
+pet_breed_holdout,seen,SynPre soft,,,69,0,0
+pet_breed_holdout,seen,SynPre soft,,,70,0,0
+pet_breed_holdout,seen,SynPre soft,,,71,0,1
+pet_breed_holdout,seen,SynPre soft,,,72,1,1
+pet_breed_holdout,seen,SynPre soft,,,73,1,0
+pet_breed_holdout,seen,SynPre soft,,,74,0,1
+pet_breed_holdout,seen,SynPre soft,,,75,1,1
+pet_breed_holdout,seen,SynPre soft,,,76,1,1
+pet_breed_holdout,seen,SynPre soft,,,77,0,0
+pet_breed_holdout,seen,SynPre soft,,,78,0,1
+pet_breed_holdout,seen,SynPre soft,,,79,1,0
+pet_breed_holdout,seen,SynPre soft,,,80,1,1
+pet_breed_holdout,seen,SynPre soft,,,81,1,1
+pet_breed_holdout,seen,SynPre soft,,,82,0,1
+pet_breed_holdout,seen,SynPre soft,,,83,0,1
+pet_breed_holdout,seen,SynPre soft,,,84,1,1
+pet_breed_holdout,seen,SynPre soft,,,85,1,0
+pet_breed_holdout,seen,SynPre soft,,,86,0,1
+pet_breed_holdout,seen,SynPre soft,,,87,1,1
+pet_breed_holdout,seen,SynPre soft,,,88,0,0
+pet_breed_holdout,seen,SynPre soft,,,89,0,0
+pet_breed_holdout,seen,SynPre soft,,,90,1,1
+pet_breed_holdout,seen,SynPre soft,,,91,0,1
+pet_breed_holdout,seen,SynPre soft,,,92,1,1
+pet_breed_holdout,seen,SynPre soft,,,93,1,0
+pet_breed_holdout,seen,SynPre soft,,,94,1,1
+pet_breed_holdout,seen,SynPre soft,,,95,1,1
+pet_breed_holdout,seen,SynPre soft,,,96,0,0
+pet_breed_holdout,seen,SynPre soft,,,97,0,1
+pet_breed_holdout,seen,SynPre soft,,,98,1,1
+pet_breed_holdout,seen,SynPre soft,,,99,0,1
+pet_breed_holdout,seen,SynPre soft,,,100,0,0
+pet_breed_holdout,seen,SynPre soft,,,101,0,1
+pet_breed_holdout,seen,SynPre soft,,,102,0,1
+pet_breed_holdout,seen,SynPre soft,,,103,0,0
+pet_breed_holdout,seen,SynPre soft,,,104,0,0
+pet_breed_holdout,seen,SynPre soft,,,105,0,1
+pet_breed_holdout,seen,SynPre soft,,,106,0,1
+pet_breed_holdout,seen,SynPre soft,,,107,0,0
+pet_breed_holdout,seen,SynPre soft,,,108,0,0
+pet_breed_holdout,seen,SynPre soft,,,109,1,1
+pet_breed_holdout,seen,SynPre soft,,,110,0,1
+pet_breed_holdout,seen,SynPre soft,,,111,1,0
+pet_breed_holdout,seen,SynPre soft,,,112,0,0
+pet_breed_holdout,seen,SynPre soft,,,113,1,1
+pet_breed_holdout,seen,SynPre soft,,,114,1,0
+pet_breed_holdout,seen,SynPre soft,,,115,1,1
+pet_breed_holdout,seen,SynPre soft,,,116,1,1
+pet_breed_holdout,seen,SynPre soft,,,117,1,1
+pet_breed_holdout,seen,SynPre soft,,,118,1,1
+pet_breed_holdout,seen,SynPre soft,,,119,0,1
+pet_breed_holdout,seen,SynPre soft,,,120,1,1
+pet_breed_holdout,seen,SynPre soft,,,121,0,0
+pet_breed_holdout,seen,SynPre soft,,,122,0,1
+pet_breed_holdout,seen,SynPre soft,,,123,0,1
+pet_breed_holdout,seen,SynPre soft,,,124,0,1
+pet_breed_holdout,seen,SynPre soft,,,125,1,1
+pet_breed_holdout,seen,SynPre soft,,,126,0,1
+pet_breed_holdout,seen,SynPre soft,,,127,0,1
+pet_breed_holdout,seen,SynPre soft,,,128,0,1
+pet_breed_holdout,seen,SynPre soft,,,129,0,0
+pet_breed_holdout,seen,SynPre soft,,,130,0,0
+pet_breed_holdout,seen,SynPre soft,,,131,0,1
+pet_breed_holdout,seen,SynPre soft,,,132,0,1
+pet_breed_holdout,seen,SynPre soft,,,133,0,1
+pet_breed_holdout,seen,SynPre soft,,,134,0,0
+pet_breed_holdout,seen,SynPre soft,,,135,1,1
+pet_breed_holdout,seen,SynPre soft,,,136,1,0
+pet_breed_holdout,seen,SynPre soft,,,137,0,1
+pet_breed_holdout,seen,SynPre soft,,,138,0,1
+pet_breed_holdout,seen,SynPre soft,,,139,0,1
+pet_breed_holdout,seen,SynPre soft,,,140,1,1
+pet_breed_holdout,seen,SynPre soft,,,141,0,1
+pet_breed_holdout,seen,SynPre soft,,,142,1,1
+pet_breed_holdout,seen,SynPre soft,,,143,1,1
+pet_breed_holdout,seen,SynPre soft,,,144,0,0
+pet_breed_holdout,seen,SynPre soft,,,145,1,1
+pet_breed_holdout,seen,SynPre soft,,,146,1,1
+pet_breed_holdout,seen,SynPre soft,,,147,0,0
+pet_breed_holdout,seen,SynPre soft,,,148,0,1
+pet_breed_holdout,seen,SynPre soft,,,149,0,1
+pet_breed_holdout,seen,SynPre soft,,,150,1,1
+pet_breed_holdout,seen,SynPre soft,,,151,1,0
+pet_breed_holdout,seen,SynPre soft,,,152,1,1
+pet_breed_holdout,seen,SynPre soft,,,153,1,1
+pet_breed_holdout,seen,SynPre soft,,,154,0,0
+pet_breed_holdout,seen,SynPre soft,,,155,0,1
+pet_breed_holdout,seen,SynPre soft,,,156,0,1
+pet_breed_holdout,seen,SynPre soft,,,157,1,1
+pet_breed_holdout,seen,SynPre soft,,,158,1,1
+pet_breed_holdout,seen,SynPre soft,,,159,0,1
+pet_breed_holdout,seen,SynPre soft,,,160,1,1
+pet_breed_holdout,seen,SynPre soft,,,161,1,0
+pet_breed_holdout,seen,SynPre soft,,,162,1,1
+pet_breed_holdout,seen,SynPre soft,,,163,0,1
+pet_breed_holdout,seen,SynPre soft,,,164,1,1
+pet_breed_holdout,seen,SynPre soft,,,165,0,1
+pet_breed_holdout,seen,SynPre soft,,,166,0,0
+pet_breed_holdout,seen,SynPre soft,,,167,1,0
+pet_breed_holdout,seen,SynPre soft,,,168,0,0
+pet_breed_holdout,seen,SynPre soft,,,169,1,1
+pet_breed_holdout,seen,SynPre soft,,,170,0,0
+pet_breed_holdout,seen,SynPre soft,,,171,1,1
+pet_breed_holdout,seen,SynPre soft,,,172,0,1
+pet_breed_holdout,seen,SynPre soft,,,173,0,1
+pet_breed_holdout,seen,SynPre soft,,,174,1,1
+pet_breed_holdout,seen,SynPre soft,,,175,0,1
+pet_breed_holdout,seen,SynPre soft,,,176,1,1
+pet_breed_holdout,seen,SynPre soft,,,177,1,1
+pet_breed_holdout,seen,SynPre soft,,,178,1,1
+pet_breed_holdout,seen,SynPre soft,,,179,0,0
+pet_breed_holdout,seen,SynPre soft,,,180,0,1
+pet_breed_holdout,seen,SynPre soft,,,181,1,1
+pet_breed_holdout,seen,SynPre soft,,,182,1,1
+pet_breed_holdout,seen,SynPre soft,,,183,1,0
+pet_breed_holdout,seen,SynPre soft,,,184,0,0
+pet_breed_holdout,seen,SynPre soft,,,185,1,0
+pet_breed_holdout,seen,SynPre soft,,,186,0,0
+pet_breed_holdout,seen,SynPre soft,,,187,1,0
+pet_breed_holdout,seen,SynPre soft,,,188,1,1
+pet_breed_holdout,seen,SynPre soft,,,189,0,0
+pet_breed_holdout,seen,SynPre soft,,,190,0,0
+pet_breed_holdout,seen,SynPre soft,,,191,1,1
+pet_breed_holdout,seen,SynPre soft,,,192,0,1
+pet_breed_holdout,seen,SynPre soft,,,193,0,1
+pet_breed_holdout,seen,SynPre soft,,,194,1,1
+pet_breed_holdout,seen,SynPre soft,,,195,0,1
+pet_breed_holdout,seen,SynPre soft,,,196,1,1
+pet_breed_holdout,seen,SynPre soft,,,197,0,1
+pet_breed_holdout,seen,SynPre soft,,,198,0,1
+pet_breed_holdout,seen,SynPre soft,,,199,0,1
+pet_breed_holdout,seen,SynPre soft,,,200,1,1
+pet_breed_holdout,seen,SynPre soft,,,201,1,0
+pet_breed_holdout,seen,SynPre soft,,,202,1,1
+pet_breed_holdout,seen,SynPre soft,,,203,1,0
+pet_breed_holdout,seen,SynPre soft,,,204,0,1
+pet_breed_holdout,seen,SynPre soft,,,205,1,1
+pet_breed_holdout,seen,SynPre soft,,,206,0,1
+pet_breed_holdout,seen,SynPre soft,,,207,1,1
+pet_breed_holdout,seen,SynPre soft,,,208,1,0
+pet_breed_holdout,seen,SynPre soft,,,209,1,1
+pet_breed_holdout,seen,SynPre soft,,,210,1,1
+pet_breed_holdout,seen,SynPre soft,,,211,0,1
+pet_breed_holdout,seen,SynPre soft,,,212,0,1
+pet_breed_holdout,seen,SynPre soft,,,213,0,1
+pet_breed_holdout,seen,SynPre soft,,,214,0,1
+pet_breed_holdout,seen,SynPre soft,,,215,1,1
+pet_breed_holdout,seen,SynPre soft,,,216,0,0
+pet_breed_holdout,seen,SynPre soft,,,217,0,1
+pet_breed_holdout,seen,SynPre soft,,,218,0,1
+pet_breed_holdout,seen,SynPre soft,,,219,0,1
+pet_breed_holdout,seen,SynPre soft,,,220,1,1
+pet_breed_holdout,seen,SynPre soft,,,221,1,0
+pet_breed_holdout,seen,SynPre soft,,,222,1,1
+pet_breed_holdout,seen,SynPre soft,,,223,0,1
+pet_breed_holdout,seen,SynPre soft,,,224,1,1
+pet_breed_holdout,seen,SynPre soft,,,225,1,0
+pet_breed_holdout,seen,SynPre soft,,,226,1,0
+pet_breed_holdout,seen,SynPre soft,,,227,1,1
+pet_breed_holdout,seen,SynPre soft,,,228,0,0
+pet_breed_holdout,seen,SynPre soft,,,229,0,1
+pet_breed_holdout,seen,SynPre soft,,,230,0,0
+pet_breed_holdout,seen,SynPre soft,,,231,1,1
+pet_breed_holdout,seen,SynPre soft,,,232,0,1
+pet_breed_holdout,seen,SynPre soft,,,233,1,1
+pet_breed_holdout,seen,SynPre soft,,,234,1,1
+pet_breed_holdout,seen,SynPre soft,,,235,1,1
+pet_breed_holdout,seen,SynPre soft,,,236,1,1
+pet_breed_holdout,seen,SynPre soft,,,237,0,1
+pet_breed_holdout,seen,SynPre soft,,,238,0,1
+pet_breed_holdout,seen,SynPre soft,,,239,1,0
+pet_breed_holdout,held_out,SynPre soft,,,0,0,0
+pet_breed_holdout,held_out,SynPre soft,,,1,1,0
+pet_breed_holdout,held_out,SynPre soft,,,2,1,0
+pet_breed_holdout,held_out,SynPre soft,,,3,0,1
+pet_breed_holdout,held_out,SynPre soft,,,4,0,0
+pet_breed_holdout,held_out,SynPre soft,,,5,0,0
+pet_breed_holdout,held_out,SynPre soft,,,6,1,0
+pet_breed_holdout,held_out,SynPre soft,,,7,0,1
+pet_breed_holdout,held_out,SynPre soft,,,8,0,1
+pet_breed_holdout,held_out,SynPre soft,,,9,1,1
+pet_breed_holdout,held_out,SynPre soft,,,10,0,0
+pet_breed_holdout,held_out,SynPre soft,,,11,1,1
+pet_breed_holdout,held_out,SynPre soft,,,12,1,1
+pet_breed_holdout,held_out,SynPre soft,,,13,0,0
+pet_breed_holdout,held_out,SynPre soft,,,14,0,1
+pet_breed_holdout,held_out,SynPre soft,,,15,0,0
+pet_breed_holdout,held_out,SynPre soft,,,16,1,1
+pet_breed_holdout,held_out,SynPre soft,,,17,0,1
+pet_breed_holdout,held_out,SynPre soft,,,18,1,1
+pet_breed_holdout,held_out,SynPre soft,,,19,1,1
+pet_breed_holdout,held_out,SynPre soft,,,20,1,1
+pet_breed_holdout,held_out,SynPre soft,,,21,0,1
+pet_breed_holdout,held_out,SynPre soft,,,22,0,1
+pet_breed_holdout,held_out,SynPre soft,,,23,1,1
+pet_breed_holdout,held_out,SynPre soft,,,24,0,1
+pet_breed_holdout,held_out,SynPre soft,,,25,0,1
+pet_breed_holdout,held_out,SynPre soft,,,26,1,1
+pet_breed_holdout,held_out,SynPre soft,,,27,0,1
+pet_breed_holdout,held_out,SynPre soft,,,28,0,1
+pet_breed_holdout,held_out,SynPre soft,,,29,1,1
+pet_breed_holdout,held_out,SynPre soft,,,30,0,1
+pet_breed_holdout,held_out,SynPre soft,,,31,1,1
+pet_breed_holdout,held_out,SynPre soft,,,32,1,0
+pet_breed_holdout,held_out,SynPre soft,,,33,0,1
+pet_breed_holdout,held_out,SynPre soft,,,34,1,1
+pet_breed_holdout,held_out,SynPre soft,,,35,1,1
+pet_breed_holdout,held_out,SynPre soft,,,36,1,1
+pet_breed_holdout,held_out,SynPre soft,,,37,1,1
+pet_breed_holdout,held_out,SynPre soft,,,38,1,1
+pet_breed_holdout,held_out,SynPre soft,,,39,0,1
+pet_breed_holdout,held_out,SynPre soft,,,40,0,1
+pet_breed_holdout,held_out,SynPre soft,,,41,1,1
+pet_breed_holdout,held_out,SynPre soft,,,42,0,1
+pet_breed_holdout,held_out,SynPre soft,,,43,1,1
+pet_breed_holdout,held_out,SynPre soft,,,44,0,1
+pet_breed_holdout,held_out,SynPre soft,,,45,1,0
+pet_breed_holdout,held_out,SynPre soft,,,46,0,1
+pet_breed_holdout,held_out,SynPre soft,,,47,1,1
+pet_breed_holdout,held_out,SynPre soft,,,48,0,1
+pet_breed_holdout,held_out,SynPre soft,,,49,0,1
+pet_breed_holdout,held_out,SynPre soft,,,50,1,1
+pet_breed_holdout,held_out,SynPre soft,,,51,0,1
+pet_breed_holdout,held_out,SynPre soft,,,52,1,1
+pet_breed_holdout,held_out,SynPre soft,,,53,1,1
+pet_breed_holdout,held_out,SynPre soft,,,54,0,1
+pet_breed_holdout,held_out,SynPre soft,,,55,0,1
+pet_breed_holdout,held_out,SynPre soft,,,56,1,1
+pet_breed_holdout,held_out,SynPre soft,,,57,1,1
+pet_breed_holdout,held_out,SynPre soft,,,58,1,1
+pet_breed_holdout,held_out,SynPre soft,,,59,1,0
+pet_breed_holdout,held_out,SynPre soft,,,60,0,1
+pet_breed_holdout,held_out,SynPre soft,,,61,0,0
+pet_breed_holdout,held_out,SynPre soft,,,62,0,0
+pet_breed_holdout,held_out,SynPre soft,,,63,1,1
+pet_breed_holdout,held_out,SynPre soft,,,64,1,1
+pet_breed_holdout,held_out,SynPre soft,,,65,1,1
+pet_breed_holdout,held_out,SynPre soft,,,66,0,1
+pet_breed_holdout,held_out,SynPre soft,,,67,1,1
+pet_breed_holdout,held_out,SynPre soft,,,68,1,0
+pet_breed_holdout,held_out,SynPre soft,,,69,1,1
+pet_breed_holdout,held_out,SynPre soft,,,70,1,1
+pet_breed_holdout,held_out,SynPre soft,,,71,0,0
+pet_breed_holdout,held_out,SynPre soft,,,72,1,1
+pet_breed_holdout,held_out,SynPre soft,,,73,1,1
+pet_breed_holdout,held_out,SynPre soft,,,74,1,1
+pet_breed_holdout,held_out,SynPre soft,,,75,1,1
+pet_breed_holdout,held_out,SynPre soft,,,76,1,1
+pet_breed_holdout,held_out,SynPre soft,,,77,0,1
+pet_breed_holdout,held_out,SynPre soft,,,78,1,1
+pet_breed_holdout,held_out,SynPre soft,,,79,0,1
+pet_breed_holdout,held_out,SynPre soft,,,80,0,1
+pet_breed_holdout,held_out,SynPre soft,,,81,1,1
+pet_breed_holdout,held_out,SynPre soft,,,82,1,0
+pet_breed_holdout,held_out,SynPre soft,,,83,0,0
+pet_breed_holdout,held_out,SynPre soft,,,84,1,1
+pet_breed_holdout,held_out,SynPre soft,,,85,1,1
+pet_breed_holdout,held_out,SynPre soft,,,86,0,1
+pet_breed_holdout,held_out,SynPre soft,,,87,1,0
+pet_breed_holdout,held_out,SynPre soft,,,88,1,1
+pet_breed_holdout,held_out,SynPre soft,,,89,1,1
+pet_breed_holdout,held_out,SynPre soft,,,90,1,1
+pet_breed_holdout,held_out,SynPre soft,,,91,1,1
+pet_breed_holdout,held_out,SynPre soft,,,92,0,1
+pet_breed_holdout,held_out,SynPre soft,,,93,1,1
+pet_breed_holdout,held_out,SynPre soft,,,94,0,0
+pet_breed_holdout,held_out,SynPre soft,,,95,0,1
+pet_breed_holdout,held_out,SynPre soft,,,96,0,1
+pet_breed_holdout,held_out,SynPre soft,,,97,0,1
+pet_breed_holdout,held_out,SynPre soft,,,98,1,0
+pet_breed_holdout,held_out,SynPre soft,,,99,0,1
+pet_breed_holdout,held_out,SynPre soft,,,100,0,1
+pet_breed_holdout,held_out,SynPre soft,,,101,0,1
+pet_breed_holdout,held_out,SynPre soft,,,102,0,0
+pet_breed_holdout,held_out,SynPre soft,,,103,1,0
+pet_breed_holdout,held_out,SynPre soft,,,104,0,1
+pet_breed_holdout,held_out,SynPre soft,,,105,0,1
+pet_breed_holdout,held_out,SynPre soft,,,106,0,1
+pet_breed_holdout,held_out,SynPre soft,,,107,1,0
+pet_breed_holdout,held_out,SynPre soft,,,108,0,1
+pet_breed_holdout,held_out,SynPre soft,,,109,0,1
+pet_breed_holdout,held_out,SynPre soft,,,110,1,1
+pet_breed_holdout,held_out,SynPre soft,,,111,0,1
+pet_breed_holdout,held_out,SynPre soft,,,112,0,1
+pet_breed_holdout,held_out,SynPre soft,,,113,0,1
+pet_breed_holdout,held_out,SynPre soft,,,114,1,1
+pet_breed_holdout,held_out,SynPre soft,,,115,0,1
+pet_breed_holdout,held_out,SynPre soft,,,116,1,1
+pet_breed_holdout,held_out,SynPre soft,,,117,0,1
+pet_breed_holdout,held_out,SynPre soft,,,118,1,1
+pet_breed_holdout,held_out,SynPre soft,,,119,1,1
+pet_breed_holdout,held_out,SynPre soft,,,120,0,0
+pet_breed_holdout,held_out,SynPre soft,,,121,0,1
+pet_breed_holdout,held_out,SynPre soft,,,122,1,1
+pet_breed_holdout,held_out,SynPre soft,,,123,1,1
+pet_breed_holdout,held_out,SynPre soft,,,124,0,1
+pet_breed_holdout,held_out,SynPre soft,,,125,1,1
+pet_breed_holdout,held_out,SynPre soft,,,126,1,1
+pet_breed_holdout,held_out,SynPre soft,,,127,0,1
+pet_breed_holdout,held_out,SynPre soft,,,128,0,1
+pet_breed_holdout,held_out,SynPre soft,,,129,1,1
+pet_breed_holdout,held_out,SynPre soft,,,130,0,1
+pet_breed_holdout,held_out,SynPre soft,,,131,1,1
+pet_breed_holdout,held_out,SynPre soft,,,132,0,1
+pet_breed_holdout,held_out,SynPre soft,,,133,0,1
+pet_breed_holdout,held_out,SynPre soft,,,134,1,1
+pet_breed_holdout,held_out,SynPre soft,,,135,0,1
+pet_breed_holdout,held_out,SynPre soft,,,136,1,0
+pet_breed_holdout,held_out,SynPre soft,,,137,1,0
+pet_breed_holdout,held_out,SynPre soft,,,138,1,0
+pet_breed_holdout,held_out,SynPre soft,,,139,0,0
+pet_breed_holdout,held_out,SynPre soft,,,140,1,1
+pet_breed_holdout,held_out,SynPre soft,,,141,1,1
+pet_breed_holdout,held_out,SynPre soft,,,142,1,0
+pet_breed_holdout,held_out,SynPre soft,,,143,1,1
+pet_breed_holdout,held_out,SynPre soft,,,144,0,0
+pet_breed_holdout,held_out,SynPre soft,,,145,1,1
+pet_breed_holdout,held_out,SynPre soft,,,146,0,0
+pet_breed_holdout,held_out,SynPre soft,,,147,1,1
+pet_breed_holdout,held_out,SynPre soft,,,148,0,1
+pet_breed_holdout,held_out,SynPre soft,,,149,0,1
+pet_breed_holdout,held_out,SynPre soft,,,150,0,1
+pet_breed_holdout,held_out,SynPre soft,,,151,0,1
+pet_breed_holdout,held_out,SynPre soft,,,152,0,1
+pet_breed_holdout,held_out,SynPre soft,,,153,1,0
+pet_breed_holdout,held_out,SynPre soft,,,154,0,1
+pet_breed_holdout,held_out,SynPre soft,,,155,0,0
+pet_breed_holdout,held_out,SynPre soft,,,156,0,1
+pet_breed_holdout,held_out,SynPre soft,,,157,1,0
+pet_breed_holdout,held_out,SynPre soft,,,158,1,0
+pet_breed_holdout,held_out,SynPre soft,,,159,0,1
+pet_breed_holdout,held_out,SynPre soft,,,160,1,1
+pet_breed_holdout,held_out,SynPre soft,,,161,0,0
+pet_breed_holdout,held_out,SynPre soft,,,162,0,1
+pet_breed_holdout,held_out,SynPre soft,,,163,0,1
+pet_breed_holdout,held_out,SynPre soft,,,164,0,0
+pet_breed_holdout,held_out,SynPre soft,,,165,1,1
+pet_breed_holdout,held_out,SynPre soft,,,166,0,0
+pet_breed_holdout,held_out,SynPre soft,,,167,0,1
+pet_breed_holdout,held_out,SynPre soft,,,168,0,0
+pet_breed_holdout,held_out,SynPre soft,,,169,1,1
+pet_breed_holdout,held_out,SynPre soft,,,170,0,1
+pet_breed_holdout,held_out,SynPre soft,,,171,0,0
+pet_breed_holdout,held_out,SynPre soft,,,172,1,0
+pet_breed_holdout,held_out,SynPre soft,,,173,1,0
+pet_breed_holdout,held_out,SynPre soft,,,174,0,0
+pet_breed_holdout,held_out,SynPre soft,,,175,0,0
+pet_breed_holdout,held_out,SynPre soft,,,176,0,1
+pet_breed_holdout,held_out,SynPre soft,,,177,0,1
+pet_breed_holdout,held_out,SynPre soft,,,178,1,1
+pet_breed_holdout,held_out,SynPre soft,,,179,1,1
+pet_breed_holdout,held_out,SynPre soft,,,180,1,0
+pet_breed_holdout,held_out,SynPre soft,,,181,0,1
+pet_breed_holdout,held_out,SynPre soft,,,182,0,1
+pet_breed_holdout,held_out,SynPre soft,,,183,0,0
+pet_breed_holdout,held_out,SynPre soft,,,184,0,1
+pet_breed_holdout,held_out,SynPre soft,,,185,0,1
+pet_breed_holdout,held_out,SynPre soft,,,186,0,1
+pet_breed_holdout,held_out,SynPre soft,,,187,0,0
+pet_breed_holdout,held_out,SynPre soft,,,188,0,0
+pet_breed_holdout,held_out,SynPre soft,,,189,1,0
+pet_breed_holdout,held_out,SynPre soft,,,190,1,1
+pet_breed_holdout,held_out,SynPre soft,,,191,1,1
+pet_breed_holdout,held_out,SynPre soft,,,192,1,1
+pet_breed_holdout,held_out,SynPre soft,,,193,0,1
+pet_breed_holdout,held_out,SynPre soft,,,194,1,1
+pet_breed_holdout,held_out,SynPre soft,,,195,0,1
+pet_breed_holdout,held_out,SynPre soft,,,196,0,1
+pet_breed_holdout,held_out,SynPre soft,,,197,1,1
+pet_breed_holdout,held_out,SynPre soft,,,198,0,1
+pet_breed_holdout,held_out,SynPre soft,,,199,1,1
+pet_breed_holdout,held_out,SynPre soft,,,200,0,1
+pet_breed_holdout,held_out,SynPre soft,,,201,1,0
+pet_breed_holdout,held_out,SynPre soft,,,202,0,0
+pet_breed_holdout,held_out,SynPre soft,,,203,1,1
+pet_breed_holdout,held_out,SynPre soft,,,204,1,1
+pet_breed_holdout,held_out,SynPre soft,,,205,0,0
+pet_breed_holdout,held_out,SynPre soft,,,206,0,1
+pet_breed_holdout,held_out,SynPre soft,,,207,1,1
+pet_breed_holdout,held_out,SynPre soft,,,208,1,1
+pet_breed_holdout,held_out,SynPre soft,,,209,1,1
+pet_breed_holdout,held_out,SynPre soft,,,210,0,1
+pet_breed_holdout,held_out,SynPre soft,,,211,1,1
+pet_breed_holdout,held_out,SynPre soft,,,212,0,0
+pet_breed_holdout,held_out,SynPre soft,,,213,0,1
+pet_breed_holdout,held_out,SynPre soft,,,214,1,1
+pet_breed_holdout,held_out,SynPre soft,,,215,1,1
+pet_breed_holdout,held_out,SynPre soft,,,216,1,1
+pet_breed_holdout,held_out,SynPre soft,,,217,1,1
+pet_breed_holdout,held_out,SynPre soft,,,218,1,1
+pet_breed_holdout,held_out,SynPre soft,,,219,1,1
+pet_breed_holdout,held_out,SynPre soft,,,220,1,1
+pet_breed_holdout,held_out,SynPre soft,,,221,1,1
+pet_breed_holdout,held_out,SynPre soft,,,222,0,1
+pet_breed_holdout,held_out,SynPre soft,,,223,0,0
+pet_breed_holdout,held_out,SynPre soft,,,224,1,0
+pet_breed_holdout,held_out,SynPre soft,,,225,1,1
+pet_breed_holdout,held_out,SynPre soft,,,226,1,1
+pet_breed_holdout,held_out,SynPre soft,,,227,1,0
+pet_breed_holdout,held_out,SynPre soft,,,228,1,1
+pet_breed_holdout,held_out,SynPre soft,,,229,0,1
+pet_breed_holdout,held_out,SynPre soft,,,230,1,1
+pet_breed_holdout,held_out,SynPre soft,,,231,1,1
+pet_breed_holdout,held_out,SynPre soft,,,232,0,1
+pet_breed_holdout,held_out,SynPre soft,,,233,0,1
+pet_breed_holdout,held_out,SynPre soft,,,234,0,1
+pet_breed_holdout,held_out,SynPre soft,,,235,1,1
+pet_breed_holdout,held_out,SynPre soft,,,236,0,1
+pet_breed_holdout,held_out,SynPre soft,,,237,1,1
+pet_breed_holdout,held_out,SynPre soft,,,238,0,0
+pet_breed_holdout,held_out,SynPre soft,,,239,0,0
+pet_breed_holdout,seen,1-NN,,,0,1,0
+pet_breed_holdout,seen,1-NN,,,1,1,0
+pet_breed_holdout,seen,1-NN,,,2,1,1
+pet_breed_holdout,seen,1-NN,,,3,0,0
+pet_breed_holdout,seen,1-NN,,,4,0,0
+pet_breed_holdout,seen,1-NN,,,5,1,1
+pet_breed_holdout,seen,1-NN,,,6,0,0
+pet_breed_holdout,seen,1-NN,,,7,1,0
+pet_breed_holdout,seen,1-NN,,,8,0,1
+pet_breed_holdout,seen,1-NN,,,9,1,1
+pet_breed_holdout,seen,1-NN,,,10,1,0
+pet_breed_holdout,seen,1-NN,,,11,0,1
+pet_breed_holdout,seen,1-NN,,,12,1,1
+pet_breed_holdout,seen,1-NN,,,13,1,0
+pet_breed_holdout,seen,1-NN,,,14,0,1
+pet_breed_holdout,seen,1-NN,,,15,0,0
+pet_breed_holdout,seen,1-NN,,,16,0,1
+pet_breed_holdout,seen,1-NN,,,17,1,1
+pet_breed_holdout,seen,1-NN,,,18,1,0
+pet_breed_holdout,seen,1-NN,,,19,1,1
+pet_breed_holdout,seen,1-NN,,,20,0,0
+pet_breed_holdout,seen,1-NN,,,21,0,1
+pet_breed_holdout,seen,1-NN,,,22,0,0
+pet_breed_holdout,seen,1-NN,,,23,1,0
+pet_breed_holdout,seen,1-NN,,,24,1,0
+pet_breed_holdout,seen,1-NN,,,25,0,1
+pet_breed_holdout,seen,1-NN,,,26,0,0
+pet_breed_holdout,seen,1-NN,,,27,0,1
+pet_breed_holdout,seen,1-NN,,,28,0,1
+pet_breed_holdout,seen,1-NN,,,29,1,0
+pet_breed_holdout,seen,1-NN,,,30,1,1
+pet_breed_holdout,seen,1-NN,,,31,0,0
+pet_breed_holdout,seen,1-NN,,,32,1,1
+pet_breed_holdout,seen,1-NN,,,33,1,0
+pet_breed_holdout,seen,1-NN,,,34,0,0
+pet_breed_holdout,seen,1-NN,,,35,0,0
+pet_breed_holdout,seen,1-NN,,,36,1,1
+pet_breed_holdout,seen,1-NN,,,37,1,0
+pet_breed_holdout,seen,1-NN,,,38,0,1
+pet_breed_holdout,seen,1-NN,,,39,0,0
+pet_breed_holdout,seen,1-NN,,,40,1,0
+pet_breed_holdout,seen,1-NN,,,41,1,0
+pet_breed_holdout,seen,1-NN,,,42,1,1
+pet_breed_holdout,seen,1-NN,,,43,1,1
+pet_breed_holdout,seen,1-NN,,,44,0,0
+pet_breed_holdout,seen,1-NN,,,45,1,1
+pet_breed_holdout,seen,1-NN,,,46,1,0
+pet_breed_holdout,seen,1-NN,,,47,0,1
+pet_breed_holdout,seen,1-NN,,,48,0,0
+pet_breed_holdout,seen,1-NN,,,49,0,0
+pet_breed_holdout,seen,1-NN,,,50,1,1
+pet_breed_holdout,seen,1-NN,,,51,1,0
+pet_breed_holdout,seen,1-NN,,,52,1,0
+pet_breed_holdout,seen,1-NN,,,53,1,0
+pet_breed_holdout,seen,1-NN,,,54,1,0
+pet_breed_holdout,seen,1-NN,,,55,0,0
+pet_breed_holdout,seen,1-NN,,,56,0,0
+pet_breed_holdout,seen,1-NN,,,57,0,1
+pet_breed_holdout,seen,1-NN,,,58,1,1
+pet_breed_holdout,seen,1-NN,,,59,1,0
+pet_breed_holdout,seen,1-NN,,,60,1,0
+pet_breed_holdout,seen,1-NN,,,61,1,1
+pet_breed_holdout,seen,1-NN,,,62,1,0
+pet_breed_holdout,seen,1-NN,,,63,0,0
+pet_breed_holdout,seen,1-NN,,,64,1,0
+pet_breed_holdout,seen,1-NN,,,65,1,1
+pet_breed_holdout,seen,1-NN,,,66,0,0
+pet_breed_holdout,seen,1-NN,,,67,0,1
+pet_breed_holdout,seen,1-NN,,,68,0,0
+pet_breed_holdout,seen,1-NN,,,69,0,0
+pet_breed_holdout,seen,1-NN,,,70,0,1
+pet_breed_holdout,seen,1-NN,,,71,0,1
+pet_breed_holdout,seen,1-NN,,,72,1,1
+pet_breed_holdout,seen,1-NN,,,73,1,0
+pet_breed_holdout,seen,1-NN,,,74,0,1
+pet_breed_holdout,seen,1-NN,,,75,1,0
+pet_breed_holdout,seen,1-NN,,,76,1,1
+pet_breed_holdout,seen,1-NN,,,77,0,1
+pet_breed_holdout,seen,1-NN,,,78,0,1
+pet_breed_holdout,seen,1-NN,,,79,1,1
+pet_breed_holdout,seen,1-NN,,,80,1,0
+pet_breed_holdout,seen,1-NN,,,81,1,1
+pet_breed_holdout,seen,1-NN,,,82,0,0
+pet_breed_holdout,seen,1-NN,,,83,0,0
+pet_breed_holdout,seen,1-NN,,,84,1,0
+pet_breed_holdout,seen,1-NN,,,85,1,0
+pet_breed_holdout,seen,1-NN,,,86,0,0
+pet_breed_holdout,seen,1-NN,,,87,1,1
+pet_breed_holdout,seen,1-NN,,,88,0,0
+pet_breed_holdout,seen,1-NN,,,89,0,0
+pet_breed_holdout,seen,1-NN,,,90,1,1
+pet_breed_holdout,seen,1-NN,,,91,0,1
+pet_breed_holdout,seen,1-NN,,,92,1,1
+pet_breed_holdout,seen,1-NN,,,93,1,0
+pet_breed_holdout,seen,1-NN,,,94,1,1
+pet_breed_holdout,seen,1-NN,,,95,1,0
+pet_breed_holdout,seen,1-NN,,,96,0,1
+pet_breed_holdout,seen,1-NN,,,97,0,1
+pet_breed_holdout,seen,1-NN,,,98,1,1
+pet_breed_holdout,seen,1-NN,,,99,0,0
+pet_breed_holdout,seen,1-NN,,,100,0,0
+pet_breed_holdout,seen,1-NN,,,101,0,1
+pet_breed_holdout,seen,1-NN,,,102,0,1
+pet_breed_holdout,seen,1-NN,,,103,0,1
+pet_breed_holdout,seen,1-NN,,,104,0,0
+pet_breed_holdout,seen,1-NN,,,105,0,1
+pet_breed_holdout,seen,1-NN,,,106,0,1
+pet_breed_holdout,seen,1-NN,,,107,0,1
+pet_breed_holdout,seen,1-NN,,,108,0,0
+pet_breed_holdout,seen,1-NN,,,109,1,1
+pet_breed_holdout,seen,1-NN,,,110,0,1
+pet_breed_holdout,seen,1-NN,,,111,1,0
+pet_breed_holdout,seen,1-NN,,,112,0,0
+pet_breed_holdout,seen,1-NN,,,113,1,0
+pet_breed_holdout,seen,1-NN,,,114,1,0
+pet_breed_holdout,seen,1-NN,,,115,1,0
+pet_breed_holdout,seen,1-NN,,,116,1,1
+pet_breed_holdout,seen,1-NN,,,117,1,0
+pet_breed_holdout,seen,1-NN,,,118,1,1
+pet_breed_holdout,seen,1-NN,,,119,0,1
+pet_breed_holdout,seen,1-NN,,,120,1,0
+pet_breed_holdout,seen,1-NN,,,121,0,1
+pet_breed_holdout,seen,1-NN,,,122,0,0
+pet_breed_holdout,seen,1-NN,,,123,0,1
+pet_breed_holdout,seen,1-NN,,,124,0,0
+pet_breed_holdout,seen,1-NN,,,125,1,1
+pet_breed_holdout,seen,1-NN,,,126,0,0
+pet_breed_holdout,seen,1-NN,,,127,0,1
+pet_breed_holdout,seen,1-NN,,,128,0,1
+pet_breed_holdout,seen,1-NN,,,129,0,0
+pet_breed_holdout,seen,1-NN,,,130,0,0
+pet_breed_holdout,seen,1-NN,,,131,0,1
+pet_breed_holdout,seen,1-NN,,,132,0,0
+pet_breed_holdout,seen,1-NN,,,133,0,0
+pet_breed_holdout,seen,1-NN,,,134,0,1
+pet_breed_holdout,seen,1-NN,,,135,1,0
+pet_breed_holdout,seen,1-NN,,,136,1,0
+pet_breed_holdout,seen,1-NN,,,137,0,0
+pet_breed_holdout,seen,1-NN,,,138,0,1
+pet_breed_holdout,seen,1-NN,,,139,0,0
+pet_breed_holdout,seen,1-NN,,,140,1,1
+pet_breed_holdout,seen,1-NN,,,141,0,1
+pet_breed_holdout,seen,1-NN,,,142,1,0
+pet_breed_holdout,seen,1-NN,,,143,1,0
+pet_breed_holdout,seen,1-NN,,,144,0,0
+pet_breed_holdout,seen,1-NN,,,145,1,0
+pet_breed_holdout,seen,1-NN,,,146,1,1
+pet_breed_holdout,seen,1-NN,,,147,0,0
+pet_breed_holdout,seen,1-NN,,,148,0,0
+pet_breed_holdout,seen,1-NN,,,149,0,0
+pet_breed_holdout,seen,1-NN,,,150,1,0
+pet_breed_holdout,seen,1-NN,,,151,1,0
+pet_breed_holdout,seen,1-NN,,,152,1,1
+pet_breed_holdout,seen,1-NN,,,153,1,1
+pet_breed_holdout,seen,1-NN,,,154,0,1
+pet_breed_holdout,seen,1-NN,,,155,0,0
+pet_breed_holdout,seen,1-NN,,,156,0,0
+pet_breed_holdout,seen,1-NN,,,157,1,1
+pet_breed_holdout,seen,1-NN,,,158,1,0
+pet_breed_holdout,seen,1-NN,,,159,0,1
+pet_breed_holdout,seen,1-NN,,,160,1,1
+pet_breed_holdout,seen,1-NN,,,161,1,0
+pet_breed_holdout,seen,1-NN,,,162,1,1
+pet_breed_holdout,seen,1-NN,,,163,0,0
+pet_breed_holdout,seen,1-NN,,,164,1,1
+pet_breed_holdout,seen,1-NN,,,165,0,1
+pet_breed_holdout,seen,1-NN,,,166,0,0
+pet_breed_holdout,seen,1-NN,,,167,1,0
+pet_breed_holdout,seen,1-NN,,,168,0,1
+pet_breed_holdout,seen,1-NN,,,169,1,1
+pet_breed_holdout,seen,1-NN,,,170,0,1
+pet_breed_holdout,seen,1-NN,,,171,1,1
+pet_breed_holdout,seen,1-NN,,,172,0,1
+pet_breed_holdout,seen,1-NN,,,173,0,1
+pet_breed_holdout,seen,1-NN,,,174,1,0
+pet_breed_holdout,seen,1-NN,,,175,0,0
+pet_breed_holdout,seen,1-NN,,,176,1,1
+pet_breed_holdout,seen,1-NN,,,177,1,0
+pet_breed_holdout,seen,1-NN,,,178,1,0
+pet_breed_holdout,seen,1-NN,,,179,0,0
+pet_breed_holdout,seen,1-NN,,,180,0,0
+pet_breed_holdout,seen,1-NN,,,181,1,1
+pet_breed_holdout,seen,1-NN,,,182,1,1
+pet_breed_holdout,seen,1-NN,,,183,1,0
+pet_breed_holdout,seen,1-NN,,,184,0,0
+pet_breed_holdout,seen,1-NN,,,185,1,1
+pet_breed_holdout,seen,1-NN,,,186,0,0
+pet_breed_holdout,seen,1-NN,,,187,1,1
+pet_breed_holdout,seen,1-NN,,,188,1,1
+pet_breed_holdout,seen,1-NN,,,189,0,0
+pet_breed_holdout,seen,1-NN,,,190,0,0
+pet_breed_holdout,seen,1-NN,,,191,1,1
+pet_breed_holdout,seen,1-NN,,,192,0,1
+pet_breed_holdout,seen,1-NN,,,193,0,0
+pet_breed_holdout,seen,1-NN,,,194,1,1
+pet_breed_holdout,seen,1-NN,,,195,0,0
+pet_breed_holdout,seen,1-NN,,,196,1,1
+pet_breed_holdout,seen,1-NN,,,197,0,1
+pet_breed_holdout,seen,1-NN,,,198,0,1
+pet_breed_holdout,seen,1-NN,,,199,0,1
+pet_breed_holdout,seen,1-NN,,,200,1,1
+pet_breed_holdout,seen,1-NN,,,201,1,0
+pet_breed_holdout,seen,1-NN,,,202,1,1
+pet_breed_holdout,seen,1-NN,,,203,1,1
+pet_breed_holdout,seen,1-NN,,,204,0,0
+pet_breed_holdout,seen,1-NN,,,205,1,0
+pet_breed_holdout,seen,1-NN,,,206,0,1
+pet_breed_holdout,seen,1-NN,,,207,1,1
+pet_breed_holdout,seen,1-NN,,,208,1,1
+pet_breed_holdout,seen,1-NN,,,209,1,0
+pet_breed_holdout,seen,1-NN,,,210,1,1
+pet_breed_holdout,seen,1-NN,,,211,0,0
+pet_breed_holdout,seen,1-NN,,,212,0,1
+pet_breed_holdout,seen,1-NN,,,213,0,1
+pet_breed_holdout,seen,1-NN,,,214,0,1
+pet_breed_holdout,seen,1-NN,,,215,1,0
+pet_breed_holdout,seen,1-NN,,,216,0,1
+pet_breed_holdout,seen,1-NN,,,217,0,0
+pet_breed_holdout,seen,1-NN,,,218,0,0
+pet_breed_holdout,seen,1-NN,,,219,0,0
+pet_breed_holdout,seen,1-NN,,,220,1,1
+pet_breed_holdout,seen,1-NN,,,221,1,1
+pet_breed_holdout,seen,1-NN,,,222,1,0
+pet_breed_holdout,seen,1-NN,,,223,0,1
+pet_breed_holdout,seen,1-NN,,,224,1,1
+pet_breed_holdout,seen,1-NN,,,225,1,0
+pet_breed_holdout,seen,1-NN,,,226,1,0
+pet_breed_holdout,seen,1-NN,,,227,1,1
+pet_breed_holdout,seen,1-NN,,,228,0,1
+pet_breed_holdout,seen,1-NN,,,229,0,1
+pet_breed_holdout,seen,1-NN,,,230,0,0
+pet_breed_holdout,seen,1-NN,,,231,1,1
+pet_breed_holdout,seen,1-NN,,,232,0,0
+pet_breed_holdout,seen,1-NN,,,233,1,0
+pet_breed_holdout,seen,1-NN,,,234,1,1
+pet_breed_holdout,seen,1-NN,,,235,1,1
+pet_breed_holdout,seen,1-NN,,,236,1,1
+pet_breed_holdout,seen,1-NN,,,237,0,0
+pet_breed_holdout,seen,1-NN,,,238,0,1
+pet_breed_holdout,seen,1-NN,,,239,1,0
+pet_breed_holdout,held_out,1-NN,,,0,0,0
+pet_breed_holdout,held_out,1-NN,,,1,1,0
+pet_breed_holdout,held_out,1-NN,,,2,1,0
+pet_breed_holdout,held_out,1-NN,,,3,0,1
+pet_breed_holdout,held_out,1-NN,,,4,0,0
+pet_breed_holdout,held_out,1-NN,,,5,0,1
+pet_breed_holdout,held_out,1-NN,,,6,1,0
+pet_breed_holdout,held_out,1-NN,,,7,0,1
+pet_breed_holdout,held_out,1-NN,,,8,0,0
+pet_breed_holdout,held_out,1-NN,,,9,1,0
+pet_breed_holdout,held_out,1-NN,,,10,0,1
+pet_breed_holdout,held_out,1-NN,,,11,1,1
+pet_breed_holdout,held_out,1-NN,,,12,1,1
+pet_breed_holdout,held_out,1-NN,,,13,0,0
+pet_breed_holdout,held_out,1-NN,,,14,0,1
+pet_breed_holdout,held_out,1-NN,,,15,0,0
+pet_breed_holdout,held_out,1-NN,,,16,1,0
+pet_breed_holdout,held_out,1-NN,,,17,0,0
+pet_breed_holdout,held_out,1-NN,,,18,1,0
+pet_breed_holdout,held_out,1-NN,,,19,1,0
+pet_breed_holdout,held_out,1-NN,,,20,1,1
+pet_breed_holdout,held_out,1-NN,,,21,0,0
+pet_breed_holdout,held_out,1-NN,,,22,0,0
+pet_breed_holdout,held_out,1-NN,,,23,1,0
+pet_breed_holdout,held_out,1-NN,,,24,0,1
+pet_breed_holdout,held_out,1-NN,,,25,0,1
+pet_breed_holdout,held_out,1-NN,,,26,1,0
+pet_breed_holdout,held_out,1-NN,,,27,0,1
+pet_breed_holdout,held_out,1-NN,,,28,0,1
+pet_breed_holdout,held_out,1-NN,,,29,1,1
+pet_breed_holdout,held_out,1-NN,,,30,0,1
+pet_breed_holdout,held_out,1-NN,,,31,1,1
+pet_breed_holdout,held_out,1-NN,,,32,1,0
+pet_breed_holdout,held_out,1-NN,,,33,0,1
+pet_breed_holdout,held_out,1-NN,,,34,1,1
+pet_breed_holdout,held_out,1-NN,,,35,1,1
+pet_breed_holdout,held_out,1-NN,,,36,1,1
+pet_breed_holdout,held_out,1-NN,,,37,1,0
+pet_breed_holdout,held_out,1-NN,,,38,1,1
+pet_breed_holdout,held_out,1-NN,,,39,0,1
+pet_breed_holdout,held_out,1-NN,,,40,0,0
+pet_breed_holdout,held_out,1-NN,,,41,1,1
+pet_breed_holdout,held_out,1-NN,,,42,0,0
+pet_breed_holdout,held_out,1-NN,,,43,1,1
+pet_breed_holdout,held_out,1-NN,,,44,0,1
+pet_breed_holdout,held_out,1-NN,,,45,1,1
+pet_breed_holdout,held_out,1-NN,,,46,0,0
+pet_breed_holdout,held_out,1-NN,,,47,1,0
+pet_breed_holdout,held_out,1-NN,,,48,0,1
+pet_breed_holdout,held_out,1-NN,,,49,0,1
+pet_breed_holdout,held_out,1-NN,,,50,1,1
+pet_breed_holdout,held_out,1-NN,,,51,0,1
+pet_breed_holdout,held_out,1-NN,,,52,1,0
+pet_breed_holdout,held_out,1-NN,,,53,1,0
+pet_breed_holdout,held_out,1-NN,,,54,0,1
+pet_breed_holdout,held_out,1-NN,,,55,0,1
+pet_breed_holdout,held_out,1-NN,,,56,1,1
+pet_breed_holdout,held_out,1-NN,,,57,1,1
+pet_breed_holdout,held_out,1-NN,,,58,1,1
+pet_breed_holdout,held_out,1-NN,,,59,1,0
+pet_breed_holdout,held_out,1-NN,,,60,0,1
+pet_breed_holdout,held_out,1-NN,,,61,0,0
+pet_breed_holdout,held_out,1-NN,,,62,0,0
+pet_breed_holdout,held_out,1-NN,,,63,1,0
+pet_breed_holdout,held_out,1-NN,,,64,1,0
+pet_breed_holdout,held_out,1-NN,,,65,1,1
+pet_breed_holdout,held_out,1-NN,,,66,0,0
+pet_breed_holdout,held_out,1-NN,,,67,1,0
+pet_breed_holdout,held_out,1-NN,,,68,1,0
+pet_breed_holdout,held_out,1-NN,,,69,1,1
+pet_breed_holdout,held_out,1-NN,,,70,1,0
+pet_breed_holdout,held_out,1-NN,,,71,0,0
+pet_breed_holdout,held_out,1-NN,,,72,1,0
+pet_breed_holdout,held_out,1-NN,,,73,1,0
+pet_breed_holdout,held_out,1-NN,,,74,1,0
+pet_breed_holdout,held_out,1-NN,,,75,1,1
+pet_breed_holdout,held_out,1-NN,,,76,1,0
+pet_breed_holdout,held_out,1-NN,,,77,0,0
+pet_breed_holdout,held_out,1-NN,,,78,1,1
+pet_breed_holdout,held_out,1-NN,,,79,0,1
+pet_breed_holdout,held_out,1-NN,,,80,0,0
+pet_breed_holdout,held_out,1-NN,,,81,1,1
+pet_breed_holdout,held_out,1-NN,,,82,1,1
+pet_breed_holdout,held_out,1-NN,,,83,0,1
+pet_breed_holdout,held_out,1-NN,,,84,1,0
+pet_breed_holdout,held_out,1-NN,,,85,1,0
+pet_breed_holdout,held_out,1-NN,,,86,0,1
+pet_breed_holdout,held_out,1-NN,,,87,1,0
+pet_breed_holdout,held_out,1-NN,,,88,1,0
+pet_breed_holdout,held_out,1-NN,,,89,1,1
+pet_breed_holdout,held_out,1-NN,,,90,1,1
+pet_breed_holdout,held_out,1-NN,,,91,1,1
+pet_breed_holdout,held_out,1-NN,,,92,0,1
+pet_breed_holdout,held_out,1-NN,,,93,1,1
+pet_breed_holdout,held_out,1-NN,,,94,0,0
+pet_breed_holdout,held_out,1-NN,,,95,0,0
+pet_breed_holdout,held_out,1-NN,,,96,0,0
+pet_breed_holdout,held_out,1-NN,,,97,0,0
+pet_breed_holdout,held_out,1-NN,,,98,1,0
+pet_breed_holdout,held_out,1-NN,,,99,0,1
+pet_breed_holdout,held_out,1-NN,,,100,0,1
+pet_breed_holdout,held_out,1-NN,,,101,0,0
+pet_breed_holdout,held_out,1-NN,,,102,0,0
+pet_breed_holdout,held_out,1-NN,,,103,1,1
+pet_breed_holdout,held_out,1-NN,,,104,0,1
+pet_breed_holdout,held_out,1-NN,,,105,0,1
+pet_breed_holdout,held_out,1-NN,,,106,0,1
+pet_breed_holdout,held_out,1-NN,,,107,1,0
+pet_breed_holdout,held_out,1-NN,,,108,0,0
+pet_breed_holdout,held_out,1-NN,,,109,0,1
+pet_breed_holdout,held_out,1-NN,,,110,1,1
+pet_breed_holdout,held_out,1-NN,,,111,0,1
+pet_breed_holdout,held_out,1-NN,,,112,0,0
+pet_breed_holdout,held_out,1-NN,,,113,0,1
+pet_breed_holdout,held_out,1-NN,,,114,1,1
+pet_breed_holdout,held_out,1-NN,,,115,0,0
+pet_breed_holdout,held_out,1-NN,,,116,1,1
+pet_breed_holdout,held_out,1-NN,,,117,0,0
+pet_breed_holdout,held_out,1-NN,,,118,1,0
+pet_breed_holdout,held_out,1-NN,,,119,1,0
+pet_breed_holdout,held_out,1-NN,,,120,0,1
+pet_breed_holdout,held_out,1-NN,,,121,0,1
+pet_breed_holdout,held_out,1-NN,,,122,1,1
+pet_breed_holdout,held_out,1-NN,,,123,1,1
+pet_breed_holdout,held_out,1-NN,,,124,0,1
+pet_breed_holdout,held_out,1-NN,,,125,1,0
+pet_breed_holdout,held_out,1-NN,,,126,1,1
+pet_breed_holdout,held_out,1-NN,,,127,0,0
+pet_breed_holdout,held_out,1-NN,,,128,0,1
+pet_breed_holdout,held_out,1-NN,,,129,1,1
+pet_breed_holdout,held_out,1-NN,,,130,0,1
+pet_breed_holdout,held_out,1-NN,,,131,1,0
+pet_breed_holdout,held_out,1-NN,,,132,0,1
+pet_breed_holdout,held_out,1-NN,,,133,0,1
+pet_breed_holdout,held_out,1-NN,,,134,1,0
+pet_breed_holdout,held_out,1-NN,,,135,0,0
+pet_breed_holdout,held_out,1-NN,,,136,1,1
+pet_breed_holdout,held_out,1-NN,,,137,1,0
+pet_breed_holdout,held_out,1-NN,,,138,1,0
+pet_breed_holdout,held_out,1-NN,,,139,0,1
+pet_breed_holdout,held_out,1-NN,,,140,1,0
+pet_breed_holdout,held_out,1-NN,,,141,1,0
+pet_breed_holdout,held_out,1-NN,,,142,1,0
+pet_breed_holdout,held_out,1-NN,,,143,1,1
+pet_breed_holdout,held_out,1-NN,,,144,0,0
+pet_breed_holdout,held_out,1-NN,,,145,1,1
+pet_breed_holdout,held_out,1-NN,,,146,0,0
+pet_breed_holdout,held_out,1-NN,,,147,1,1
+pet_breed_holdout,held_out,1-NN,,,148,0,1
+pet_breed_holdout,held_out,1-NN,,,149,0,1
+pet_breed_holdout,held_out,1-NN,,,150,0,1
+pet_breed_holdout,held_out,1-NN,,,151,0,0
+pet_breed_holdout,held_out,1-NN,,,152,0,1
+pet_breed_holdout,held_out,1-NN,,,153,1,0
+pet_breed_holdout,held_out,1-NN,,,154,0,1
+pet_breed_holdout,held_out,1-NN,,,155,0,1
+pet_breed_holdout,held_out,1-NN,,,156,0,1
+pet_breed_holdout,held_out,1-NN,,,157,1,0
+pet_breed_holdout,held_out,1-NN,,,158,1,1
+pet_breed_holdout,held_out,1-NN,,,159,0,0
+pet_breed_holdout,held_out,1-NN,,,160,1,1
+pet_breed_holdout,held_out,1-NN,,,161,0,0
+pet_breed_holdout,held_out,1-NN,,,162,0,1
+pet_breed_holdout,held_out,1-NN,,,163,0,0
+pet_breed_holdout,held_out,1-NN,,,164,0,0
+pet_breed_holdout,held_out,1-NN,,,165,1,1
+pet_breed_holdout,held_out,1-NN,,,166,0,0
+pet_breed_holdout,held_out,1-NN,,,167,0,0
+pet_breed_holdout,held_out,1-NN,,,168,0,0
+pet_breed_holdout,held_out,1-NN,,,169,1,1
+pet_breed_holdout,held_out,1-NN,,,170,0,1
+pet_breed_holdout,held_out,1-NN,,,171,0,0
+pet_breed_holdout,held_out,1-NN,,,172,1,1
+pet_breed_holdout,held_out,1-NN,,,173,1,0
+pet_breed_holdout,held_out,1-NN,,,174,0,0
+pet_breed_holdout,held_out,1-NN,,,175,0,0
+pet_breed_holdout,held_out,1-NN,,,176,0,1
+pet_breed_holdout,held_out,1-NN,,,177,0,1
+pet_breed_holdout,held_out,1-NN,,,178,1,1
+pet_breed_holdout,held_out,1-NN,,,179,1,1
+pet_breed_holdout,held_out,1-NN,,,180,1,0
+pet_breed_holdout,held_out,1-NN,,,181,0,0
+pet_breed_holdout,held_out,1-NN,,,182,0,1
+pet_breed_holdout,held_out,1-NN,,,183,0,0
+pet_breed_holdout,held_out,1-NN,,,184,0,1
+pet_breed_holdout,held_out,1-NN,,,185,0,0
+pet_breed_holdout,held_out,1-NN,,,186,0,0
+pet_breed_holdout,held_out,1-NN,,,187,0,0
+pet_breed_holdout,held_out,1-NN,,,188,0,0
+pet_breed_holdout,held_out,1-NN,,,189,1,0
+pet_breed_holdout,held_out,1-NN,,,190,1,0
+pet_breed_holdout,held_out,1-NN,,,191,1,0
+pet_breed_holdout,held_out,1-NN,,,192,1,1
+pet_breed_holdout,held_out,1-NN,,,193,0,1
+pet_breed_holdout,held_out,1-NN,,,194,1,0
+pet_breed_holdout,held_out,1-NN,,,195,0,1
+pet_breed_holdout,held_out,1-NN,,,196,0,1
+pet_breed_holdout,held_out,1-NN,,,197,1,1
+pet_breed_holdout,held_out,1-NN,,,198,0,1
+pet_breed_holdout,held_out,1-NN,,,199,1,1
+pet_breed_holdout,held_out,1-NN,,,200,0,1
+pet_breed_holdout,held_out,1-NN,,,201,1,0
+pet_breed_holdout,held_out,1-NN,,,202,0,0
+pet_breed_holdout,held_out,1-NN,,,203,1,1
+pet_breed_holdout,held_out,1-NN,,,204,1,1
+pet_breed_holdout,held_out,1-NN,,,205,0,0
+pet_breed_holdout,held_out,1-NN,,,206,0,1
+pet_breed_holdout,held_out,1-NN,,,207,1,1
+pet_breed_holdout,held_out,1-NN,,,208,1,1
+pet_breed_holdout,held_out,1-NN,,,209,1,0
+pet_breed_holdout,held_out,1-NN,,,210,0,1
+pet_breed_holdout,held_out,1-NN,,,211,1,0
+pet_breed_holdout,held_out,1-NN,,,212,0,0
+pet_breed_holdout,held_out,1-NN,,,213,0,1
+pet_breed_holdout,held_out,1-NN,,,214,1,1
+pet_breed_holdout,held_out,1-NN,,,215,1,1
+pet_breed_holdout,held_out,1-NN,,,216,1,1
+pet_breed_holdout,held_out,1-NN,,,217,1,0
+pet_breed_holdout,held_out,1-NN,,,218,1,1
+pet_breed_holdout,held_out,1-NN,,,219,1,0
+pet_breed_holdout,held_out,1-NN,,,220,1,1
+pet_breed_holdout,held_out,1-NN,,,221,1,1
+pet_breed_holdout,held_out,1-NN,,,222,0,1
+pet_breed_holdout,held_out,1-NN,,,223,0,1
+pet_breed_holdout,held_out,1-NN,,,224,1,0
+pet_breed_holdout,held_out,1-NN,,,225,1,0
+pet_breed_holdout,held_out,1-NN,,,226,1,1
+pet_breed_holdout,held_out,1-NN,,,227,1,0
+pet_breed_holdout,held_out,1-NN,,,228,1,1
+pet_breed_holdout,held_out,1-NN,,,229,0,1
+pet_breed_holdout,held_out,1-NN,,,230,1,0
+pet_breed_holdout,held_out,1-NN,,,231,1,1
+pet_breed_holdout,held_out,1-NN,,,232,0,0
+pet_breed_holdout,held_out,1-NN,,,233,0,1
+pet_breed_holdout,held_out,1-NN,,,234,0,1
+pet_breed_holdout,held_out,1-NN,,,235,1,1
+pet_breed_holdout,held_out,1-NN,,,236,0,1
+pet_breed_holdout,held_out,1-NN,,,237,1,1
+pet_breed_holdout,held_out,1-NN,,,238,0,1
+pet_breed_holdout,held_out,1-NN,,,239,0,0
+pet_breed_holdout,seen,CNN,42,,0,1,0
+pet_breed_holdout,seen,CNN,42,,1,1,1
+pet_breed_holdout,seen,CNN,42,,2,1,0
+pet_breed_holdout,seen,CNN,42,,3,0,0
+pet_breed_holdout,seen,CNN,42,,4,0,0
+pet_breed_holdout,seen,CNN,42,,5,1,1
+pet_breed_holdout,seen,CNN,42,,6,0,0
+pet_breed_holdout,seen,CNN,42,,7,1,1
+pet_breed_holdout,seen,CNN,42,,8,0,0
+pet_breed_holdout,seen,CNN,42,,9,1,1
+pet_breed_holdout,seen,CNN,42,,10,1,0
+pet_breed_holdout,seen,CNN,42,,11,0,0
+pet_breed_holdout,seen,CNN,42,,12,1,0
+pet_breed_holdout,seen,CNN,42,,13,1,1
+pet_breed_holdout,seen,CNN,42,,14,0,1
+pet_breed_holdout,seen,CNN,42,,15,0,0
+pet_breed_holdout,seen,CNN,42,,16,0,0
+pet_breed_holdout,seen,CNN,42,,17,1,1
+pet_breed_holdout,seen,CNN,42,,18,1,0
+pet_breed_holdout,seen,CNN,42,,19,1,0
+pet_breed_holdout,seen,CNN,42,,20,0,0
+pet_breed_holdout,seen,CNN,42,,21,0,0
+pet_breed_holdout,seen,CNN,42,,22,0,0
+pet_breed_holdout,seen,CNN,42,,23,1,0
+pet_breed_holdout,seen,CNN,42,,24,1,1
+pet_breed_holdout,seen,CNN,42,,25,0,0
+pet_breed_holdout,seen,CNN,42,,26,0,0
+pet_breed_holdout,seen,CNN,42,,27,0,0
+pet_breed_holdout,seen,CNN,42,,28,0,0
+pet_breed_holdout,seen,CNN,42,,29,1,1
+pet_breed_holdout,seen,CNN,42,,30,1,0
+pet_breed_holdout,seen,CNN,42,,31,0,1
+pet_breed_holdout,seen,CNN,42,,32,1,0
+pet_breed_holdout,seen,CNN,42,,33,1,1
+pet_breed_holdout,seen,CNN,42,,34,0,0
+pet_breed_holdout,seen,CNN,42,,35,0,0
+pet_breed_holdout,seen,CNN,42,,36,1,0
+pet_breed_holdout,seen,CNN,42,,37,1,1
+pet_breed_holdout,seen,CNN,42,,38,0,0
+pet_breed_holdout,seen,CNN,42,,39,0,0
+pet_breed_holdout,seen,CNN,42,,40,1,1
+pet_breed_holdout,seen,CNN,42,,41,1,0
+pet_breed_holdout,seen,CNN,42,,42,1,1
+pet_breed_holdout,seen,CNN,42,,43,1,0
+pet_breed_holdout,seen,CNN,42,,44,0,0
+pet_breed_holdout,seen,CNN,42,,45,1,0
+pet_breed_holdout,seen,CNN,42,,46,1,1
+pet_breed_holdout,seen,CNN,42,,47,0,0
+pet_breed_holdout,seen,CNN,42,,48,0,0
+pet_breed_holdout,seen,CNN,42,,49,0,0
+pet_breed_holdout,seen,CNN,42,,50,1,0
+pet_breed_holdout,seen,CNN,42,,51,1,0
+pet_breed_holdout,seen,CNN,42,,52,1,1
+pet_breed_holdout,seen,CNN,42,,53,1,0
+pet_breed_holdout,seen,CNN,42,,54,1,1
+pet_breed_holdout,seen,CNN,42,,55,0,0
+pet_breed_holdout,seen,CNN,42,,56,0,0
+pet_breed_holdout,seen,CNN,42,,57,0,0
+pet_breed_holdout,seen,CNN,42,,58,1,1
+pet_breed_holdout,seen,CNN,42,,59,1,0
+pet_breed_holdout,seen,CNN,42,,60,1,1
+pet_breed_holdout,seen,CNN,42,,61,1,1
+pet_breed_holdout,seen,CNN,42,,62,1,1
+pet_breed_holdout,seen,CNN,42,,63,0,0
+pet_breed_holdout,seen,CNN,42,,64,1,1
+pet_breed_holdout,seen,CNN,42,,65,1,0
+pet_breed_holdout,seen,CNN,42,,66,0,0
+pet_breed_holdout,seen,CNN,42,,67,0,0
+pet_breed_holdout,seen,CNN,42,,68,0,0
+pet_breed_holdout,seen,CNN,42,,69,0,0
+pet_breed_holdout,seen,CNN,42,,70,0,0
+pet_breed_holdout,seen,CNN,42,,71,0,1
+pet_breed_holdout,seen,CNN,42,,72,1,0
+pet_breed_holdout,seen,CNN,42,,73,1,0
+pet_breed_holdout,seen,CNN,42,,74,0,0
+pet_breed_holdout,seen,CNN,42,,75,1,1
+pet_breed_holdout,seen,CNN,42,,76,1,0
+pet_breed_holdout,seen,CNN,42,,77,0,1
+pet_breed_holdout,seen,CNN,42,,78,0,0
+pet_breed_holdout,seen,CNN,42,,79,1,1
+pet_breed_holdout,seen,CNN,42,,80,1,1
+pet_breed_holdout,seen,CNN,42,,81,1,1
+pet_breed_holdout,seen,CNN,42,,82,0,1
+pet_breed_holdout,seen,CNN,42,,83,0,0
+pet_breed_holdout,seen,CNN,42,,84,1,0
+pet_breed_holdout,seen,CNN,42,,85,1,0
+pet_breed_holdout,seen,CNN,42,,86,0,0
+pet_breed_holdout,seen,CNN,42,,87,1,1
+pet_breed_holdout,seen,CNN,42,,88,0,1
+pet_breed_holdout,seen,CNN,42,,89,0,0
+pet_breed_holdout,seen,CNN,42,,90,1,0
+pet_breed_holdout,seen,CNN,42,,91,0,1
+pet_breed_holdout,seen,CNN,42,,92,1,0
+pet_breed_holdout,seen,CNN,42,,93,1,0
+pet_breed_holdout,seen,CNN,42,,94,1,0
+pet_breed_holdout,seen,CNN,42,,95,1,1
+pet_breed_holdout,seen,CNN,42,,96,0,0
+pet_breed_holdout,seen,CNN,42,,97,0,0
+pet_breed_holdout,seen,CNN,42,,98,1,1
+pet_breed_holdout,seen,CNN,42,,99,0,0
+pet_breed_holdout,seen,CNN,42,,100,0,0
+pet_breed_holdout,seen,CNN,42,,101,0,1
+pet_breed_holdout,seen,CNN,42,,102,0,0
+pet_breed_holdout,seen,CNN,42,,103,0,0
+pet_breed_holdout,seen,CNN,42,,104,0,0
+pet_breed_holdout,seen,CNN,42,,105,0,0
+pet_breed_holdout,seen,CNN,42,,106,0,1
+pet_breed_holdout,seen,CNN,42,,107,0,0
+pet_breed_holdout,seen,CNN,42,,108,0,0
+pet_breed_holdout,seen,CNN,42,,109,1,1
+pet_breed_holdout,seen,CNN,42,,110,0,0
+pet_breed_holdout,seen,CNN,42,,111,1,0
+pet_breed_holdout,seen,CNN,42,,112,0,0
+pet_breed_holdout,seen,CNN,42,,113,1,0
+pet_breed_holdout,seen,CNN,42,,114,1,0
+pet_breed_holdout,seen,CNN,42,,115,1,0
+pet_breed_holdout,seen,CNN,42,,116,1,0
+pet_breed_holdout,seen,CNN,42,,117,1,1
+pet_breed_holdout,seen,CNN,42,,118,1,1
+pet_breed_holdout,seen,CNN,42,,119,0,0
+pet_breed_holdout,seen,CNN,42,,120,1,0
+pet_breed_holdout,seen,CNN,42,,121,0,0
+pet_breed_holdout,seen,CNN,42,,122,0,0
+pet_breed_holdout,seen,CNN,42,,123,0,0
+pet_breed_holdout,seen,CNN,42,,124,0,0
+pet_breed_holdout,seen,CNN,42,,125,1,0
+pet_breed_holdout,seen,CNN,42,,126,0,0
+pet_breed_holdout,seen,CNN,42,,127,0,0
+pet_breed_holdout,seen,CNN,42,,128,0,0
+pet_breed_holdout,seen,CNN,42,,129,0,0
+pet_breed_holdout,seen,CNN,42,,130,0,0
+pet_breed_holdout,seen,CNN,42,,131,0,0
+pet_breed_holdout,seen,CNN,42,,132,0,1
+pet_breed_holdout,seen,CNN,42,,133,0,0
+pet_breed_holdout,seen,CNN,42,,134,0,0
+pet_breed_holdout,seen,CNN,42,,135,1,1
+pet_breed_holdout,seen,CNN,42,,136,1,0
+pet_breed_holdout,seen,CNN,42,,137,0,0
+pet_breed_holdout,seen,CNN,42,,138,0,0
+pet_breed_holdout,seen,CNN,42,,139,0,0
+pet_breed_holdout,seen,CNN,42,,140,1,0
+pet_breed_holdout,seen,CNN,42,,141,0,1
+pet_breed_holdout,seen,CNN,42,,142,1,0
+pet_breed_holdout,seen,CNN,42,,143,1,0
+pet_breed_holdout,seen,CNN,42,,144,0,0
+pet_breed_holdout,seen,CNN,42,,145,1,0
+pet_breed_holdout,seen,CNN,42,,146,1,1
+pet_breed_holdout,seen,CNN,42,,147,0,0
+pet_breed_holdout,seen,CNN,42,,148,0,1
+pet_breed_holdout,seen,CNN,42,,149,0,0
+pet_breed_holdout,seen,CNN,42,,150,1,1
+pet_breed_holdout,seen,CNN,42,,151,1,1
+pet_breed_holdout,seen,CNN,42,,152,1,0
+pet_breed_holdout,seen,CNN,42,,153,1,1
+pet_breed_holdout,seen,CNN,42,,154,0,1
+pet_breed_holdout,seen,CNN,42,,155,0,0
+pet_breed_holdout,seen,CNN,42,,156,0,0
+pet_breed_holdout,seen,CNN,42,,157,1,0
+pet_breed_holdout,seen,CNN,42,,158,1,1
+pet_breed_holdout,seen,CNN,42,,159,0,0
+pet_breed_holdout,seen,CNN,42,,160,1,0
+pet_breed_holdout,seen,CNN,42,,161,1,0
+pet_breed_holdout,seen,CNN,42,,162,1,0
+pet_breed_holdout,seen,CNN,42,,163,0,0
+pet_breed_holdout,seen,CNN,42,,164,1,0
+pet_breed_holdout,seen,CNN,42,,165,0,0
+pet_breed_holdout,seen,CNN,42,,166,0,0
+pet_breed_holdout,seen,CNN,42,,167,1,1
+pet_breed_holdout,seen,CNN,42,,168,0,0
+pet_breed_holdout,seen,CNN,42,,169,1,1
+pet_breed_holdout,seen,CNN,42,,170,0,0
+pet_breed_holdout,seen,CNN,42,,171,1,0
+pet_breed_holdout,seen,CNN,42,,172,0,1
+pet_breed_holdout,seen,CNN,42,,173,0,0
+pet_breed_holdout,seen,CNN,42,,174,1,1
+pet_breed_holdout,seen,CNN,42,,175,0,0
+pet_breed_holdout,seen,CNN,42,,176,1,1
+pet_breed_holdout,seen,CNN,42,,177,1,1
+pet_breed_holdout,seen,CNN,42,,178,1,1
+pet_breed_holdout,seen,CNN,42,,179,0,0
+pet_breed_holdout,seen,CNN,42,,180,0,1
+pet_breed_holdout,seen,CNN,42,,181,1,0
+pet_breed_holdout,seen,CNN,42,,182,1,0
+pet_breed_holdout,seen,CNN,42,,183,1,0
+pet_breed_holdout,seen,CNN,42,,184,0,0
+pet_breed_holdout,seen,CNN,42,,185,1,0
+pet_breed_holdout,seen,CNN,42,,186,0,0
+pet_breed_holdout,seen,CNN,42,,187,1,1
+pet_breed_holdout,seen,CNN,42,,188,1,0
+pet_breed_holdout,seen,CNN,42,,189,0,0
+pet_breed_holdout,seen,CNN,42,,190,0,0
+pet_breed_holdout,seen,CNN,42,,191,1,1
+pet_breed_holdout,seen,CNN,42,,192,0,0
+pet_breed_holdout,seen,CNN,42,,193,0,1
+pet_breed_holdout,seen,CNN,42,,194,1,1
+pet_breed_holdout,seen,CNN,42,,195,0,0
+pet_breed_holdout,seen,CNN,42,,196,1,1
+pet_breed_holdout,seen,CNN,42,,197,0,0
+pet_breed_holdout,seen,CNN,42,,198,0,0
+pet_breed_holdout,seen,CNN,42,,199,0,0
+pet_breed_holdout,seen,CNN,42,,200,1,0
+pet_breed_holdout,seen,CNN,42,,201,1,0
+pet_breed_holdout,seen,CNN,42,,202,1,1
+pet_breed_holdout,seen,CNN,42,,203,1,0
+pet_breed_holdout,seen,CNN,42,,204,0,0
+pet_breed_holdout,seen,CNN,42,,205,1,1
+pet_breed_holdout,seen,CNN,42,,206,0,0
+pet_breed_holdout,seen,CNN,42,,207,1,1
+pet_breed_holdout,seen,CNN,42,,208,1,1
+pet_breed_holdout,seen,CNN,42,,209,1,1
+pet_breed_holdout,seen,CNN,42,,210,1,0
+pet_breed_holdout,seen,CNN,42,,211,0,0
+pet_breed_holdout,seen,CNN,42,,212,0,0
+pet_breed_holdout,seen,CNN,42,,213,0,0
+pet_breed_holdout,seen,CNN,42,,214,0,0
+pet_breed_holdout,seen,CNN,42,,215,1,0
+pet_breed_holdout,seen,CNN,42,,216,0,0
+pet_breed_holdout,seen,CNN,42,,217,0,1
+pet_breed_holdout,seen,CNN,42,,218,0,0
+pet_breed_holdout,seen,CNN,42,,219,0,0
+pet_breed_holdout,seen,CNN,42,,220,1,1
+pet_breed_holdout,seen,CNN,42,,221,1,0
+pet_breed_holdout,seen,CNN,42,,222,1,0
+pet_breed_holdout,seen,CNN,42,,223,0,0
+pet_breed_holdout,seen,CNN,42,,224,1,0
+pet_breed_holdout,seen,CNN,42,,225,1,1
+pet_breed_holdout,seen,CNN,42,,226,1,0
+pet_breed_holdout,seen,CNN,42,,227,1,1
+pet_breed_holdout,seen,CNN,42,,228,0,0
+pet_breed_holdout,seen,CNN,42,,229,0,0
+pet_breed_holdout,seen,CNN,42,,230,0,1
+pet_breed_holdout,seen,CNN,42,,231,1,0
+pet_breed_holdout,seen,CNN,42,,232,0,1
+pet_breed_holdout,seen,CNN,42,,233,1,0
+pet_breed_holdout,seen,CNN,42,,234,1,1
+pet_breed_holdout,seen,CNN,42,,235,1,0
+pet_breed_holdout,seen,CNN,42,,236,1,1
+pet_breed_holdout,seen,CNN,42,,237,0,0
+pet_breed_holdout,seen,CNN,42,,238,0,1
+pet_breed_holdout,seen,CNN,42,,239,1,1
+pet_breed_holdout,held_out,CNN,42,,0,0,0
+pet_breed_holdout,held_out,CNN,42,,1,1,0
+pet_breed_holdout,held_out,CNN,42,,2,1,1
+pet_breed_holdout,held_out,CNN,42,,3,0,1
+pet_breed_holdout,held_out,CNN,42,,4,0,0
+pet_breed_holdout,held_out,CNN,42,,5,0,0
+pet_breed_holdout,held_out,CNN,42,,6,1,1
+pet_breed_holdout,held_out,CNN,42,,7,0,0
+pet_breed_holdout,held_out,CNN,42,,8,0,0
+pet_breed_holdout,held_out,CNN,42,,9,1,1
+pet_breed_holdout,held_out,CNN,42,,10,0,0
+pet_breed_holdout,held_out,CNN,42,,11,1,1
+pet_breed_holdout,held_out,CNN,42,,12,1,1
+pet_breed_holdout,held_out,CNN,42,,13,0,0
+pet_breed_holdout,held_out,CNN,42,,14,0,0
+pet_breed_holdout,held_out,CNN,42,,15,0,0
+pet_breed_holdout,held_out,CNN,42,,16,1,1
+pet_breed_holdout,held_out,CNN,42,,17,0,0
+pet_breed_holdout,held_out,CNN,42,,18,1,0
+pet_breed_holdout,held_out,CNN,42,,19,1,0
+pet_breed_holdout,held_out,CNN,42,,20,1,1
+pet_breed_holdout,held_out,CNN,42,,21,0,1
+pet_breed_holdout,held_out,CNN,42,,22,0,0
+pet_breed_holdout,held_out,CNN,42,,23,1,1
+pet_breed_holdout,held_out,CNN,42,,24,0,1
+pet_breed_holdout,held_out,CNN,42,,25,0,0
+pet_breed_holdout,held_out,CNN,42,,26,1,0
+pet_breed_holdout,held_out,CNN,42,,27,0,0
+pet_breed_holdout,held_out,CNN,42,,28,0,1
+pet_breed_holdout,held_out,CNN,42,,29,1,0
+pet_breed_holdout,held_out,CNN,42,,30,0,0
+pet_breed_holdout,held_out,CNN,42,,31,1,0
+pet_breed_holdout,held_out,CNN,42,,32,1,0
+pet_breed_holdout,held_out,CNN,42,,33,0,0
+pet_breed_holdout,held_out,CNN,42,,34,1,0
+pet_breed_holdout,held_out,CNN,42,,35,1,0
+pet_breed_holdout,held_out,CNN,42,,36,1,0
+pet_breed_holdout,held_out,CNN,42,,37,1,0
+pet_breed_holdout,held_out,CNN,42,,38,1,0
+pet_breed_holdout,held_out,CNN,42,,39,0,0
+pet_breed_holdout,held_out,CNN,42,,40,0,0
+pet_breed_holdout,held_out,CNN,42,,41,1,0
+pet_breed_holdout,held_out,CNN,42,,42,0,0
+pet_breed_holdout,held_out,CNN,42,,43,1,0
+pet_breed_holdout,held_out,CNN,42,,44,0,0
+pet_breed_holdout,held_out,CNN,42,,45,1,1
+pet_breed_holdout,held_out,CNN,42,,46,0,1
+pet_breed_holdout,held_out,CNN,42,,47,1,1
+pet_breed_holdout,held_out,CNN,42,,48,0,0
+pet_breed_holdout,held_out,CNN,42,,49,0,1
+pet_breed_holdout,held_out,CNN,42,,50,1,1
+pet_breed_holdout,held_out,CNN,42,,51,0,0
+pet_breed_holdout,held_out,CNN,42,,52,1,0
+pet_breed_holdout,held_out,CNN,42,,53,1,1
+pet_breed_holdout,held_out,CNN,42,,54,0,0
+pet_breed_holdout,held_out,CNN,42,,55,0,0
+pet_breed_holdout,held_out,CNN,42,,56,1,1
+pet_breed_holdout,held_out,CNN,42,,57,1,1
+pet_breed_holdout,held_out,CNN,42,,58,1,1
+pet_breed_holdout,held_out,CNN,42,,59,1,0
+pet_breed_holdout,held_out,CNN,42,,60,0,0
+pet_breed_holdout,held_out,CNN,42,,61,0,0
+pet_breed_holdout,held_out,CNN,42,,62,0,1
+pet_breed_holdout,held_out,CNN,42,,63,1,0
+pet_breed_holdout,held_out,CNN,42,,64,1,0
+pet_breed_holdout,held_out,CNN,42,,65,1,1
+pet_breed_holdout,held_out,CNN,42,,66,0,1
+pet_breed_holdout,held_out,CNN,42,,67,1,1
+pet_breed_holdout,held_out,CNN,42,,68,1,0
+pet_breed_holdout,held_out,CNN,42,,69,1,0
+pet_breed_holdout,held_out,CNN,42,,70,1,0
+pet_breed_holdout,held_out,CNN,42,,71,0,0
+pet_breed_holdout,held_out,CNN,42,,72,1,1
+pet_breed_holdout,held_out,CNN,42,,73,1,1
+pet_breed_holdout,held_out,CNN,42,,74,1,1
+pet_breed_holdout,held_out,CNN,42,,75,1,1
+pet_breed_holdout,held_out,CNN,42,,76,1,0
+pet_breed_holdout,held_out,CNN,42,,77,0,0
+pet_breed_holdout,held_out,CNN,42,,78,1,1
+pet_breed_holdout,held_out,CNN,42,,79,0,1
+pet_breed_holdout,held_out,CNN,42,,80,0,0
+pet_breed_holdout,held_out,CNN,42,,81,1,1
+pet_breed_holdout,held_out,CNN,42,,82,1,1
+pet_breed_holdout,held_out,CNN,42,,83,0,0
+pet_breed_holdout,held_out,CNN,42,,84,1,0
+pet_breed_holdout,held_out,CNN,42,,85,1,1
+pet_breed_holdout,held_out,CNN,42,,86,0,0
+pet_breed_holdout,held_out,CNN,42,,87,1,0
+pet_breed_holdout,held_out,CNN,42,,88,1,1
+pet_breed_holdout,held_out,CNN,42,,89,1,0
+pet_breed_holdout,held_out,CNN,42,,90,1,1
+pet_breed_holdout,held_out,CNN,42,,91,1,1
+pet_breed_holdout,held_out,CNN,42,,92,0,1
+pet_breed_holdout,held_out,CNN,42,,93,1,0
+pet_breed_holdout,held_out,CNN,42,,94,0,0
+pet_breed_holdout,held_out,CNN,42,,95,0,0
+pet_breed_holdout,held_out,CNN,42,,96,0,1
+pet_breed_holdout,held_out,CNN,42,,97,0,1
+pet_breed_holdout,held_out,CNN,42,,98,1,0
+pet_breed_holdout,held_out,CNN,42,,99,0,1
+pet_breed_holdout,held_out,CNN,42,,100,0,0
+pet_breed_holdout,held_out,CNN,42,,101,0,0
+pet_breed_holdout,held_out,CNN,42,,102,0,0
+pet_breed_holdout,held_out,CNN,42,,103,1,0
+pet_breed_holdout,held_out,CNN,42,,104,0,0
+pet_breed_holdout,held_out,CNN,42,,105,0,0
+pet_breed_holdout,held_out,CNN,42,,106,0,1
+pet_breed_holdout,held_out,CNN,42,,107,1,0
+pet_breed_holdout,held_out,CNN,42,,108,0,0
+pet_breed_holdout,held_out,CNN,42,,109,0,1
+pet_breed_holdout,held_out,CNN,42,,110,1,1
+pet_breed_holdout,held_out,CNN,42,,111,0,0
+pet_breed_holdout,held_out,CNN,42,,112,0,0
+pet_breed_holdout,held_out,CNN,42,,113,0,0
+pet_breed_holdout,held_out,CNN,42,,114,1,1
+pet_breed_holdout,held_out,CNN,42,,115,0,0
+pet_breed_holdout,held_out,CNN,42,,116,1,1
+pet_breed_holdout,held_out,CNN,42,,117,0,0
+pet_breed_holdout,held_out,CNN,42,,118,1,0
+pet_breed_holdout,held_out,CNN,42,,119,1,1
+pet_breed_holdout,held_out,CNN,42,,120,0,0
+pet_breed_holdout,held_out,CNN,42,,121,0,0
+pet_breed_holdout,held_out,CNN,42,,122,1,0
+pet_breed_holdout,held_out,CNN,42,,123,1,0
+pet_breed_holdout,held_out,CNN,42,,124,0,0
+pet_breed_holdout,held_out,CNN,42,,125,1,0
+pet_breed_holdout,held_out,CNN,42,,126,1,1
+pet_breed_holdout,held_out,CNN,42,,127,0,0
+pet_breed_holdout,held_out,CNN,42,,128,0,0
+pet_breed_holdout,held_out,CNN,42,,129,1,1
+pet_breed_holdout,held_out,CNN,42,,130,0,0
+pet_breed_holdout,held_out,CNN,42,,131,1,1
+pet_breed_holdout,held_out,CNN,42,,132,0,0
+pet_breed_holdout,held_out,CNN,42,,133,0,1
+pet_breed_holdout,held_out,CNN,42,,134,1,1
+pet_breed_holdout,held_out,CNN,42,,135,0,0
+pet_breed_holdout,held_out,CNN,42,,136,1,0
+pet_breed_holdout,held_out,CNN,42,,137,1,0
+pet_breed_holdout,held_out,CNN,42,,138,1,1
+pet_breed_holdout,held_out,CNN,42,,139,0,0
+pet_breed_holdout,held_out,CNN,42,,140,1,1
+pet_breed_holdout,held_out,CNN,42,,141,1,1
+pet_breed_holdout,held_out,CNN,42,,142,1,0
+pet_breed_holdout,held_out,CNN,42,,143,1,0
+pet_breed_holdout,held_out,CNN,42,,144,0,0
+pet_breed_holdout,held_out,CNN,42,,145,1,0
+pet_breed_holdout,held_out,CNN,42,,146,0,0
+pet_breed_holdout,held_out,CNN,42,,147,1,1
+pet_breed_holdout,held_out,CNN,42,,148,0,0
+pet_breed_holdout,held_out,CNN,42,,149,0,0
+pet_breed_holdout,held_out,CNN,42,,150,0,0
+pet_breed_holdout,held_out,CNN,42,,151,0,0
+pet_breed_holdout,held_out,CNN,42,,152,0,0
+pet_breed_holdout,held_out,CNN,42,,153,1,0
+pet_breed_holdout,held_out,CNN,42,,154,0,0
+pet_breed_holdout,held_out,CNN,42,,155,0,0
+pet_breed_holdout,held_out,CNN,42,,156,0,0
+pet_breed_holdout,held_out,CNN,42,,157,1,0
+pet_breed_holdout,held_out,CNN,42,,158,1,1
+pet_breed_holdout,held_out,CNN,42,,159,0,0
+pet_breed_holdout,held_out,CNN,42,,160,1,1
+pet_breed_holdout,held_out,CNN,42,,161,0,0
+pet_breed_holdout,held_out,CNN,42,,162,0,1
+pet_breed_holdout,held_out,CNN,42,,163,0,0
+pet_breed_holdout,held_out,CNN,42,,164,0,0
+pet_breed_holdout,held_out,CNN,42,,165,1,1
+pet_breed_holdout,held_out,CNN,42,,166,0,0
+pet_breed_holdout,held_out,CNN,42,,167,0,0
+pet_breed_holdout,held_out,CNN,42,,168,0,0
+pet_breed_holdout,held_out,CNN,42,,169,1,1
+pet_breed_holdout,held_out,CNN,42,,170,0,1
+pet_breed_holdout,held_out,CNN,42,,171,0,0
+pet_breed_holdout,held_out,CNN,42,,172,1,0
+pet_breed_holdout,held_out,CNN,42,,173,1,1
+pet_breed_holdout,held_out,CNN,42,,174,0,0
+pet_breed_holdout,held_out,CNN,42,,175,0,0
+pet_breed_holdout,held_out,CNN,42,,176,0,0
+pet_breed_holdout,held_out,CNN,42,,177,0,0
+pet_breed_holdout,held_out,CNN,42,,178,1,1
+pet_breed_holdout,held_out,CNN,42,,179,1,1
+pet_breed_holdout,held_out,CNN,42,,180,1,0
+pet_breed_holdout,held_out,CNN,42,,181,0,1
+pet_breed_holdout,held_out,CNN,42,,182,0,0
+pet_breed_holdout,held_out,CNN,42,,183,0,0
+pet_breed_holdout,held_out,CNN,42,,184,0,1
+pet_breed_holdout,held_out,CNN,42,,185,0,0
+pet_breed_holdout,held_out,CNN,42,,186,0,0
+pet_breed_holdout,held_out,CNN,42,,187,0,0
+pet_breed_holdout,held_out,CNN,42,,188,0,0
+pet_breed_holdout,held_out,CNN,42,,189,1,1
+pet_breed_holdout,held_out,CNN,42,,190,1,1
+pet_breed_holdout,held_out,CNN,42,,191,1,0
+pet_breed_holdout,held_out,CNN,42,,192,1,1
+pet_breed_holdout,held_out,CNN,42,,193,0,1
+pet_breed_holdout,held_out,CNN,42,,194,1,0
+pet_breed_holdout,held_out,CNN,42,,195,0,1
+pet_breed_holdout,held_out,CNN,42,,196,0,0
+pet_breed_holdout,held_out,CNN,42,,197,1,0
+pet_breed_holdout,held_out,CNN,42,,198,0,0
+pet_breed_holdout,held_out,CNN,42,,199,1,1
+pet_breed_holdout,held_out,CNN,42,,200,0,0
+pet_breed_holdout,held_out,CNN,42,,201,1,0
+pet_breed_holdout,held_out,CNN,42,,202,0,1
+pet_breed_holdout,held_out,CNN,42,,203,1,1
+pet_breed_holdout,held_out,CNN,42,,204,1,0
+pet_breed_holdout,held_out,CNN,42,,205,0,0
+pet_breed_holdout,held_out,CNN,42,,206,0,1
+pet_breed_holdout,held_out,CNN,42,,207,1,1
+pet_breed_holdout,held_out,CNN,42,,208,1,0
+pet_breed_holdout,held_out,CNN,42,,209,1,0
+pet_breed_holdout,held_out,CNN,42,,210,0,0
+pet_breed_holdout,held_out,CNN,42,,211,1,1
+pet_breed_holdout,held_out,CNN,42,,212,0,0
+pet_breed_holdout,held_out,CNN,42,,213,0,0
+pet_breed_holdout,held_out,CNN,42,,214,1,1
+pet_breed_holdout,held_out,CNN,42,,215,1,0
+pet_breed_holdout,held_out,CNN,42,,216,1,1
+pet_breed_holdout,held_out,CNN,42,,217,1,0
+pet_breed_holdout,held_out,CNN,42,,218,1,1
+pet_breed_holdout,held_out,CNN,42,,219,1,1
+pet_breed_holdout,held_out,CNN,42,,220,1,0
+pet_breed_holdout,held_out,CNN,42,,221,1,1
+pet_breed_holdout,held_out,CNN,42,,222,0,0
+pet_breed_holdout,held_out,CNN,42,,223,0,1
+pet_breed_holdout,held_out,CNN,42,,224,1,0
+pet_breed_holdout,held_out,CNN,42,,225,1,1
+pet_breed_holdout,held_out,CNN,42,,226,1,1
+pet_breed_holdout,held_out,CNN,42,,227,1,0
+pet_breed_holdout,held_out,CNN,42,,228,1,0
+pet_breed_holdout,held_out,CNN,42,,229,0,0
+pet_breed_holdout,held_out,CNN,42,,230,1,0
+pet_breed_holdout,held_out,CNN,42,,231,1,0
+pet_breed_holdout,held_out,CNN,42,,232,0,0
+pet_breed_holdout,held_out,CNN,42,,233,0,0
+pet_breed_holdout,held_out,CNN,42,,234,0,0
+pet_breed_holdout,held_out,CNN,42,,235,1,1
+pet_breed_holdout,held_out,CNN,42,,236,0,1
+pet_breed_holdout,held_out,CNN,42,,237,1,0
+pet_breed_holdout,held_out,CNN,42,,238,0,0
+pet_breed_holdout,held_out,CNN,42,,239,0,0
+pet_breed_holdout,seen,CNN,43,,0,1,1
+pet_breed_holdout,seen,CNN,43,,1,1,1
+pet_breed_holdout,seen,CNN,43,,2,1,0
+pet_breed_holdout,seen,CNN,43,,3,0,0
+pet_breed_holdout,seen,CNN,43,,4,0,0
+pet_breed_holdout,seen,CNN,43,,5,1,1
+pet_breed_holdout,seen,CNN,43,,6,0,0
+pet_breed_holdout,seen,CNN,43,,7,1,0
+pet_breed_holdout,seen,CNN,43,,8,0,0
+pet_breed_holdout,seen,CNN,43,,9,1,0
+pet_breed_holdout,seen,CNN,43,,10,1,0
+pet_breed_holdout,seen,CNN,43,,11,0,0
+pet_breed_holdout,seen,CNN,43,,12,1,0
+pet_breed_holdout,seen,CNN,43,,13,1,0
+pet_breed_holdout,seen,CNN,43,,14,0,0
+pet_breed_holdout,seen,CNN,43,,15,0,0
+pet_breed_holdout,seen,CNN,43,,16,0,0
+pet_breed_holdout,seen,CNN,43,,17,1,0
+pet_breed_holdout,seen,CNN,43,,18,1,0
+pet_breed_holdout,seen,CNN,43,,19,1,0
+pet_breed_holdout,seen,CNN,43,,20,0,1
+pet_breed_holdout,seen,CNN,43,,21,0,0
+pet_breed_holdout,seen,CNN,43,,22,0,0
+pet_breed_holdout,seen,CNN,43,,23,1,1
+pet_breed_holdout,seen,CNN,43,,24,1,0
+pet_breed_holdout,seen,CNN,43,,25,0,0
+pet_breed_holdout,seen,CNN,43,,26,0,0
+pet_breed_holdout,seen,CNN,43,,27,0,0
+pet_breed_holdout,seen,CNN,43,,28,0,0
+pet_breed_holdout,seen,CNN,43,,29,1,0
+pet_breed_holdout,seen,CNN,43,,30,1,0
+pet_breed_holdout,seen,CNN,43,,31,0,0
+pet_breed_holdout,seen,CNN,43,,32,1,0
+pet_breed_holdout,seen,CNN,43,,33,1,1
+pet_breed_holdout,seen,CNN,43,,34,0,0
+pet_breed_holdout,seen,CNN,43,,35,0,0
+pet_breed_holdout,seen,CNN,43,,36,1,0
+pet_breed_holdout,seen,CNN,43,,37,1,0
+pet_breed_holdout,seen,CNN,43,,38,0,0
+pet_breed_holdout,seen,CNN,43,,39,0,0
+pet_breed_holdout,seen,CNN,43,,40,1,0
+pet_breed_holdout,seen,CNN,43,,41,1,0
+pet_breed_holdout,seen,CNN,43,,42,1,0
+pet_breed_holdout,seen,CNN,43,,43,1,0
+pet_breed_holdout,seen,CNN,43,,44,0,0
+pet_breed_holdout,seen,CNN,43,,45,1,1
+pet_breed_holdout,seen,CNN,43,,46,1,1
+pet_breed_holdout,seen,CNN,43,,47,0,0
+pet_breed_holdout,seen,CNN,43,,48,0,0
+pet_breed_holdout,seen,CNN,43,,49,0,0
+pet_breed_holdout,seen,CNN,43,,50,1,0
+pet_breed_holdout,seen,CNN,43,,51,1,1
+pet_breed_holdout,seen,CNN,43,,52,1,1
+pet_breed_holdout,seen,CNN,43,,53,1,0
+pet_breed_holdout,seen,CNN,43,,54,1,1
+pet_breed_holdout,seen,CNN,43,,55,0,0
+pet_breed_holdout,seen,CNN,43,,56,0,0
+pet_breed_holdout,seen,CNN,43,,57,0,0
+pet_breed_holdout,seen,CNN,43,,58,1,1
+pet_breed_holdout,seen,CNN,43,,59,1,0
+pet_breed_holdout,seen,CNN,43,,60,1,0
+pet_breed_holdout,seen,CNN,43,,61,1,1
+pet_breed_holdout,seen,CNN,43,,62,1,0
+pet_breed_holdout,seen,CNN,43,,63,0,0
+pet_breed_holdout,seen,CNN,43,,64,1,1
+pet_breed_holdout,seen,CNN,43,,65,1,0
+pet_breed_holdout,seen,CNN,43,,66,0,0
+pet_breed_holdout,seen,CNN,43,,67,0,0
+pet_breed_holdout,seen,CNN,43,,68,0,0
+pet_breed_holdout,seen,CNN,43,,69,0,0
+pet_breed_holdout,seen,CNN,43,,70,0,0
+pet_breed_holdout,seen,CNN,43,,71,0,0
+pet_breed_holdout,seen,CNN,43,,72,1,1
+pet_breed_holdout,seen,CNN,43,,73,1,0
+pet_breed_holdout,seen,CNN,43,,74,0,0
+pet_breed_holdout,seen,CNN,43,,75,1,0
+pet_breed_holdout,seen,CNN,43,,76,1,0
+pet_breed_holdout,seen,CNN,43,,77,0,0
+pet_breed_holdout,seen,CNN,43,,78,0,0
+pet_breed_holdout,seen,CNN,43,,79,1,1
+pet_breed_holdout,seen,CNN,43,,80,1,0
+pet_breed_holdout,seen,CNN,43,,81,1,0
+pet_breed_holdout,seen,CNN,43,,82,0,0
+pet_breed_holdout,seen,CNN,43,,83,0,0
+pet_breed_holdout,seen,CNN,43,,84,1,0
+pet_breed_holdout,seen,CNN,43,,85,1,0
+pet_breed_holdout,seen,CNN,43,,86,0,1
+pet_breed_holdout,seen,CNN,43,,87,1,0
+pet_breed_holdout,seen,CNN,43,,88,0,0
+pet_breed_holdout,seen,CNN,43,,89,0,1
+pet_breed_holdout,seen,CNN,43,,90,1,0
+pet_breed_holdout,seen,CNN,43,,91,0,1
+pet_breed_holdout,seen,CNN,43,,92,1,0
+pet_breed_holdout,seen,CNN,43,,93,1,0
+pet_breed_holdout,seen,CNN,43,,94,1,0
+pet_breed_holdout,seen,CNN,43,,95,1,0
+pet_breed_holdout,seen,CNN,43,,96,0,0
+pet_breed_holdout,seen,CNN,43,,97,0,0
+pet_breed_holdout,seen,CNN,43,,98,1,0
+pet_breed_holdout,seen,CNN,43,,99,0,0
+pet_breed_holdout,seen,CNN,43,,100,0,0
+pet_breed_holdout,seen,CNN,43,,101,0,0
+pet_breed_holdout,seen,CNN,43,,102,0,0
+pet_breed_holdout,seen,CNN,43,,103,0,0
+pet_breed_holdout,seen,CNN,43,,104,0,0
+pet_breed_holdout,seen,CNN,43,,105,0,0
+pet_breed_holdout,seen,CNN,43,,106,0,1
+pet_breed_holdout,seen,CNN,43,,107,0,0
+pet_breed_holdout,seen,CNN,43,,108,0,0
+pet_breed_holdout,seen,CNN,43,,109,1,1
+pet_breed_holdout,seen,CNN,43,,110,0,0
+pet_breed_holdout,seen,CNN,43,,111,1,0
+pet_breed_holdout,seen,CNN,43,,112,0,0
+pet_breed_holdout,seen,CNN,43,,113,1,0
+pet_breed_holdout,seen,CNN,43,,114,1,0
+pet_breed_holdout,seen,CNN,43,,115,1,0
+pet_breed_holdout,seen,CNN,43,,116,1,0
+pet_breed_holdout,seen,CNN,43,,117,1,1
+pet_breed_holdout,seen,CNN,43,,118,1,0
+pet_breed_holdout,seen,CNN,43,,119,0,0
+pet_breed_holdout,seen,CNN,43,,120,1,0
+pet_breed_holdout,seen,CNN,43,,121,0,0
+pet_breed_holdout,seen,CNN,43,,122,0,0
+pet_breed_holdout,seen,CNN,43,,123,0,0
+pet_breed_holdout,seen,CNN,43,,124,0,0
+pet_breed_holdout,seen,CNN,43,,125,1,0
+pet_breed_holdout,seen,CNN,43,,126,0,0
+pet_breed_holdout,seen,CNN,43,,127,0,0
+pet_breed_holdout,seen,CNN,43,,128,0,0
+pet_breed_holdout,seen,CNN,43,,129,0,0
+pet_breed_holdout,seen,CNN,43,,130,0,0
+pet_breed_holdout,seen,CNN,43,,131,0,0
+pet_breed_holdout,seen,CNN,43,,132,0,0
+pet_breed_holdout,seen,CNN,43,,133,0,0
+pet_breed_holdout,seen,CNN,43,,134,0,0
+pet_breed_holdout,seen,CNN,43,,135,1,0
+pet_breed_holdout,seen,CNN,43,,136,1,0
+pet_breed_holdout,seen,CNN,43,,137,0,0
+pet_breed_holdout,seen,CNN,43,,138,0,0
+pet_breed_holdout,seen,CNN,43,,139,0,0
+pet_breed_holdout,seen,CNN,43,,140,1,0
+pet_breed_holdout,seen,CNN,43,,141,0,0
+pet_breed_holdout,seen,CNN,43,,142,1,0
+pet_breed_holdout,seen,CNN,43,,143,1,0
+pet_breed_holdout,seen,CNN,43,,144,0,0
+pet_breed_holdout,seen,CNN,43,,145,1,1
+pet_breed_holdout,seen,CNN,43,,146,1,1
+pet_breed_holdout,seen,CNN,43,,147,0,0
+pet_breed_holdout,seen,CNN,43,,148,0,0
+pet_breed_holdout,seen,CNN,43,,149,0,0
+pet_breed_holdout,seen,CNN,43,,150,1,0
+pet_breed_holdout,seen,CNN,43,,151,1,0
+pet_breed_holdout,seen,CNN,43,,152,1,0
+pet_breed_holdout,seen,CNN,43,,153,1,0
+pet_breed_holdout,seen,CNN,43,,154,0,0
+pet_breed_holdout,seen,CNN,43,,155,0,0
+pet_breed_holdout,seen,CNN,43,,156,0,0
+pet_breed_holdout,seen,CNN,43,,157,1,0
+pet_breed_holdout,seen,CNN,43,,158,1,1
+pet_breed_holdout,seen,CNN,43,,159,0,1
+pet_breed_holdout,seen,CNN,43,,160,1,0
+pet_breed_holdout,seen,CNN,43,,161,1,0
+pet_breed_holdout,seen,CNN,43,,162,1,1
+pet_breed_holdout,seen,CNN,43,,163,0,0
+pet_breed_holdout,seen,CNN,43,,164,1,1
+pet_breed_holdout,seen,CNN,43,,165,0,0
+pet_breed_holdout,seen,CNN,43,,166,0,0
+pet_breed_holdout,seen,CNN,43,,167,1,0
+pet_breed_holdout,seen,CNN,43,,168,0,0
+pet_breed_holdout,seen,CNN,43,,169,1,1
+pet_breed_holdout,seen,CNN,43,,170,0,0
+pet_breed_holdout,seen,CNN,43,,171,1,0
+pet_breed_holdout,seen,CNN,43,,172,0,0
+pet_breed_holdout,seen,CNN,43,,173,0,0
+pet_breed_holdout,seen,CNN,43,,174,1,0
+pet_breed_holdout,seen,CNN,43,,175,0,0
+pet_breed_holdout,seen,CNN,43,,176,1,1
+pet_breed_holdout,seen,CNN,43,,177,1,1
+pet_breed_holdout,seen,CNN,43,,178,1,1
+pet_breed_holdout,seen,CNN,43,,179,0,0
+pet_breed_holdout,seen,CNN,43,,180,0,0
+pet_breed_holdout,seen,CNN,43,,181,1,0
+pet_breed_holdout,seen,CNN,43,,182,1,0
+pet_breed_holdout,seen,CNN,43,,183,1,0
+pet_breed_holdout,seen,CNN,43,,184,0,0
+pet_breed_holdout,seen,CNN,43,,185,1,0
+pet_breed_holdout,seen,CNN,43,,186,0,0
+pet_breed_holdout,seen,CNN,43,,187,1,0
+pet_breed_holdout,seen,CNN,43,,188,1,0
+pet_breed_holdout,seen,CNN,43,,189,0,0
+pet_breed_holdout,seen,CNN,43,,190,0,0
+pet_breed_holdout,seen,CNN,43,,191,1,1
+pet_breed_holdout,seen,CNN,43,,192,0,0
+pet_breed_holdout,seen,CNN,43,,193,0,0
+pet_breed_holdout,seen,CNN,43,,194,1,1
+pet_breed_holdout,seen,CNN,43,,195,0,0
+pet_breed_holdout,seen,CNN,43,,196,1,0
+pet_breed_holdout,seen,CNN,43,,197,0,0
+pet_breed_holdout,seen,CNN,43,,198,0,0
+pet_breed_holdout,seen,CNN,43,,199,0,0
+pet_breed_holdout,seen,CNN,43,,200,1,0
+pet_breed_holdout,seen,CNN,43,,201,1,1
+pet_breed_holdout,seen,CNN,43,,202,1,1
+pet_breed_holdout,seen,CNN,43,,203,1,0
+pet_breed_holdout,seen,CNN,43,,204,0,0
+pet_breed_holdout,seen,CNN,43,,205,1,0
+pet_breed_holdout,seen,CNN,43,,206,0,0
+pet_breed_holdout,seen,CNN,43,,207,1,1
+pet_breed_holdout,seen,CNN,43,,208,1,1
+pet_breed_holdout,seen,CNN,43,,209,1,1
+pet_breed_holdout,seen,CNN,43,,210,1,1
+pet_breed_holdout,seen,CNN,43,,211,0,0
+pet_breed_holdout,seen,CNN,43,,212,0,0
+pet_breed_holdout,seen,CNN,43,,213,0,0
+pet_breed_holdout,seen,CNN,43,,214,0,0
+pet_breed_holdout,seen,CNN,43,,215,1,0
+pet_breed_holdout,seen,CNN,43,,216,0,0
+pet_breed_holdout,seen,CNN,43,,217,0,0
+pet_breed_holdout,seen,CNN,43,,218,0,0
+pet_breed_holdout,seen,CNN,43,,219,0,0
+pet_breed_holdout,seen,CNN,43,,220,1,1
+pet_breed_holdout,seen,CNN,43,,221,1,0
+pet_breed_holdout,seen,CNN,43,,222,1,0
+pet_breed_holdout,seen,CNN,43,,223,0,0
+pet_breed_holdout,seen,CNN,43,,224,1,0
+pet_breed_holdout,seen,CNN,43,,225,1,0
+pet_breed_holdout,seen,CNN,43,,226,1,0
+pet_breed_holdout,seen,CNN,43,,227,1,0
+pet_breed_holdout,seen,CNN,43,,228,0,0
+pet_breed_holdout,seen,CNN,43,,229,0,0
+pet_breed_holdout,seen,CNN,43,,230,0,0
+pet_breed_holdout,seen,CNN,43,,231,1,0
+pet_breed_holdout,seen,CNN,43,,232,0,0
+pet_breed_holdout,seen,CNN,43,,233,1,0
+pet_breed_holdout,seen,CNN,43,,234,1,1
+pet_breed_holdout,seen,CNN,43,,235,1,1
+pet_breed_holdout,seen,CNN,43,,236,1,1
+pet_breed_holdout,seen,CNN,43,,237,0,0
+pet_breed_holdout,seen,CNN,43,,238,0,1
+pet_breed_holdout,seen,CNN,43,,239,1,1
+pet_breed_holdout,held_out,CNN,43,,0,0,0
+pet_breed_holdout,held_out,CNN,43,,1,1,0
+pet_breed_holdout,held_out,CNN,43,,2,1,1
+pet_breed_holdout,held_out,CNN,43,,3,0,0
+pet_breed_holdout,held_out,CNN,43,,4,0,0
+pet_breed_holdout,held_out,CNN,43,,5,0,1
+pet_breed_holdout,held_out,CNN,43,,6,1,1
+pet_breed_holdout,held_out,CNN,43,,7,0,0
+pet_breed_holdout,held_out,CNN,43,,8,0,0
+pet_breed_holdout,held_out,CNN,43,,9,1,1
+pet_breed_holdout,held_out,CNN,43,,10,0,0
+pet_breed_holdout,held_out,CNN,43,,11,1,1
+pet_breed_holdout,held_out,CNN,43,,12,1,1
+pet_breed_holdout,held_out,CNN,43,,13,0,0
+pet_breed_holdout,held_out,CNN,43,,14,0,0
+pet_breed_holdout,held_out,CNN,43,,15,0,0
+pet_breed_holdout,held_out,CNN,43,,16,1,1
+pet_breed_holdout,held_out,CNN,43,,17,0,0
+pet_breed_holdout,held_out,CNN,43,,18,1,0
+pet_breed_holdout,held_out,CNN,43,,19,1,0
+pet_breed_holdout,held_out,CNN,43,,20,1,1
+pet_breed_holdout,held_out,CNN,43,,21,0,1
+pet_breed_holdout,held_out,CNN,43,,22,0,0
+pet_breed_holdout,held_out,CNN,43,,23,1,1
+pet_breed_holdout,held_out,CNN,43,,24,0,0
+pet_breed_holdout,held_out,CNN,43,,25,0,0
+pet_breed_holdout,held_out,CNN,43,,26,1,0
+pet_breed_holdout,held_out,CNN,43,,27,0,0
+pet_breed_holdout,held_out,CNN,43,,28,0,1
+pet_breed_holdout,held_out,CNN,43,,29,1,0
+pet_breed_holdout,held_out,CNN,43,,30,0,0
+pet_breed_holdout,held_out,CNN,43,,31,1,0
+pet_breed_holdout,held_out,CNN,43,,32,1,0
+pet_breed_holdout,held_out,CNN,43,,33,0,0
+pet_breed_holdout,held_out,CNN,43,,34,1,0
+pet_breed_holdout,held_out,CNN,43,,35,1,0
+pet_breed_holdout,held_out,CNN,43,,36,1,1
+pet_breed_holdout,held_out,CNN,43,,37,1,0
+pet_breed_holdout,held_out,CNN,43,,38,1,0
+pet_breed_holdout,held_out,CNN,43,,39,0,0
+pet_breed_holdout,held_out,CNN,43,,40,0,0
+pet_breed_holdout,held_out,CNN,43,,41,1,0
+pet_breed_holdout,held_out,CNN,43,,42,0,1
+pet_breed_holdout,held_out,CNN,43,,43,1,0
+pet_breed_holdout,held_out,CNN,43,,44,0,0
+pet_breed_holdout,held_out,CNN,43,,45,1,0
+pet_breed_holdout,held_out,CNN,43,,46,0,0
+pet_breed_holdout,held_out,CNN,43,,47,1,1
+pet_breed_holdout,held_out,CNN,43,,48,0,0
+pet_breed_holdout,held_out,CNN,43,,49,0,1
+pet_breed_holdout,held_out,CNN,43,,50,1,1
+pet_breed_holdout,held_out,CNN,43,,51,0,0
+pet_breed_holdout,held_out,CNN,43,,52,1,0
+pet_breed_holdout,held_out,CNN,43,,53,1,1
+pet_breed_holdout,held_out,CNN,43,,54,0,0
+pet_breed_holdout,held_out,CNN,43,,55,0,0
+pet_breed_holdout,held_out,CNN,43,,56,1,1
+pet_breed_holdout,held_out,CNN,43,,57,1,1
+pet_breed_holdout,held_out,CNN,43,,58,1,1
+pet_breed_holdout,held_out,CNN,43,,59,1,0
+pet_breed_holdout,held_out,CNN,43,,60,0,0
+pet_breed_holdout,held_out,CNN,43,,61,0,0
+pet_breed_holdout,held_out,CNN,43,,62,0,0
+pet_breed_holdout,held_out,CNN,43,,63,1,0
+pet_breed_holdout,held_out,CNN,43,,64,1,0
+pet_breed_holdout,held_out,CNN,43,,65,1,0
+pet_breed_holdout,held_out,CNN,43,,66,0,0
+pet_breed_holdout,held_out,CNN,43,,67,1,0
+pet_breed_holdout,held_out,CNN,43,,68,1,0
+pet_breed_holdout,held_out,CNN,43,,69,1,1
+pet_breed_holdout,held_out,CNN,43,,70,1,1
+pet_breed_holdout,held_out,CNN,43,,71,0,0
+pet_breed_holdout,held_out,CNN,43,,72,1,1
+pet_breed_holdout,held_out,CNN,43,,73,1,1
+pet_breed_holdout,held_out,CNN,43,,74,1,1
+pet_breed_holdout,held_out,CNN,43,,75,1,1
+pet_breed_holdout,held_out,CNN,43,,76,1,0
+pet_breed_holdout,held_out,CNN,43,,77,0,0
+pet_breed_holdout,held_out,CNN,43,,78,1,1
+pet_breed_holdout,held_out,CNN,43,,79,0,1
+pet_breed_holdout,held_out,CNN,43,,80,0,0
+pet_breed_holdout,held_out,CNN,43,,81,1,1
+pet_breed_holdout,held_out,CNN,43,,82,1,1
+pet_breed_holdout,held_out,CNN,43,,83,0,0
+pet_breed_holdout,held_out,CNN,43,,84,1,0
+pet_breed_holdout,held_out,CNN,43,,85,1,0
+pet_breed_holdout,held_out,CNN,43,,86,0,0
+pet_breed_holdout,held_out,CNN,43,,87,1,1
+pet_breed_holdout,held_out,CNN,43,,88,1,1
+pet_breed_holdout,held_out,CNN,43,,89,1,0
+pet_breed_holdout,held_out,CNN,43,,90,1,1
+pet_breed_holdout,held_out,CNN,43,,91,1,0
+pet_breed_holdout,held_out,CNN,43,,92,0,0
+pet_breed_holdout,held_out,CNN,43,,93,1,0
+pet_breed_holdout,held_out,CNN,43,,94,0,0
+pet_breed_holdout,held_out,CNN,43,,95,0,0
+pet_breed_holdout,held_out,CNN,43,,96,0,0
+pet_breed_holdout,held_out,CNN,43,,97,0,0
+pet_breed_holdout,held_out,CNN,43,,98,1,0
+pet_breed_holdout,held_out,CNN,43,,99,0,0
+pet_breed_holdout,held_out,CNN,43,,100,0,1
+pet_breed_holdout,held_out,CNN,43,,101,0,0
+pet_breed_holdout,held_out,CNN,43,,102,0,0
+pet_breed_holdout,held_out,CNN,43,,103,1,1
+pet_breed_holdout,held_out,CNN,43,,104,0,0
+pet_breed_holdout,held_out,CNN,43,,105,0,0
+pet_breed_holdout,held_out,CNN,43,,106,0,1
+pet_breed_holdout,held_out,CNN,43,,107,1,0
+pet_breed_holdout,held_out,CNN,43,,108,0,0
+pet_breed_holdout,held_out,CNN,43,,109,0,1
+pet_breed_holdout,held_out,CNN,43,,110,1,1
+pet_breed_holdout,held_out,CNN,43,,111,0,0
+pet_breed_holdout,held_out,CNN,43,,112,0,0
+pet_breed_holdout,held_out,CNN,43,,113,0,0
+pet_breed_holdout,held_out,CNN,43,,114,1,0
+pet_breed_holdout,held_out,CNN,43,,115,0,0
+pet_breed_holdout,held_out,CNN,43,,116,1,0
+pet_breed_holdout,held_out,CNN,43,,117,0,0
+pet_breed_holdout,held_out,CNN,43,,118,1,0
+pet_breed_holdout,held_out,CNN,43,,119,1,1
+pet_breed_holdout,held_out,CNN,43,,120,0,0
+pet_breed_holdout,held_out,CNN,43,,121,0,0
+pet_breed_holdout,held_out,CNN,43,,122,1,0
+pet_breed_holdout,held_out,CNN,43,,123,1,0
+pet_breed_holdout,held_out,CNN,43,,124,0,0
+pet_breed_holdout,held_out,CNN,43,,125,1,0
+pet_breed_holdout,held_out,CNN,43,,126,1,0
+pet_breed_holdout,held_out,CNN,43,,127,0,0
+pet_breed_holdout,held_out,CNN,43,,128,0,0
+pet_breed_holdout,held_out,CNN,43,,129,1,1
+pet_breed_holdout,held_out,CNN,43,,130,0,0
+pet_breed_holdout,held_out,CNN,43,,131,1,0
+pet_breed_holdout,held_out,CNN,43,,132,0,0
+pet_breed_holdout,held_out,CNN,43,,133,0,1
+pet_breed_holdout,held_out,CNN,43,,134,1,1
+pet_breed_holdout,held_out,CNN,43,,135,0,0
+pet_breed_holdout,held_out,CNN,43,,136,1,0
+pet_breed_holdout,held_out,CNN,43,,137,1,0
+pet_breed_holdout,held_out,CNN,43,,138,1,1
+pet_breed_holdout,held_out,CNN,43,,139,0,0
+pet_breed_holdout,held_out,CNN,43,,140,1,1
+pet_breed_holdout,held_out,CNN,43,,141,1,0
+pet_breed_holdout,held_out,CNN,43,,142,1,0
+pet_breed_holdout,held_out,CNN,43,,143,1,0
+pet_breed_holdout,held_out,CNN,43,,144,0,0
+pet_breed_holdout,held_out,CNN,43,,145,1,0
+pet_breed_holdout,held_out,CNN,43,,146,0,0
+pet_breed_holdout,held_out,CNN,43,,147,1,0
+pet_breed_holdout,held_out,CNN,43,,148,0,0
+pet_breed_holdout,held_out,CNN,43,,149,0,1
+pet_breed_holdout,held_out,CNN,43,,150,0,0
+pet_breed_holdout,held_out,CNN,43,,151,0,0
+pet_breed_holdout,held_out,CNN,43,,152,0,0
+pet_breed_holdout,held_out,CNN,43,,153,1,1
+pet_breed_holdout,held_out,CNN,43,,154,0,0
+pet_breed_holdout,held_out,CNN,43,,155,0,0
+pet_breed_holdout,held_out,CNN,43,,156,0,0
+pet_breed_holdout,held_out,CNN,43,,157,1,0
+pet_breed_holdout,held_out,CNN,43,,158,1,1
+pet_breed_holdout,held_out,CNN,43,,159,0,0
+pet_breed_holdout,held_out,CNN,43,,160,1,1
+pet_breed_holdout,held_out,CNN,43,,161,0,0
+pet_breed_holdout,held_out,CNN,43,,162,0,0
+pet_breed_holdout,held_out,CNN,43,,163,0,0
+pet_breed_holdout,held_out,CNN,43,,164,0,0
+pet_breed_holdout,held_out,CNN,43,,165,1,0
+pet_breed_holdout,held_out,CNN,43,,166,0,0
+pet_breed_holdout,held_out,CNN,43,,167,0,0
+pet_breed_holdout,held_out,CNN,43,,168,0,0
+pet_breed_holdout,held_out,CNN,43,,169,1,1
+pet_breed_holdout,held_out,CNN,43,,170,0,0
+pet_breed_holdout,held_out,CNN,43,,171,0,0
+pet_breed_holdout,held_out,CNN,43,,172,1,0
+pet_breed_holdout,held_out,CNN,43,,173,1,0
+pet_breed_holdout,held_out,CNN,43,,174,0,0
+pet_breed_holdout,held_out,CNN,43,,175,0,0
+pet_breed_holdout,held_out,CNN,43,,176,0,0
+pet_breed_holdout,held_out,CNN,43,,177,0,0
+pet_breed_holdout,held_out,CNN,43,,178,1,1
+pet_breed_holdout,held_out,CNN,43,,179,1,1
+pet_breed_holdout,held_out,CNN,43,,180,1,1
+pet_breed_holdout,held_out,CNN,43,,181,0,0
+pet_breed_holdout,held_out,CNN,43,,182,0,0
+pet_breed_holdout,held_out,CNN,43,,183,0,0
+pet_breed_holdout,held_out,CNN,43,,184,0,0
+pet_breed_holdout,held_out,CNN,43,,185,0,0
+pet_breed_holdout,held_out,CNN,43,,186,0,0
+pet_breed_holdout,held_out,CNN,43,,187,0,0
+pet_breed_holdout,held_out,CNN,43,,188,0,0
+pet_breed_holdout,held_out,CNN,43,,189,1,1
+pet_breed_holdout,held_out,CNN,43,,190,1,0
+pet_breed_holdout,held_out,CNN,43,,191,1,0
+pet_breed_holdout,held_out,CNN,43,,192,1,1
+pet_breed_holdout,held_out,CNN,43,,193,0,0
+pet_breed_holdout,held_out,CNN,43,,194,1,1
+pet_breed_holdout,held_out,CNN,43,,195,0,0
+pet_breed_holdout,held_out,CNN,43,,196,0,0
+pet_breed_holdout,held_out,CNN,43,,197,1,0
+pet_breed_holdout,held_out,CNN,43,,198,0,0
+pet_breed_holdout,held_out,CNN,43,,199,1,1
+pet_breed_holdout,held_out,CNN,43,,200,0,0
+pet_breed_holdout,held_out,CNN,43,,201,1,0
+pet_breed_holdout,held_out,CNN,43,,202,0,0
+pet_breed_holdout,held_out,CNN,43,,203,1,1
+pet_breed_holdout,held_out,CNN,43,,204,1,0
+pet_breed_holdout,held_out,CNN,43,,205,0,0
+pet_breed_holdout,held_out,CNN,43,,206,0,1
+pet_breed_holdout,held_out,CNN,43,,207,1,1
+pet_breed_holdout,held_out,CNN,43,,208,1,0
+pet_breed_holdout,held_out,CNN,43,,209,1,0
+pet_breed_holdout,held_out,CNN,43,,210,0,0
+pet_breed_holdout,held_out,CNN,43,,211,1,0
+pet_breed_holdout,held_out,CNN,43,,212,0,0
+pet_breed_holdout,held_out,CNN,43,,213,0,0
+pet_breed_holdout,held_out,CNN,43,,214,1,1
+pet_breed_holdout,held_out,CNN,43,,215,1,1
+pet_breed_holdout,held_out,CNN,43,,216,1,1
+pet_breed_holdout,held_out,CNN,43,,217,1,0
+pet_breed_holdout,held_out,CNN,43,,218,1,1
+pet_breed_holdout,held_out,CNN,43,,219,1,0
+pet_breed_holdout,held_out,CNN,43,,220,1,0
+pet_breed_holdout,held_out,CNN,43,,221,1,1
+pet_breed_holdout,held_out,CNN,43,,222,0,0
+pet_breed_holdout,held_out,CNN,43,,223,0,1
+pet_breed_holdout,held_out,CNN,43,,224,1,0
+pet_breed_holdout,held_out,CNN,43,,225,1,0
+pet_breed_holdout,held_out,CNN,43,,226,1,1
+pet_breed_holdout,held_out,CNN,43,,227,1,0
+pet_breed_holdout,held_out,CNN,43,,228,1,0
+pet_breed_holdout,held_out,CNN,43,,229,0,0
+pet_breed_holdout,held_out,CNN,43,,230,1,0
+pet_breed_holdout,held_out,CNN,43,,231,1,1
+pet_breed_holdout,held_out,CNN,43,,232,0,0
+pet_breed_holdout,held_out,CNN,43,,233,0,0
+pet_breed_holdout,held_out,CNN,43,,234,0,0
+pet_breed_holdout,held_out,CNN,43,,235,1,0
+pet_breed_holdout,held_out,CNN,43,,236,0,0
+pet_breed_holdout,held_out,CNN,43,,237,1,1
+pet_breed_holdout,held_out,CNN,43,,238,0,0
+pet_breed_holdout,held_out,CNN,43,,239,0,0
+pet_breed_holdout,seen,CNN,44,,0,1,0
+pet_breed_holdout,seen,CNN,44,,1,1,1
+pet_breed_holdout,seen,CNN,44,,2,1,0
+pet_breed_holdout,seen,CNN,44,,3,0,1
+pet_breed_holdout,seen,CNN,44,,4,0,0
+pet_breed_holdout,seen,CNN,44,,5,1,1
+pet_breed_holdout,seen,CNN,44,,6,0,0
+pet_breed_holdout,seen,CNN,44,,7,1,1
+pet_breed_holdout,seen,CNN,44,,8,0,0
+pet_breed_holdout,seen,CNN,44,,9,1,1
+pet_breed_holdout,seen,CNN,44,,10,1,1
+pet_breed_holdout,seen,CNN,44,,11,0,0
+pet_breed_holdout,seen,CNN,44,,12,1,0
+pet_breed_holdout,seen,CNN,44,,13,1,1
+pet_breed_holdout,seen,CNN,44,,14,0,1
+pet_breed_holdout,seen,CNN,44,,15,0,0
+pet_breed_holdout,seen,CNN,44,,16,0,1
+pet_breed_holdout,seen,CNN,44,,17,1,1
+pet_breed_holdout,seen,CNN,44,,18,1,1
+pet_breed_holdout,seen,CNN,44,,19,1,1
+pet_breed_holdout,seen,CNN,44,,20,0,1
+pet_breed_holdout,seen,CNN,44,,21,0,1
+pet_breed_holdout,seen,CNN,44,,22,0,0
+pet_breed_holdout,seen,CNN,44,,23,1,0
+pet_breed_holdout,seen,CNN,44,,24,1,1
+pet_breed_holdout,seen,CNN,44,,25,0,0
+pet_breed_holdout,seen,CNN,44,,26,0,1
+pet_breed_holdout,seen,CNN,44,,27,0,0
+pet_breed_holdout,seen,CNN,44,,28,0,1
+pet_breed_holdout,seen,CNN,44,,29,1,1
+pet_breed_holdout,seen,CNN,44,,30,1,0
+pet_breed_holdout,seen,CNN,44,,31,0,1
+pet_breed_holdout,seen,CNN,44,,32,1,0
+pet_breed_holdout,seen,CNN,44,,33,1,1
+pet_breed_holdout,seen,CNN,44,,34,0,0
+pet_breed_holdout,seen,CNN,44,,35,0,0
+pet_breed_holdout,seen,CNN,44,,36,1,0
+pet_breed_holdout,seen,CNN,44,,37,1,1
+pet_breed_holdout,seen,CNN,44,,38,0,1
+pet_breed_holdout,seen,CNN,44,,39,0,0
+pet_breed_holdout,seen,CNN,44,,40,1,1
+pet_breed_holdout,seen,CNN,44,,41,1,1
+pet_breed_holdout,seen,CNN,44,,42,1,1
+pet_breed_holdout,seen,CNN,44,,43,1,1
+pet_breed_holdout,seen,CNN,44,,44,0,0
+pet_breed_holdout,seen,CNN,44,,45,1,1
+pet_breed_holdout,seen,CNN,44,,46,1,1
+pet_breed_holdout,seen,CNN,44,,47,0,0
+pet_breed_holdout,seen,CNN,44,,48,0,0
+pet_breed_holdout,seen,CNN,44,,49,0,0
+pet_breed_holdout,seen,CNN,44,,50,1,0
+pet_breed_holdout,seen,CNN,44,,51,1,1
+pet_breed_holdout,seen,CNN,44,,52,1,1
+pet_breed_holdout,seen,CNN,44,,53,1,1
+pet_breed_holdout,seen,CNN,44,,54,1,1
+pet_breed_holdout,seen,CNN,44,,55,0,0
+pet_breed_holdout,seen,CNN,44,,56,0,0
+pet_breed_holdout,seen,CNN,44,,57,0,1
+pet_breed_holdout,seen,CNN,44,,58,1,1
+pet_breed_holdout,seen,CNN,44,,59,1,0
+pet_breed_holdout,seen,CNN,44,,60,1,1
+pet_breed_holdout,seen,CNN,44,,61,1,1
+pet_breed_holdout,seen,CNN,44,,62,1,0
+pet_breed_holdout,seen,CNN,44,,63,0,0
+pet_breed_holdout,seen,CNN,44,,64,1,1
+pet_breed_holdout,seen,CNN,44,,65,1,1
+pet_breed_holdout,seen,CNN,44,,66,0,0
+pet_breed_holdout,seen,CNN,44,,67,0,0
+pet_breed_holdout,seen,CNN,44,,68,0,1
+pet_breed_holdout,seen,CNN,44,,69,0,0
+pet_breed_holdout,seen,CNN,44,,70,0,0
+pet_breed_holdout,seen,CNN,44,,71,0,1
+pet_breed_holdout,seen,CNN,44,,72,1,0
+pet_breed_holdout,seen,CNN,44,,73,1,0
+pet_breed_holdout,seen,CNN,44,,74,0,1
+pet_breed_holdout,seen,CNN,44,,75,1,1
+pet_breed_holdout,seen,CNN,44,,76,1,1
+pet_breed_holdout,seen,CNN,44,,77,0,1
+pet_breed_holdout,seen,CNN,44,,78,0,0
+pet_breed_holdout,seen,CNN,44,,79,1,1
+pet_breed_holdout,seen,CNN,44,,80,1,1
+pet_breed_holdout,seen,CNN,44,,81,1,1
+pet_breed_holdout,seen,CNN,44,,82,0,1
+pet_breed_holdout,seen,CNN,44,,83,0,0
+pet_breed_holdout,seen,CNN,44,,84,1,0
+pet_breed_holdout,seen,CNN,44,,85,1,0
+pet_breed_holdout,seen,CNN,44,,86,0,1
+pet_breed_holdout,seen,CNN,44,,87,1,1
+pet_breed_holdout,seen,CNN,44,,88,0,1
+pet_breed_holdout,seen,CNN,44,,89,0,1
+pet_breed_holdout,seen,CNN,44,,90,1,1
+pet_breed_holdout,seen,CNN,44,,91,0,1
+pet_breed_holdout,seen,CNN,44,,92,1,0
+pet_breed_holdout,seen,CNN,44,,93,1,0
+pet_breed_holdout,seen,CNN,44,,94,1,1
+pet_breed_holdout,seen,CNN,44,,95,1,1
+pet_breed_holdout,seen,CNN,44,,96,0,0
+pet_breed_holdout,seen,CNN,44,,97,0,1
+pet_breed_holdout,seen,CNN,44,,98,1,1
+pet_breed_holdout,seen,CNN,44,,99,0,0
+pet_breed_holdout,seen,CNN,44,,100,0,1
+pet_breed_holdout,seen,CNN,44,,101,0,1
+pet_breed_holdout,seen,CNN,44,,102,0,0
+pet_breed_holdout,seen,CNN,44,,103,0,1
+pet_breed_holdout,seen,CNN,44,,104,0,0
+pet_breed_holdout,seen,CNN,44,,105,0,0
+pet_breed_holdout,seen,CNN,44,,106,0,1
+pet_breed_holdout,seen,CNN,44,,107,0,0
+pet_breed_holdout,seen,CNN,44,,108,0,0
+pet_breed_holdout,seen,CNN,44,,109,1,1
+pet_breed_holdout,seen,CNN,44,,110,0,0
+pet_breed_holdout,seen,CNN,44,,111,1,0
+pet_breed_holdout,seen,CNN,44,,112,0,0
+pet_breed_holdout,seen,CNN,44,,113,1,1
+pet_breed_holdout,seen,CNN,44,,114,1,1
+pet_breed_holdout,seen,CNN,44,,115,1,0
+pet_breed_holdout,seen,CNN,44,,116,1,0
+pet_breed_holdout,seen,CNN,44,,117,1,1
+pet_breed_holdout,seen,CNN,44,,118,1,1
+pet_breed_holdout,seen,CNN,44,,119,0,0
+pet_breed_holdout,seen,CNN,44,,120,1,0
+pet_breed_holdout,seen,CNN,44,,121,0,0
+pet_breed_holdout,seen,CNN,44,,122,0,0
+pet_breed_holdout,seen,CNN,44,,123,0,0
+pet_breed_holdout,seen,CNN,44,,124,0,0
+pet_breed_holdout,seen,CNN,44,,125,1,0
+pet_breed_holdout,seen,CNN,44,,126,0,1
+pet_breed_holdout,seen,CNN,44,,127,0,0
+pet_breed_holdout,seen,CNN,44,,128,0,0
+pet_breed_holdout,seen,CNN,44,,129,0,0
+pet_breed_holdout,seen,CNN,44,,130,0,1
+pet_breed_holdout,seen,CNN,44,,131,0,0
+pet_breed_holdout,seen,CNN,44,,132,0,1
+pet_breed_holdout,seen,CNN,44,,133,0,0
+pet_breed_holdout,seen,CNN,44,,134,0,0
+pet_breed_holdout,seen,CNN,44,,135,1,0
+pet_breed_holdout,seen,CNN,44,,136,1,0
+pet_breed_holdout,seen,CNN,44,,137,0,1
+pet_breed_holdout,seen,CNN,44,,138,0,0
+pet_breed_holdout,seen,CNN,44,,139,0,0
+pet_breed_holdout,seen,CNN,44,,140,1,0
+pet_breed_holdout,seen,CNN,44,,141,0,1
+pet_breed_holdout,seen,CNN,44,,142,1,1
+pet_breed_holdout,seen,CNN,44,,143,1,1
+pet_breed_holdout,seen,CNN,44,,144,0,0
+pet_breed_holdout,seen,CNN,44,,145,1,1
+pet_breed_holdout,seen,CNN,44,,146,1,1
+pet_breed_holdout,seen,CNN,44,,147,0,0
+pet_breed_holdout,seen,CNN,44,,148,0,0
+pet_breed_holdout,seen,CNN,44,,149,0,0
+pet_breed_holdout,seen,CNN,44,,150,1,1
+pet_breed_holdout,seen,CNN,44,,151,1,1
+pet_breed_holdout,seen,CNN,44,,152,1,1
+pet_breed_holdout,seen,CNN,44,,153,1,1
+pet_breed_holdout,seen,CNN,44,,154,0,1
+pet_breed_holdout,seen,CNN,44,,155,0,0
+pet_breed_holdout,seen,CNN,44,,156,0,0
+pet_breed_holdout,seen,CNN,44,,157,1,1
+pet_breed_holdout,seen,CNN,44,,158,1,1
+pet_breed_holdout,seen,CNN,44,,159,0,1
+pet_breed_holdout,seen,CNN,44,,160,1,0
+pet_breed_holdout,seen,CNN,44,,161,1,0
+pet_breed_holdout,seen,CNN,44,,162,1,0
+pet_breed_holdout,seen,CNN,44,,163,0,0
+pet_breed_holdout,seen,CNN,44,,164,1,1
+pet_breed_holdout,seen,CNN,44,,165,0,0
+pet_breed_holdout,seen,CNN,44,,166,0,0
+pet_breed_holdout,seen,CNN,44,,167,1,1
+pet_breed_holdout,seen,CNN,44,,168,0,0
+pet_breed_holdout,seen,CNN,44,,169,1,1
+pet_breed_holdout,seen,CNN,44,,170,0,0
+pet_breed_holdout,seen,CNN,44,,171,1,1
+pet_breed_holdout,seen,CNN,44,,172,0,1
+pet_breed_holdout,seen,CNN,44,,173,0,1
+pet_breed_holdout,seen,CNN,44,,174,1,1
+pet_breed_holdout,seen,CNN,44,,175,0,0
+pet_breed_holdout,seen,CNN,44,,176,1,1
+pet_breed_holdout,seen,CNN,44,,177,1,1
+pet_breed_holdout,seen,CNN,44,,178,1,1
+pet_breed_holdout,seen,CNN,44,,179,0,0
+pet_breed_holdout,seen,CNN,44,,180,0,1
+pet_breed_holdout,seen,CNN,44,,181,1,0
+pet_breed_holdout,seen,CNN,44,,182,1,0
+pet_breed_holdout,seen,CNN,44,,183,1,0
+pet_breed_holdout,seen,CNN,44,,184,0,0
+pet_breed_holdout,seen,CNN,44,,185,1,0
+pet_breed_holdout,seen,CNN,44,,186,0,0
+pet_breed_holdout,seen,CNN,44,,187,1,1
+pet_breed_holdout,seen,CNN,44,,188,1,0
+pet_breed_holdout,seen,CNN,44,,189,0,0
+pet_breed_holdout,seen,CNN,44,,190,0,0
+pet_breed_holdout,seen,CNN,44,,191,1,1
+pet_breed_holdout,seen,CNN,44,,192,0,0
+pet_breed_holdout,seen,CNN,44,,193,0,1
+pet_breed_holdout,seen,CNN,44,,194,1,1
+pet_breed_holdout,seen,CNN,44,,195,0,0
+pet_breed_holdout,seen,CNN,44,,196,1,0
+pet_breed_holdout,seen,CNN,44,,197,0,0
+pet_breed_holdout,seen,CNN,44,,198,0,0
+pet_breed_holdout,seen,CNN,44,,199,0,0
+pet_breed_holdout,seen,CNN,44,,200,1,0
+pet_breed_holdout,seen,CNN,44,,201,1,1
+pet_breed_holdout,seen,CNN,44,,202,1,1
+pet_breed_holdout,seen,CNN,44,,203,1,0
+pet_breed_holdout,seen,CNN,44,,204,0,0
+pet_breed_holdout,seen,CNN,44,,205,1,1
+pet_breed_holdout,seen,CNN,44,,206,0,0
+pet_breed_holdout,seen,CNN,44,,207,1,1
+pet_breed_holdout,seen,CNN,44,,208,1,1
+pet_breed_holdout,seen,CNN,44,,209,1,1
+pet_breed_holdout,seen,CNN,44,,210,1,1
+pet_breed_holdout,seen,CNN,44,,211,0,0
+pet_breed_holdout,seen,CNN,44,,212,0,1
+pet_breed_holdout,seen,CNN,44,,213,0,0
+pet_breed_holdout,seen,CNN,44,,214,0,0
+pet_breed_holdout,seen,CNN,44,,215,1,1
+pet_breed_holdout,seen,CNN,44,,216,0,0
+pet_breed_holdout,seen,CNN,44,,217,0,0
+pet_breed_holdout,seen,CNN,44,,218,0,1
+pet_breed_holdout,seen,CNN,44,,219,0,0
+pet_breed_holdout,seen,CNN,44,,220,1,1
+pet_breed_holdout,seen,CNN,44,,221,1,1
+pet_breed_holdout,seen,CNN,44,,222,1,1
+pet_breed_holdout,seen,CNN,44,,223,0,0
+pet_breed_holdout,seen,CNN,44,,224,1,0
+pet_breed_holdout,seen,CNN,44,,225,1,0
+pet_breed_holdout,seen,CNN,44,,226,1,0
+pet_breed_holdout,seen,CNN,44,,227,1,1
+pet_breed_holdout,seen,CNN,44,,228,0,1
+pet_breed_holdout,seen,CNN,44,,229,0,0
+pet_breed_holdout,seen,CNN,44,,230,0,0
+pet_breed_holdout,seen,CNN,44,,231,1,1
+pet_breed_holdout,seen,CNN,44,,232,0,1
+pet_breed_holdout,seen,CNN,44,,233,1,0
+pet_breed_holdout,seen,CNN,44,,234,1,0
+pet_breed_holdout,seen,CNN,44,,235,1,1
+pet_breed_holdout,seen,CNN,44,,236,1,1
+pet_breed_holdout,seen,CNN,44,,237,0,1
+pet_breed_holdout,seen,CNN,44,,238,0,1
+pet_breed_holdout,seen,CNN,44,,239,1,0
+pet_breed_holdout,held_out,CNN,44,,0,0,0
+pet_breed_holdout,held_out,CNN,44,,1,1,1
+pet_breed_holdout,held_out,CNN,44,,2,1,1
+pet_breed_holdout,held_out,CNN,44,,3,0,0
+pet_breed_holdout,held_out,CNN,44,,4,0,0
+pet_breed_holdout,held_out,CNN,44,,5,0,0
+pet_breed_holdout,held_out,CNN,44,,6,1,1
+pet_breed_holdout,held_out,CNN,44,,7,0,1
+pet_breed_holdout,held_out,CNN,44,,8,0,0
+pet_breed_holdout,held_out,CNN,44,,9,1,1
+pet_breed_holdout,held_out,CNN,44,,10,0,0
+pet_breed_holdout,held_out,CNN,44,,11,1,1
+pet_breed_holdout,held_out,CNN,44,,12,1,1
+pet_breed_holdout,held_out,CNN,44,,13,0,1
+pet_breed_holdout,held_out,CNN,44,,14,0,1
+pet_breed_holdout,held_out,CNN,44,,15,0,0
+pet_breed_holdout,held_out,CNN,44,,16,1,1
+pet_breed_holdout,held_out,CNN,44,,17,0,1
+pet_breed_holdout,held_out,CNN,44,,18,1,1
+pet_breed_holdout,held_out,CNN,44,,19,1,1
+pet_breed_holdout,held_out,CNN,44,,20,1,1
+pet_breed_holdout,held_out,CNN,44,,21,0,1
+pet_breed_holdout,held_out,CNN,44,,22,0,0
+pet_breed_holdout,held_out,CNN,44,,23,1,1
+pet_breed_holdout,held_out,CNN,44,,24,0,1
+pet_breed_holdout,held_out,CNN,44,,25,0,0
+pet_breed_holdout,held_out,CNN,44,,26,1,0
+pet_breed_holdout,held_out,CNN,44,,27,0,1
+pet_breed_holdout,held_out,CNN,44,,28,0,1
+pet_breed_holdout,held_out,CNN,44,,29,1,1
+pet_breed_holdout,held_out,CNN,44,,30,0,0
+pet_breed_holdout,held_out,CNN,44,,31,1,0
+pet_breed_holdout,held_out,CNN,44,,32,1,0
+pet_breed_holdout,held_out,CNN,44,,33,0,0
+pet_breed_holdout,held_out,CNN,44,,34,1,0
+pet_breed_holdout,held_out,CNN,44,,35,1,1
+pet_breed_holdout,held_out,CNN,44,,36,1,1
+pet_breed_holdout,held_out,CNN,44,,37,1,1
+pet_breed_holdout,held_out,CNN,44,,38,1,1
+pet_breed_holdout,held_out,CNN,44,,39,0,1
+pet_breed_holdout,held_out,CNN,44,,40,0,0
+pet_breed_holdout,held_out,CNN,44,,41,1,0
+pet_breed_holdout,held_out,CNN,44,,42,0,0
+pet_breed_holdout,held_out,CNN,44,,43,1,1
+pet_breed_holdout,held_out,CNN,44,,44,0,0
+pet_breed_holdout,held_out,CNN,44,,45,1,1
+pet_breed_holdout,held_out,CNN,44,,46,0,1
+pet_breed_holdout,held_out,CNN,44,,47,1,1
+pet_breed_holdout,held_out,CNN,44,,48,0,0
+pet_breed_holdout,held_out,CNN,44,,49,0,1
+pet_breed_holdout,held_out,CNN,44,,50,1,1
+pet_breed_holdout,held_out,CNN,44,,51,0,1
+pet_breed_holdout,held_out,CNN,44,,52,1,0
+pet_breed_holdout,held_out,CNN,44,,53,1,1
+pet_breed_holdout,held_out,CNN,44,,54,0,0
+pet_breed_holdout,held_out,CNN,44,,55,0,0
+pet_breed_holdout,held_out,CNN,44,,56,1,0
+pet_breed_holdout,held_out,CNN,44,,57,1,1
+pet_breed_holdout,held_out,CNN,44,,58,1,1
+pet_breed_holdout,held_out,CNN,44,,59,1,0
+pet_breed_holdout,held_out,CNN,44,,60,0,1
+pet_breed_holdout,held_out,CNN,44,,61,0,0
+pet_breed_holdout,held_out,CNN,44,,62,0,0
+pet_breed_holdout,held_out,CNN,44,,63,1,1
+pet_breed_holdout,held_out,CNN,44,,64,1,0
+pet_breed_holdout,held_out,CNN,44,,65,1,0
+pet_breed_holdout,held_out,CNN,44,,66,0,1
+pet_breed_holdout,held_out,CNN,44,,67,1,0
+pet_breed_holdout,held_out,CNN,44,,68,1,0
+pet_breed_holdout,held_out,CNN,44,,69,1,1
+pet_breed_holdout,held_out,CNN,44,,70,1,1
+pet_breed_holdout,held_out,CNN,44,,71,0,0
+pet_breed_holdout,held_out,CNN,44,,72,1,1
+pet_breed_holdout,held_out,CNN,44,,73,1,1
+pet_breed_holdout,held_out,CNN,44,,74,1,1
+pet_breed_holdout,held_out,CNN,44,,75,1,1
+pet_breed_holdout,held_out,CNN,44,,76,1,0
+pet_breed_holdout,held_out,CNN,44,,77,0,0
+pet_breed_holdout,held_out,CNN,44,,78,1,1
+pet_breed_holdout,held_out,CNN,44,,79,0,0
+pet_breed_holdout,held_out,CNN,44,,80,0,0
+pet_breed_holdout,held_out,CNN,44,,81,1,1
+pet_breed_holdout,held_out,CNN,44,,82,1,0
+pet_breed_holdout,held_out,CNN,44,,83,0,0
+pet_breed_holdout,held_out,CNN,44,,84,1,1
+pet_breed_holdout,held_out,CNN,44,,85,1,1
+pet_breed_holdout,held_out,CNN,44,,86,0,1
+pet_breed_holdout,held_out,CNN,44,,87,1,0
+pet_breed_holdout,held_out,CNN,44,,88,1,1
+pet_breed_holdout,held_out,CNN,44,,89,1,0
+pet_breed_holdout,held_out,CNN,44,,90,1,1
+pet_breed_holdout,held_out,CNN,44,,91,1,1
+pet_breed_holdout,held_out,CNN,44,,92,0,1
+pet_breed_holdout,held_out,CNN,44,,93,1,1
+pet_breed_holdout,held_out,CNN,44,,94,0,0
+pet_breed_holdout,held_out,CNN,44,,95,0,0
+pet_breed_holdout,held_out,CNN,44,,96,0,1
+pet_breed_holdout,held_out,CNN,44,,97,0,1
+pet_breed_holdout,held_out,CNN,44,,98,1,1
+pet_breed_holdout,held_out,CNN,44,,99,0,0
+pet_breed_holdout,held_out,CNN,44,,100,0,0
+pet_breed_holdout,held_out,CNN,44,,101,0,1
+pet_breed_holdout,held_out,CNN,44,,102,0,0
+pet_breed_holdout,held_out,CNN,44,,103,1,0
+pet_breed_holdout,held_out,CNN,44,,104,0,0
+pet_breed_holdout,held_out,CNN,44,,105,0,0
+pet_breed_holdout,held_out,CNN,44,,106,0,1
+pet_breed_holdout,held_out,CNN,44,,107,1,0
+pet_breed_holdout,held_out,CNN,44,,108,0,0
+pet_breed_holdout,held_out,CNN,44,,109,0,1
+pet_breed_holdout,held_out,CNN,44,,110,1,1
+pet_breed_holdout,held_out,CNN,44,,111,0,0
+pet_breed_holdout,held_out,CNN,44,,112,0,0
+pet_breed_holdout,held_out,CNN,44,,113,0,1
+pet_breed_holdout,held_out,CNN,44,,114,1,1
+pet_breed_holdout,held_out,CNN,44,,115,0,1
+pet_breed_holdout,held_out,CNN,44,,116,1,1
+pet_breed_holdout,held_out,CNN,44,,117,0,0
+pet_breed_holdout,held_out,CNN,44,,118,1,0
+pet_breed_holdout,held_out,CNN,44,,119,1,1
+pet_breed_holdout,held_out,CNN,44,,120,0,0
+pet_breed_holdout,held_out,CNN,44,,121,0,0
+pet_breed_holdout,held_out,CNN,44,,122,1,1
+pet_breed_holdout,held_out,CNN,44,,123,1,0
+pet_breed_holdout,held_out,CNN,44,,124,0,1
+pet_breed_holdout,held_out,CNN,44,,125,1,1
+pet_breed_holdout,held_out,CNN,44,,126,1,1
+pet_breed_holdout,held_out,CNN,44,,127,0,1
+pet_breed_holdout,held_out,CNN,44,,128,0,0
+pet_breed_holdout,held_out,CNN,44,,129,1,1
+pet_breed_holdout,held_out,CNN,44,,130,0,0
+pet_breed_holdout,held_out,CNN,44,,131,1,1
+pet_breed_holdout,held_out,CNN,44,,132,0,1
+pet_breed_holdout,held_out,CNN,44,,133,0,1
+pet_breed_holdout,held_out,CNN,44,,134,1,1
+pet_breed_holdout,held_out,CNN,44,,135,0,0
+pet_breed_holdout,held_out,CNN,44,,136,1,1
+pet_breed_holdout,held_out,CNN,44,,137,1,1
+pet_breed_holdout,held_out,CNN,44,,138,1,0
+pet_breed_holdout,held_out,CNN,44,,139,0,0
+pet_breed_holdout,held_out,CNN,44,,140,1,1
+pet_breed_holdout,held_out,CNN,44,,141,1,1
+pet_breed_holdout,held_out,CNN,44,,142,1,0
+pet_breed_holdout,held_out,CNN,44,,143,1,1
+pet_breed_holdout,held_out,CNN,44,,144,0,0
+pet_breed_holdout,held_out,CNN,44,,145,1,1
+pet_breed_holdout,held_out,CNN,44,,146,0,0
+pet_breed_holdout,held_out,CNN,44,,147,1,1
+pet_breed_holdout,held_out,CNN,44,,148,0,0
+pet_breed_holdout,held_out,CNN,44,,149,0,0
+pet_breed_holdout,held_out,CNN,44,,150,0,0
+pet_breed_holdout,held_out,CNN,44,,151,0,1
+pet_breed_holdout,held_out,CNN,44,,152,0,0
+pet_breed_holdout,held_out,CNN,44,,153,1,0
+pet_breed_holdout,held_out,CNN,44,,154,0,0
+pet_breed_holdout,held_out,CNN,44,,155,0,0
+pet_breed_holdout,held_out,CNN,44,,156,0,1
+pet_breed_holdout,held_out,CNN,44,,157,1,1
+pet_breed_holdout,held_out,CNN,44,,158,1,1
+pet_breed_holdout,held_out,CNN,44,,159,0,1
+pet_breed_holdout,held_out,CNN,44,,160,1,1
+pet_breed_holdout,held_out,CNN,44,,161,0,0
+pet_breed_holdout,held_out,CNN,44,,162,0,1
+pet_breed_holdout,held_out,CNN,44,,163,0,0
+pet_breed_holdout,held_out,CNN,44,,164,0,0
+pet_breed_holdout,held_out,CNN,44,,165,1,1
+pet_breed_holdout,held_out,CNN,44,,166,0,0
+pet_breed_holdout,held_out,CNN,44,,167,0,1
+pet_breed_holdout,held_out,CNN,44,,168,0,0
+pet_breed_holdout,held_out,CNN,44,,169,1,1
+pet_breed_holdout,held_out,CNN,44,,170,0,1
+pet_breed_holdout,held_out,CNN,44,,171,0,0
+pet_breed_holdout,held_out,CNN,44,,172,1,0
+pet_breed_holdout,held_out,CNN,44,,173,1,0
+pet_breed_holdout,held_out,CNN,44,,174,0,0
+pet_breed_holdout,held_out,CNN,44,,175,0,1
+pet_breed_holdout,held_out,CNN,44,,176,0,1
+pet_breed_holdout,held_out,CNN,44,,177,0,1
+pet_breed_holdout,held_out,CNN,44,,178,1,1
+pet_breed_holdout,held_out,CNN,44,,179,1,1
+pet_breed_holdout,held_out,CNN,44,,180,1,1
+pet_breed_holdout,held_out,CNN,44,,181,0,1
+pet_breed_holdout,held_out,CNN,44,,182,0,1
+pet_breed_holdout,held_out,CNN,44,,183,0,0
+pet_breed_holdout,held_out,CNN,44,,184,0,1
+pet_breed_holdout,held_out,CNN,44,,185,0,0
+pet_breed_holdout,held_out,CNN,44,,186,0,1
+pet_breed_holdout,held_out,CNN,44,,187,0,0
+pet_breed_holdout,held_out,CNN,44,,188,0,0
+pet_breed_holdout,held_out,CNN,44,,189,1,1
+pet_breed_holdout,held_out,CNN,44,,190,1,1
+pet_breed_holdout,held_out,CNN,44,,191,1,0
+pet_breed_holdout,held_out,CNN,44,,192,1,1
+pet_breed_holdout,held_out,CNN,44,,193,0,1
+pet_breed_holdout,held_out,CNN,44,,194,1,1
+pet_breed_holdout,held_out,CNN,44,,195,0,1
+pet_breed_holdout,held_out,CNN,44,,196,0,0
+pet_breed_holdout,held_out,CNN,44,,197,1,1
+pet_breed_holdout,held_out,CNN,44,,198,0,0
+pet_breed_holdout,held_out,CNN,44,,199,1,1
+pet_breed_holdout,held_out,CNN,44,,200,0,0
+pet_breed_holdout,held_out,CNN,44,,201,1,0
+pet_breed_holdout,held_out,CNN,44,,202,0,1
+pet_breed_holdout,held_out,CNN,44,,203,1,0
+pet_breed_holdout,held_out,CNN,44,,204,1,1
+pet_breed_holdout,held_out,CNN,44,,205,0,1
+pet_breed_holdout,held_out,CNN,44,,206,0,1
+pet_breed_holdout,held_out,CNN,44,,207,1,1
+pet_breed_holdout,held_out,CNN,44,,208,1,1
+pet_breed_holdout,held_out,CNN,44,,209,1,1
+pet_breed_holdout,held_out,CNN,44,,210,0,0
+pet_breed_holdout,held_out,CNN,44,,211,1,1
+pet_breed_holdout,held_out,CNN,44,,212,0,0
+pet_breed_holdout,held_out,CNN,44,,213,0,1
+pet_breed_holdout,held_out,CNN,44,,214,1,1
+pet_breed_holdout,held_out,CNN,44,,215,1,0
+pet_breed_holdout,held_out,CNN,44,,216,1,1
+pet_breed_holdout,held_out,CNN,44,,217,1,0
+pet_breed_holdout,held_out,CNN,44,,218,1,1
+pet_breed_holdout,held_out,CNN,44,,219,1,1
+pet_breed_holdout,held_out,CNN,44,,220,1,0
+pet_breed_holdout,held_out,CNN,44,,221,1,1
+pet_breed_holdout,held_out,CNN,44,,222,0,0
+pet_breed_holdout,held_out,CNN,44,,223,0,1
+pet_breed_holdout,held_out,CNN,44,,224,1,1
+pet_breed_holdout,held_out,CNN,44,,225,1,1
+pet_breed_holdout,held_out,CNN,44,,226,1,0
+pet_breed_holdout,held_out,CNN,44,,227,1,0
+pet_breed_holdout,held_out,CNN,44,,228,1,1
+pet_breed_holdout,held_out,CNN,44,,229,0,1
+pet_breed_holdout,held_out,CNN,44,,230,1,0
+pet_breed_holdout,held_out,CNN,44,,231,1,1
+pet_breed_holdout,held_out,CNN,44,,232,0,1
+pet_breed_holdout,held_out,CNN,44,,233,0,1
+pet_breed_holdout,held_out,CNN,44,,234,0,0
+pet_breed_holdout,held_out,CNN,44,,235,1,1
+pet_breed_holdout,held_out,CNN,44,,236,0,0
+pet_breed_holdout,held_out,CNN,44,,237,1,1
+pet_breed_holdout,held_out,CNN,44,,238,0,0
+pet_breed_holdout,held_out,CNN,44,,239,0,0

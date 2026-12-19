@@ -1,0 +1,6 @@
+# Since current and pending are disjoint, cardinality of union is upper bound.
+bound.begin * union current pending combined bound.count
+bound.count * size combined - upper bound.kind
+bound.kind * copy card_kind - cut_kind bound.witness
+bound.witness * copy pending - witness bound.pick
+bound.pick * pick pending - v search.boundtest

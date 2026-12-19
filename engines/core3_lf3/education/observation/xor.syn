@@ -1,0 +1,3 @@
+# Two symbolic observations and one symbolic result.
+:relation xor s,s s
+:learn

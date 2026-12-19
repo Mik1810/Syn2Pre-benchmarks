@@ -1,0 +1,36 @@
+{
+  "lessons": [
+    {
+      "op": "grid",
+      "name": "search.effort_xor",
+      "examples": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "n_minus": 2,
+      "bits": 4,
+      "pairs": true,
+      "seed": 17,
+      "eta": 0.05,
+      "epochs": 3
+    }
+  ]
+}

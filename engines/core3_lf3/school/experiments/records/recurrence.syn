@@ -1,0 +1,6 @@
+:new
+:educate sequence
+:read school/experiments/data/recurrence_train.txt episodes=true
+:freeze
+:test school/experiments/data/recurrence_test.txt episodes=true
+1 2 ?

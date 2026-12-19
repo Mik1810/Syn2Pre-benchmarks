@@ -1,0 +1,156 @@
+{
+  "lessons": [
+    {
+      "op": "educate",
+      "name": "search.gate",
+      "examples": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "op": "educate",
+      "name": "search.rank",
+      "examples": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "op": "compose",
+      "a": "search.gate",
+      "b": "search.rank",
+      "name": "search.priority_raw"
+    },
+    {
+      "op": "quotient",
+      "a": "search.priority_raw",
+      "name": "search.priority"
+    },
+    {
+      "op": "reverse",
+      "a": "search.priority",
+      "name": "search.priority_inverse"
+    }
+  ]
+}

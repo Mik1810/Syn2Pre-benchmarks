@@ -1,0 +1,11 @@
+{
+  "project": "SynPre / Syn\u00b2Pre",
+  "release": "Coupled Dyad Core 3 LF2 \u2014 experimental limbo candidate",
+  "documentation_edition": "2026-12-04 AB",
+  "core": "CoreISA 0.3-LF2",
+  "author": "Pasquale Caianiello",
+  "affiliation": "DISIM, University of L\u2019Aquila, Italy",
+  "ai_assistance": "OpenAI ChatGPT \u2014 assisted development, experimentation and documentation",
+  "manual": "LF2_README.md",
+  "note": "One B2 population of full actualities. LF1 unchanged. See LF2_AUDIT.md."
+}

@@ -1,0 +1,3 @@
+numpy>=1.24
+scipy>=1.10
+# Optional for :ml-omw: install nltk separately and download the data.

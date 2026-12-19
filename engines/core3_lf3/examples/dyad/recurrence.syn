@@ -1,0 +1,32 @@
+# 25 independent observed episodes of a second-order digital stream.
+:machine syn2pre
+:dyad-settings horizon=8 rounds=0 quantum=0
+:dyad-learn recurrence "000000000000"
+:dyad-learn recurrence "011230331404"
+:dyad-learn recurrence "022410112303"
+:dyad-learn recurrence "033140443202"
+:dyad-learn recurrence "044320224101"
+:dyad-learn recurrence "101123033140"
+:dyad-learn recurrence "112303314044"
+:dyad-learn recurrence "123033140443"
+:dyad-learn recurrence "134213421342"
+:dyad-learn recurrence "140443202241"
+:dyad-learn recurrence "202241011230"
+:dyad-learn recurrence "213421342134"
+:dyad-learn recurrence "224101123033"
+:dyad-learn recurrence "230331404432"
+:dyad-learn recurrence "241011230331"
+:dyad-learn recurrence "303314044320"
+:dyad-learn recurrence "314044320224"
+:dyad-learn recurrence "320224101123"
+:dyad-learn recurrence "331404432022"
+:dyad-learn recurrence "342134213421"
+:dyad-learn recurrence "404432022410"
+:dyad-learn recurrence "410112303314"
+:dyad-learn recurrence "421342134213"
+:dyad-learn recurrence "432022410112"
+:dyad-learn recurrence "443202241011"
+:dyad-status
+:dyad-text recurrence "12........." 2,3,4,5,6,7,8,9,10
+:dyad-converge
+:save checkpoints/recurrence.json

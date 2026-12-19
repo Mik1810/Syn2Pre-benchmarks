@@ -1,0 +1,201 @@
+id,kind,source,reference,output
+P001,negation,mio padre ha comprato il pane.,my father bought the bread.,where did you buy this bread ?
+P001,negation,mio padre non ha comprato il pane.,my father did not buy the bread.,where did you buy this bread ?
+P002,negation,alice ha comprato il pane.,alice bought the bread.,where did you buy this bread ?
+P002,negation,alice non ha comprato il pane.,alice did not buy the bread.,where did you buy this bread ?
+P003,negation,john ha comprato il pane.,john bought the bread.,where did you buy this bread ?
+P003,negation,john non ha comprato il pane.,john did not buy the bread.,did they buy the juice ?
+P004,negation,mia madre ha comprato il pane.,my mother bought the bread.,where did you buy this bread ?
+P004,negation,mia madre non ha comprato il pane.,my mother did not buy the bread.,my mother made me study .
+P005,negation,il ragazzo ha comprato il pane.,the boy bought the bread.,is that the sweater you bought yesterday ?
+P005,negation,il ragazzo non ha comprato il pane.,the boy did not buy the bread.,is that the sweater you bought yesterday ?
+P006,negation,il medico ha trovato la chiave.,the doctor found the key.,tom found the key .
+P006,negation,il medico non ha trovato la chiave.,the doctor did not find the key.,tom found the key .
+P007,negation,alice ha trovato la chiave.,alice found the key.,tom found the key .
+P007,negation,alice non ha trovato la chiave.,alice did not find the key.,tom found the key .
+P008,negation,john ha trovato la chiave.,john found the key.,tom found the key .
+P008,negation,john non ha trovato la chiave.,john did not find the key.,tom found the key .
+P009,negation,mia sorella ha trovato la chiave.,my sister found the key.,tom found the key .
+P009,negation,mia sorella non ha trovato la chiave.,my sister did not find the key.,tom found the key .
+P010,negation,il ragazzo ha trovato la chiave.,the boy found the key.,tom found the key .
+P010,negation,il ragazzo non ha trovato la chiave.,the boy did not find the key.,tom found the key .
+P011,negation,il ragazzo ha letto il libro.,the boy read the book.,the boy drew a picture on the wall .
+P011,negation,il ragazzo non ha letto il libro.,the boy did not read the book.,tom didn't read the letter .
+P012,negation,mary ha letto il libro.,mary read the book.,i read the whole book .
+P012,negation,mary non ha letto il libro.,mary did not read the book.,tom didn't read the letter .
+P013,negation,mio fratello ha letto il libro.,my brother read the book.,my kid brother is twelve .
+P013,negation,mio fratello non ha letto il libro.,my brother did not read the book.,tom didn't read the letter .
+P014,negation,john ha letto il libro.,john read the book.,i read the whole book .
+P014,negation,john non ha letto il libro.,john did not read the book.,tom didn't read the letter .
+P015,negation,il medico ha letto il libro.,the doctor read the book.,who lent you that book ?
+P015,negation,il medico non ha letto il libro.,the doctor did not read the book.,tom didn't read the letter .
+P016,negation,mia sorella ha chiuso la porta.,my sister closed the door.,tom shut the door .
+P016,negation,mia sorella non ha chiuso la porta.,my sister did not close the door.,tom shut the door .
+P017,negation,mio padre ha chiuso la porta.,my father closed the door.,tom shut the door .
+P017,negation,mio padre non ha chiuso la porta.,my father did not close the door.,tom shut the door .
+P018,negation,mary ha chiuso la porta.,mary closed the door.,tom shut the door .
+P018,negation,mary non ha chiuso la porta.,mary did not close the door.,tom shut the door .
+P019,negation,mio fratello ha chiuso la porta.,my brother closed the door.,tom shut the door .
+P019,negation,mio fratello non ha chiuso la porta.,my brother did not close the door.,tom shut the door .
+P020,negation,mia madre ha chiuso la porta.,my mother closed the door.,tom shut the door .
+P020,negation,mia madre non ha chiuso la porta.,my mother did not close the door.,tom shut the door .
+P021,negation,john ha chiamato il medico.,john called the doctor.,tom dialed 911 again .
+P021,negation,john non ha chiamato il medico.,john did not call the doctor.,why didn't you call somebody ?
+P022,negation,la ragazza ha chiamato il medico.,the girl called the doctor.,did you call the doctor ?
+P022,negation,la ragazza non ha chiamato il medico.,the girl did not call the doctor.,why didn't you call somebody ?
+P023,negation,mary ha chiamato il medico.,mary called the doctor.,mary left her husband .
+P023,negation,mary non ha chiamato il medico.,mary did not call the doctor.,why didn't you call somebody ?
+P024,negation,mio padre ha chiamato il medico.,my father called the doctor.,my father gave me a lot of money .
+P024,negation,mio padre non ha chiamato il medico.,my father did not call the doctor.,why didn't you call somebody ?
+P025,negation,mia madre ha chiamato il medico.,my mother called the doctor.,my mother made me study .
+P025,negation,mia madre non ha chiamato il medico.,my mother did not call the doctor.,why didn't you call somebody ?
+P026,roles,alice ha chiamato la ragazza.,alice called the girl.,have you called tom ?
+P026,roles,la ragazza ha chiamato alice.,the girl called alice.,the family ate dinner together .
+P027,roles,il ragazzo ha chiamato la ragazza.,the boy called the girl.,the paper didn't carry the story .
+P027,roles,la ragazza ha chiamato il ragazzo.,the girl called the boy.,did you ask the price ?
+P028,roles,mary ha chiamato alice.,mary called alice.,tom hailed a taxi .
+P028,roles,alice ha chiamato mary.,alice called mary.,have you called tom ?
+P029,roles,tom ha chiamato alice.,tom called alice.,tom hailed a taxi .
+P029,roles,alice ha chiamato tom.,alice called tom.,have you called tom ?
+P030,roles,mary ha chiamato il ragazzo.,mary called the boy.,did you call the doctor ?
+P030,roles,il ragazzo ha chiamato mary.,the boy called mary.,have you called tom ?
+P031,roles,john ha aiutato il ragazzo.,john helped the boy.,did you ask the price ?
+P031,roles,il ragazzo ha aiutato john.,the boy helped john.,who else helped you ?
+P032,roles,tom ha aiutato il ragazzo.,tom helped the boy.,tom helped .
+P032,roles,il ragazzo ha aiutato tom.,the boy helped tom.,my cat scratched tom .
+P033,roles,john ha aiutato la ragazza.,john helped the girl.,don't you have a girlfriend ?
+P033,roles,la ragazza ha aiutato john.,the girl helped john.,you've helped me a lot .
+P034,roles,alice ha aiutato il ragazzo.,alice helped the boy.,you've helped me a lot .
+P034,roles,il ragazzo ha aiutato alice.,the boy helped alice.,who else helped you ?
+P035,roles,il ragazzo ha aiutato la ragazza.,the boy helped the girl.,don't you have a girlfriend ?
+P035,roles,la ragazza ha aiutato il ragazzo.,the girl helped the boy.,the girl broke the window .
+P036,roles,john ha visto alice.,john saw alice.,haven't you seen the plans ?
+P036,roles,alice ha visto john.,alice saw john.,what did you see next ?
+P037,roles,john ha visto il ragazzo.,john saw the boy.,haven't you seen the plans ?
+P037,roles,il ragazzo ha visto john.,the boy saw john.,they saw tom .
+P038,roles,il ragazzo ha visto la ragazza.,the boy saw the girl.,"just between us , she's my girlfriend ."
+P038,roles,la ragazza ha visto il ragazzo.,the girl saw the boy.,the girl broke the window .
+P039,roles,tom ha visto john.,tom saw john.,tom saw everything .
+P039,roles,john ha visto tom.,john saw tom.,they saw tom .
+P040,roles,alice ha visto la ragazza.,alice saw the girl.,where did you see the woman ?
+P040,roles,la ragazza ha visto alice.,the girl saw alice.,the girl smiled at me .
+P041,roles,tom ha invitato alice.,tom invited alice.,she invited me to dinner .
+P041,roles,alice ha invitato tom.,alice invited tom.,did you invite tom ?
+P042,roles,tom ha invitato mary.,tom invited mary.,tom married mary .
+P042,roles,mary ha invitato tom.,mary invited tom.,did you invite tom ?
+P043,roles,alice ha invitato la ragazza.,alice invited the girl.,she invited me to her home .
+P043,roles,la ragazza ha invitato alice.,the girl invited alice.,she invited me to dinner .
+P044,roles,alice ha invitato il ragazzo.,alice invited the boy.,she invited me to dinner .
+P044,roles,il ragazzo ha invitato alice.,the boy invited alice.,she invited me to dinner .
+P045,roles,il ragazzo ha invitato la ragazza.,the boy invited the girl.,she invited me to her home .
+P045,roles,la ragazza ha invitato il ragazzo.,the girl invited the boy.,i was invited to lunch .
+P046,roles,john ha baciato il ragazzo.,john kissed the boy.,didn't you kiss tom yesterday ?
+P046,roles,il ragazzo ha baciato john.,the boy kissed john.,my cat scratched tom .
+P047,roles,mary ha baciato il ragazzo.,mary kissed the boy.,mary left her husband .
+P047,roles,il ragazzo ha baciato mary.,the boy kissed mary.,the boy drew a picture on the wall .
+P048,roles,il ragazzo ha baciato la ragazza.,the boy kissed the girl.,the paper didn't carry the story .
+P048,roles,la ragazza ha baciato il ragazzo.,the girl kissed the boy.,the woman hugged the baby .
+P049,roles,mary ha baciato john.,mary kissed john.,mary left her husband .
+P049,roles,john ha baciato mary.,john kissed mary.,didn't you kiss tom yesterday ?
+P050,roles,tom ha baciato john.,tom kissed john.,tom helped .
+P050,roles,john ha baciato tom.,john kissed tom.,i know you kissed tom .
+P051,addition,il ragazzo ha mangiato il pane.,the boy ate bread.,did you eat all the bread ?
+P051,addition,il ragazzo ha mangiato il pane ieri.,the boy ate bread yesterday.,did you eat all the bread ?
+P052,addition,mia sorella ha mangiato il pane.,my sister ate bread.,my sister has a nice piano .
+P052,addition,mia sorella ha mangiato il pane ieri.,my sister ate bread yesterday.,my sister has a nice piano .
+P053,addition,mia madre ha mangiato il pane.,my mother ate bread.,did you eat all the bread ?
+P053,addition,mia madre ha mangiato il pane ieri.,my mother ate bread yesterday.,did you eat all the bread ?
+P054,addition,mio padre ha mangiato il pane.,my father ate bread.,did you eat all the bread ?
+P054,addition,mio padre ha mangiato il pane ieri.,my father ate bread yesterday.,have you ever eaten teppanyaki ?
+P055,addition,alice ha mangiato il pane.,alice ate bread.,did you eat all the bread ?
+P055,addition,alice ha mangiato il pane ieri.,alice ate bread yesterday.,did you eat all the bread ?
+P056,addition,mio fratello ha letto il giornale.,my brother read the newspaper.,have you read today's paper yet ?
+P056,addition,mio fratello ha letto il giornale a scuola.,my brother read the newspaper at school.,have you read today's paper yet ?
+P057,addition,mary ha letto il giornale.,mary read the newspaper.,have you read today's paper yet ?
+P057,addition,mary ha letto il giornale a scuola.,mary read the newspaper at school.,tom left his laptop at school .
+P058,addition,alice ha letto il giornale.,alice read the newspaper.,have you read today's paper yet ?
+P058,addition,alice ha letto il giornale a scuola.,alice read the newspaper at school.,have you read today's paper yet ?
+P059,addition,john ha letto il giornale.,john read the newspaper.,have you read my essay ?
+P059,addition,john ha letto il giornale a scuola.,john read the newspaper at school.,tom left his laptop at school .
+P060,addition,mio padre ha letto il giornale.,my father read the newspaper.,my father died of cancer .
+P060,addition,mio padre ha letto il giornale a scuola.,my father read the newspaper at school.,tom left his laptop at school .
+P061,addition,mia madre ha bevuto il latte.,my mother drank milk.,my mother made me study .
+P061,addition,mia madre ha bevuto il latte con me.,my mother drank milk with me.,my mother made me study .
+P062,addition,il ragazzo ha bevuto il latte.,the boy drank milk.,we drank all night .
+P062,addition,il ragazzo ha bevuto il latte con me.,the boy drank milk with me.,the boy cut the cake in two .
+P063,addition,mio fratello ha bevuto il latte.,my brother drank milk.,my kid brother is twelve .
+P063,addition,mio fratello ha bevuto il latte con me.,my brother drank milk with me.,my kid brother is twelve .
+P064,addition,mia sorella ha bevuto il latte.,my sister drank milk.,my sister has a nice piano .
+P064,addition,mia sorella ha bevuto il latte con me.,my sister drank milk with me.,my sister has a nice piano .
+P065,addition,mio padre ha bevuto il latte.,my father drank milk.,my father was an actor .
+P065,addition,mio padre ha bevuto il latte con me.,my father drank milk with me.,my father was an actor .
+P066,addition,mio padre ha trovato il libro.,my father found the book.,did you find your book ?
+P066,addition,mio padre ha trovato il libro a casa.,my father found the book at home.,i forgot the book at home .
+P067,addition,mio fratello ha trovato il libro.,my brother found the book.,did you find your book ?
+P067,addition,mio fratello ha trovato il libro a casa.,my brother found the book at home.,i forgot the book at home .
+P068,addition,il ragazzo ha trovato il libro.,the boy found the book.,did you find your book ?
+P068,addition,il ragazzo ha trovato il libro a casa.,the boy found the book at home.,i forgot the book at home .
+P069,addition,tom ha trovato il libro.,tom found the book.,did you find your book ?
+P069,addition,tom ha trovato il libro a casa.,tom found the book at home.,i forgot the book at home .
+P070,addition,la ragazza ha trovato il libro.,the girl found the book.,did you find your book ?
+P070,addition,la ragazza ha trovato il libro a casa.,the girl found the book at home.,i forgot the book at home .
+P071,addition,il medico ha aperto la finestra.,the doctor opened the window.,"open the window , will you ?"
+P071,addition,il medico ha aperto la finestra in cucina.,the doctor opened the window in the kitchen.,who was it that broke the window yesterday ?
+P072,addition,mia sorella ha aperto la finestra.,my sister opened the window.,tom is opening the window .
+P072,addition,mia sorella ha aperto la finestra in cucina.,my sister opened the window in the kitchen.,tom is opening the window .
+P073,addition,alice ha aperto la finestra.,alice opened the window.,tom is opening the window .
+P073,addition,alice ha aperto la finestra in cucina.,alice opened the window in the kitchen.,she cut the cake in two .
+P074,addition,mio fratello ha aperto la finestra.,my brother opened the window.,tom is opening the window .
+P074,addition,mio fratello ha aperto la finestra in cucina.,my brother opened the window in the kitchen.,tom is opening the window .
+P075,addition,mia madre ha aperto la finestra.,my mother opened the window.,tom is opening the window .
+P075,addition,mia madre ha aperto la finestra in cucina.,my mother opened the window in the kitchen.,my mother has four brothers .
+P076,quantity,tom ha comprato due mele.,tom bought two apples.,i bought you some apples .
+P076,quantity,tom ha comprato tre mele.,tom bought three apples.,i bought you some apples .
+P077,quantity,mio fratello ha comprato due mele.,my brother bought two apples.,i bought you some apples .
+P077,quantity,mio fratello ha comprato tre mele.,my brother bought three apples.,i bought you some apples .
+P078,quantity,il medico ha comprato due mele.,the doctor bought two apples.,i bought you some apples .
+P078,quantity,il medico ha comprato tre mele.,the doctor bought three apples.,i bought you some apples .
+P079,quantity,la ragazza ha comprato due mele.,the girl bought two apples.,i bought you some apples .
+P079,quantity,la ragazza ha comprato tre mele.,the girl bought three apples.,i bought you some apples .
+P080,quantity,alice ha comprato due mele.,alice bought two apples.,i bought you some apples .
+P080,quantity,alice ha comprato tre mele.,alice bought three apples.,i bought you some apples .
+P081,quantity,tom ha comprato tre libri.,tom bought three books.,tom bought three bottles of beer .
+P081,quantity,tom ha comprato quattro libri.,tom bought four books.,i bought a book yesterday .
+P082,quantity,mary ha comprato tre libri.,mary bought three books.,tom bought three bottles of beer .
+P082,quantity,mary ha comprato quattro libri.,mary bought four books.,i bought this book online .
+P083,quantity,mio padre ha comprato tre libri.,my father bought three books.,my father died of cancer .
+P083,quantity,mio padre ha comprato quattro libri.,my father bought four books.,my mother has four brothers .
+P084,quantity,la ragazza ha comprato tre libri.,the girl bought three books.,i carried three books .
+P084,quantity,la ragazza ha comprato quattro libri.,the girl bought four books.,is that the sweater you bought yesterday ?
+P085,quantity,john ha comprato tre libri.,john bought three books.,i carried three books .
+P085,quantity,john ha comprato quattro libri.,john bought four books.,i bought a book yesterday .
+P086,quantity,mia madre ha comprato quattro uova.,my mother bought four eggs.,my mother has four brothers .
+P086,quantity,mia madre ha comprato cinque uova.,my mother bought five eggs.,my mother made me study .
+P087,quantity,il ragazzo ha comprato quattro uova.,the boy bought four eggs.,where did you buy this bread ?
+P087,quantity,il ragazzo ha comprato cinque uova.,the boy bought five eggs.,is that the sweater you bought yesterday ?
+P088,quantity,la ragazza ha comprato quattro uova.,the girl bought four eggs.,where did you buy this bread ?
+P088,quantity,la ragazza ha comprato cinque uova.,the girl bought five eggs.,the girl smiled at me .
+P089,quantity,mio padre ha comprato quattro uova.,my father bought four eggs.,my mother has four brothers .
+P089,quantity,mio padre ha comprato cinque uova.,my father bought five eggs.,my father died of cancer .
+P090,quantity,il medico ha comprato quattro uova.,the doctor bought four eggs.,where did you buy this bread ?
+P090,quantity,il medico ha comprato cinque uova.,the doctor bought five eggs.,is that the sweater you bought yesterday ?
+P091,quantity,mio fratello ha comprato due banane.,my brother bought two bananas.,i bought bananas .
+P091,quantity,mio fratello ha comprato quattro banane.,my brother bought four bananas.,where did you buy this bread ?
+P092,quantity,mio padre ha comprato due banane.,my father bought two bananas.,i bought bananas .
+P092,quantity,mio padre ha comprato quattro banane.,my father bought four bananas.,my mother has four brothers .
+P093,quantity,il medico ha comprato due banane.,the doctor bought two bananas.,i bought bananas .
+P093,quantity,il medico ha comprato quattro banane.,the doctor bought four bananas.,where did you buy this bread ?
+P094,quantity,il ragazzo ha comprato due banane.,the boy bought two bananas.,i bought bananas .
+P094,quantity,il ragazzo ha comprato quattro banane.,the boy bought four bananas.,where did you buy this bread ?
+P095,quantity,john ha comprato due banane.,john bought two bananas.,i bought bananas .
+P095,quantity,john ha comprato quattro banane.,john bought four bananas.,where did you buy this bread ?
+P096,quantity,mio fratello ha comprato cinque arance.,my brother bought five oranges.,my kid brother is twelve .
+P096,quantity,mio fratello ha comprato tre arance.,my brother bought three oranges.,i see that you bought candles .
+P097,quantity,mary ha comprato cinque arance.,mary bought five oranges.,she bought two pairs of socks .
+P097,quantity,mary ha comprato tre arance.,mary bought three oranges.,she bought two pairs of socks .
+P098,quantity,tom ha comprato cinque arance.,tom bought five oranges.,where did you buy this bread ?
+P098,quantity,tom ha comprato tre arance.,tom bought three oranges.,where did you buy this bread ?
+P099,quantity,mia madre ha comprato cinque arance.,my mother bought five oranges.,my mother made me study .
+P099,quantity,mia madre ha comprato tre arance.,my mother bought three oranges.,my mother made me study .
+P100,quantity,la ragazza ha comprato cinque arance.,the girl bought five oranges.,where did you buy this bread ?
+P100,quantity,la ragazza ha comprato tre arance.,the girl bought three oranges.,the girl smiled at me .

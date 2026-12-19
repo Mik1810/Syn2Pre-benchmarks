@@ -1,0 +1,13 @@
+:new
+:relation wine r* s
+:learn
+:read lecture/data/wine_train.csv header=true
+:freeze
+:inference temperature=0.1
+:test lecture/data/wine_validation.csv header=true
+:inference temperature=0.3
+:test lecture/data/wine_validation.csv header=true
+:inference temperature=1
+:test lecture/data/wine_validation.csv header=true
+:inference temperature=3
+:test lecture/data/wine_validation.csv header=true

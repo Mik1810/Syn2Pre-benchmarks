@@ -1,0 +1,14 @@
+fof(a0,axiom,(edge(c0,c1))).
+fof(a1,axiom,(edge(c1,c5))).
+fof(a2,axiom,(![X,Y,Z]:((r(X,Y)&edge(Y,Z))=>r(X,Z)))).
+fof(a3,axiom,(edge(c3,c1))).
+fof(a4,axiom,(edge(c4,c5))).
+fof(a5,axiom,(edge(c5,c6))).
+fof(a6,axiom,(edge(c5,c2))).
+fof(a7,axiom,(edge(c1,c2))).
+fof(a8,axiom,(edge(c4,c3))).
+fof(a9,axiom,(edge(c2,c3))).
+fof(a10,axiom,(![X,Y]:(edge(X,Y)=>r(X,Y)))).
+fof(a11,axiom,(edge(c3,c4))).
+fof(a12,axiom,(edge(c5,c4))).
+fof(goal,conjecture,(r(c0,c6))).

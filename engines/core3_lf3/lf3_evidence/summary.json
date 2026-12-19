@@ -1,0 +1,18 @@
+{
+  "archived_runs": 440,
+  "extended_runs": 42,
+  "growth_checkpoints": 2200,
+  "identical_extensional_states": 440,
+  "identical_growth_counts": 440,
+  "prototype_pilot_exactly_equal": 22,
+  "lecture_outputs_exactly_equal": 4,
+  "school_completed": 9,
+  "ordered": {
+    "LF2": 0.546267942583732,
+    "LF3": 0.5515311004784689
+  },
+  "shuffled": {
+    "LF2": 0.15760765550239234,
+    "LF3": 0.16282296650717704
+  }
+}

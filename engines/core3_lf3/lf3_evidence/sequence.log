@@ -1,0 +1,22 @@
+LF2 40 periodic 0 False 7 7 0.5
+LF2 60 noisy periodic 0 False 37 64 0.5
+LF2 0 binary iid 0 False 4 8 0.6
+LF2 20 16-symbol iid 0 False 196 363 0.7
+LF2 80 Markov 0 False 16 36 0.5
+LF2 100 lag XOR 0 False 4 8 0.5
+LF2 120 lag XOR delay5 0 False 31 31 0.6
+LF2 140 Thue-Morse 0 False 4 6 0.4
+LF2 160 switching process 0 False 8 9 0.4
+LF2 200 sine phase table 0 False 32 32 0.5
+LF2 220 sine binned 0 False 28 32 0.5
+LF2 240 chirp 0 False 93 170 0.5
+LF2 180 sine exact 0 False 360 378 1.0
+LF2 280 AR1 0 False 104 265 0.7
+LF2 260 white noise 0 False 197 360 0.8
+LF2 320 Italian text 0 False 56 73 0.5
+LF2 300 Lorenz 3D 0 False 312 356 1.0
+LF2 340 English text 0 False 58 71 0.6
+LF2 360 digit pixels 0 False 119 200 0.7
+LF2 400 graph walk 0 False 14 19 0.5
+LF2 380 digit rows 0 False 383 382 1.0
+LF2 420 nested trees 0 False 44 115 0.6

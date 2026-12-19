@@ -1,0 +1,20 @@
+# Core 1 / Core 3 LF1: paired newborn sequence survey
+
+The reference distributions are `Syn2Pre_Coupled_Dyad_Core_01.zip` and `Syn2Pre_Core3_Limbo_Freeze_LF1.zip`. Neither core is modified. `samples.json` and `growth.csv` come from the earlier Newborn Development Study (December 4). The former contains 440 original streams; the latter records historical growth under the exact temporal dyad. `sample_attribution.tsv` and `corpus_attribution.txt` retain provenance.
+
+## Run
+
+Extract the two distributions separately. In this directory:
+
+```
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=/path/to/Syn2Pre_Coupled_Dyad_01 python run.py samples.json 1 results1
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=/path/to/Syn2Pre_Core3_LF1 python run.py samples.json 3 results3
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=/path/to/Syn2Pre_Coupled_Dyad_01 python categorical.py samples.json 1 cat1
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=/path/to/Syn2Pre_Core3_LF1 python categorical.py samples.json 3 cat3
+```
+
+Run in a fresh output directory to recompute. NumPy and the requirements of the respective School distributions are needed. All cases use the public typed observation acquisition adapter directly, with an order-one schema and identical inputs. The primary survey preserves original numerical frames, including quantization and original character codes; the supplementary text survey uses one-hot categorical codes. No test cases enter acquisition. 384 frames for education, then 96 held-out frames with the first held-out transition establishing context and 95 next-frame predictions (targets indices 385 through 479, zero-based). Every test query is noncommitting, and Core 3's live state advances on the fully disclosed preceding held-out transition using exact compatibility. Core 1's independent and Core 3's independent results use the same current observation; Core 3 live adds acquired B2 temporal relations. Graded runs use the cores' default geometry; no temperature search. Exact compatibility uses the inherited default tolerance. The `top` metric is the target's exact equality with the most massive realized frame (ties broken by first encountered frame); for real signals use RMSE instead. For categorical runs `rmse` is sqrt of conditional classification error, not a physical numerical residual; use top accuracy/log loss for these runs. Log loss uses a 1e-12 floor for absent outcomes, including contradictions. Graded temporal inference may fall back to independent completion if history is unavailable or no transitions are compatible. `temporal_used` measures that coverage. H is entropy of realized frame probabilities, conditional on a covered prediction. H1/H2_boundary/H2_temporal in growth records are entropy of acquired mass across witnesses, not prediction entropy.
+
+Main survey: all 22 families, seed 0, ordered and shuffled, plus ordered seeds 1 and 2 for ten principal families; 64 matched cases (128 newborns). Supplement: ordered and shuffled text for seeds 0–2 in both languages; 12 matched cases (24 additional newborns). Across all 64 primary cases the B1 stored rows and mass are identical between cores, and both B1 counts and Core 3 temporal B2 counts match the original archived growth table at each of five checkpoints (24,48,96,192,384). The B2_boundary count is the actual adaptive boundary-experience family, not a count of the temporal adjacency witnesses. In Core 3, these are different storage families and share the unified arithmetic law. The boundary population has inherited cap 32; temporal witness count is not capped at 32. Differences in boundary geometry reflect changes already present in Core 2, not simply the addition of temporal state in Core 3.
+
+`results1`/`results3` and `cat1`/`cat3` contain the actual growth snapshots, final realized B1 and B2 boundary tables, temporal B2 edge masses and prediction statistics. `summary.csv` is flattened, one row per completed run, and `growth_comparison.csv` contains the original exact B2 counts at each matched checkpoint.

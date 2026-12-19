@@ -1,0 +1,30 @@
+{
+  "r": {
+    "identical_state_and_predictions": true,
+    "reference_bytes": 24318,
+    "compact_bytes": 18108,
+    "reference_seconds": 0.42669031200011887,
+    "compact_seconds": 0.4274097970001094
+  },
+  "s": {
+    "identical_state_and_predictions": true,
+    "reference_bytes": 54004,
+    "compact_bytes": 35025,
+    "reference_seconds": 0.5493934119999722,
+    "compact_seconds": 0.37137782099989636
+  },
+  "exact": {
+    "identical_state_and_predictions": true,
+    "reference_bytes": 521,
+    "compact_bytes": 521,
+    "reference_seconds": 0.007105778999857648,
+    "compact_seconds": 0.028911836000133917
+  },
+  "mixed": {
+    "identical_state_and_predictions": true,
+    "reference_bytes": 78504,
+    "compact_bytes": 72224,
+    "reference_seconds": 1.6724273780000658,
+    "compact_seconds": 1.626604645000043
+  }
+}

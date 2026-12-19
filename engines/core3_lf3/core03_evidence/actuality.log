@@ -1,0 +1,2 @@
+{'seed': 0, 'cases': 1598, 'live_accuracy': 0.9242803504380476, 'independent_accuracy': 0.4762202753441802, 'temporal_coverage': 1.0, 'live_logloss': np.float64(0.2690930556067424), 'independent_logloss': np.float64(0.6956178303684278), 'temporal_objects': 8}
+{'seed': 1, 'cases': 1598, 'live_accuracy': 0.918648310387985, 'independent_accuracy': 0.4549436795994994, 'temporal_coverage': 1.0, 'live_logloss': np.float64(0.283406739511949), 'independent_logloss': np.float64(0.7006582394189701), 'temporal_objects': 8}

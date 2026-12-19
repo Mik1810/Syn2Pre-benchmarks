@@ -1,0 +1,4 @@
+# Continuous completion: interpolation and out-of-range observations.
+:school-fit-regression student.sine school/experiments/data/sine_train.csv school/experiments/data/sine_validation.csv
+:school-regress student.sine 0.35
+:school-regress student.sine 3.0

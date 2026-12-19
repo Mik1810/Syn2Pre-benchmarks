@@ -1,0 +1,38 @@
+{
+  "500_compact_contrast_cases": true,
+  "max_coefficient_error": 0.0,
+  "200_exact_fast_path_acquisitions": true,
+  "mixed_population_nonzero_contrast": true
+}
+{
+  "checks": {
+    "dense_sparse_distributed_equivalence_500": true,
+    "whole_distributed_actualities_retained": true,
+    "no_32_slot_or_512_coordinate_limit": true,
+    "probe_nonmutation_checkpoint_reset": true,
+    "mixed_actuality_acquisition_same_population": true,
+    "unit_and_temperature_invariance": true,
+    "no_secondary_B2_store": true
+  },
+  "max_dense_error": 3.3306690738754696e-16,
+  "recurrence": [
+    {
+      "seed": 0,
+      "cases": 298,
+      "independent": 0.4395973154362416,
+      "live": 0.9228187919463087
+    },
+    {
+      "seed": 1,
+      "cases": 298,
+      "independent": 0.5604026845637584,
+      "live": 0.9093959731543624
+    },
+    {
+      "seed": 2,
+      "cases": 298,
+      "independent": 0.4261744966442953,
+      "live": 0.9362416107382551
+    }
+  ]
+}

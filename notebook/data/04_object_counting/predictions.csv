@@ -1,0 +1,2561 @@
+scenario,split,model,seed,budget_s,item,label,prediction
+counting,original,SynPre soft,,,0,3,2
+counting,original,SynPre soft,,,1,4,4
+counting,original,SynPre soft,,,2,1,0
+counting,original,SynPre soft,,,3,2,2
+counting,original,SynPre soft,,,4,0,0
+counting,original,SynPre soft,,,5,1,0
+counting,original,SynPre soft,,,6,2,0
+counting,original,SynPre soft,,,7,3,2
+counting,original,SynPre soft,,,8,2,0
+counting,original,SynPre soft,,,9,3,4
+counting,original,SynPre soft,,,10,3,2
+counting,original,SynPre soft,,,11,4,4
+counting,original,SynPre soft,,,12,1,0
+counting,original,SynPre soft,,,13,2,4
+counting,original,SynPre soft,,,14,1,1
+counting,original,SynPre soft,,,15,2,4
+counting,original,SynPre soft,,,16,2,2
+counting,original,SynPre soft,,,17,3,4
+counting,original,SynPre soft,,,18,1,1
+counting,original,SynPre soft,,,19,2,0
+counting,original,SynPre soft,,,20,2,0
+counting,original,SynPre soft,,,21,3,4
+counting,original,SynPre soft,,,22,1,0
+counting,original,SynPre soft,,,23,2,4
+counting,original,SynPre soft,,,24,1,0
+counting,original,SynPre soft,,,25,2,0
+counting,original,SynPre soft,,,26,0,1
+counting,original,SynPre soft,,,27,1,1
+counting,original,SynPre soft,,,28,0,0
+counting,original,SynPre soft,,,29,1,0
+counting,original,SynPre soft,,,30,1,0
+counting,original,SynPre soft,,,31,2,2
+counting,original,SynPre soft,,,32,0,0
+counting,original,SynPre soft,,,33,1,1
+counting,original,SynPre soft,,,34,1,2
+counting,original,SynPre soft,,,35,2,4
+counting,original,SynPre soft,,,36,0,0
+counting,original,SynPre soft,,,37,1,0
+counting,original,SynPre soft,,,38,2,4
+counting,original,SynPre soft,,,39,3,4
+counting,original,SynPre soft,,,40,0,0
+counting,original,SynPre soft,,,41,1,3
+counting,original,SynPre soft,,,42,2,0
+counting,original,SynPre soft,,,43,3,4
+counting,original,SynPre soft,,,44,3,1
+counting,original,SynPre soft,,,45,4,3
+counting,original,SynPre soft,,,46,3,2
+counting,original,SynPre soft,,,47,4,4
+counting,original,SynPre soft,,,48,2,4
+counting,original,SynPre soft,,,49,3,4
+counting,original,SynPre soft,,,50,0,0
+counting,original,SynPre soft,,,51,1,0
+counting,original,SynPre soft,,,52,2,2
+counting,original,SynPre soft,,,53,3,4
+counting,original,SynPre soft,,,54,3,4
+counting,original,SynPre soft,,,55,4,4
+counting,original,SynPre soft,,,56,0,0
+counting,original,SynPre soft,,,57,1,0
+counting,original,SynPre soft,,,58,0,0
+counting,original,SynPre soft,,,59,1,0
+counting,original,SynPre soft,,,60,3,4
+counting,original,SynPre soft,,,61,4,4
+counting,original,SynPre soft,,,62,3,0
+counting,original,SynPre soft,,,63,4,4
+counting,original,SynPre soft,,,64,1,0
+counting,original,SynPre soft,,,65,2,0
+counting,original,SynPre soft,,,66,3,2
+counting,original,SynPre soft,,,67,4,3
+counting,original,SynPre soft,,,68,3,4
+counting,original,SynPre soft,,,69,4,4
+counting,original,SynPre soft,,,70,2,0
+counting,original,SynPre soft,,,71,3,4
+counting,original,SynPre soft,,,72,0,0
+counting,original,SynPre soft,,,73,1,0
+counting,original,SynPre soft,,,74,3,4
+counting,original,SynPre soft,,,75,4,4
+counting,original,SynPre soft,,,76,0,0
+counting,original,SynPre soft,,,77,1,0
+counting,original,SynPre soft,,,78,3,4
+counting,original,SynPre soft,,,79,4,4
+counting,original,SynPre soft,,,80,3,3
+counting,original,SynPre soft,,,81,4,4
+counting,original,SynPre soft,,,82,2,0
+counting,original,SynPre soft,,,83,3,4
+counting,original,SynPre soft,,,84,3,4
+counting,original,SynPre soft,,,85,4,4
+counting,original,SynPre soft,,,86,3,3
+counting,original,SynPre soft,,,87,4,3
+counting,original,SynPre soft,,,88,0,0
+counting,original,SynPre soft,,,89,1,0
+counting,original,SynPre soft,,,90,2,1
+counting,original,SynPre soft,,,91,3,1
+counting,original,SynPre soft,,,92,3,4
+counting,original,SynPre soft,,,93,4,4
+counting,original,SynPre soft,,,94,1,0
+counting,original,SynPre soft,,,95,2,0
+counting,original,SynPre soft,,,96,1,3
+counting,original,SynPre soft,,,97,2,3
+counting,original,SynPre soft,,,98,2,2
+counting,original,SynPre soft,,,99,3,4
+counting,original,SynPre soft,,,100,0,0
+counting,original,SynPre soft,,,101,1,0
+counting,original,SynPre soft,,,102,2,1
+counting,original,SynPre soft,,,103,3,4
+counting,original,SynPre soft,,,104,3,1
+counting,original,SynPre soft,,,105,4,4
+counting,original,SynPre soft,,,106,3,4
+counting,original,SynPre soft,,,107,4,4
+counting,original,SynPre soft,,,108,2,3
+counting,original,SynPre soft,,,109,3,3
+counting,original,SynPre soft,,,110,1,0
+counting,original,SynPre soft,,,111,2,2
+counting,original,SynPre soft,,,112,3,3
+counting,original,SynPre soft,,,113,4,4
+counting,original,SynPre soft,,,114,2,1
+counting,original,SynPre soft,,,115,3,2
+counting,original,SynPre soft,,,116,2,2
+counting,original,SynPre soft,,,117,3,4
+counting,original,SynPre soft,,,118,3,3
+counting,original,SynPre soft,,,119,4,4
+counting,original,SynPre soft,,,120,1,0
+counting,original,SynPre soft,,,121,2,0
+counting,original,SynPre soft,,,122,1,0
+counting,original,SynPre soft,,,123,2,0
+counting,original,SynPre soft,,,124,0,0
+counting,original,SynPre soft,,,125,1,0
+counting,original,SynPre soft,,,126,0,0
+counting,original,SynPre soft,,,127,1,0
+counting,original,SynPre soft,,,128,3,4
+counting,original,SynPre soft,,,129,4,4
+counting,original,SynPre soft,,,130,2,3
+counting,original,SynPre soft,,,131,3,4
+counting,original,SynPre soft,,,132,2,4
+counting,original,SynPre soft,,,133,3,4
+counting,original,SynPre soft,,,134,3,4
+counting,original,SynPre soft,,,135,4,4
+counting,original,SynPre soft,,,136,0,0
+counting,original,SynPre soft,,,137,1,0
+counting,original,SynPre soft,,,138,0,0
+counting,original,SynPre soft,,,139,1,0
+counting,original,SynPre soft,,,140,1,0
+counting,original,SynPre soft,,,141,2,3
+counting,original,SynPre soft,,,142,0,0
+counting,original,SynPre soft,,,143,1,0
+counting,original,SynPre soft,,,144,1,3
+counting,original,SynPre soft,,,145,2,3
+counting,original,SynPre soft,,,146,0,0
+counting,original,SynPre soft,,,147,1,0
+counting,original,SynPre soft,,,148,1,0
+counting,original,SynPre soft,,,149,2,4
+counting,original,SynPre soft,,,150,3,4
+counting,original,SynPre soft,,,151,4,4
+counting,original,SynPre soft,,,152,2,0
+counting,original,SynPre soft,,,153,3,4
+counting,original,SynPre soft,,,154,1,0
+counting,original,SynPre soft,,,155,2,2
+counting,original,SynPre soft,,,156,0,0
+counting,original,SynPre soft,,,157,1,0
+counting,original,SynPre soft,,,158,1,1
+counting,original,SynPre soft,,,159,2,1
+counting,original,SynPre soft,,,160,0,0
+counting,original,SynPre soft,,,161,1,0
+counting,original,SynPre soft,,,162,2,0
+counting,original,SynPre soft,,,163,3,3
+counting,original,SynPre soft,,,164,1,0
+counting,original,SynPre soft,,,165,2,4
+counting,original,SynPre soft,,,166,2,3
+counting,original,SynPre soft,,,167,3,3
+counting,original,SynPre soft,,,168,3,3
+counting,original,SynPre soft,,,169,4,4
+counting,original,SynPre soft,,,170,1,0
+counting,original,SynPre soft,,,171,2,0
+counting,original,SynPre soft,,,172,1,0
+counting,original,SynPre soft,,,173,2,1
+counting,original,SynPre soft,,,174,3,4
+counting,original,SynPre soft,,,175,4,4
+counting,original,SynPre soft,,,176,0,0
+counting,original,SynPre soft,,,177,1,0
+counting,original,SynPre soft,,,178,3,4
+counting,original,SynPre soft,,,179,4,4
+counting,original,SynPre soft,,,180,3,1
+counting,original,SynPre soft,,,181,4,4
+counting,original,SynPre soft,,,182,3,3
+counting,original,SynPre soft,,,183,4,3
+counting,original,SynPre soft,,,184,1,0
+counting,original,SynPre soft,,,185,2,4
+counting,original,SynPre soft,,,186,1,0
+counting,original,SynPre soft,,,187,2,3
+counting,original,SynPre soft,,,188,2,3
+counting,original,SynPre soft,,,189,3,4
+counting,original,SynPre soft,,,190,1,0
+counting,original,SynPre soft,,,191,2,4
+counting,original,SynPre soft,,,192,0,0
+counting,original,SynPre soft,,,193,1,0
+counting,original,SynPre soft,,,194,2,2
+counting,original,SynPre soft,,,195,3,4
+counting,original,SynPre soft,,,196,2,0
+counting,original,SynPre soft,,,197,3,3
+counting,original,SynPre soft,,,198,2,4
+counting,original,SynPre soft,,,199,3,4
+counting,original,SynPre soft,,,200,0,0
+counting,original,SynPre soft,,,201,1,1
+counting,original,SynPre soft,,,202,2,0
+counting,original,SynPre soft,,,203,3,0
+counting,original,SynPre soft,,,204,3,4
+counting,original,SynPre soft,,,205,4,4
+counting,original,SynPre soft,,,206,2,4
+counting,original,SynPre soft,,,207,3,4
+counting,original,SynPre soft,,,208,0,0
+counting,original,SynPre soft,,,209,1,3
+counting,original,SynPre soft,,,210,2,1
+counting,original,SynPre soft,,,211,3,4
+counting,original,SynPre soft,,,212,0,0
+counting,original,SynPre soft,,,213,1,0
+counting,original,SynPre soft,,,214,3,4
+counting,original,SynPre soft,,,215,4,4
+counting,original,SynPre soft,,,216,2,4
+counting,original,SynPre soft,,,217,3,4
+counting,original,SynPre soft,,,218,3,4
+counting,original,SynPre soft,,,219,4,4
+counting,original,SynPre soft,,,220,0,0
+counting,original,SynPre soft,,,221,1,2
+counting,original,SynPre soft,,,222,0,0
+counting,original,SynPre soft,,,223,1,4
+counting,original,SynPre soft,,,224,2,1
+counting,original,SynPre soft,,,225,3,4
+counting,original,SynPre soft,,,226,1,0
+counting,original,SynPre soft,,,227,2,1
+counting,original,SynPre soft,,,228,0,0
+counting,original,SynPre soft,,,229,1,4
+counting,original,SynPre soft,,,230,1,0
+counting,original,SynPre soft,,,231,2,4
+counting,original,SynPre soft,,,232,1,0
+counting,original,SynPre soft,,,233,2,3
+counting,original,SynPre soft,,,234,0,0
+counting,original,SynPre soft,,,235,1,1
+counting,original,SynPre soft,,,236,1,0
+counting,original,SynPre soft,,,237,2,0
+counting,original,SynPre soft,,,238,0,0
+counting,original,SynPre soft,,,239,1,0
+counting,original,SynPre soft,,,240,3,4
+counting,original,SynPre soft,,,241,4,4
+counting,original,SynPre soft,,,242,2,4
+counting,original,SynPre soft,,,243,3,4
+counting,original,SynPre soft,,,244,0,0
+counting,original,SynPre soft,,,245,1,0
+counting,original,SynPre soft,,,246,1,0
+counting,original,SynPre soft,,,247,2,1
+counting,original,SynPre soft,,,248,1,0
+counting,original,SynPre soft,,,249,2,2
+counting,original,SynPre soft,,,250,3,3
+counting,original,SynPre soft,,,251,4,4
+counting,original,SynPre soft,,,252,2,3
+counting,original,SynPre soft,,,253,3,4
+counting,original,SynPre soft,,,254,1,0
+counting,original,SynPre soft,,,255,2,2
+counting,changed,SynPre soft,,,0,0,0
+counting,changed,SynPre soft,,,1,1,0
+counting,changed,SynPre soft,,,2,3,2
+counting,changed,SynPre soft,,,3,4,2
+counting,changed,SynPre soft,,,4,1,0
+counting,changed,SynPre soft,,,5,2,1
+counting,changed,SynPre soft,,,6,2,0
+counting,changed,SynPre soft,,,7,3,0
+counting,changed,SynPre soft,,,8,0,0
+counting,changed,SynPre soft,,,9,1,0
+counting,changed,SynPre soft,,,10,3,1
+counting,changed,SynPre soft,,,11,4,3
+counting,changed,SynPre soft,,,12,0,1
+counting,changed,SynPre soft,,,13,1,1
+counting,changed,SynPre soft,,,14,3,2
+counting,changed,SynPre soft,,,15,4,4
+counting,changed,SynPre soft,,,16,0,0
+counting,changed,SynPre soft,,,17,1,1
+counting,changed,SynPre soft,,,18,3,2
+counting,changed,SynPre soft,,,19,4,2
+counting,changed,SynPre soft,,,20,0,1
+counting,changed,SynPre soft,,,21,1,1
+counting,changed,SynPre soft,,,22,1,0
+counting,changed,SynPre soft,,,23,2,0
+counting,changed,SynPre soft,,,24,1,1
+counting,changed,SynPre soft,,,25,2,1
+counting,changed,SynPre soft,,,26,2,2
+counting,changed,SynPre soft,,,27,3,2
+counting,changed,SynPre soft,,,28,3,2
+counting,changed,SynPre soft,,,29,4,4
+counting,changed,SynPre soft,,,30,0,0
+counting,changed,SynPre soft,,,31,1,0
+counting,changed,SynPre soft,,,32,3,2
+counting,changed,SynPre soft,,,33,4,2
+counting,changed,SynPre soft,,,34,0,0
+counting,changed,SynPre soft,,,35,1,0
+counting,changed,SynPre soft,,,36,2,1
+counting,changed,SynPre soft,,,37,3,1
+counting,changed,SynPre soft,,,38,3,2
+counting,changed,SynPre soft,,,39,4,2
+counting,changed,SynPre soft,,,40,2,3
+counting,changed,SynPre soft,,,41,3,3
+counting,changed,SynPre soft,,,42,1,0
+counting,changed,SynPre soft,,,43,2,1
+counting,changed,SynPre soft,,,44,0,0
+counting,changed,SynPre soft,,,45,1,0
+counting,changed,SynPre soft,,,46,1,0
+counting,changed,SynPre soft,,,47,2,3
+counting,changed,SynPre soft,,,48,0,0
+counting,changed,SynPre soft,,,49,1,0
+counting,changed,SynPre soft,,,50,1,1
+counting,changed,SynPre soft,,,51,2,1
+counting,changed,SynPre soft,,,52,2,0
+counting,changed,SynPre soft,,,53,3,0
+counting,changed,SynPre soft,,,54,2,2
+counting,changed,SynPre soft,,,55,3,2
+counting,changed,SynPre soft,,,56,3,1
+counting,changed,SynPre soft,,,57,4,4
+counting,changed,SynPre soft,,,58,0,0
+counting,changed,SynPre soft,,,59,1,1
+counting,changed,SynPre soft,,,60,2,1
+counting,changed,SynPre soft,,,61,3,4
+counting,changed,SynPre soft,,,62,1,0
+counting,changed,SynPre soft,,,63,2,0
+counting,changed,SynPre soft,,,64,2,1
+counting,changed,SynPre soft,,,65,3,1
+counting,changed,SynPre soft,,,66,3,2
+counting,changed,SynPre soft,,,67,4,2
+counting,changed,SynPre soft,,,68,3,1
+counting,changed,SynPre soft,,,69,4,3
+counting,changed,SynPre soft,,,70,3,1
+counting,changed,SynPre soft,,,71,4,4
+counting,changed,SynPre soft,,,72,1,0
+counting,changed,SynPre soft,,,73,2,2
+counting,changed,SynPre soft,,,74,2,1
+counting,changed,SynPre soft,,,75,3,1
+counting,changed,SynPre soft,,,76,1,0
+counting,changed,SynPre soft,,,77,2,2
+counting,changed,SynPre soft,,,78,2,1
+counting,changed,SynPre soft,,,79,3,2
+counting,changed,SynPre soft,,,80,0,0
+counting,changed,SynPre soft,,,81,1,0
+counting,changed,SynPre soft,,,82,0,0
+counting,changed,SynPre soft,,,83,1,0
+counting,changed,SynPre soft,,,84,1,0
+counting,changed,SynPre soft,,,85,2,0
+counting,changed,SynPre soft,,,86,3,1
+counting,changed,SynPre soft,,,87,4,2
+counting,changed,SynPre soft,,,88,3,2
+counting,changed,SynPre soft,,,89,4,2
+counting,changed,SynPre soft,,,90,1,1
+counting,changed,SynPre soft,,,91,2,3
+counting,changed,SynPre soft,,,92,2,2
+counting,changed,SynPre soft,,,93,3,2
+counting,changed,SynPre soft,,,94,1,0
+counting,changed,SynPre soft,,,95,2,0
+counting,changed,SynPre soft,,,96,2,2
+counting,changed,SynPre soft,,,97,3,3
+counting,changed,SynPre soft,,,98,2,4
+counting,changed,SynPre soft,,,99,3,4
+counting,changed,SynPre soft,,,100,0,0
+counting,changed,SynPre soft,,,101,1,0
+counting,changed,SynPre soft,,,102,3,1
+counting,changed,SynPre soft,,,103,4,2
+counting,changed,SynPre soft,,,104,0,0
+counting,changed,SynPre soft,,,105,1,3
+counting,changed,SynPre soft,,,106,3,3
+counting,changed,SynPre soft,,,107,4,4
+counting,changed,SynPre soft,,,108,0,1
+counting,changed,SynPre soft,,,109,1,1
+counting,changed,SynPre soft,,,110,2,1
+counting,changed,SynPre soft,,,111,3,1
+counting,changed,SynPre soft,,,112,0,0
+counting,changed,SynPre soft,,,113,1,0
+counting,changed,SynPre soft,,,114,2,0
+counting,changed,SynPre soft,,,115,3,2
+counting,changed,SynPre soft,,,116,2,2
+counting,changed,SynPre soft,,,117,3,2
+counting,changed,SynPre soft,,,118,0,1
+counting,changed,SynPre soft,,,119,1,1
+counting,changed,SynPre soft,,,120,0,0
+counting,changed,SynPre soft,,,121,1,1
+counting,changed,SynPre soft,,,122,0,0
+counting,changed,SynPre soft,,,123,1,0
+counting,changed,SynPre soft,,,124,1,1
+counting,changed,SynPre soft,,,125,2,2
+counting,changed,SynPre soft,,,126,2,0
+counting,changed,SynPre soft,,,127,3,0
+counting,changed,SynPre soft,,,128,0,0
+counting,changed,SynPre soft,,,129,1,1
+counting,changed,SynPre soft,,,130,0,0
+counting,changed,SynPre soft,,,131,1,1
+counting,changed,SynPre soft,,,132,2,2
+counting,changed,SynPre soft,,,133,3,2
+counting,changed,SynPre soft,,,134,1,1
+counting,changed,SynPre soft,,,135,2,2
+counting,changed,SynPre soft,,,136,2,2
+counting,changed,SynPre soft,,,137,3,2
+counting,changed,SynPre soft,,,138,3,2
+counting,changed,SynPre soft,,,139,4,2
+counting,changed,SynPre soft,,,140,3,2
+counting,changed,SynPre soft,,,141,4,4
+counting,changed,SynPre soft,,,142,1,0
+counting,changed,SynPre soft,,,143,2,1
+counting,changed,SynPre soft,,,144,1,0
+counting,changed,SynPre soft,,,145,2,0
+counting,changed,SynPre soft,,,146,3,2
+counting,changed,SynPre soft,,,147,4,4
+counting,changed,SynPre soft,,,148,1,1
+counting,changed,SynPre soft,,,149,2,1
+counting,changed,SynPre soft,,,150,3,2
+counting,changed,SynPre soft,,,151,4,4
+counting,changed,SynPre soft,,,152,1,1
+counting,changed,SynPre soft,,,153,2,1
+counting,changed,SynPre soft,,,154,0,1
+counting,changed,SynPre soft,,,155,1,3
+counting,changed,SynPre soft,,,156,1,0
+counting,changed,SynPre soft,,,157,2,2
+counting,changed,SynPre soft,,,158,3,0
+counting,changed,SynPre soft,,,159,4,3
+counting,changed,SynPre soft,,,160,2,1
+counting,changed,SynPre soft,,,161,3,4
+counting,changed,SynPre soft,,,162,2,1
+counting,changed,SynPre soft,,,163,3,1
+counting,changed,SynPre soft,,,164,1,0
+counting,changed,SynPre soft,,,165,2,0
+counting,changed,SynPre soft,,,166,0,0
+counting,changed,SynPre soft,,,167,1,0
+counting,changed,SynPre soft,,,168,2,4
+counting,changed,SynPre soft,,,169,3,4
+counting,changed,SynPre soft,,,170,3,4
+counting,changed,SynPre soft,,,171,4,2
+counting,changed,SynPre soft,,,172,2,0
+counting,changed,SynPre soft,,,173,3,3
+counting,changed,SynPre soft,,,174,1,2
+counting,changed,SynPre soft,,,175,2,2
+counting,changed,SynPre soft,,,176,2,1
+counting,changed,SynPre soft,,,177,3,1
+counting,changed,SynPre soft,,,178,2,0
+counting,changed,SynPre soft,,,179,3,0
+counting,changed,SynPre soft,,,180,2,2
+counting,changed,SynPre soft,,,181,3,4
+counting,changed,SynPre soft,,,182,1,2
+counting,changed,SynPre soft,,,183,2,2
+counting,changed,SynPre soft,,,184,1,2
+counting,changed,SynPre soft,,,185,2,4
+counting,changed,SynPre soft,,,186,3,1
+counting,changed,SynPre soft,,,187,4,4
+counting,changed,SynPre soft,,,188,1,0
+counting,changed,SynPre soft,,,189,2,2
+counting,changed,SynPre soft,,,190,1,1
+counting,changed,SynPre soft,,,191,2,1
+counting,changed,SynPre soft,,,192,0,0
+counting,changed,SynPre soft,,,193,1,0
+counting,changed,SynPre soft,,,194,3,1
+counting,changed,SynPre soft,,,195,4,3
+counting,changed,SynPre soft,,,196,3,2
+counting,changed,SynPre soft,,,197,4,2
+counting,changed,SynPre soft,,,198,2,2
+counting,changed,SynPre soft,,,199,3,2
+counting,changed,SynPre soft,,,200,3,1
+counting,changed,SynPre soft,,,201,4,4
+counting,changed,SynPre soft,,,202,0,0
+counting,changed,SynPre soft,,,203,1,0
+counting,changed,SynPre soft,,,204,2,0
+counting,changed,SynPre soft,,,205,3,2
+counting,changed,SynPre soft,,,206,3,3
+counting,changed,SynPre soft,,,207,4,3
+counting,changed,SynPre soft,,,208,3,4
+counting,changed,SynPre soft,,,209,4,4
+counting,changed,SynPre soft,,,210,0,0
+counting,changed,SynPre soft,,,211,1,0
+counting,changed,SynPre soft,,,212,2,2
+counting,changed,SynPre soft,,,213,3,4
+counting,changed,SynPre soft,,,214,0,0
+counting,changed,SynPre soft,,,215,1,0
+counting,changed,SynPre soft,,,216,1,2
+counting,changed,SynPre soft,,,217,2,2
+counting,changed,SynPre soft,,,218,0,0
+counting,changed,SynPre soft,,,219,1,1
+counting,changed,SynPre soft,,,220,1,0
+counting,changed,SynPre soft,,,221,2,1
+counting,changed,SynPre soft,,,222,3,0
+counting,changed,SynPre soft,,,223,4,2
+counting,changed,SynPre soft,,,224,1,0
+counting,changed,SynPre soft,,,225,2,2
+counting,changed,SynPre soft,,,226,0,1
+counting,changed,SynPre soft,,,227,1,2
+counting,changed,SynPre soft,,,228,0,0
+counting,changed,SynPre soft,,,229,1,1
+counting,changed,SynPre soft,,,230,3,4
+counting,changed,SynPre soft,,,231,4,4
+counting,changed,SynPre soft,,,232,2,0
+counting,changed,SynPre soft,,,233,3,2
+counting,changed,SynPre soft,,,234,1,0
+counting,changed,SynPre soft,,,235,2,0
+counting,changed,SynPre soft,,,236,1,0
+counting,changed,SynPre soft,,,237,2,0
+counting,changed,SynPre soft,,,238,0,0
+counting,changed,SynPre soft,,,239,1,0
+counting,changed,SynPre soft,,,240,1,1
+counting,changed,SynPre soft,,,241,2,2
+counting,changed,SynPre soft,,,242,1,1
+counting,changed,SynPre soft,,,243,2,3
+counting,changed,SynPre soft,,,244,3,3
+counting,changed,SynPre soft,,,245,4,3
+counting,changed,SynPre soft,,,246,3,3
+counting,changed,SynPre soft,,,247,4,3
+counting,changed,SynPre soft,,,248,2,2
+counting,changed,SynPre soft,,,249,3,0
+counting,changed,SynPre soft,,,250,3,4
+counting,changed,SynPre soft,,,251,4,4
+counting,changed,SynPre soft,,,252,2,1
+counting,changed,SynPre soft,,,253,3,4
+counting,changed,SynPre soft,,,254,0,1
+counting,changed,SynPre soft,,,255,1,1
+counting,original,1-NN,,,0,3,3
+counting,original,1-NN,,,1,4,4
+counting,original,1-NN,,,2,1,1
+counting,original,1-NN,,,3,2,3
+counting,original,1-NN,,,4,0,1
+counting,original,1-NN,,,5,1,1
+counting,original,1-NN,,,6,2,3
+counting,original,1-NN,,,7,3,4
+counting,original,1-NN,,,8,2,4
+counting,original,1-NN,,,9,3,4
+counting,original,1-NN,,,10,3,4
+counting,original,1-NN,,,11,4,3
+counting,original,1-NN,,,12,1,2
+counting,original,1-NN,,,13,2,2
+counting,original,1-NN,,,14,1,1
+counting,original,1-NN,,,15,2,2
+counting,original,1-NN,,,16,2,2
+counting,original,1-NN,,,17,3,2
+counting,original,1-NN,,,18,1,2
+counting,original,1-NN,,,19,2,4
+counting,original,1-NN,,,20,2,1
+counting,original,1-NN,,,21,3,4
+counting,original,1-NN,,,22,1,0
+counting,original,1-NN,,,23,2,4
+counting,original,1-NN,,,24,1,3
+counting,original,1-NN,,,25,2,3
+counting,original,1-NN,,,26,0,1
+counting,original,1-NN,,,27,1,1
+counting,original,1-NN,,,28,0,0
+counting,original,1-NN,,,29,1,0
+counting,original,1-NN,,,30,1,3
+counting,original,1-NN,,,31,2,3
+counting,original,1-NN,,,32,0,1
+counting,original,1-NN,,,33,1,1
+counting,original,1-NN,,,34,1,4
+counting,original,1-NN,,,35,2,2
+counting,original,1-NN,,,36,0,0
+counting,original,1-NN,,,37,1,0
+counting,original,1-NN,,,38,2,4
+counting,original,1-NN,,,39,3,4
+counting,original,1-NN,,,40,0,0
+counting,original,1-NN,,,41,1,4
+counting,original,1-NN,,,42,2,2
+counting,original,1-NN,,,43,3,4
+counting,original,1-NN,,,44,3,1
+counting,original,1-NN,,,45,4,2
+counting,original,1-NN,,,46,3,2
+counting,original,1-NN,,,47,4,4
+counting,original,1-NN,,,48,2,4
+counting,original,1-NN,,,49,3,3
+counting,original,1-NN,,,50,0,0
+counting,original,1-NN,,,51,1,1
+counting,original,1-NN,,,52,2,2
+counting,original,1-NN,,,53,3,3
+counting,original,1-NN,,,54,3,3
+counting,original,1-NN,,,55,4,2
+counting,original,1-NN,,,56,0,0
+counting,original,1-NN,,,57,1,0
+counting,original,1-NN,,,58,0,1
+counting,original,1-NN,,,59,1,1
+counting,original,1-NN,,,60,3,4
+counting,original,1-NN,,,61,4,4
+counting,original,1-NN,,,62,3,1
+counting,original,1-NN,,,63,4,3
+counting,original,1-NN,,,64,1,0
+counting,original,1-NN,,,65,2,0
+counting,original,1-NN,,,66,3,4
+counting,original,1-NN,,,67,4,4
+counting,original,1-NN,,,68,3,4
+counting,original,1-NN,,,69,4,3
+counting,original,1-NN,,,70,2,0
+counting,original,1-NN,,,71,3,0
+counting,original,1-NN,,,72,0,0
+counting,original,1-NN,,,73,1,0
+counting,original,1-NN,,,74,3,4
+counting,original,1-NN,,,75,4,4
+counting,original,1-NN,,,76,0,0
+counting,original,1-NN,,,77,1,0
+counting,original,1-NN,,,78,3,0
+counting,original,1-NN,,,79,4,3
+counting,original,1-NN,,,80,3,2
+counting,original,1-NN,,,81,4,4
+counting,original,1-NN,,,82,2,2
+counting,original,1-NN,,,83,3,4
+counting,original,1-NN,,,84,3,4
+counting,original,1-NN,,,85,4,4
+counting,original,1-NN,,,86,3,3
+counting,original,1-NN,,,87,4,3
+counting,original,1-NN,,,88,0,0
+counting,original,1-NN,,,89,1,1
+counting,original,1-NN,,,90,2,1
+counting,original,1-NN,,,91,3,3
+counting,original,1-NN,,,92,3,4
+counting,original,1-NN,,,93,4,4
+counting,original,1-NN,,,94,1,0
+counting,original,1-NN,,,95,2,0
+counting,original,1-NN,,,96,1,3
+counting,original,1-NN,,,97,2,2
+counting,original,1-NN,,,98,2,1
+counting,original,1-NN,,,99,3,1
+counting,original,1-NN,,,100,0,0
+counting,original,1-NN,,,101,1,4
+counting,original,1-NN,,,102,2,3
+counting,original,1-NN,,,103,3,3
+counting,original,1-NN,,,104,3,3
+counting,original,1-NN,,,105,4,4
+counting,original,1-NN,,,106,3,4
+counting,original,1-NN,,,107,4,4
+counting,original,1-NN,,,108,2,3
+counting,original,1-NN,,,109,3,3
+counting,original,1-NN,,,110,1,1
+counting,original,1-NN,,,111,2,2
+counting,original,1-NN,,,112,3,1
+counting,original,1-NN,,,113,4,4
+counting,original,1-NN,,,114,2,2
+counting,original,1-NN,,,115,3,1
+counting,original,1-NN,,,116,2,2
+counting,original,1-NN,,,117,3,2
+counting,original,1-NN,,,118,3,3
+counting,original,1-NN,,,119,4,3
+counting,original,1-NN,,,120,1,0
+counting,original,1-NN,,,121,2,3
+counting,original,1-NN,,,122,1,1
+counting,original,1-NN,,,123,2,2
+counting,original,1-NN,,,124,0,1
+counting,original,1-NN,,,125,1,1
+counting,original,1-NN,,,126,0,1
+counting,original,1-NN,,,127,1,1
+counting,original,1-NN,,,128,3,2
+counting,original,1-NN,,,129,4,2
+counting,original,1-NN,,,130,2,3
+counting,original,1-NN,,,131,3,3
+counting,original,1-NN,,,132,2,2
+counting,original,1-NN,,,133,3,4
+counting,original,1-NN,,,134,3,3
+counting,original,1-NN,,,135,4,4
+counting,original,1-NN,,,136,0,0
+counting,original,1-NN,,,137,1,1
+counting,original,1-NN,,,138,0,0
+counting,original,1-NN,,,139,1,0
+counting,original,1-NN,,,140,1,3
+counting,original,1-NN,,,141,2,3
+counting,original,1-NN,,,142,0,0
+counting,original,1-NN,,,143,1,0
+counting,original,1-NN,,,144,1,3
+counting,original,1-NN,,,145,2,3
+counting,original,1-NN,,,146,0,0
+counting,original,1-NN,,,147,1,0
+counting,original,1-NN,,,148,1,1
+counting,original,1-NN,,,149,2,4
+counting,original,1-NN,,,150,3,2
+counting,original,1-NN,,,151,4,2
+counting,original,1-NN,,,152,2,0
+counting,original,1-NN,,,153,3,3
+counting,original,1-NN,,,154,1,1
+counting,original,1-NN,,,155,2,3
+counting,original,1-NN,,,156,0,0
+counting,original,1-NN,,,157,1,0
+counting,original,1-NN,,,158,1,1
+counting,original,1-NN,,,159,2,1
+counting,original,1-NN,,,160,0,2
+counting,original,1-NN,,,161,1,0
+counting,original,1-NN,,,162,2,0
+counting,original,1-NN,,,163,3,3
+counting,original,1-NN,,,164,1,0
+counting,original,1-NN,,,165,2,3
+counting,original,1-NN,,,166,2,3
+counting,original,1-NN,,,167,3,3
+counting,original,1-NN,,,168,3,3
+counting,original,1-NN,,,169,4,3
+counting,original,1-NN,,,170,1,1
+counting,original,1-NN,,,171,2,1
+counting,original,1-NN,,,172,1,0
+counting,original,1-NN,,,173,2,2
+counting,original,1-NN,,,174,3,4
+counting,original,1-NN,,,175,4,4
+counting,original,1-NN,,,176,0,0
+counting,original,1-NN,,,177,1,0
+counting,original,1-NN,,,178,3,4
+counting,original,1-NN,,,179,4,4
+counting,original,1-NN,,,180,3,1
+counting,original,1-NN,,,181,4,1
+counting,original,1-NN,,,182,3,3
+counting,original,1-NN,,,183,4,3
+counting,original,1-NN,,,184,1,0
+counting,original,1-NN,,,185,2,3
+counting,original,1-NN,,,186,1,0
+counting,original,1-NN,,,187,2,0
+counting,original,1-NN,,,188,2,3
+counting,original,1-NN,,,189,3,2
+counting,original,1-NN,,,190,1,1
+counting,original,1-NN,,,191,2,2
+counting,original,1-NN,,,192,0,0
+counting,original,1-NN,,,193,1,0
+counting,original,1-NN,,,194,2,2
+counting,original,1-NN,,,195,3,2
+counting,original,1-NN,,,196,2,3
+counting,original,1-NN,,,197,3,4
+counting,original,1-NN,,,198,2,4
+counting,original,1-NN,,,199,3,4
+counting,original,1-NN,,,200,0,1
+counting,original,1-NN,,,201,1,1
+counting,original,1-NN,,,202,2,3
+counting,original,1-NN,,,203,3,3
+counting,original,1-NN,,,204,3,4
+counting,original,1-NN,,,205,4,4
+counting,original,1-NN,,,206,2,1
+counting,original,1-NN,,,207,3,1
+counting,original,1-NN,,,208,0,0
+counting,original,1-NN,,,209,1,3
+counting,original,1-NN,,,210,2,1
+counting,original,1-NN,,,211,3,2
+counting,original,1-NN,,,212,0,3
+counting,original,1-NN,,,213,1,3
+counting,original,1-NN,,,214,3,3
+counting,original,1-NN,,,215,4,4
+counting,original,1-NN,,,216,2,2
+counting,original,1-NN,,,217,3,4
+counting,original,1-NN,,,218,3,4
+counting,original,1-NN,,,219,4,4
+counting,original,1-NN,,,220,0,0
+counting,original,1-NN,,,221,1,2
+counting,original,1-NN,,,222,0,1
+counting,original,1-NN,,,223,1,4
+counting,original,1-NN,,,224,2,4
+counting,original,1-NN,,,225,3,1
+counting,original,1-NN,,,226,1,0
+counting,original,1-NN,,,227,2,0
+counting,original,1-NN,,,228,0,0
+counting,original,1-NN,,,229,1,4
+counting,original,1-NN,,,230,1,0
+counting,original,1-NN,,,231,2,3
+counting,original,1-NN,,,232,1,0
+counting,original,1-NN,,,233,2,0
+counting,original,1-NN,,,234,0,0
+counting,original,1-NN,,,235,1,1
+counting,original,1-NN,,,236,1,0
+counting,original,1-NN,,,237,2,0
+counting,original,1-NN,,,238,0,0
+counting,original,1-NN,,,239,1,0
+counting,original,1-NN,,,240,3,2
+counting,original,1-NN,,,241,4,2
+counting,original,1-NN,,,242,2,3
+counting,original,1-NN,,,243,3,4
+counting,original,1-NN,,,244,0,0
+counting,original,1-NN,,,245,1,0
+counting,original,1-NN,,,246,1,0
+counting,original,1-NN,,,247,2,2
+counting,original,1-NN,,,248,1,0
+counting,original,1-NN,,,249,2,1
+counting,original,1-NN,,,250,3,4
+counting,original,1-NN,,,251,4,4
+counting,original,1-NN,,,252,2,3
+counting,original,1-NN,,,253,3,2
+counting,original,1-NN,,,254,1,2
+counting,original,1-NN,,,255,2,2
+counting,changed,1-NN,,,0,0,0
+counting,changed,1-NN,,,1,1,4
+counting,changed,1-NN,,,2,3,2
+counting,changed,1-NN,,,3,4,2
+counting,changed,1-NN,,,4,1,2
+counting,changed,1-NN,,,5,2,1
+counting,changed,1-NN,,,6,2,0
+counting,changed,1-NN,,,7,3,3
+counting,changed,1-NN,,,8,0,0
+counting,changed,1-NN,,,9,1,0
+counting,changed,1-NN,,,10,3,4
+counting,changed,1-NN,,,11,4,1
+counting,changed,1-NN,,,12,0,2
+counting,changed,1-NN,,,13,1,2
+counting,changed,1-NN,,,14,3,2
+counting,changed,1-NN,,,15,4,4
+counting,changed,1-NN,,,16,0,0
+counting,changed,1-NN,,,17,1,1
+counting,changed,1-NN,,,18,3,2
+counting,changed,1-NN,,,19,4,4
+counting,changed,1-NN,,,20,0,1
+counting,changed,1-NN,,,21,1,1
+counting,changed,1-NN,,,22,1,0
+counting,changed,1-NN,,,23,2,0
+counting,changed,1-NN,,,24,1,1
+counting,changed,1-NN,,,25,2,1
+counting,changed,1-NN,,,26,2,2
+counting,changed,1-NN,,,27,3,2
+counting,changed,1-NN,,,28,3,4
+counting,changed,1-NN,,,29,4,4
+counting,changed,1-NN,,,30,0,1
+counting,changed,1-NN,,,31,1,1
+counting,changed,1-NN,,,32,3,1
+counting,changed,1-NN,,,33,4,2
+counting,changed,1-NN,,,34,0,0
+counting,changed,1-NN,,,35,1,0
+counting,changed,1-NN,,,36,2,2
+counting,changed,1-NN,,,37,3,2
+counting,changed,1-NN,,,38,3,2
+counting,changed,1-NN,,,39,4,2
+counting,changed,1-NN,,,40,2,3
+counting,changed,1-NN,,,41,3,3
+counting,changed,1-NN,,,42,1,2
+counting,changed,1-NN,,,43,2,1
+counting,changed,1-NN,,,44,0,2
+counting,changed,1-NN,,,45,1,2
+counting,changed,1-NN,,,46,1,1
+counting,changed,1-NN,,,47,2,4
+counting,changed,1-NN,,,48,0,1
+counting,changed,1-NN,,,49,1,0
+counting,changed,1-NN,,,50,1,0
+counting,changed,1-NN,,,51,2,0
+counting,changed,1-NN,,,52,2,3
+counting,changed,1-NN,,,53,3,3
+counting,changed,1-NN,,,54,2,3
+counting,changed,1-NN,,,55,3,1
+counting,changed,1-NN,,,56,3,2
+counting,changed,1-NN,,,57,4,3
+counting,changed,1-NN,,,58,0,1
+counting,changed,1-NN,,,59,1,1
+counting,changed,1-NN,,,60,2,3
+counting,changed,1-NN,,,61,3,4
+counting,changed,1-NN,,,62,1,0
+counting,changed,1-NN,,,63,2,0
+counting,changed,1-NN,,,64,2,4
+counting,changed,1-NN,,,65,3,4
+counting,changed,1-NN,,,66,3,0
+counting,changed,1-NN,,,67,4,3
+counting,changed,1-NN,,,68,3,1
+counting,changed,1-NN,,,69,4,4
+counting,changed,1-NN,,,70,3,4
+counting,changed,1-NN,,,71,4,4
+counting,changed,1-NN,,,72,1,2
+counting,changed,1-NN,,,73,2,2
+counting,changed,1-NN,,,74,2,4
+counting,changed,1-NN,,,75,3,4
+counting,changed,1-NN,,,76,1,1
+counting,changed,1-NN,,,77,2,1
+counting,changed,1-NN,,,78,2,1
+counting,changed,1-NN,,,79,3,3
+counting,changed,1-NN,,,80,0,0
+counting,changed,1-NN,,,81,1,0
+counting,changed,1-NN,,,82,0,1
+counting,changed,1-NN,,,83,1,1
+counting,changed,1-NN,,,84,1,0
+counting,changed,1-NN,,,85,2,3
+counting,changed,1-NN,,,86,3,1
+counting,changed,1-NN,,,87,4,1
+counting,changed,1-NN,,,88,3,0
+counting,changed,1-NN,,,89,4,1
+counting,changed,1-NN,,,90,1,3
+counting,changed,1-NN,,,91,2,3
+counting,changed,1-NN,,,92,2,1
+counting,changed,1-NN,,,93,3,3
+counting,changed,1-NN,,,94,1,0
+counting,changed,1-NN,,,95,2,0
+counting,changed,1-NN,,,96,2,2
+counting,changed,1-NN,,,97,3,3
+counting,changed,1-NN,,,98,2,4
+counting,changed,1-NN,,,99,3,4
+counting,changed,1-NN,,,100,0,0
+counting,changed,1-NN,,,101,1,0
+counting,changed,1-NN,,,102,3,1
+counting,changed,1-NN,,,103,4,0
+counting,changed,1-NN,,,104,0,0
+counting,changed,1-NN,,,105,1,3
+counting,changed,1-NN,,,106,3,3
+counting,changed,1-NN,,,107,4,4
+counting,changed,1-NN,,,108,0,0
+counting,changed,1-NN,,,109,1,0
+counting,changed,1-NN,,,110,2,0
+counting,changed,1-NN,,,111,3,4
+counting,changed,1-NN,,,112,0,0
+counting,changed,1-NN,,,113,1,0
+counting,changed,1-NN,,,114,2,4
+counting,changed,1-NN,,,115,3,4
+counting,changed,1-NN,,,116,2,1
+counting,changed,1-NN,,,117,3,1
+counting,changed,1-NN,,,118,0,1
+counting,changed,1-NN,,,119,1,1
+counting,changed,1-NN,,,120,0,0
+counting,changed,1-NN,,,121,1,0
+counting,changed,1-NN,,,122,0,0
+counting,changed,1-NN,,,123,1,0
+counting,changed,1-NN,,,124,1,0
+counting,changed,1-NN,,,125,2,0
+counting,changed,1-NN,,,126,2,1
+counting,changed,1-NN,,,127,3,1
+counting,changed,1-NN,,,128,0,1
+counting,changed,1-NN,,,129,1,1
+counting,changed,1-NN,,,130,0,1
+counting,changed,1-NN,,,131,1,1
+counting,changed,1-NN,,,132,2,3
+counting,changed,1-NN,,,133,3,3
+counting,changed,1-NN,,,134,1,0
+counting,changed,1-NN,,,135,2,0
+counting,changed,1-NN,,,136,2,0
+counting,changed,1-NN,,,137,3,0
+counting,changed,1-NN,,,138,3,3
+counting,changed,1-NN,,,139,4,4
+counting,changed,1-NN,,,140,3,4
+counting,changed,1-NN,,,141,4,4
+counting,changed,1-NN,,,142,1,0
+counting,changed,1-NN,,,143,2,0
+counting,changed,1-NN,,,144,1,1
+counting,changed,1-NN,,,145,2,1
+counting,changed,1-NN,,,146,3,4
+counting,changed,1-NN,,,147,4,4
+counting,changed,1-NN,,,148,1,0
+counting,changed,1-NN,,,149,2,1
+counting,changed,1-NN,,,150,3,4
+counting,changed,1-NN,,,151,4,4
+counting,changed,1-NN,,,152,1,1
+counting,changed,1-NN,,,153,2,3
+counting,changed,1-NN,,,154,0,1
+counting,changed,1-NN,,,155,1,1
+counting,changed,1-NN,,,156,1,0
+counting,changed,1-NN,,,157,2,2
+counting,changed,1-NN,,,158,3,3
+counting,changed,1-NN,,,159,4,3
+counting,changed,1-NN,,,160,2,4
+counting,changed,1-NN,,,161,3,0
+counting,changed,1-NN,,,162,2,1
+counting,changed,1-NN,,,163,3,1
+counting,changed,1-NN,,,164,1,3
+counting,changed,1-NN,,,165,2,3
+counting,changed,1-NN,,,166,0,3
+counting,changed,1-NN,,,167,1,3
+counting,changed,1-NN,,,168,2,4
+counting,changed,1-NN,,,169,3,4
+counting,changed,1-NN,,,170,3,1
+counting,changed,1-NN,,,171,4,1
+counting,changed,1-NN,,,172,2,3
+counting,changed,1-NN,,,173,3,3
+counting,changed,1-NN,,,174,1,2
+counting,changed,1-NN,,,175,2,2
+counting,changed,1-NN,,,176,2,2
+counting,changed,1-NN,,,177,3,2
+counting,changed,1-NN,,,178,2,0
+counting,changed,1-NN,,,179,3,3
+counting,changed,1-NN,,,180,2,2
+counting,changed,1-NN,,,181,3,2
+counting,changed,1-NN,,,182,1,0
+counting,changed,1-NN,,,183,2,4
+counting,changed,1-NN,,,184,1,3
+counting,changed,1-NN,,,185,2,2
+counting,changed,1-NN,,,186,3,4
+counting,changed,1-NN,,,187,4,4
+counting,changed,1-NN,,,188,1,1
+counting,changed,1-NN,,,189,2,3
+counting,changed,1-NN,,,190,1,0
+counting,changed,1-NN,,,191,2,0
+counting,changed,1-NN,,,192,0,1
+counting,changed,1-NN,,,193,1,1
+counting,changed,1-NN,,,194,3,3
+counting,changed,1-NN,,,195,4,3
+counting,changed,1-NN,,,196,3,0
+counting,changed,1-NN,,,197,4,0
+counting,changed,1-NN,,,198,2,2
+counting,changed,1-NN,,,199,3,2
+counting,changed,1-NN,,,200,3,4
+counting,changed,1-NN,,,201,4,4
+counting,changed,1-NN,,,202,0,0
+counting,changed,1-NN,,,203,1,0
+counting,changed,1-NN,,,204,2,2
+counting,changed,1-NN,,,205,3,3
+counting,changed,1-NN,,,206,3,3
+counting,changed,1-NN,,,207,4,3
+counting,changed,1-NN,,,208,3,3
+counting,changed,1-NN,,,209,4,3
+counting,changed,1-NN,,,210,0,0
+counting,changed,1-NN,,,211,1,0
+counting,changed,1-NN,,,212,2,0
+counting,changed,1-NN,,,213,3,4
+counting,changed,1-NN,,,214,0,1
+counting,changed,1-NN,,,215,1,0
+counting,changed,1-NN,,,216,1,2
+counting,changed,1-NN,,,217,2,2
+counting,changed,1-NN,,,218,0,1
+counting,changed,1-NN,,,219,1,1
+counting,changed,1-NN,,,220,1,0
+counting,changed,1-NN,,,221,2,1
+counting,changed,1-NN,,,222,3,0
+counting,changed,1-NN,,,223,4,2
+counting,changed,1-NN,,,224,1,0
+counting,changed,1-NN,,,225,2,0
+counting,changed,1-NN,,,226,0,0
+counting,changed,1-NN,,,227,1,4
+counting,changed,1-NN,,,228,0,0
+counting,changed,1-NN,,,229,1,4
+counting,changed,1-NN,,,230,3,4
+counting,changed,1-NN,,,231,4,4
+counting,changed,1-NN,,,232,2,0
+counting,changed,1-NN,,,233,3,2
+counting,changed,1-NN,,,234,1,1
+counting,changed,1-NN,,,235,2,1
+counting,changed,1-NN,,,236,1,1
+counting,changed,1-NN,,,237,2,1
+counting,changed,1-NN,,,238,0,0
+counting,changed,1-NN,,,239,1,0
+counting,changed,1-NN,,,240,1,0
+counting,changed,1-NN,,,241,2,4
+counting,changed,1-NN,,,242,1,2
+counting,changed,1-NN,,,243,2,2
+counting,changed,1-NN,,,244,3,3
+counting,changed,1-NN,,,245,4,3
+counting,changed,1-NN,,,246,3,3
+counting,changed,1-NN,,,247,4,3
+counting,changed,1-NN,,,248,2,0
+counting,changed,1-NN,,,249,3,4
+counting,changed,1-NN,,,250,3,4
+counting,changed,1-NN,,,251,4,4
+counting,changed,1-NN,,,252,2,1
+counting,changed,1-NN,,,253,3,4
+counting,changed,1-NN,,,254,0,1
+counting,changed,1-NN,,,255,1,3
+counting,original,CNN,42,,0,3,3
+counting,original,CNN,42,,1,4,4
+counting,original,CNN,42,,2,1,1
+counting,original,CNN,42,,3,2,2
+counting,original,CNN,42,,4,0,0
+counting,original,CNN,42,,5,1,1
+counting,original,CNN,42,,6,2,2
+counting,original,CNN,42,,7,3,3
+counting,original,CNN,42,,8,2,2
+counting,original,CNN,42,,9,3,3
+counting,original,CNN,42,,10,3,3
+counting,original,CNN,42,,11,4,4
+counting,original,CNN,42,,12,1,1
+counting,original,CNN,42,,13,2,2
+counting,original,CNN,42,,14,1,1
+counting,original,CNN,42,,15,2,2
+counting,original,CNN,42,,16,2,2
+counting,original,CNN,42,,17,3,3
+counting,original,CNN,42,,18,1,1
+counting,original,CNN,42,,19,2,2
+counting,original,CNN,42,,20,2,2
+counting,original,CNN,42,,21,3,3
+counting,original,CNN,42,,22,1,1
+counting,original,CNN,42,,23,2,2
+counting,original,CNN,42,,24,1,1
+counting,original,CNN,42,,25,2,2
+counting,original,CNN,42,,26,0,0
+counting,original,CNN,42,,27,1,1
+counting,original,CNN,42,,28,0,0
+counting,original,CNN,42,,29,1,1
+counting,original,CNN,42,,30,1,1
+counting,original,CNN,42,,31,2,2
+counting,original,CNN,42,,32,0,0
+counting,original,CNN,42,,33,1,1
+counting,original,CNN,42,,34,1,1
+counting,original,CNN,42,,35,2,2
+counting,original,CNN,42,,36,0,0
+counting,original,CNN,42,,37,1,1
+counting,original,CNN,42,,38,2,2
+counting,original,CNN,42,,39,3,3
+counting,original,CNN,42,,40,0,0
+counting,original,CNN,42,,41,1,1
+counting,original,CNN,42,,42,2,2
+counting,original,CNN,42,,43,3,3
+counting,original,CNN,42,,44,3,3
+counting,original,CNN,42,,45,4,4
+counting,original,CNN,42,,46,3,3
+counting,original,CNN,42,,47,4,4
+counting,original,CNN,42,,48,2,2
+counting,original,CNN,42,,49,3,3
+counting,original,CNN,42,,50,0,0
+counting,original,CNN,42,,51,1,1
+counting,original,CNN,42,,52,2,2
+counting,original,CNN,42,,53,3,3
+counting,original,CNN,42,,54,3,3
+counting,original,CNN,42,,55,4,4
+counting,original,CNN,42,,56,0,0
+counting,original,CNN,42,,57,1,1
+counting,original,CNN,42,,58,0,0
+counting,original,CNN,42,,59,1,1
+counting,original,CNN,42,,60,3,3
+counting,original,CNN,42,,61,4,4
+counting,original,CNN,42,,62,3,3
+counting,original,CNN,42,,63,4,4
+counting,original,CNN,42,,64,1,1
+counting,original,CNN,42,,65,2,2
+counting,original,CNN,42,,66,3,3
+counting,original,CNN,42,,67,4,4
+counting,original,CNN,42,,68,3,3
+counting,original,CNN,42,,69,4,4
+counting,original,CNN,42,,70,2,2
+counting,original,CNN,42,,71,3,3
+counting,original,CNN,42,,72,0,0
+counting,original,CNN,42,,73,1,1
+counting,original,CNN,42,,74,3,3
+counting,original,CNN,42,,75,4,4
+counting,original,CNN,42,,76,0,0
+counting,original,CNN,42,,77,1,1
+counting,original,CNN,42,,78,3,3
+counting,original,CNN,42,,79,4,4
+counting,original,CNN,42,,80,3,3
+counting,original,CNN,42,,81,4,4
+counting,original,CNN,42,,82,2,2
+counting,original,CNN,42,,83,3,3
+counting,original,CNN,42,,84,3,3
+counting,original,CNN,42,,85,4,4
+counting,original,CNN,42,,86,3,3
+counting,original,CNN,42,,87,4,4
+counting,original,CNN,42,,88,0,0
+counting,original,CNN,42,,89,1,1
+counting,original,CNN,42,,90,2,2
+counting,original,CNN,42,,91,3,3
+counting,original,CNN,42,,92,3,3
+counting,original,CNN,42,,93,4,4
+counting,original,CNN,42,,94,1,1
+counting,original,CNN,42,,95,2,2
+counting,original,CNN,42,,96,1,1
+counting,original,CNN,42,,97,2,2
+counting,original,CNN,42,,98,2,2
+counting,original,CNN,42,,99,3,3
+counting,original,CNN,42,,100,0,0
+counting,original,CNN,42,,101,1,1
+counting,original,CNN,42,,102,2,2
+counting,original,CNN,42,,103,3,3
+counting,original,CNN,42,,104,3,3
+counting,original,CNN,42,,105,4,4
+counting,original,CNN,42,,106,3,3
+counting,original,CNN,42,,107,4,4
+counting,original,CNN,42,,108,2,2
+counting,original,CNN,42,,109,3,3
+counting,original,CNN,42,,110,1,1
+counting,original,CNN,42,,111,2,2
+counting,original,CNN,42,,112,3,3
+counting,original,CNN,42,,113,4,4
+counting,original,CNN,42,,114,2,2
+counting,original,CNN,42,,115,3,3
+counting,original,CNN,42,,116,2,2
+counting,original,CNN,42,,117,3,3
+counting,original,CNN,42,,118,3,3
+counting,original,CNN,42,,119,4,4
+counting,original,CNN,42,,120,1,1
+counting,original,CNN,42,,121,2,2
+counting,original,CNN,42,,122,1,1
+counting,original,CNN,42,,123,2,2
+counting,original,CNN,42,,124,0,0
+counting,original,CNN,42,,125,1,1
+counting,original,CNN,42,,126,0,0
+counting,original,CNN,42,,127,1,1
+counting,original,CNN,42,,128,3,3
+counting,original,CNN,42,,129,4,4
+counting,original,CNN,42,,130,2,2
+counting,original,CNN,42,,131,3,2
+counting,original,CNN,42,,132,2,2
+counting,original,CNN,42,,133,3,3
+counting,original,CNN,42,,134,3,3
+counting,original,CNN,42,,135,4,4
+counting,original,CNN,42,,136,0,0
+counting,original,CNN,42,,137,1,1
+counting,original,CNN,42,,138,0,0
+counting,original,CNN,42,,139,1,1
+counting,original,CNN,42,,140,1,1
+counting,original,CNN,42,,141,2,2
+counting,original,CNN,42,,142,0,0
+counting,original,CNN,42,,143,1,1
+counting,original,CNN,42,,144,1,1
+counting,original,CNN,42,,145,2,2
+counting,original,CNN,42,,146,0,0
+counting,original,CNN,42,,147,1,1
+counting,original,CNN,42,,148,1,1
+counting,original,CNN,42,,149,2,2
+counting,original,CNN,42,,150,3,3
+counting,original,CNN,42,,151,4,4
+counting,original,CNN,42,,152,2,2
+counting,original,CNN,42,,153,3,3
+counting,original,CNN,42,,154,1,1
+counting,original,CNN,42,,155,2,2
+counting,original,CNN,42,,156,0,0
+counting,original,CNN,42,,157,1,1
+counting,original,CNN,42,,158,1,1
+counting,original,CNN,42,,159,2,2
+counting,original,CNN,42,,160,0,0
+counting,original,CNN,42,,161,1,1
+counting,original,CNN,42,,162,2,2
+counting,original,CNN,42,,163,3,3
+counting,original,CNN,42,,164,1,1
+counting,original,CNN,42,,165,2,2
+counting,original,CNN,42,,166,2,2
+counting,original,CNN,42,,167,3,3
+counting,original,CNN,42,,168,3,3
+counting,original,CNN,42,,169,4,4
+counting,original,CNN,42,,170,1,1
+counting,original,CNN,42,,171,2,2
+counting,original,CNN,42,,172,1,1
+counting,original,CNN,42,,173,2,2
+counting,original,CNN,42,,174,3,3
+counting,original,CNN,42,,175,4,4
+counting,original,CNN,42,,176,0,0
+counting,original,CNN,42,,177,1,1
+counting,original,CNN,42,,178,3,3
+counting,original,CNN,42,,179,4,4
+counting,original,CNN,42,,180,3,3
+counting,original,CNN,42,,181,4,4
+counting,original,CNN,42,,182,3,3
+counting,original,CNN,42,,183,4,4
+counting,original,CNN,42,,184,1,1
+counting,original,CNN,42,,185,2,2
+counting,original,CNN,42,,186,1,1
+counting,original,CNN,42,,187,2,2
+counting,original,CNN,42,,188,2,2
+counting,original,CNN,42,,189,3,3
+counting,original,CNN,42,,190,1,1
+counting,original,CNN,42,,191,2,2
+counting,original,CNN,42,,192,0,0
+counting,original,CNN,42,,193,1,1
+counting,original,CNN,42,,194,2,2
+counting,original,CNN,42,,195,3,3
+counting,original,CNN,42,,196,2,1
+counting,original,CNN,42,,197,3,3
+counting,original,CNN,42,,198,2,2
+counting,original,CNN,42,,199,3,3
+counting,original,CNN,42,,200,0,0
+counting,original,CNN,42,,201,1,1
+counting,original,CNN,42,,202,2,2
+counting,original,CNN,42,,203,3,3
+counting,original,CNN,42,,204,3,3
+counting,original,CNN,42,,205,4,4
+counting,original,CNN,42,,206,2,2
+counting,original,CNN,42,,207,3,3
+counting,original,CNN,42,,208,0,0
+counting,original,CNN,42,,209,1,1
+counting,original,CNN,42,,210,2,2
+counting,original,CNN,42,,211,3,3
+counting,original,CNN,42,,212,0,0
+counting,original,CNN,42,,213,1,1
+counting,original,CNN,42,,214,3,3
+counting,original,CNN,42,,215,4,4
+counting,original,CNN,42,,216,2,2
+counting,original,CNN,42,,217,3,3
+counting,original,CNN,42,,218,3,3
+counting,original,CNN,42,,219,4,4
+counting,original,CNN,42,,220,0,0
+counting,original,CNN,42,,221,1,1
+counting,original,CNN,42,,222,0,0
+counting,original,CNN,42,,223,1,1
+counting,original,CNN,42,,224,2,2
+counting,original,CNN,42,,225,3,3
+counting,original,CNN,42,,226,1,1
+counting,original,CNN,42,,227,2,2
+counting,original,CNN,42,,228,0,0
+counting,original,CNN,42,,229,1,0
+counting,original,CNN,42,,230,1,1
+counting,original,CNN,42,,231,2,2
+counting,original,CNN,42,,232,1,1
+counting,original,CNN,42,,233,2,2
+counting,original,CNN,42,,234,0,0
+counting,original,CNN,42,,235,1,1
+counting,original,CNN,42,,236,1,2
+counting,original,CNN,42,,237,2,2
+counting,original,CNN,42,,238,0,0
+counting,original,CNN,42,,239,1,1
+counting,original,CNN,42,,240,3,3
+counting,original,CNN,42,,241,4,4
+counting,original,CNN,42,,242,2,2
+counting,original,CNN,42,,243,3,3
+counting,original,CNN,42,,244,0,0
+counting,original,CNN,42,,245,1,1
+counting,original,CNN,42,,246,1,1
+counting,original,CNN,42,,247,2,2
+counting,original,CNN,42,,248,1,1
+counting,original,CNN,42,,249,2,2
+counting,original,CNN,42,,250,3,3
+counting,original,CNN,42,,251,4,4
+counting,original,CNN,42,,252,2,2
+counting,original,CNN,42,,253,3,3
+counting,original,CNN,42,,254,1,1
+counting,original,CNN,42,,255,2,2
+counting,changed,CNN,42,,0,0,0
+counting,changed,CNN,42,,1,1,2
+counting,changed,CNN,42,,2,3,3
+counting,changed,CNN,42,,3,4,4
+counting,changed,CNN,42,,4,1,2
+counting,changed,CNN,42,,5,2,2
+counting,changed,CNN,42,,6,2,3
+counting,changed,CNN,42,,7,3,3
+counting,changed,CNN,42,,8,0,0
+counting,changed,CNN,42,,9,1,2
+counting,changed,CNN,42,,10,3,3
+counting,changed,CNN,42,,11,4,4
+counting,changed,CNN,42,,12,0,0
+counting,changed,CNN,42,,13,1,2
+counting,changed,CNN,42,,14,3,4
+counting,changed,CNN,42,,15,4,4
+counting,changed,CNN,42,,16,0,0
+counting,changed,CNN,42,,17,1,2
+counting,changed,CNN,42,,18,3,4
+counting,changed,CNN,42,,19,4,4
+counting,changed,CNN,42,,20,0,0
+counting,changed,CNN,42,,21,1,2
+counting,changed,CNN,42,,22,1,0
+counting,changed,CNN,42,,23,2,3
+counting,changed,CNN,42,,24,1,1
+counting,changed,CNN,42,,25,2,4
+counting,changed,CNN,42,,26,2,2
+counting,changed,CNN,42,,27,3,4
+counting,changed,CNN,42,,28,3,3
+counting,changed,CNN,42,,29,4,4
+counting,changed,CNN,42,,30,0,0
+counting,changed,CNN,42,,31,1,2
+counting,changed,CNN,42,,32,3,3
+counting,changed,CNN,42,,33,4,4
+counting,changed,CNN,42,,34,0,1
+counting,changed,CNN,42,,35,1,2
+counting,changed,CNN,42,,36,2,3
+counting,changed,CNN,42,,37,3,4
+counting,changed,CNN,42,,38,3,3
+counting,changed,CNN,42,,39,4,4
+counting,changed,CNN,42,,40,2,3
+counting,changed,CNN,42,,41,3,3
+counting,changed,CNN,42,,42,1,2
+counting,changed,CNN,42,,43,2,2
+counting,changed,CNN,42,,44,0,0
+counting,changed,CNN,42,,45,1,2
+counting,changed,CNN,42,,46,1,2
+counting,changed,CNN,42,,47,2,2
+counting,changed,CNN,42,,48,0,1
+counting,changed,CNN,42,,49,1,2
+counting,changed,CNN,42,,50,1,0
+counting,changed,CNN,42,,51,2,3
+counting,changed,CNN,42,,52,2,2
+counting,changed,CNN,42,,53,3,3
+counting,changed,CNN,42,,54,2,2
+counting,changed,CNN,42,,55,3,3
+counting,changed,CNN,42,,56,3,3
+counting,changed,CNN,42,,57,4,4
+counting,changed,CNN,42,,58,0,0
+counting,changed,CNN,42,,59,1,2
+counting,changed,CNN,42,,60,2,2
+counting,changed,CNN,42,,61,3,3
+counting,changed,CNN,42,,62,1,0
+counting,changed,CNN,42,,63,2,2
+counting,changed,CNN,42,,64,2,2
+counting,changed,CNN,42,,65,3,3
+counting,changed,CNN,42,,66,3,3
+counting,changed,CNN,42,,67,4,4
+counting,changed,CNN,42,,68,3,3
+counting,changed,CNN,42,,69,4,4
+counting,changed,CNN,42,,70,3,3
+counting,changed,CNN,42,,71,4,4
+counting,changed,CNN,42,,72,1,2
+counting,changed,CNN,42,,73,2,2
+counting,changed,CNN,42,,74,2,3
+counting,changed,CNN,42,,75,3,3
+counting,changed,CNN,42,,76,1,2
+counting,changed,CNN,42,,77,2,3
+counting,changed,CNN,42,,78,2,2
+counting,changed,CNN,42,,79,3,3
+counting,changed,CNN,42,,80,0,0
+counting,changed,CNN,42,,81,1,2
+counting,changed,CNN,42,,82,0,0
+counting,changed,CNN,42,,83,1,2
+counting,changed,CNN,42,,84,1,2
+counting,changed,CNN,42,,85,2,3
+counting,changed,CNN,42,,86,3,3
+counting,changed,CNN,42,,87,4,4
+counting,changed,CNN,42,,88,3,4
+counting,changed,CNN,42,,89,4,4
+counting,changed,CNN,42,,90,1,0
+counting,changed,CNN,42,,91,2,4
+counting,changed,CNN,42,,92,2,2
+counting,changed,CNN,42,,93,3,3
+counting,changed,CNN,42,,94,1,2
+counting,changed,CNN,42,,95,2,3
+counting,changed,CNN,42,,96,2,2
+counting,changed,CNN,42,,97,3,3
+counting,changed,CNN,42,,98,2,2
+counting,changed,CNN,42,,99,3,4
+counting,changed,CNN,42,,100,0,0
+counting,changed,CNN,42,,101,1,0
+counting,changed,CNN,42,,102,3,3
+counting,changed,CNN,42,,103,4,4
+counting,changed,CNN,42,,104,0,0
+counting,changed,CNN,42,,105,1,2
+counting,changed,CNN,42,,106,3,3
+counting,changed,CNN,42,,107,4,4
+counting,changed,CNN,42,,108,0,0
+counting,changed,CNN,42,,109,1,0
+counting,changed,CNN,42,,110,2,2
+counting,changed,CNN,42,,111,3,3
+counting,changed,CNN,42,,112,0,0
+counting,changed,CNN,42,,113,1,2
+counting,changed,CNN,42,,114,2,2
+counting,changed,CNN,42,,115,3,4
+counting,changed,CNN,42,,116,2,3
+counting,changed,CNN,42,,117,3,3
+counting,changed,CNN,42,,118,0,1
+counting,changed,CNN,42,,119,1,2
+counting,changed,CNN,42,,120,0,0
+counting,changed,CNN,42,,121,1,2
+counting,changed,CNN,42,,122,0,1
+counting,changed,CNN,42,,123,1,2
+counting,changed,CNN,42,,124,1,0
+counting,changed,CNN,42,,125,2,3
+counting,changed,CNN,42,,126,2,2
+counting,changed,CNN,42,,127,3,3
+counting,changed,CNN,42,,128,0,0
+counting,changed,CNN,42,,129,1,0
+counting,changed,CNN,42,,130,0,0
+counting,changed,CNN,42,,131,1,2
+counting,changed,CNN,42,,132,2,2
+counting,changed,CNN,42,,133,3,3
+counting,changed,CNN,42,,134,1,2
+counting,changed,CNN,42,,135,2,3
+counting,changed,CNN,42,,136,2,3
+counting,changed,CNN,42,,137,3,4
+counting,changed,CNN,42,,138,3,3
+counting,changed,CNN,42,,139,4,4
+counting,changed,CNN,42,,140,3,3
+counting,changed,CNN,42,,141,4,4
+counting,changed,CNN,42,,142,1,2
+counting,changed,CNN,42,,143,2,3
+counting,changed,CNN,42,,144,1,2
+counting,changed,CNN,42,,145,2,3
+counting,changed,CNN,42,,146,3,3
+counting,changed,CNN,42,,147,4,4
+counting,changed,CNN,42,,148,1,2
+counting,changed,CNN,42,,149,2,2
+counting,changed,CNN,42,,150,3,3
+counting,changed,CNN,42,,151,4,4
+counting,changed,CNN,42,,152,1,2
+counting,changed,CNN,42,,153,2,2
+counting,changed,CNN,42,,154,0,0
+counting,changed,CNN,42,,155,1,0
+counting,changed,CNN,42,,156,1,2
+counting,changed,CNN,42,,157,2,2
+counting,changed,CNN,42,,158,3,3
+counting,changed,CNN,42,,159,4,3
+counting,changed,CNN,42,,160,2,2
+counting,changed,CNN,42,,161,3,3
+counting,changed,CNN,42,,162,2,2
+counting,changed,CNN,42,,163,3,3
+counting,changed,CNN,42,,164,1,2
+counting,changed,CNN,42,,165,2,2
+counting,changed,CNN,42,,166,0,1
+counting,changed,CNN,42,,167,1,2
+counting,changed,CNN,42,,168,2,3
+counting,changed,CNN,42,,169,3,3
+counting,changed,CNN,42,,170,3,3
+counting,changed,CNN,42,,171,4,3
+counting,changed,CNN,42,,172,2,2
+counting,changed,CNN,42,,173,3,3
+counting,changed,CNN,42,,174,1,2
+counting,changed,CNN,42,,175,2,3
+counting,changed,CNN,42,,176,2,3
+counting,changed,CNN,42,,177,3,4
+counting,changed,CNN,42,,178,2,3
+counting,changed,CNN,42,,179,3,3
+counting,changed,CNN,42,,180,2,3
+counting,changed,CNN,42,,181,3,4
+counting,changed,CNN,42,,182,1,2
+counting,changed,CNN,42,,183,2,2
+counting,changed,CNN,42,,184,1,2
+counting,changed,CNN,42,,185,2,2
+counting,changed,CNN,42,,186,3,4
+counting,changed,CNN,42,,187,4,4
+counting,changed,CNN,42,,188,1,2
+counting,changed,CNN,42,,189,2,3
+counting,changed,CNN,42,,190,1,0
+counting,changed,CNN,42,,191,2,2
+counting,changed,CNN,42,,192,0,0
+counting,changed,CNN,42,,193,1,0
+counting,changed,CNN,42,,194,3,3
+counting,changed,CNN,42,,195,4,3
+counting,changed,CNN,42,,196,3,3
+counting,changed,CNN,42,,197,4,4
+counting,changed,CNN,42,,198,2,2
+counting,changed,CNN,42,,199,3,4
+counting,changed,CNN,42,,200,3,3
+counting,changed,CNN,42,,201,4,3
+counting,changed,CNN,42,,202,0,0
+counting,changed,CNN,42,,203,1,0
+counting,changed,CNN,42,,204,2,3
+counting,changed,CNN,42,,205,3,3
+counting,changed,CNN,42,,206,3,3
+counting,changed,CNN,42,,207,4,4
+counting,changed,CNN,42,,208,3,3
+counting,changed,CNN,42,,209,4,4
+counting,changed,CNN,42,,210,0,0
+counting,changed,CNN,42,,211,1,0
+counting,changed,CNN,42,,212,2,2
+counting,changed,CNN,42,,213,3,2
+counting,changed,CNN,42,,214,0,0
+counting,changed,CNN,42,,215,1,2
+counting,changed,CNN,42,,216,1,2
+counting,changed,CNN,42,,217,2,2
+counting,changed,CNN,42,,218,0,1
+counting,changed,CNN,42,,219,1,2
+counting,changed,CNN,42,,220,1,2
+counting,changed,CNN,42,,221,2,3
+counting,changed,CNN,42,,222,3,3
+counting,changed,CNN,42,,223,4,4
+counting,changed,CNN,42,,224,1,0
+counting,changed,CNN,42,,225,2,3
+counting,changed,CNN,42,,226,0,0
+counting,changed,CNN,42,,227,1,2
+counting,changed,CNN,42,,228,0,0
+counting,changed,CNN,42,,229,1,2
+counting,changed,CNN,42,,230,3,2
+counting,changed,CNN,42,,231,4,4
+counting,changed,CNN,42,,232,2,2
+counting,changed,CNN,42,,233,3,3
+counting,changed,CNN,42,,234,1,2
+counting,changed,CNN,42,,235,2,3
+counting,changed,CNN,42,,236,1,2
+counting,changed,CNN,42,,237,2,3
+counting,changed,CNN,42,,238,0,0
+counting,changed,CNN,42,,239,1,3
+counting,changed,CNN,42,,240,1,2
+counting,changed,CNN,42,,241,2,2
+counting,changed,CNN,42,,242,1,2
+counting,changed,CNN,42,,243,2,2
+counting,changed,CNN,42,,244,3,3
+counting,changed,CNN,42,,245,4,3
+counting,changed,CNN,42,,246,3,3
+counting,changed,CNN,42,,247,4,3
+counting,changed,CNN,42,,248,2,2
+counting,changed,CNN,42,,249,3,3
+counting,changed,CNN,42,,250,3,3
+counting,changed,CNN,42,,251,4,3
+counting,changed,CNN,42,,252,2,2
+counting,changed,CNN,42,,253,3,4
+counting,changed,CNN,42,,254,0,0
+counting,changed,CNN,42,,255,1,2
+counting,original,CNN,43,,0,3,3
+counting,original,CNN,43,,1,4,4
+counting,original,CNN,43,,2,1,1
+counting,original,CNN,43,,3,2,2
+counting,original,CNN,43,,4,0,0
+counting,original,CNN,43,,5,1,1
+counting,original,CNN,43,,6,2,2
+counting,original,CNN,43,,7,3,3
+counting,original,CNN,43,,8,2,2
+counting,original,CNN,43,,9,3,3
+counting,original,CNN,43,,10,3,3
+counting,original,CNN,43,,11,4,4
+counting,original,CNN,43,,12,1,1
+counting,original,CNN,43,,13,2,2
+counting,original,CNN,43,,14,1,1
+counting,original,CNN,43,,15,2,2
+counting,original,CNN,43,,16,2,2
+counting,original,CNN,43,,17,3,3
+counting,original,CNN,43,,18,1,1
+counting,original,CNN,43,,19,2,2
+counting,original,CNN,43,,20,2,2
+counting,original,CNN,43,,21,3,3
+counting,original,CNN,43,,22,1,1
+counting,original,CNN,43,,23,2,2
+counting,original,CNN,43,,24,1,1
+counting,original,CNN,43,,25,2,2
+counting,original,CNN,43,,26,0,0
+counting,original,CNN,43,,27,1,1
+counting,original,CNN,43,,28,0,0
+counting,original,CNN,43,,29,1,1
+counting,original,CNN,43,,30,1,1
+counting,original,CNN,43,,31,2,2
+counting,original,CNN,43,,32,0,0
+counting,original,CNN,43,,33,1,1
+counting,original,CNN,43,,34,1,1
+counting,original,CNN,43,,35,2,2
+counting,original,CNN,43,,36,0,0
+counting,original,CNN,43,,37,1,1
+counting,original,CNN,43,,38,2,2
+counting,original,CNN,43,,39,3,3
+counting,original,CNN,43,,40,0,0
+counting,original,CNN,43,,41,1,1
+counting,original,CNN,43,,42,2,2
+counting,original,CNN,43,,43,3,3
+counting,original,CNN,43,,44,3,3
+counting,original,CNN,43,,45,4,4
+counting,original,CNN,43,,46,3,3
+counting,original,CNN,43,,47,4,4
+counting,original,CNN,43,,48,2,2
+counting,original,CNN,43,,49,3,3
+counting,original,CNN,43,,50,0,0
+counting,original,CNN,43,,51,1,1
+counting,original,CNN,43,,52,2,2
+counting,original,CNN,43,,53,3,3
+counting,original,CNN,43,,54,3,3
+counting,original,CNN,43,,55,4,4
+counting,original,CNN,43,,56,0,0
+counting,original,CNN,43,,57,1,1
+counting,original,CNN,43,,58,0,0
+counting,original,CNN,43,,59,1,1
+counting,original,CNN,43,,60,3,3
+counting,original,CNN,43,,61,4,4
+counting,original,CNN,43,,62,3,3
+counting,original,CNN,43,,63,4,4
+counting,original,CNN,43,,64,1,1
+counting,original,CNN,43,,65,2,2
+counting,original,CNN,43,,66,3,3
+counting,original,CNN,43,,67,4,4
+counting,original,CNN,43,,68,3,3
+counting,original,CNN,43,,69,4,4
+counting,original,CNN,43,,70,2,2
+counting,original,CNN,43,,71,3,3
+counting,original,CNN,43,,72,0,0
+counting,original,CNN,43,,73,1,1
+counting,original,CNN,43,,74,3,3
+counting,original,CNN,43,,75,4,4
+counting,original,CNN,43,,76,0,0
+counting,original,CNN,43,,77,1,1
+counting,original,CNN,43,,78,3,3
+counting,original,CNN,43,,79,4,4
+counting,original,CNN,43,,80,3,3
+counting,original,CNN,43,,81,4,4
+counting,original,CNN,43,,82,2,2
+counting,original,CNN,43,,83,3,3
+counting,original,CNN,43,,84,3,3
+counting,original,CNN,43,,85,4,4
+counting,original,CNN,43,,86,3,3
+counting,original,CNN,43,,87,4,4
+counting,original,CNN,43,,88,0,0
+counting,original,CNN,43,,89,1,1
+counting,original,CNN,43,,90,2,2
+counting,original,CNN,43,,91,3,3
+counting,original,CNN,43,,92,3,3
+counting,original,CNN,43,,93,4,4
+counting,original,CNN,43,,94,1,1
+counting,original,CNN,43,,95,2,2
+counting,original,CNN,43,,96,1,1
+counting,original,CNN,43,,97,2,2
+counting,original,CNN,43,,98,2,2
+counting,original,CNN,43,,99,3,3
+counting,original,CNN,43,,100,0,0
+counting,original,CNN,43,,101,1,1
+counting,original,CNN,43,,102,2,2
+counting,original,CNN,43,,103,3,3
+counting,original,CNN,43,,104,3,3
+counting,original,CNN,43,,105,4,4
+counting,original,CNN,43,,106,3,3
+counting,original,CNN,43,,107,4,4
+counting,original,CNN,43,,108,2,2
+counting,original,CNN,43,,109,3,3
+counting,original,CNN,43,,110,1,1
+counting,original,CNN,43,,111,2,2
+counting,original,CNN,43,,112,3,3
+counting,original,CNN,43,,113,4,4
+counting,original,CNN,43,,114,2,2
+counting,original,CNN,43,,115,3,3
+counting,original,CNN,43,,116,2,2
+counting,original,CNN,43,,117,3,3
+counting,original,CNN,43,,118,3,3
+counting,original,CNN,43,,119,4,4
+counting,original,CNN,43,,120,1,1
+counting,original,CNN,43,,121,2,2
+counting,original,CNN,43,,122,1,1
+counting,original,CNN,43,,123,2,2
+counting,original,CNN,43,,124,0,0
+counting,original,CNN,43,,125,1,1
+counting,original,CNN,43,,126,0,0
+counting,original,CNN,43,,127,1,1
+counting,original,CNN,43,,128,3,3
+counting,original,CNN,43,,129,4,4
+counting,original,CNN,43,,130,2,2
+counting,original,CNN,43,,131,3,3
+counting,original,CNN,43,,132,2,2
+counting,original,CNN,43,,133,3,3
+counting,original,CNN,43,,134,3,3
+counting,original,CNN,43,,135,4,4
+counting,original,CNN,43,,136,0,0
+counting,original,CNN,43,,137,1,1
+counting,original,CNN,43,,138,0,0
+counting,original,CNN,43,,139,1,1
+counting,original,CNN,43,,140,1,1
+counting,original,CNN,43,,141,2,2
+counting,original,CNN,43,,142,0,0
+counting,original,CNN,43,,143,1,1
+counting,original,CNN,43,,144,1,1
+counting,original,CNN,43,,145,2,2
+counting,original,CNN,43,,146,0,0
+counting,original,CNN,43,,147,1,1
+counting,original,CNN,43,,148,1,1
+counting,original,CNN,43,,149,2,2
+counting,original,CNN,43,,150,3,3
+counting,original,CNN,43,,151,4,4
+counting,original,CNN,43,,152,2,2
+counting,original,CNN,43,,153,3,3
+counting,original,CNN,43,,154,1,1
+counting,original,CNN,43,,155,2,2
+counting,original,CNN,43,,156,0,0
+counting,original,CNN,43,,157,1,1
+counting,original,CNN,43,,158,1,1
+counting,original,CNN,43,,159,2,2
+counting,original,CNN,43,,160,0,0
+counting,original,CNN,43,,161,1,1
+counting,original,CNN,43,,162,2,2
+counting,original,CNN,43,,163,3,3
+counting,original,CNN,43,,164,1,1
+counting,original,CNN,43,,165,2,2
+counting,original,CNN,43,,166,2,2
+counting,original,CNN,43,,167,3,3
+counting,original,CNN,43,,168,3,3
+counting,original,CNN,43,,169,4,4
+counting,original,CNN,43,,170,1,1
+counting,original,CNN,43,,171,2,2
+counting,original,CNN,43,,172,1,1
+counting,original,CNN,43,,173,2,2
+counting,original,CNN,43,,174,3,3
+counting,original,CNN,43,,175,4,4
+counting,original,CNN,43,,176,0,0
+counting,original,CNN,43,,177,1,1
+counting,original,CNN,43,,178,3,3
+counting,original,CNN,43,,179,4,4
+counting,original,CNN,43,,180,3,4
+counting,original,CNN,43,,181,4,4
+counting,original,CNN,43,,182,3,3
+counting,original,CNN,43,,183,4,4
+counting,original,CNN,43,,184,1,1
+counting,original,CNN,43,,185,2,2
+counting,original,CNN,43,,186,1,1
+counting,original,CNN,43,,187,2,2
+counting,original,CNN,43,,188,2,2
+counting,original,CNN,43,,189,3,3
+counting,original,CNN,43,,190,1,1
+counting,original,CNN,43,,191,2,2
+counting,original,CNN,43,,192,0,0
+counting,original,CNN,43,,193,1,1
+counting,original,CNN,43,,194,2,2
+counting,original,CNN,43,,195,3,3
+counting,original,CNN,43,,196,2,2
+counting,original,CNN,43,,197,3,3
+counting,original,CNN,43,,198,2,2
+counting,original,CNN,43,,199,3,3
+counting,original,CNN,43,,200,0,0
+counting,original,CNN,43,,201,1,1
+counting,original,CNN,43,,202,2,2
+counting,original,CNN,43,,203,3,3
+counting,original,CNN,43,,204,3,4
+counting,original,CNN,43,,205,4,4
+counting,original,CNN,43,,206,2,2
+counting,original,CNN,43,,207,3,3
+counting,original,CNN,43,,208,0,0
+counting,original,CNN,43,,209,1,1
+counting,original,CNN,43,,210,2,2
+counting,original,CNN,43,,211,3,3
+counting,original,CNN,43,,212,0,0
+counting,original,CNN,43,,213,1,1
+counting,original,CNN,43,,214,3,3
+counting,original,CNN,43,,215,4,4
+counting,original,CNN,43,,216,2,2
+counting,original,CNN,43,,217,3,3
+counting,original,CNN,43,,218,3,3
+counting,original,CNN,43,,219,4,4
+counting,original,CNN,43,,220,0,0
+counting,original,CNN,43,,221,1,1
+counting,original,CNN,43,,222,0,0
+counting,original,CNN,43,,223,1,1
+counting,original,CNN,43,,224,2,2
+counting,original,CNN,43,,225,3,3
+counting,original,CNN,43,,226,1,1
+counting,original,CNN,43,,227,2,2
+counting,original,CNN,43,,228,0,0
+counting,original,CNN,43,,229,1,1
+counting,original,CNN,43,,230,1,1
+counting,original,CNN,43,,231,2,2
+counting,original,CNN,43,,232,1,1
+counting,original,CNN,43,,233,2,2
+counting,original,CNN,43,,234,0,0
+counting,original,CNN,43,,235,1,1
+counting,original,CNN,43,,236,1,1
+counting,original,CNN,43,,237,2,2
+counting,original,CNN,43,,238,0,0
+counting,original,CNN,43,,239,1,1
+counting,original,CNN,43,,240,3,3
+counting,original,CNN,43,,241,4,4
+counting,original,CNN,43,,242,2,2
+counting,original,CNN,43,,243,3,3
+counting,original,CNN,43,,244,0,0
+counting,original,CNN,43,,245,1,1
+counting,original,CNN,43,,246,1,1
+counting,original,CNN,43,,247,2,2
+counting,original,CNN,43,,248,1,1
+counting,original,CNN,43,,249,2,2
+counting,original,CNN,43,,250,3,3
+counting,original,CNN,43,,251,4,4
+counting,original,CNN,43,,252,2,2
+counting,original,CNN,43,,253,3,3
+counting,original,CNN,43,,254,1,1
+counting,original,CNN,43,,255,2,2
+counting,changed,CNN,43,,0,0,1
+counting,changed,CNN,43,,1,1,2
+counting,changed,CNN,43,,2,3,3
+counting,changed,CNN,43,,3,4,4
+counting,changed,CNN,43,,4,1,2
+counting,changed,CNN,43,,5,2,3
+counting,changed,CNN,43,,6,2,3
+counting,changed,CNN,43,,7,3,3
+counting,changed,CNN,43,,8,0,1
+counting,changed,CNN,43,,9,1,2
+counting,changed,CNN,43,,10,3,3
+counting,changed,CNN,43,,11,4,3
+counting,changed,CNN,43,,12,0,1
+counting,changed,CNN,43,,13,1,2
+counting,changed,CNN,43,,14,3,3
+counting,changed,CNN,43,,15,4,3
+counting,changed,CNN,43,,16,0,1
+counting,changed,CNN,43,,17,1,2
+counting,changed,CNN,43,,18,3,3
+counting,changed,CNN,43,,19,4,3
+counting,changed,CNN,43,,20,0,1
+counting,changed,CNN,43,,21,1,2
+counting,changed,CNN,43,,22,1,2
+counting,changed,CNN,43,,23,2,2
+counting,changed,CNN,43,,24,1,2
+counting,changed,CNN,43,,25,2,3
+counting,changed,CNN,43,,26,2,3
+counting,changed,CNN,43,,27,3,3
+counting,changed,CNN,43,,28,3,3
+counting,changed,CNN,43,,29,4,3
+counting,changed,CNN,43,,30,0,2
+counting,changed,CNN,43,,31,1,2
+counting,changed,CNN,43,,32,3,3
+counting,changed,CNN,43,,33,4,3
+counting,changed,CNN,43,,34,0,2
+counting,changed,CNN,43,,35,1,2
+counting,changed,CNN,43,,36,2,3
+counting,changed,CNN,43,,37,3,3
+counting,changed,CNN,43,,38,3,3
+counting,changed,CNN,43,,39,4,4
+counting,changed,CNN,43,,40,2,3
+counting,changed,CNN,43,,41,3,3
+counting,changed,CNN,43,,42,1,3
+counting,changed,CNN,43,,43,2,3
+counting,changed,CNN,43,,44,0,2
+counting,changed,CNN,43,,45,1,2
+counting,changed,CNN,43,,46,1,2
+counting,changed,CNN,43,,47,2,2
+counting,changed,CNN,43,,48,0,2
+counting,changed,CNN,43,,49,1,2
+counting,changed,CNN,43,,50,1,2
+counting,changed,CNN,43,,51,2,3
+counting,changed,CNN,43,,52,2,3
+counting,changed,CNN,43,,53,3,3
+counting,changed,CNN,43,,54,2,3
+counting,changed,CNN,43,,55,3,3
+counting,changed,CNN,43,,56,3,3
+counting,changed,CNN,43,,57,4,3
+counting,changed,CNN,43,,58,0,1
+counting,changed,CNN,43,,59,1,2
+counting,changed,CNN,43,,60,2,3
+counting,changed,CNN,43,,61,3,3
+counting,changed,CNN,43,,62,1,2
+counting,changed,CNN,43,,63,2,3
+counting,changed,CNN,43,,64,2,2
+counting,changed,CNN,43,,65,3,3
+counting,changed,CNN,43,,66,3,3
+counting,changed,CNN,43,,67,4,3
+counting,changed,CNN,43,,68,3,3
+counting,changed,CNN,43,,69,4,3
+counting,changed,CNN,43,,70,3,3
+counting,changed,CNN,43,,71,4,3
+counting,changed,CNN,43,,72,1,2
+counting,changed,CNN,43,,73,2,3
+counting,changed,CNN,43,,74,2,3
+counting,changed,CNN,43,,75,3,3
+counting,changed,CNN,43,,76,1,2
+counting,changed,CNN,43,,77,2,3
+counting,changed,CNN,43,,78,2,2
+counting,changed,CNN,43,,79,3,3
+counting,changed,CNN,43,,80,0,2
+counting,changed,CNN,43,,81,1,2
+counting,changed,CNN,43,,82,0,2
+counting,changed,CNN,43,,83,1,2
+counting,changed,CNN,43,,84,1,2
+counting,changed,CNN,43,,85,2,2
+counting,changed,CNN,43,,86,3,3
+counting,changed,CNN,43,,87,4,3
+counting,changed,CNN,43,,88,3,3
+counting,changed,CNN,43,,89,4,3
+counting,changed,CNN,43,,90,1,2
+counting,changed,CNN,43,,91,2,2
+counting,changed,CNN,43,,92,2,3
+counting,changed,CNN,43,,93,3,3
+counting,changed,CNN,43,,94,1,2
+counting,changed,CNN,43,,95,2,3
+counting,changed,CNN,43,,96,2,3
+counting,changed,CNN,43,,97,3,3
+counting,changed,CNN,43,,98,2,2
+counting,changed,CNN,43,,99,3,3
+counting,changed,CNN,43,,100,0,2
+counting,changed,CNN,43,,101,1,3
+counting,changed,CNN,43,,102,3,3
+counting,changed,CNN,43,,103,4,3
+counting,changed,CNN,43,,104,0,2
+counting,changed,CNN,43,,105,1,2
+counting,changed,CNN,43,,106,3,3
+counting,changed,CNN,43,,107,4,3
+counting,changed,CNN,43,,108,0,1
+counting,changed,CNN,43,,109,1,2
+counting,changed,CNN,43,,110,2,3
+counting,changed,CNN,43,,111,3,3
+counting,changed,CNN,43,,112,0,2
+counting,changed,CNN,43,,113,1,2
+counting,changed,CNN,43,,114,2,3
+counting,changed,CNN,43,,115,3,3
+counting,changed,CNN,43,,116,2,3
+counting,changed,CNN,43,,117,3,3
+counting,changed,CNN,43,,118,0,2
+counting,changed,CNN,43,,119,1,2
+counting,changed,CNN,43,,120,0,1
+counting,changed,CNN,43,,121,1,2
+counting,changed,CNN,43,,122,0,1
+counting,changed,CNN,43,,123,1,2
+counting,changed,CNN,43,,124,1,2
+counting,changed,CNN,43,,125,2,3
+counting,changed,CNN,43,,126,2,3
+counting,changed,CNN,43,,127,3,3
+counting,changed,CNN,43,,128,0,1
+counting,changed,CNN,43,,129,1,2
+counting,changed,CNN,43,,130,0,2
+counting,changed,CNN,43,,131,1,2
+counting,changed,CNN,43,,132,2,3
+counting,changed,CNN,43,,133,3,3
+counting,changed,CNN,43,,134,1,2
+counting,changed,CNN,43,,135,2,2
+counting,changed,CNN,43,,136,2,3
+counting,changed,CNN,43,,137,3,3
+counting,changed,CNN,43,,138,3,3
+counting,changed,CNN,43,,139,4,3
+counting,changed,CNN,43,,140,3,3
+counting,changed,CNN,43,,141,4,3
+counting,changed,CNN,43,,142,1,2
+counting,changed,CNN,43,,143,2,3
+counting,changed,CNN,43,,144,1,2
+counting,changed,CNN,43,,145,2,3
+counting,changed,CNN,43,,146,3,3
+counting,changed,CNN,43,,147,4,4
+counting,changed,CNN,43,,148,1,2
+counting,changed,CNN,43,,149,2,2
+counting,changed,CNN,43,,150,3,3
+counting,changed,CNN,43,,151,4,3
+counting,changed,CNN,43,,152,1,2
+counting,changed,CNN,43,,153,2,2
+counting,changed,CNN,43,,154,0,1
+counting,changed,CNN,43,,155,1,2
+counting,changed,CNN,43,,156,1,2
+counting,changed,CNN,43,,157,2,2
+counting,changed,CNN,43,,158,3,3
+counting,changed,CNN,43,,159,4,3
+counting,changed,CNN,43,,160,2,3
+counting,changed,CNN,43,,161,3,3
+counting,changed,CNN,43,,162,2,2
+counting,changed,CNN,43,,163,3,3
+counting,changed,CNN,43,,164,1,2
+counting,changed,CNN,43,,165,2,3
+counting,changed,CNN,43,,166,0,1
+counting,changed,CNN,43,,167,1,2
+counting,changed,CNN,43,,168,2,2
+counting,changed,CNN,43,,169,3,3
+counting,changed,CNN,43,,170,3,3
+counting,changed,CNN,43,,171,4,3
+counting,changed,CNN,43,,172,2,3
+counting,changed,CNN,43,,173,3,3
+counting,changed,CNN,43,,174,1,2
+counting,changed,CNN,43,,175,2,2
+counting,changed,CNN,43,,176,2,3
+counting,changed,CNN,43,,177,3,3
+counting,changed,CNN,43,,178,2,3
+counting,changed,CNN,43,,179,3,3
+counting,changed,CNN,43,,180,2,3
+counting,changed,CNN,43,,181,3,3
+counting,changed,CNN,43,,182,1,2
+counting,changed,CNN,43,,183,2,2
+counting,changed,CNN,43,,184,1,2
+counting,changed,CNN,43,,185,2,2
+counting,changed,CNN,43,,186,3,3
+counting,changed,CNN,43,,187,4,3
+counting,changed,CNN,43,,188,1,2
+counting,changed,CNN,43,,189,2,2
+counting,changed,CNN,43,,190,1,2
+counting,changed,CNN,43,,191,2,2
+counting,changed,CNN,43,,192,0,2
+counting,changed,CNN,43,,193,1,2
+counting,changed,CNN,43,,194,3,3
+counting,changed,CNN,43,,195,4,3
+counting,changed,CNN,43,,196,3,3
+counting,changed,CNN,43,,197,4,3
+counting,changed,CNN,43,,198,2,3
+counting,changed,CNN,43,,199,3,3
+counting,changed,CNN,43,,200,3,3
+counting,changed,CNN,43,,201,4,3
+counting,changed,CNN,43,,202,0,2
+counting,changed,CNN,43,,203,1,2
+counting,changed,CNN,43,,204,2,3
+counting,changed,CNN,43,,205,3,3
+counting,changed,CNN,43,,206,3,3
+counting,changed,CNN,43,,207,4,4
+counting,changed,CNN,43,,208,3,3
+counting,changed,CNN,43,,209,4,3
+counting,changed,CNN,43,,210,0,2
+counting,changed,CNN,43,,211,1,2
+counting,changed,CNN,43,,212,2,2
+counting,changed,CNN,43,,213,3,3
+counting,changed,CNN,43,,214,0,1
+counting,changed,CNN,43,,215,1,2
+counting,changed,CNN,43,,216,1,2
+counting,changed,CNN,43,,217,2,2
+counting,changed,CNN,43,,218,0,2
+counting,changed,CNN,43,,219,1,2
+counting,changed,CNN,43,,220,1,2
+counting,changed,CNN,43,,221,2,3
+counting,changed,CNN,43,,222,3,3
+counting,changed,CNN,43,,223,4,4
+counting,changed,CNN,43,,224,1,2
+counting,changed,CNN,43,,225,2,2
+counting,changed,CNN,43,,226,0,1
+counting,changed,CNN,43,,227,1,2
+counting,changed,CNN,43,,228,0,1
+counting,changed,CNN,43,,229,1,2
+counting,changed,CNN,43,,230,3,3
+counting,changed,CNN,43,,231,4,3
+counting,changed,CNN,43,,232,2,3
+counting,changed,CNN,43,,233,3,3
+counting,changed,CNN,43,,234,1,2
+counting,changed,CNN,43,,235,2,3
+counting,changed,CNN,43,,236,1,2
+counting,changed,CNN,43,,237,2,3
+counting,changed,CNN,43,,238,0,1
+counting,changed,CNN,43,,239,1,2
+counting,changed,CNN,43,,240,1,2
+counting,changed,CNN,43,,241,2,2
+counting,changed,CNN,43,,242,1,2
+counting,changed,CNN,43,,243,2,2
+counting,changed,CNN,43,,244,3,3
+counting,changed,CNN,43,,245,4,3
+counting,changed,CNN,43,,246,3,3
+counting,changed,CNN,43,,247,4,3
+counting,changed,CNN,43,,248,2,3
+counting,changed,CNN,43,,249,3,3
+counting,changed,CNN,43,,250,3,3
+counting,changed,CNN,43,,251,4,3
+counting,changed,CNN,43,,252,2,3
+counting,changed,CNN,43,,253,3,3
+counting,changed,CNN,43,,254,0,1
+counting,changed,CNN,43,,255,1,2
+counting,original,CNN,44,,0,3,3
+counting,original,CNN,44,,1,4,4
+counting,original,CNN,44,,2,1,1
+counting,original,CNN,44,,3,2,2
+counting,original,CNN,44,,4,0,0
+counting,original,CNN,44,,5,1,1
+counting,original,CNN,44,,6,2,2
+counting,original,CNN,44,,7,3,3
+counting,original,CNN,44,,8,2,2
+counting,original,CNN,44,,9,3,3
+counting,original,CNN,44,,10,3,3
+counting,original,CNN,44,,11,4,4
+counting,original,CNN,44,,12,1,1
+counting,original,CNN,44,,13,2,2
+counting,original,CNN,44,,14,1,1
+counting,original,CNN,44,,15,2,2
+counting,original,CNN,44,,16,2,2
+counting,original,CNN,44,,17,3,3
+counting,original,CNN,44,,18,1,1
+counting,original,CNN,44,,19,2,2
+counting,original,CNN,44,,20,2,2
+counting,original,CNN,44,,21,3,3
+counting,original,CNN,44,,22,1,1
+counting,original,CNN,44,,23,2,2
+counting,original,CNN,44,,24,1,1
+counting,original,CNN,44,,25,2,2
+counting,original,CNN,44,,26,0,0
+counting,original,CNN,44,,27,1,1
+counting,original,CNN,44,,28,0,0
+counting,original,CNN,44,,29,1,1
+counting,original,CNN,44,,30,1,1
+counting,original,CNN,44,,31,2,2
+counting,original,CNN,44,,32,0,0
+counting,original,CNN,44,,33,1,1
+counting,original,CNN,44,,34,1,1
+counting,original,CNN,44,,35,2,2
+counting,original,CNN,44,,36,0,0
+counting,original,CNN,44,,37,1,1
+counting,original,CNN,44,,38,2,2
+counting,original,CNN,44,,39,3,3
+counting,original,CNN,44,,40,0,0
+counting,original,CNN,44,,41,1,1
+counting,original,CNN,44,,42,2,2
+counting,original,CNN,44,,43,3,3
+counting,original,CNN,44,,44,3,3
+counting,original,CNN,44,,45,4,4
+counting,original,CNN,44,,46,3,3
+counting,original,CNN,44,,47,4,4
+counting,original,CNN,44,,48,2,2
+counting,original,CNN,44,,49,3,3
+counting,original,CNN,44,,50,0,0
+counting,original,CNN,44,,51,1,1
+counting,original,CNN,44,,52,2,2
+counting,original,CNN,44,,53,3,3
+counting,original,CNN,44,,54,3,3
+counting,original,CNN,44,,55,4,4
+counting,original,CNN,44,,56,0,0
+counting,original,CNN,44,,57,1,1
+counting,original,CNN,44,,58,0,0
+counting,original,CNN,44,,59,1,1
+counting,original,CNN,44,,60,3,3
+counting,original,CNN,44,,61,4,4
+counting,original,CNN,44,,62,3,3
+counting,original,CNN,44,,63,4,4
+counting,original,CNN,44,,64,1,1
+counting,original,CNN,44,,65,2,2
+counting,original,CNN,44,,66,3,3
+counting,original,CNN,44,,67,4,4
+counting,original,CNN,44,,68,3,3
+counting,original,CNN,44,,69,4,4
+counting,original,CNN,44,,70,2,2
+counting,original,CNN,44,,71,3,3
+counting,original,CNN,44,,72,0,0
+counting,original,CNN,44,,73,1,1
+counting,original,CNN,44,,74,3,3
+counting,original,CNN,44,,75,4,4
+counting,original,CNN,44,,76,0,0
+counting,original,CNN,44,,77,1,1
+counting,original,CNN,44,,78,3,3
+counting,original,CNN,44,,79,4,4
+counting,original,CNN,44,,80,3,3
+counting,original,CNN,44,,81,4,4
+counting,original,CNN,44,,82,2,2
+counting,original,CNN,44,,83,3,3
+counting,original,CNN,44,,84,3,3
+counting,original,CNN,44,,85,4,4
+counting,original,CNN,44,,86,3,3
+counting,original,CNN,44,,87,4,4
+counting,original,CNN,44,,88,0,0
+counting,original,CNN,44,,89,1,1
+counting,original,CNN,44,,90,2,2
+counting,original,CNN,44,,91,3,3
+counting,original,CNN,44,,92,3,3
+counting,original,CNN,44,,93,4,4
+counting,original,CNN,44,,94,1,1
+counting,original,CNN,44,,95,2,2
+counting,original,CNN,44,,96,1,1
+counting,original,CNN,44,,97,2,2
+counting,original,CNN,44,,98,2,2
+counting,original,CNN,44,,99,3,3
+counting,original,CNN,44,,100,0,0
+counting,original,CNN,44,,101,1,1
+counting,original,CNN,44,,102,2,2
+counting,original,CNN,44,,103,3,3
+counting,original,CNN,44,,104,3,3
+counting,original,CNN,44,,105,4,4
+counting,original,CNN,44,,106,3,3
+counting,original,CNN,44,,107,4,4
+counting,original,CNN,44,,108,2,2
+counting,original,CNN,44,,109,3,3
+counting,original,CNN,44,,110,1,1
+counting,original,CNN,44,,111,2,2
+counting,original,CNN,44,,112,3,3
+counting,original,CNN,44,,113,4,4
+counting,original,CNN,44,,114,2,2
+counting,original,CNN,44,,115,3,3
+counting,original,CNN,44,,116,2,2
+counting,original,CNN,44,,117,3,3
+counting,original,CNN,44,,118,3,3
+counting,original,CNN,44,,119,4,4
+counting,original,CNN,44,,120,1,1
+counting,original,CNN,44,,121,2,2
+counting,original,CNN,44,,122,1,1
+counting,original,CNN,44,,123,2,3
+counting,original,CNN,44,,124,0,0
+counting,original,CNN,44,,125,1,1
+counting,original,CNN,44,,126,0,0
+counting,original,CNN,44,,127,1,1
+counting,original,CNN,44,,128,3,3
+counting,original,CNN,44,,129,4,4
+counting,original,CNN,44,,130,2,2
+counting,original,CNN,44,,131,3,3
+counting,original,CNN,44,,132,2,2
+counting,original,CNN,44,,133,3,3
+counting,original,CNN,44,,134,3,3
+counting,original,CNN,44,,135,4,4
+counting,original,CNN,44,,136,0,0
+counting,original,CNN,44,,137,1,1
+counting,original,CNN,44,,138,0,0
+counting,original,CNN,44,,139,1,1
+counting,original,CNN,44,,140,1,1
+counting,original,CNN,44,,141,2,2
+counting,original,CNN,44,,142,0,0
+counting,original,CNN,44,,143,1,1
+counting,original,CNN,44,,144,1,1
+counting,original,CNN,44,,145,2,2
+counting,original,CNN,44,,146,0,0
+counting,original,CNN,44,,147,1,1
+counting,original,CNN,44,,148,1,1
+counting,original,CNN,44,,149,2,2
+counting,original,CNN,44,,150,3,3
+counting,original,CNN,44,,151,4,4
+counting,original,CNN,44,,152,2,2
+counting,original,CNN,44,,153,3,3
+counting,original,CNN,44,,154,1,1
+counting,original,CNN,44,,155,2,2
+counting,original,CNN,44,,156,0,0
+counting,original,CNN,44,,157,1,1
+counting,original,CNN,44,,158,1,1
+counting,original,CNN,44,,159,2,2
+counting,original,CNN,44,,160,0,0
+counting,original,CNN,44,,161,1,1
+counting,original,CNN,44,,162,2,2
+counting,original,CNN,44,,163,3,3
+counting,original,CNN,44,,164,1,1
+counting,original,CNN,44,,165,2,2
+counting,original,CNN,44,,166,2,2
+counting,original,CNN,44,,167,3,3
+counting,original,CNN,44,,168,3,3
+counting,original,CNN,44,,169,4,4
+counting,original,CNN,44,,170,1,1
+counting,original,CNN,44,,171,2,2
+counting,original,CNN,44,,172,1,1
+counting,original,CNN,44,,173,2,2
+counting,original,CNN,44,,174,3,3
+counting,original,CNN,44,,175,4,4
+counting,original,CNN,44,,176,0,0
+counting,original,CNN,44,,177,1,1
+counting,original,CNN,44,,178,3,3
+counting,original,CNN,44,,179,4,4
+counting,original,CNN,44,,180,3,3
+counting,original,CNN,44,,181,4,4
+counting,original,CNN,44,,182,3,3
+counting,original,CNN,44,,183,4,4
+counting,original,CNN,44,,184,1,1
+counting,original,CNN,44,,185,2,2
+counting,original,CNN,44,,186,1,1
+counting,original,CNN,44,,187,2,2
+counting,original,CNN,44,,188,2,2
+counting,original,CNN,44,,189,3,3
+counting,original,CNN,44,,190,1,1
+counting,original,CNN,44,,191,2,2
+counting,original,CNN,44,,192,0,0
+counting,original,CNN,44,,193,1,1
+counting,original,CNN,44,,194,2,2
+counting,original,CNN,44,,195,3,3
+counting,original,CNN,44,,196,2,2
+counting,original,CNN,44,,197,3,3
+counting,original,CNN,44,,198,2,2
+counting,original,CNN,44,,199,3,3
+counting,original,CNN,44,,200,0,0
+counting,original,CNN,44,,201,1,1
+counting,original,CNN,44,,202,2,2
+counting,original,CNN,44,,203,3,3
+counting,original,CNN,44,,204,3,3
+counting,original,CNN,44,,205,4,4
+counting,original,CNN,44,,206,2,2
+counting,original,CNN,44,,207,3,3
+counting,original,CNN,44,,208,0,0
+counting,original,CNN,44,,209,1,1
+counting,original,CNN,44,,210,2,2
+counting,original,CNN,44,,211,3,3
+counting,original,CNN,44,,212,0,0
+counting,original,CNN,44,,213,1,1
+counting,original,CNN,44,,214,3,3
+counting,original,CNN,44,,215,4,4
+counting,original,CNN,44,,216,2,2
+counting,original,CNN,44,,217,3,3
+counting,original,CNN,44,,218,3,3
+counting,original,CNN,44,,219,4,4
+counting,original,CNN,44,,220,0,0
+counting,original,CNN,44,,221,1,1
+counting,original,CNN,44,,222,0,0
+counting,original,CNN,44,,223,1,1
+counting,original,CNN,44,,224,2,2
+counting,original,CNN,44,,225,3,3
+counting,original,CNN,44,,226,1,1
+counting,original,CNN,44,,227,2,2
+counting,original,CNN,44,,228,0,0
+counting,original,CNN,44,,229,1,1
+counting,original,CNN,44,,230,1,1
+counting,original,CNN,44,,231,2,2
+counting,original,CNN,44,,232,1,1
+counting,original,CNN,44,,233,2,2
+counting,original,CNN,44,,234,0,0
+counting,original,CNN,44,,235,1,1
+counting,original,CNN,44,,236,1,2
+counting,original,CNN,44,,237,2,2
+counting,original,CNN,44,,238,0,0
+counting,original,CNN,44,,239,1,1
+counting,original,CNN,44,,240,3,3
+counting,original,CNN,44,,241,4,4
+counting,original,CNN,44,,242,2,2
+counting,original,CNN,44,,243,3,3
+counting,original,CNN,44,,244,0,0
+counting,original,CNN,44,,245,1,1
+counting,original,CNN,44,,246,1,1
+counting,original,CNN,44,,247,2,2
+counting,original,CNN,44,,248,1,1
+counting,original,CNN,44,,249,2,2
+counting,original,CNN,44,,250,3,3
+counting,original,CNN,44,,251,4,4
+counting,original,CNN,44,,252,2,2
+counting,original,CNN,44,,253,3,3
+counting,original,CNN,44,,254,1,1
+counting,original,CNN,44,,255,2,2
+counting,changed,CNN,44,,0,0,1
+counting,changed,CNN,44,,1,1,2
+counting,changed,CNN,44,,2,3,3
+counting,changed,CNN,44,,3,4,3
+counting,changed,CNN,44,,4,1,2
+counting,changed,CNN,44,,5,2,2
+counting,changed,CNN,44,,6,2,2
+counting,changed,CNN,44,,7,3,2
+counting,changed,CNN,44,,8,0,1
+counting,changed,CNN,44,,9,1,2
+counting,changed,CNN,44,,10,3,2
+counting,changed,CNN,44,,11,4,3
+counting,changed,CNN,44,,12,0,1
+counting,changed,CNN,44,,13,1,1
+counting,changed,CNN,44,,14,3,2
+counting,changed,CNN,44,,15,4,3
+counting,changed,CNN,44,,16,0,1
+counting,changed,CNN,44,,17,1,2
+counting,changed,CNN,44,,18,3,2
+counting,changed,CNN,44,,19,4,3
+counting,changed,CNN,44,,20,0,1
+counting,changed,CNN,44,,21,1,1
+counting,changed,CNN,44,,22,1,1
+counting,changed,CNN,44,,23,2,2
+counting,changed,CNN,44,,24,1,1
+counting,changed,CNN,44,,25,2,2
+counting,changed,CNN,44,,26,2,2
+counting,changed,CNN,44,,27,3,2
+counting,changed,CNN,44,,28,3,2
+counting,changed,CNN,44,,29,4,3
+counting,changed,CNN,44,,30,0,1
+counting,changed,CNN,44,,31,1,1
+counting,changed,CNN,44,,32,3,3
+counting,changed,CNN,44,,33,4,3
+counting,changed,CNN,44,,34,0,1
+counting,changed,CNN,44,,35,1,1
+counting,changed,CNN,44,,36,2,2
+counting,changed,CNN,44,,37,3,3
+counting,changed,CNN,44,,38,3,3
+counting,changed,CNN,44,,39,4,3
+counting,changed,CNN,44,,40,2,2
+counting,changed,CNN,44,,41,3,3
+counting,changed,CNN,44,,42,1,2
+counting,changed,CNN,44,,43,2,2
+counting,changed,CNN,44,,44,0,1
+counting,changed,CNN,44,,45,1,2
+counting,changed,CNN,44,,46,1,2
+counting,changed,CNN,44,,47,2,2
+counting,changed,CNN,44,,48,0,1
+counting,changed,CNN,44,,49,1,2
+counting,changed,CNN,44,,50,1,2
+counting,changed,CNN,44,,51,2,2
+counting,changed,CNN,44,,52,2,2
+counting,changed,CNN,44,,53,3,3
+counting,changed,CNN,44,,54,2,2
+counting,changed,CNN,44,,55,3,2
+counting,changed,CNN,44,,56,3,3
+counting,changed,CNN,44,,57,4,4
+counting,changed,CNN,44,,58,0,1
+counting,changed,CNN,44,,59,1,1
+counting,changed,CNN,44,,60,2,2
+counting,changed,CNN,44,,61,3,3
+counting,changed,CNN,44,,62,1,2
+counting,changed,CNN,44,,63,2,2
+counting,changed,CNN,44,,64,2,2
+counting,changed,CNN,44,,65,3,2
+counting,changed,CNN,44,,66,3,3
+counting,changed,CNN,44,,67,4,3
+counting,changed,CNN,44,,68,3,3
+counting,changed,CNN,44,,69,4,4
+counting,changed,CNN,44,,70,3,3
+counting,changed,CNN,44,,71,4,4
+counting,changed,CNN,44,,72,1,2
+counting,changed,CNN,44,,73,2,2
+counting,changed,CNN,44,,74,2,2
+counting,changed,CNN,44,,75,3,2
+counting,changed,CNN,44,,76,1,2
+counting,changed,CNN,44,,77,2,2
+counting,changed,CNN,44,,78,2,2
+counting,changed,CNN,44,,79,3,3
+counting,changed,CNN,44,,80,0,1
+counting,changed,CNN,44,,81,1,2
+counting,changed,CNN,44,,82,0,1
+counting,changed,CNN,44,,83,1,1
+counting,changed,CNN,44,,84,1,2
+counting,changed,CNN,44,,85,2,2
+counting,changed,CNN,44,,86,3,3
+counting,changed,CNN,44,,87,4,3
+counting,changed,CNN,44,,88,3,3
+counting,changed,CNN,44,,89,4,4
+counting,changed,CNN,44,,90,1,1
+counting,changed,CNN,44,,91,2,2
+counting,changed,CNN,44,,92,2,2
+counting,changed,CNN,44,,93,3,3
+counting,changed,CNN,44,,94,1,1
+counting,changed,CNN,44,,95,2,2
+counting,changed,CNN,44,,96,2,2
+counting,changed,CNN,44,,97,3,3
+counting,changed,CNN,44,,98,2,2
+counting,changed,CNN,44,,99,3,3
+counting,changed,CNN,44,,100,0,1
+counting,changed,CNN,44,,101,1,2
+counting,changed,CNN,44,,102,3,3
+counting,changed,CNN,44,,103,4,4
+counting,changed,CNN,44,,104,0,1
+counting,changed,CNN,44,,105,1,1
+counting,changed,CNN,44,,106,3,2
+counting,changed,CNN,44,,107,4,4
+counting,changed,CNN,44,,108,0,1
+counting,changed,CNN,44,,109,1,1
+counting,changed,CNN,44,,110,2,2
+counting,changed,CNN,44,,111,3,2
+counting,changed,CNN,44,,112,0,1
+counting,changed,CNN,44,,113,1,2
+counting,changed,CNN,44,,114,2,2
+counting,changed,CNN,44,,115,3,3
+counting,changed,CNN,44,,116,2,2
+counting,changed,CNN,44,,117,3,2
+counting,changed,CNN,44,,118,0,1
+counting,changed,CNN,44,,119,1,2
+counting,changed,CNN,44,,120,0,1
+counting,changed,CNN,44,,121,1,2
+counting,changed,CNN,44,,122,0,1
+counting,changed,CNN,44,,123,1,1
+counting,changed,CNN,44,,124,1,1
+counting,changed,CNN,44,,125,2,2
+counting,changed,CNN,44,,126,2,2
+counting,changed,CNN,44,,127,3,2
+counting,changed,CNN,44,,128,0,1
+counting,changed,CNN,44,,129,1,2
+counting,changed,CNN,44,,130,0,1
+counting,changed,CNN,44,,131,1,2
+counting,changed,CNN,44,,132,2,2
+counting,changed,CNN,44,,133,3,3
+counting,changed,CNN,44,,134,1,2
+counting,changed,CNN,44,,135,2,2
+counting,changed,CNN,44,,136,2,2
+counting,changed,CNN,44,,137,3,2
+counting,changed,CNN,44,,138,3,3
+counting,changed,CNN,44,,139,4,4
+counting,changed,CNN,44,,140,3,3
+counting,changed,CNN,44,,141,4,3
+counting,changed,CNN,44,,142,1,1
+counting,changed,CNN,44,,143,2,2
+counting,changed,CNN,44,,144,1,2
+counting,changed,CNN,44,,145,2,2
+counting,changed,CNN,44,,146,3,2
+counting,changed,CNN,44,,147,4,4
+counting,changed,CNN,44,,148,1,1
+counting,changed,CNN,44,,149,2,2
+counting,changed,CNN,44,,150,3,2
+counting,changed,CNN,44,,151,4,3
+counting,changed,CNN,44,,152,1,2
+counting,changed,CNN,44,,153,2,2
+counting,changed,CNN,44,,154,0,1
+counting,changed,CNN,44,,155,1,1
+counting,changed,CNN,44,,156,1,2
+counting,changed,CNN,44,,157,2,2
+counting,changed,CNN,44,,158,3,3
+counting,changed,CNN,44,,159,4,4
+counting,changed,CNN,44,,160,2,2
+counting,changed,CNN,44,,161,3,3
+counting,changed,CNN,44,,162,2,2
+counting,changed,CNN,44,,163,3,2
+counting,changed,CNN,44,,164,1,2
+counting,changed,CNN,44,,165,2,2
+counting,changed,CNN,44,,166,0,1
+counting,changed,CNN,44,,167,1,2
+counting,changed,CNN,44,,168,2,2
+counting,changed,CNN,44,,169,3,2
+counting,changed,CNN,44,,170,3,3
+counting,changed,CNN,44,,171,4,4
+counting,changed,CNN,44,,172,2,2
+counting,changed,CNN,44,,173,3,3
+counting,changed,CNN,44,,174,1,1
+counting,changed,CNN,44,,175,2,2
+counting,changed,CNN,44,,176,2,2
+counting,changed,CNN,44,,177,3,3
+counting,changed,CNN,44,,178,2,2
+counting,changed,CNN,44,,179,3,3
+counting,changed,CNN,44,,180,2,2
+counting,changed,CNN,44,,181,3,3
+counting,changed,CNN,44,,182,1,2
+counting,changed,CNN,44,,183,2,2
+counting,changed,CNN,44,,184,1,2
+counting,changed,CNN,44,,185,2,2
+counting,changed,CNN,44,,186,3,3
+counting,changed,CNN,44,,187,4,4
+counting,changed,CNN,44,,188,1,1
+counting,changed,CNN,44,,189,2,2
+counting,changed,CNN,44,,190,1,1
+counting,changed,CNN,44,,191,2,2
+counting,changed,CNN,44,,192,0,1
+counting,changed,CNN,44,,193,1,2
+counting,changed,CNN,44,,194,3,2
+counting,changed,CNN,44,,195,4,3
+counting,changed,CNN,44,,196,3,3
+counting,changed,CNN,44,,197,4,4
+counting,changed,CNN,44,,198,2,2
+counting,changed,CNN,44,,199,3,3
+counting,changed,CNN,44,,200,3,2
+counting,changed,CNN,44,,201,4,3
+counting,changed,CNN,44,,202,0,1
+counting,changed,CNN,44,,203,1,1
+counting,changed,CNN,44,,204,2,2
+counting,changed,CNN,44,,205,3,2
+counting,changed,CNN,44,,206,3,3
+counting,changed,CNN,44,,207,4,4
+counting,changed,CNN,44,,208,3,3
+counting,changed,CNN,44,,209,4,4
+counting,changed,CNN,44,,210,0,1
+counting,changed,CNN,44,,211,1,2
+counting,changed,CNN,44,,212,2,2
+counting,changed,CNN,44,,213,3,2
+counting,changed,CNN,44,,214,0,1
+counting,changed,CNN,44,,215,1,2
+counting,changed,CNN,44,,216,1,1
+counting,changed,CNN,44,,217,2,2
+counting,changed,CNN,44,,218,0,1
+counting,changed,CNN,44,,219,1,2
+counting,changed,CNN,44,,220,1,2
+counting,changed,CNN,44,,221,2,2
+counting,changed,CNN,44,,222,3,2
+counting,changed,CNN,44,,223,4,3
+counting,changed,CNN,44,,224,1,2
+counting,changed,CNN,44,,225,2,2
+counting,changed,CNN,44,,226,0,1
+counting,changed,CNN,44,,227,1,2
+counting,changed,CNN,44,,228,0,1
+counting,changed,CNN,44,,229,1,2
+counting,changed,CNN,44,,230,3,3
+counting,changed,CNN,44,,231,4,3
+counting,changed,CNN,44,,232,2,2
+counting,changed,CNN,44,,233,3,2
+counting,changed,CNN,44,,234,1,1
+counting,changed,CNN,44,,235,2,2
+counting,changed,CNN,44,,236,1,2
+counting,changed,CNN,44,,237,2,2
+counting,changed,CNN,44,,238,0,1
+counting,changed,CNN,44,,239,1,2
+counting,changed,CNN,44,,240,1,1
+counting,changed,CNN,44,,241,2,2
+counting,changed,CNN,44,,242,1,2
+counting,changed,CNN,44,,243,2,2
+counting,changed,CNN,44,,244,3,2
+counting,changed,CNN,44,,245,4,3
+counting,changed,CNN,44,,246,3,2
+counting,changed,CNN,44,,247,4,4
+counting,changed,CNN,44,,248,2,2
+counting,changed,CNN,44,,249,3,3
+counting,changed,CNN,44,,250,3,3
+counting,changed,CNN,44,,251,4,4
+counting,changed,CNN,44,,252,2,2
+counting,changed,CNN,44,,253,3,3
+counting,changed,CNN,44,,254,0,1
+counting,changed,CNN,44,,255,1,2

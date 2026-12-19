@@ -1,0 +1,27 @@
+# Architectural audit and experimental clues
+
+## One B2, two operators
+
+An experience is a pair beta=(p,q) of actual B1 activation distributions. The pair is retained as a whole; mass m_beta increases on identical re-observation. Singleton pairs are a compact encoding, not a second population. With source actuality s and current destination evidence e, define M_u=sum_beta m_beta p_beta(u). The B2 response is proportional to m_beta * sum_u p_beta(u) s(u)/M_u * sum_v q_beta(v)e(v), omitting zero-exposure addresses. Realization contracts destination distributions conditioned by e. All objects compete in the same normalization. The source and destination may be graded or singleton. A joint zero response leaves the disclosed B1 observation available; no legacy fallback is used. Sparse and dense contraction agree to 3.33e-16 across 500 tests.
+
+B1 retains acquired real-boundary dispersion and competitive distinction geometry. Its contrast update now uses per-object rate 1/(1+m), with bounded sensitivity q/(1+q), rather than fixed step size and clipped parameter state. The duplicated P1 copy of the realization table was removed. B2 distinction is currently carried by its acquired masses and source exposures: it does not yet have the same residual-contrast parameterization as B1. This is a deliberate simplification to test the unified organization, not a proof of identical microscopic plasticity. B1's typed real response and B2's activity-distribution response share the normalization and contraction law, not yet one identical numerical response implementation.
+
+## Removed from LF2 typed acquisition
+
+* Separate adaptive centroids and temporal edge stores; duplicate live actualities; duplicated P1 realizations.
+* 32-object capacity, novelty threshold, size-triggered fallback, fixed alternation budget, environment-selected reflection policies.
+* Global constant plasticity step, learned h/log-precision clipping, fixed residual-distance cutoff. Floating-point limits and explicit exact-match tolerance remain arithmetic choices.
+* Default witness cap; 512-symbol alphabet and coordinate restrictions, 4096-encoded-coordinate restriction, 63-order restriction for typed sequences. An explicitly requested OS resource cap remains possible; no implicit cap is applied. Physical memory and time still bound execution.
+* Legacy temperature execution for educated typed relations. Old direct/local grid modes cannot silently replace the LF2 response.
+
+## Remaining organization choices
+
+The teacher still supplies relation boundaries, categorical encoding and observation order. Records use partial-to-full actualities; continuing streams use successive complete actualities. These are different presentations to the same population, not B2 types. Explicitly interleaving additional partial-to-full experiences is supported through the same two instructions. B1 extensional witness identity and B2 whole-actuality identity currently use exact equality. No threshold or capacity is used as a substitute for acquired equivalence. The mixed experiment shows why quotienting similar distributed experiences is important: Thue-Morse grows from six to 389 objects with little improvement in accuracy and worse log loss. The missing law is identification across distinct actualities, not a need for a fixed quota.
+
+Historical raw sensory `dyad.py` / `Syn2Lab.step` / `Probe`, untyped `Core._execute_compat`, composition, quotient, assimilation, binary grids, and search educators retain legacy semantics and, in some cases, their own horizon or search bounds. They are explicitly outside the LF2 typed kernel and must be addressed before a pure all-interface release or hardware equivalence. The existing School composition script completing is a compatibility result, not a demonstration of LF2 quotient or composition. Native LF2 transport is not included.
+
+## Experimental protocol and interpretation
+
+440 archived temporal streams (22 families, ten seeds, ordered/shuffled), 2200 acquisition checkpoints, 95 held-out predictions per stream. All growth counts coincide with the original exact developmental survey; the default temporal presentation supplies singleton transitions, so this equality is expected. 64 have matched LF1 numerical comparison data. 42 categorical/extended inputs were run on both LF1 and LF2. 24 runs contrast chronological exposure with explicit mixed graded exposure. This separates acquisition organization from accuracy. The test target is never supplied to a prediction; held-out preceding observations maintain live context. The three recurrence verification runs additionally test checkpoint restoration and nonmutation by probes. Same-unit and changed-unit responses agree with differing supplied temperature. All nine School scripts and all four lecture experiments execute. Wine 97.06%, Iris 96.67%, digits 96%, masked digits 93%; numerical sequence RMSE .0566383, sine interpolation .0051722, overall regression .2317104. The data are reused exploratory benchmarks, not a fresh generalization estimate.
+
+The new graph-direction experiment is nearly solved by B2, while branching graph ambiguity remains. Typed DFS serialization shows that a small vocabulary of local transitions does not express an arbitrary nesting depth. These are constructive clues for acquiring larger synchronic objects. The mixed-exposure population retains actual distributed experience but does not yet automatically identify equivalent trajectories. That is the next architectural question.

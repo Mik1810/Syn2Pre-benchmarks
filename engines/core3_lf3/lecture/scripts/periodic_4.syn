@@ -1,0 +1,6 @@
+:new
+:sequence periodic 4 s
+:learn
+:read lecture/data/periodic_train.txt
+:freeze
+:test lecture/data/periodic_validation.txt

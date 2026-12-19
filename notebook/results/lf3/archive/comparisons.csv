@@ -1,0 +1,846 @@
+test,condition,metric,route,seed,n,School04,new,gain,baseline
+01,Band 1,RMSE,LF3,,8000,0.0018904004108635,0.002174448194870824,-0.00028404778400732407,archive
+01,Band 2,RMSE,LF3,,8000,1.732061231156216,1.7320938667297603,-3.263557354427071e-05,archive
+01,Outside to 2,RMSE,LF3,,8000,1.732061231156216,1.7320938667297603,-3.263557354427071e-05,archive
+01,Band 3,RMSE,LF3,,8000,4.582575689841358,4.582575689841358,0.0,archive
+01,Outside to 3,RMSE,LF3,,16000,3.464104217658541,3.4641123766621553,-8.159003614505167e-06,archive
+01,Band 4,RMSE,LF3,,8000,7.549834432166376,7.549834432166376,0.0,archive
+01,Outside to 4,RMSE,LF3,,24000,5.196153577879326,5.196157204108078,-3.62622875194063e-06,archive
+01,Band 5,RMSE,LF3,,8000,10.53565375062815,10.53565375062815,0.0,archive
+01,Outside to 5,RMSE,LF3,,32000,6.928203879214464,6.9282059189688106,-2.039754346760958e-06,archive
+01,Band 6,RMSE,LF3,,8000,13.527749256736133,13.527749256736133,0.0,archive
+01,Outside to 6,RMSE,LF3,,40000,8.660254452624061,8.660255758066997,-1.3054429359726782e-06,archive
+01,Band 7,RMSE,LF3,,8000,16.522711640439805,16.522711640439805,0.0,archive
+01,Outside to 7,RMSE,LF3,,48000,10.392305133078828,10.39230603963647,-9.065576414002408e-07,archive
+01,Band 8,RMSE,LF3,,8000,19.5192212947424,19.519221294742398,3.552713678800501e-15,archive
+01,Outside to 8,RMSE,LF3,,56000,12.124355864052117,12.124356530094483,-6.660423661486448e-07,archive
+01,Band 9,RMSE,LF3,,8000,22.51666049735451,22.51666049735451,0.0,archive
+01,Outside to 9,RMSE,LF3,,64000,13.856406621940035,13.85640713187873,-5.099386939377837e-07,archive
+01,Band 10,RMSE,LF3,,8000,25.51470164342756,25.51470164342756,0.0,archive
+01,Outside to 10,RMSE,LF3,,72000,15.588457395470089,15.588457798384614,-4.029145248551913e-07,archive
+02,full,Accuracy %,LF3,,300,99.0,97.33333333333334,-1.6666666666666572,archive
+02,left,Accuracy %,LF3,,300,53.333333333333336,21.0,-32.333333333333336,archive
+02,right,Accuracy %,LF3,,300,59.333333333333336,35.66666666666667,-23.666666666666664,archive
+02,checkerboard,Accuracy %,LF3,,300,95.0,93.0,-2.0,archive
+02,Canvas -10,Accuracy %,LF3,,10,40.0,50.0,10.0,archive
+02,Canvas +0,Accuracy %,LF3,,10,90.0,80.0,-10.0,archive
+02,Canvas +10,Accuracy %,LF3,,10,50.0,60.0,10.0,archive
+03,1 px · tie 0,Accuracy %,LF3,,48,50.0,47.91666666666667,-2.0833333333333286,replay
+03,2 px · tie 0,Accuracy %,LF3,,48,47.91666666666667,52.083333333333336,4.166666666666664,replay
+03,3 px · tie 0,Accuracy %,LF3,,48,47.91666666666667,47.91666666666667,0.0,replay
+03,4 px · tie 0,Accuracy %,LF3,,48,47.91666666666667,97.91666666666666,49.999999999999986,replay
+03,5 px · tie 0,Accuracy %,LF3,,48,45.83333333333333,95.83333333333334,50.000000000000014,replay
+03,6 px · tie 0,Accuracy %,LF3,,48,41.66666666666667,83.33333333333334,41.66666666666667,replay
+03,7 px · tie 0,Accuracy %,LF3,,48,0.0,50.0,50.0,replay
+03,8 px · tie 0,Accuracy %,LF3,,48,0.0,50.0,50.0,replay
+03,9 px · tie 0,Accuracy %,LF3,,48,0.0,50.0,50.0,replay
+03,1 px · tie 0.5,Accuracy %,LF3,,48,50.0,47.91666666666667,-2.0833333333333286,replay
+03,2 px · tie 0.5,Accuracy %,LF3,,48,47.91666666666667,52.083333333333336,4.166666666666664,replay
+03,3 px · tie 0.5,Accuracy %,LF3,,48,47.91666666666667,47.91666666666667,0.0,replay
+03,4 px · tie 0.5,Accuracy %,LF3,,48,73.95833333333334,97.91666666666666,23.958333333333314,replay
+03,5 px · tie 0.5,Accuracy %,LF3,,48,72.91666666666666,95.83333333333334,22.916666666666686,replay
+03,6 px · tie 0.5,Accuracy %,LF3,,48,70.83333333333334,83.33333333333334,12.5,replay
+03,7 px · tie 0.5,Accuracy %,LF3,,48,50.0,50.0,0.0,replay
+03,8 px · tie 0.5,Accuracy %,LF3,,48,50.0,50.0,0.0,replay
+03,9 px · tie 0.5,Accuracy %,LF3,,48,50.0,50.0,0.0,replay
+03,1 px,Hard replies / 48,LF3,,48,0.0,0.0,,archive
+03,1 px · pick 0,Accuracy %,LF3,,48,50.0,47.91666666666667,-2.0833333333333286,replay
+03,1 px · pick 1,Accuracy %,LF3,,48,50.0,47.91666666666667,-2.0833333333333286,replay
+03,2 px,Hard replies / 48,LF3,,48,0.0,0.0,,archive
+03,2 px · pick 0,Accuracy %,LF3,,48,47.91666666666667,52.083333333333336,4.166666666666664,replay
+03,2 px · pick 1,Accuracy %,LF3,,48,47.91666666666667,52.083333333333336,4.166666666666664,replay
+03,3 px,Hard replies / 48,LF3,,48,0.0,0.0,,archive
+03,3 px · pick 0,Accuracy %,LF3,,48,47.91666666666667,47.91666666666667,0.0,replay
+03,3 px · pick 1,Accuracy %,LF3,,48,47.91666666666667,47.91666666666667,0.0,replay
+03,4 px,Hard replies / 48,LF3,,48,0.0,0.0,,archive
+03,4 px · pick 0,Accuracy %,LF3,,48,97.91666666666666,97.91666666666666,0.0,replay
+03,4 px · pick 1,Accuracy %,LF3,,48,50.0,97.91666666666666,47.91666666666666,replay
+03,5 px,Hard replies / 48,LF3,,48,0.0,0.0,,archive
+03,5 px · pick 0,Accuracy %,LF3,,48,95.83333333333334,95.83333333333334,0.0,replay
+03,5 px · pick 1,Accuracy %,LF3,,48,50.0,95.83333333333334,45.83333333333334,replay
+03,6 px,Hard replies / 48,LF3,,48,0.0,0.0,,archive
+03,6 px · pick 0,Accuracy %,LF3,,48,91.66666666666666,83.33333333333334,-8.333333333333314,replay
+03,6 px · pick 1,Accuracy %,LF3,,48,50.0,83.33333333333334,33.33333333333334,replay
+03,7 px,Hard replies / 48,LF3,,48,0.0,0.0,,archive
+03,7 px · pick 0,Accuracy %,LF3,,48,50.0,50.0,0.0,replay
+03,7 px · pick 1,Accuracy %,LF3,,48,50.0,50.0,0.0,replay
+03,8 px,Hard replies / 48,LF3,,48,0.0,0.0,,archive
+03,8 px · pick 0,Accuracy %,LF3,,48,50.0,50.0,0.0,replay
+03,8 px · pick 1,Accuracy %,LF3,,48,50.0,50.0,0.0,replay
+03,9 px,Hard replies / 48,LF3,,48,0.0,0.0,,archive
+03,9 px · pick 0,Accuracy %,LF3,,48,50.0,50.0,0.0,replay
+03,9 px · pick 1,Accuracy %,LF3,,48,50.0,50.0,0.0,replay
+06,fixed,Accuracy %,LF3,42,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,43,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,44,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,45,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,46,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,47,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,48,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,49,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,50,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,51,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,52,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,53,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,54,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,55,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,56,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,57,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,58,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,59,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,60,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,61,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,62,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,63,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,64,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,65,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,66,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,67,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,68,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,69,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,70,16,0.0,0.0,0.0,archive
+06,fixed,Accuracy %,LF3,71,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,42,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,43,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,44,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,45,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,46,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,47,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,48,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,49,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,50,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,51,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,52,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,53,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,54,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,55,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,56,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,57,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,58,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,59,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,60,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,61,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,62,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,63,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,64,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,65,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,66,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,67,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,68,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,69,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,70,16,0.0,0.0,0.0,archive
+06,random,Accuracy %,LF3,71,16,0.0,0.0,0.0,archive
+07,Vector 128,Balanced accuracy %,LF3,42,1024,76.63602941176471,77.97181372549021,1.3357843137254974,replay
+07,Vector 128,Ties %,LF3,42,1024,0.0,0.0,0.0,replay
+07,Vector 512,Balanced accuracy %,LF3,42,1024,90.4595588235294,85.64950980392156,-4.810049019607845,replay
+07,Vector 512,Ties %,LF3,42,1024,0.0,0.0,0.0,replay
+07,Vector 2048,Balanced accuracy %,LF3,42,1024,94.38725490196079,88.37622549019608,-6.01102941176471,replay
+07,Vector 2048,Ties %,LF3,42,1024,0.0,0.0,0.0,replay
+07,Vector 128,Balanced accuracy %,LF3,43,1024,81.44613293797876,81.75345935260687,0.3073264146281076,replay
+07,Vector 128,Ties %,LF3,43,1024,0.0,0.0,0.0,replay
+07,Vector 512,Balanced accuracy %,LF3,43,1024,90.91302199159873,84.91166296021744,-6.001359031381284,replay
+07,Vector 512,Ties %,LF3,43,1024,0.0,0.0,0.0,replay
+07,Vector 2048,Balanced accuracy %,LF3,43,1024,95.0827773659501,88.75247096614775,-6.330306399802339,replay
+07,Vector 2048,Ties %,LF3,43,1024,0.0,0.0,0.0,replay
+07,Vector 128,Balanced accuracy %,LF3,44,1024,79.52044250390591,79.86232872264432,0.3418862187384093,replay
+07,Vector 128,Ties %,LF3,44,1024,0.0,0.0,0.0,replay
+07,Vector 512,Balanced accuracy %,LF3,44,1024,90.66937119675455,85.50517031281635,-5.164200883938207,replay
+07,Vector 512,Ties %,LF3,44,1024,0.0,0.0,0.0,replay
+07,Vector 2048,Balanced accuracy %,LF3,44,1024,95.8710076666552,88.80122085849732,-7.069786808157886,replay
+07,Vector 2048,Ties %,LF3,44,1024,0.0,0.0,0.0,replay
+07,Vector 128,Balanced accuracy %,LF3,45,1024,79.71014492753623,80.70515837935271,0.9950134518164759,replay
+07,Vector 128,Ties %,LF3,45,1024,0.0,0.0,0.0,replay
+07,Vector 512,Balanced accuracy %,LF3,45,1024,92.01080737687666,85.17506496289748,-6.835742413979176,replay
+07,Vector 512,Ties %,LF3,45,1024,0.0,0.0,0.0,replay
+07,Vector 2048,Balanced accuracy %,LF3,45,1024,94.87950769795984,87.4339368472616,-7.445570850698232,replay
+07,Vector 2048,Ties %,LF3,45,1024,0.0,0.0,0.0,replay
+07,Vector 128,Balanced accuracy %,LF3,46,1024,89.8406862745098,82.35906862745098,-7.481617647058826,replay
+07,Vector 128,Ties %,LF3,46,1024,0.0,0.0,0.0,replay
+07,Vector 512,Balanced accuracy %,LF3,46,1024,95.52083333333333,84.2095588235294,-11.311274509803923,replay
+07,Vector 512,Ties %,LF3,46,1024,0.0,0.0,0.0,replay
+07,Vector 2048,Balanced accuracy %,LF3,46,1024,96.74019607843137,88.92769607843137,-7.8125,replay
+07,Vector 2048,Ties %,LF3,46,1024,0.0,0.0,0.0,replay
+07,SynPre 128,Balanced accuracy %,Compatibility,,5120,54.47,54.472470234603904,0.0024702346039049417,notebook (rounded)
+07,SynPre 512,Balanced accuracy %,Compatibility,,5120,60.09,60.09260383086623,0.002603830866227952,notebook (rounded)
+07,SynPre 2048,Balanced accuracy %,Compatibility,,5120,60.91,60.91249890645588,0.002498906455883798,notebook (rounded)
+07,SynPre + logic 128,Balanced accuracy %,Compatibility,,5120,55.57,55.57478040180346,0.00478040180345829,notebook (rounded)
+07,SynPre + logic 512,Balanced accuracy %,Compatibility,,5120,62.81,62.806921765770745,-0.0030782342292567932,notebook (rounded)
+07,SynPre + logic 2048,Balanced accuracy %,Compatibility,,5120,64.27,64.2735511756773,0.0035511756773018988,notebook (rounded)
+08,r0,Accuracy %,LF3 independent,0,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 independent,0,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 independent,0,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 live,0,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 live,0,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 live,0,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 independent,1,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 independent,1,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 independent,1,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 live,1,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 live,1,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 live,1,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 independent,2,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 independent,2,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 independent,2,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 live,2,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 live,2,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 live,2,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 independent,3,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 independent,3,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 independent,3,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 live,3,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 live,3,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 live,3,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 independent,4,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 independent,4,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 independent,4,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 live,4,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 live,4,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 live,4,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 independent,5,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 independent,5,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 independent,5,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 live,5,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 live,5,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 live,5,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 independent,6,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 independent,6,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 independent,6,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 live,6,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 live,6,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 live,6,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 independent,7,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 independent,7,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 independent,7,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 live,7,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 live,7,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 live,7,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 independent,8,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 independent,8,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 independent,8,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 live,8,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 live,8,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 live,8,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 independent,9,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 independent,9,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 independent,9,48,100.0,100.0,0.0,archive
+08,r0,Accuracy %,LF3 live,9,48,100.0,100.0,0.0,replay
+08,r0,Hard unique %,LF3 live,9,48,100.0,100.0,0.0,archive
+08,r0,Hard inclusion %,LF3 live,9,48,100.0,100.0,0.0,archive
+08,r1,Accuracy %,LF3 independent,0,48,100.0,97.91666666666666,-2.083333333333343,replay
+08,r1,Hard unique %,LF3 independent,0,48,70.83333333333334,70.83333333333334,0.0,archive
+08,r1,Hard inclusion %,LF3 independent,0,48,100.0,100.0,0.0,archive
+08,r1,Accuracy %,LF3 live,0,48,100.0,100.0,0.0,replay
+08,r1,Hard unique %,LF3 live,0,48,70.83333333333334,70.83333333333334,0.0,archive
+08,r1,Hard inclusion %,LF3 live,0,48,100.0,100.0,0.0,archive
+08,r1,Accuracy %,LF3 independent,1,48,97.91666666666666,97.91666666666666,0.0,replay
+08,r1,Hard unique %,LF3 independent,1,48,56.25,56.25,0.0,archive
+08,r1,Hard inclusion %,LF3 independent,1,48,97.91666666666666,97.91666666666666,0.0,archive
+08,r1,Accuracy %,LF3 live,1,48,97.91666666666666,100.0,2.083333333333343,replay
+08,r1,Hard unique %,LF3 live,1,48,56.25,56.25,0.0,archive
+08,r1,Hard inclusion %,LF3 live,1,48,97.91666666666666,97.91666666666666,0.0,archive
+08,r1,Accuracy %,LF3 independent,2,48,100.0,100.0,0.0,replay
+08,r1,Hard unique %,LF3 independent,2,48,70.83333333333334,70.83333333333334,0.0,archive
+08,r1,Hard inclusion %,LF3 independent,2,48,100.0,100.0,0.0,archive
+08,r1,Accuracy %,LF3 live,2,48,100.0,100.0,0.0,replay
+08,r1,Hard unique %,LF3 live,2,48,70.83333333333334,70.83333333333334,0.0,archive
+08,r1,Hard inclusion %,LF3 live,2,48,100.0,100.0,0.0,archive
+08,r1,Accuracy %,LF3 independent,3,48,97.91666666666666,97.91666666666666,0.0,replay
+08,r1,Hard unique %,LF3 independent,3,48,56.25,56.25,0.0,archive
+08,r1,Hard inclusion %,LF3 independent,3,48,97.91666666666666,97.91666666666666,0.0,archive
+08,r1,Accuracy %,LF3 live,3,48,97.91666666666666,100.0,2.083333333333343,replay
+08,r1,Hard unique %,LF3 live,3,48,56.25,56.25,0.0,archive
+08,r1,Hard inclusion %,LF3 live,3,48,97.91666666666666,97.91666666666666,0.0,archive
+08,r1,Accuracy %,LF3 independent,4,48,97.91666666666666,97.91666666666666,0.0,replay
+08,r1,Hard unique %,LF3 independent,4,48,41.66666666666667,41.66666666666667,0.0,archive
+08,r1,Hard inclusion %,LF3 independent,4,48,95.83333333333334,95.83333333333334,0.0,archive
+08,r1,Accuracy %,LF3 live,4,48,97.91666666666666,97.91666666666666,0.0,replay
+08,r1,Hard unique %,LF3 live,4,48,41.66666666666667,41.66666666666667,0.0,archive
+08,r1,Hard inclusion %,LF3 live,4,48,95.83333333333334,95.83333333333334,0.0,archive
+08,r1,Accuracy %,LF3 independent,5,48,95.83333333333334,95.83333333333334,0.0,replay
+08,r1,Hard unique %,LF3 independent,5,48,39.58333333333333,39.58333333333333,0.0,archive
+08,r1,Hard inclusion %,LF3 independent,5,48,93.75,93.75,0.0,archive
+08,r1,Accuracy %,LF3 live,5,48,95.83333333333334,97.91666666666666,2.0833333333333144,replay
+08,r1,Hard unique %,LF3 live,5,48,39.58333333333333,39.58333333333333,0.0,archive
+08,r1,Hard inclusion %,LF3 live,5,48,93.75,93.75,0.0,archive
+08,r1,Accuracy %,LF3 independent,6,48,100.0,100.0,0.0,replay
+08,r1,Hard unique %,LF3 independent,6,48,56.25,56.25,0.0,archive
+08,r1,Hard inclusion %,LF3 independent,6,48,100.0,100.0,0.0,archive
+08,r1,Accuracy %,LF3 live,6,48,100.0,100.0,0.0,replay
+08,r1,Hard unique %,LF3 live,6,48,56.25,56.25,0.0,archive
+08,r1,Hard inclusion %,LF3 live,6,48,100.0,100.0,0.0,archive
+08,r1,Accuracy %,LF3 independent,7,48,100.0,100.0,0.0,replay
+08,r1,Hard unique %,LF3 independent,7,48,70.83333333333334,70.83333333333334,0.0,archive
+08,r1,Hard inclusion %,LF3 independent,7,48,100.0,100.0,0.0,archive
+08,r1,Accuracy %,LF3 live,7,48,100.0,100.0,0.0,replay
+08,r1,Hard unique %,LF3 live,7,48,70.83333333333334,85.41666666666666,14.583333333333314,archive
+08,r1,Hard inclusion %,LF3 live,7,48,100.0,100.0,0.0,archive
+08,r1,Accuracy %,LF3 independent,8,48,100.0,100.0,0.0,replay
+08,r1,Hard unique %,LF3 independent,8,48,87.5,87.5,0.0,archive
+08,r1,Hard inclusion %,LF3 independent,8,48,100.0,100.0,0.0,archive
+08,r1,Accuracy %,LF3 live,8,48,100.0,100.0,0.0,replay
+08,r1,Hard unique %,LF3 live,8,48,87.5,87.5,0.0,archive
+08,r1,Hard inclusion %,LF3 live,8,48,100.0,100.0,0.0,archive
+08,r1,Accuracy %,LF3 independent,9,48,100.0,100.0,0.0,replay
+08,r1,Hard unique %,LF3 independent,9,48,58.333333333333336,58.333333333333336,0.0,archive
+08,r1,Hard inclusion %,LF3 independent,9,48,100.0,100.0,0.0,archive
+08,r1,Accuracy %,LF3 live,9,48,100.0,100.0,0.0,replay
+08,r1,Hard unique %,LF3 live,9,48,58.333333333333336,58.333333333333336,0.0,archive
+08,r1,Hard inclusion %,LF3 live,9,48,100.0,100.0,0.0,archive
+08,r2,Accuracy %,LF3 independent,0,48,100.0,100.0,0.0,replay
+08,r2,Hard unique %,LF3 independent,0,48,43.75,43.75,0.0,archive
+08,r2,Hard inclusion %,LF3 independent,0,48,100.0,100.0,0.0,archive
+08,r2,Accuracy %,LF3 live,0,48,100.0,100.0,0.0,replay
+08,r2,Hard unique %,LF3 live,0,48,43.75,43.75,0.0,archive
+08,r2,Hard inclusion %,LF3 live,0,48,100.0,100.0,0.0,archive
+08,r2,Accuracy %,LF3 independent,1,48,95.83333333333334,95.83333333333334,0.0,replay
+08,r2,Hard unique %,LF3 independent,1,48,41.66666666666667,41.66666666666667,0.0,archive
+08,r2,Hard inclusion %,LF3 independent,1,48,95.83333333333334,95.83333333333334,0.0,archive
+08,r2,Accuracy %,LF3 live,1,48,95.83333333333334,97.91666666666666,2.0833333333333144,replay
+08,r2,Hard unique %,LF3 live,1,48,41.66666666666667,41.66666666666667,0.0,archive
+08,r2,Hard inclusion %,LF3 live,1,48,95.83333333333334,95.83333333333334,0.0,archive
+08,r2,Accuracy %,LF3 independent,2,48,95.83333333333334,95.83333333333334,0.0,replay
+08,r2,Hard unique %,LF3 independent,2,48,27.083333333333332,27.083333333333332,0.0,archive
+08,r2,Hard inclusion %,LF3 independent,2,48,95.83333333333334,95.83333333333334,0.0,archive
+08,r2,Accuracy %,LF3 live,2,48,95.83333333333334,97.91666666666666,2.0833333333333144,replay
+08,r2,Hard unique %,LF3 live,2,48,27.083333333333332,27.083333333333332,0.0,archive
+08,r2,Hard inclusion %,LF3 live,2,48,95.83333333333334,95.83333333333334,0.0,archive
+08,r2,Accuracy %,LF3 independent,3,48,100.0,97.91666666666666,-2.083333333333343,replay
+08,r2,Hard unique %,LF3 independent,3,48,31.25,31.25,0.0,archive
+08,r2,Hard inclusion %,LF3 independent,3,48,100.0,100.0,0.0,archive
+08,r2,Accuracy %,LF3 live,3,48,100.0,100.0,0.0,replay
+08,r2,Hard unique %,LF3 live,3,48,31.25,31.25,0.0,archive
+08,r2,Hard inclusion %,LF3 live,3,48,100.0,100.0,0.0,archive
+08,r2,Accuracy %,LF3 independent,4,48,91.66666666666666,91.66666666666666,0.0,replay
+08,r2,Hard unique %,LF3 independent,4,48,39.58333333333333,39.58333333333333,0.0,archive
+08,r2,Hard inclusion %,LF3 independent,4,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r2,Accuracy %,LF3 live,4,48,91.66666666666666,95.83333333333334,4.166666666666686,replay
+08,r2,Hard unique %,LF3 live,4,48,39.58333333333333,39.58333333333333,0.0,archive
+08,r2,Hard inclusion %,LF3 live,4,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r2,Accuracy %,LF3 independent,5,48,95.83333333333334,97.91666666666666,2.0833333333333144,replay
+08,r2,Hard unique %,LF3 independent,5,48,0.0,0.0,0.0,archive
+08,r2,Hard inclusion %,LF3 independent,5,48,93.75,93.75,0.0,archive
+08,r2,Accuracy %,LF3 live,5,48,95.83333333333334,97.91666666666666,2.0833333333333144,replay
+08,r2,Hard unique %,LF3 live,5,48,0.0,0.0,0.0,archive
+08,r2,Hard inclusion %,LF3 live,5,48,93.75,93.75,0.0,archive
+08,r2,Accuracy %,LF3 independent,6,48,95.83333333333334,95.83333333333334,0.0,replay
+08,r2,Hard unique %,LF3 independent,6,48,39.58333333333333,39.58333333333333,0.0,archive
+08,r2,Hard inclusion %,LF3 independent,6,48,95.83333333333334,95.83333333333334,0.0,archive
+08,r2,Accuracy %,LF3 live,6,48,95.83333333333334,97.91666666666666,2.0833333333333144,replay
+08,r2,Hard unique %,LF3 live,6,48,39.58333333333333,39.58333333333333,0.0,archive
+08,r2,Hard inclusion %,LF3 live,6,48,95.83333333333334,95.83333333333334,0.0,archive
+08,r2,Accuracy %,LF3 independent,7,48,97.91666666666666,95.83333333333334,-2.0833333333333144,replay
+08,r2,Hard unique %,LF3 independent,7,48,45.83333333333333,45.83333333333333,0.0,archive
+08,r2,Hard inclusion %,LF3 independent,7,48,100.0,100.0,0.0,archive
+08,r2,Accuracy %,LF3 live,7,48,97.91666666666666,97.91666666666666,0.0,replay
+08,r2,Hard unique %,LF3 live,7,48,45.83333333333333,58.333333333333336,12.500000000000007,archive
+08,r2,Hard inclusion %,LF3 live,7,48,100.0,100.0,0.0,archive
+08,r2,Accuracy %,LF3 independent,8,48,93.75,93.75,0.0,replay
+08,r2,Hard unique %,LF3 independent,8,48,37.5,37.5,0.0,archive
+08,r2,Hard inclusion %,LF3 independent,8,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r2,Accuracy %,LF3 live,8,48,93.75,97.91666666666666,4.166666666666657,replay
+08,r2,Hard unique %,LF3 live,8,48,37.5,37.5,0.0,archive
+08,r2,Hard inclusion %,LF3 live,8,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r2,Accuracy %,LF3 independent,9,48,100.0,100.0,0.0,replay
+08,r2,Hard unique %,LF3 independent,9,48,29.166666666666668,29.166666666666668,0.0,archive
+08,r2,Hard inclusion %,LF3 independent,9,48,100.0,100.0,0.0,archive
+08,r2,Accuracy %,LF3 live,9,48,100.0,100.0,0.0,replay
+08,r2,Hard unique %,LF3 live,9,48,29.166666666666668,29.166666666666668,0.0,archive
+08,r2,Hard inclusion %,LF3 live,9,48,100.0,100.0,0.0,archive
+08,r5,Accuracy %,LF3 independent,0,48,100.0,100.0,0.0,replay
+08,r5,Hard unique %,LF3 independent,0,48,12.5,12.5,0.0,archive
+08,r5,Hard inclusion %,LF3 independent,0,48,97.91666666666666,97.91666666666666,0.0,archive
+08,r5,Accuracy %,LF3 live,0,48,100.0,100.0,0.0,replay
+08,r5,Hard unique %,LF3 live,0,48,12.5,12.5,0.0,archive
+08,r5,Hard inclusion %,LF3 live,0,48,97.91666666666666,97.91666666666666,0.0,archive
+08,r5,Accuracy %,LF3 independent,1,48,93.75,93.75,0.0,replay
+08,r5,Hard unique %,LF3 independent,1,48,25.0,25.0,0.0,archive
+08,r5,Hard inclusion %,LF3 independent,1,48,93.75,93.75,0.0,archive
+08,r5,Accuracy %,LF3 live,1,48,93.75,95.83333333333334,2.083333333333343,replay
+08,r5,Hard unique %,LF3 live,1,48,25.0,25.0,0.0,archive
+08,r5,Hard inclusion %,LF3 live,1,48,93.75,93.75,0.0,archive
+08,r5,Accuracy %,LF3 independent,2,48,85.41666666666666,87.5,2.083333333333343,replay
+08,r5,Hard unique %,LF3 independent,2,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r5,Hard inclusion %,LF3 independent,2,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r5,Accuracy %,LF3 live,2,48,85.41666666666666,91.66666666666666,6.25,replay
+08,r5,Hard unique %,LF3 live,2,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r5,Hard inclusion %,LF3 live,2,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r5,Accuracy %,LF3 independent,3,48,77.08333333333334,79.16666666666666,2.0833333333333144,replay
+08,r5,Hard unique %,LF3 independent,3,48,8.33333333333333,8.333333333333332,1.7763568394002505e-15,archive
+08,r5,Hard inclusion %,LF3 independent,3,48,79.16666666666666,79.16666666666666,0.0,archive
+08,r5,Accuracy %,LF3 live,3,48,77.08333333333334,89.58333333333334,12.5,replay
+08,r5,Hard unique %,LF3 live,3,48,8.33333333333333,10.416666666666668,2.0833333333333375,archive
+08,r5,Hard inclusion %,LF3 live,3,48,79.16666666666666,79.16666666666666,0.0,archive
+08,r5,Accuracy %,LF3 independent,4,48,85.41666666666666,85.41666666666666,0.0,replay
+08,r5,Hard unique %,LF3 independent,4,48,25.0,25.0,0.0,archive
+08,r5,Hard inclusion %,LF3 independent,4,48,81.25,81.25,0.0,archive
+08,r5,Accuracy %,LF3 live,4,48,85.41666666666666,93.75,8.333333333333343,replay
+08,r5,Hard unique %,LF3 live,4,48,25.0,25.0,0.0,archive
+08,r5,Hard inclusion %,LF3 live,4,48,81.25,81.25,0.0,archive
+08,r5,Accuracy %,LF3 independent,5,48,85.41666666666666,81.25,-4.166666666666657,replay
+08,r5,Hard unique %,LF3 independent,5,48,12.5,12.5,0.0,archive
+08,r5,Hard inclusion %,LF3 independent,5,48,87.5,87.5,0.0,archive
+08,r5,Accuracy %,LF3 live,5,48,85.41666666666666,89.58333333333334,4.166666666666686,replay
+08,r5,Hard unique %,LF3 live,5,48,12.5,12.5,0.0,archive
+08,r5,Hard inclusion %,LF3 live,5,48,87.5,87.5,0.0,archive
+08,r5,Accuracy %,LF3 independent,6,48,91.66666666666666,91.66666666666666,0.0,replay
+08,r5,Hard unique %,LF3 independent,6,48,0.0,0.0,0.0,archive
+08,r5,Hard inclusion %,LF3 independent,6,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r5,Accuracy %,LF3 live,6,48,91.66666666666666,93.75,2.083333333333343,replay
+08,r5,Hard unique %,LF3 live,6,48,0.0,0.0,0.0,archive
+08,r5,Hard inclusion %,LF3 live,6,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r5,Accuracy %,LF3 independent,7,48,89.58333333333334,89.58333333333334,0.0,replay
+08,r5,Hard unique %,LF3 independent,7,48,0.0,0.0,0.0,archive
+08,r5,Hard inclusion %,LF3 independent,7,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r5,Accuracy %,LF3 live,7,48,89.58333333333334,95.83333333333334,6.25,replay
+08,r5,Hard unique %,LF3 live,7,48,0.0,0.0,0.0,archive
+08,r5,Hard inclusion %,LF3 live,7,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r5,Accuracy %,LF3 independent,8,48,97.91666666666666,97.91666666666666,0.0,replay
+08,r5,Hard unique %,LF3 independent,8,48,0.0,0.0,0.0,archive
+08,r5,Hard inclusion %,LF3 independent,8,48,97.91666666666666,97.91666666666666,0.0,archive
+08,r5,Accuracy %,LF3 live,8,48,97.91666666666666,100.0,2.083333333333343,replay
+08,r5,Hard unique %,LF3 live,8,48,0.0,0.0,0.0,archive
+08,r5,Hard inclusion %,LF3 live,8,48,97.91666666666666,97.91666666666666,0.0,archive
+08,r5,Accuracy %,LF3 independent,9,48,93.75,93.75,0.0,replay
+08,r5,Hard unique %,LF3 independent,9,48,27.083333333333332,27.083333333333332,0.0,archive
+08,r5,Hard inclusion %,LF3 independent,9,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r5,Accuracy %,LF3 live,9,48,93.75,100.0,6.25,replay
+08,r5,Hard unique %,LF3 live,9,48,27.083333333333332,27.083333333333332,0.0,archive
+08,r5,Hard inclusion %,LF3 live,9,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r8,Accuracy %,LF3 independent,0,48,93.75,91.66666666666666,-2.083333333333343,replay
+08,r8,Hard unique %,LF3 independent,0,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r8,Hard inclusion %,LF3 independent,0,48,93.75,93.75,0.0,archive
+08,r8,Accuracy %,LF3 live,0,48,93.75,97.91666666666666,4.166666666666657,replay
+08,r8,Hard unique %,LF3 live,0,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r8,Hard inclusion %,LF3 live,0,48,93.75,93.75,0.0,archive
+08,r8,Accuracy %,LF3 independent,1,48,89.58333333333334,91.66666666666666,2.0833333333333144,replay
+08,r8,Hard unique %,LF3 independent,1,48,0.0,0.0,0.0,archive
+08,r8,Hard inclusion %,LF3 independent,1,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r8,Accuracy %,LF3 live,1,48,89.58333333333334,91.66666666666666,2.0833333333333144,replay
+08,r8,Hard unique %,LF3 live,1,48,0.0,0.0,0.0,archive
+08,r8,Hard inclusion %,LF3 live,1,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r8,Accuracy %,LF3 independent,2,48,83.33333333333334,83.33333333333334,0.0,replay
+08,r8,Hard unique %,LF3 independent,2,48,6.25,6.25,0.0,archive
+08,r8,Hard inclusion %,LF3 independent,2,48,85.41666666666666,85.41666666666666,0.0,archive
+08,r8,Accuracy %,LF3 live,2,48,83.33333333333334,89.58333333333334,6.25,replay
+08,r8,Hard unique %,LF3 live,2,48,6.25,6.25,0.0,archive
+08,r8,Hard inclusion %,LF3 live,2,48,85.41666666666666,85.41666666666666,0.0,archive
+08,r8,Accuracy %,LF3 independent,3,48,77.08333333333334,79.16666666666666,2.0833333333333144,replay
+08,r8,Hard unique %,LF3 independent,3,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r8,Hard inclusion %,LF3 independent,3,48,87.5,87.5,0.0,archive
+08,r8,Accuracy %,LF3 live,3,48,77.08333333333334,85.41666666666666,8.333333333333314,replay
+08,r8,Hard unique %,LF3 live,3,48,4.16666666666666,8.333333333333332,4.166666666666672,archive
+08,r8,Hard inclusion %,LF3 live,3,48,87.5,85.41666666666666,-2.083333333333343,archive
+08,r8,Accuracy %,LF3 independent,4,48,87.5,85.41666666666666,-2.083333333333343,replay
+08,r8,Hard unique %,LF3 independent,4,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r8,Hard inclusion %,LF3 independent,4,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r8,Accuracy %,LF3 live,4,48,87.5,93.75,6.25,replay
+08,r8,Hard unique %,LF3 live,4,48,4.16666666666666,8.333333333333332,4.166666666666672,archive
+08,r8,Hard inclusion %,LF3 live,4,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r8,Accuracy %,LF3 independent,5,48,85.41666666666666,83.33333333333334,-2.0833333333333144,replay
+08,r8,Hard unique %,LF3 independent,5,48,0.0,0.0,0.0,archive
+08,r8,Hard inclusion %,LF3 independent,5,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r8,Accuracy %,LF3 live,5,48,85.41666666666666,87.5,2.083333333333343,replay
+08,r8,Hard unique %,LF3 live,5,48,0.0,4.166666666666666,4.166666666666666,archive
+08,r8,Hard inclusion %,LF3 live,5,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r8,Accuracy %,LF3 independent,6,48,89.58333333333334,91.66666666666666,2.0833333333333144,replay
+08,r8,Hard unique %,LF3 independent,6,48,0.0,0.0,0.0,archive
+08,r8,Hard inclusion %,LF3 independent,6,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r8,Accuracy %,LF3 live,6,48,89.58333333333334,89.58333333333334,0.0,replay
+08,r8,Hard unique %,LF3 live,6,48,0.0,0.0,0.0,archive
+08,r8,Hard inclusion %,LF3 live,6,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r8,Accuracy %,LF3 independent,7,48,87.5,89.58333333333334,2.083333333333343,replay
+08,r8,Hard unique %,LF3 independent,7,48,0.0,0.0,0.0,archive
+08,r8,Hard inclusion %,LF3 independent,7,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r8,Accuracy %,LF3 live,7,48,87.5,93.75,6.25,replay
+08,r8,Hard unique %,LF3 live,7,48,0.0,2.083333333333333,2.083333333333333,archive
+08,r8,Hard inclusion %,LF3 live,7,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r8,Accuracy %,LF3 independent,8,48,79.16666666666666,75.0,-4.166666666666657,replay
+08,r8,Hard unique %,LF3 independent,8,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r8,Hard inclusion %,LF3 independent,8,48,85.41666666666666,85.41666666666666,0.0,archive
+08,r8,Accuracy %,LF3 live,8,48,79.16666666666666,87.5,8.333333333333343,replay
+08,r8,Hard unique %,LF3 live,8,48,4.16666666666666,6.25,2.08333333333334,archive
+08,r8,Hard inclusion %,LF3 live,8,48,85.41666666666666,85.41666666666666,0.0,archive
+08,r8,Accuracy %,LF3 independent,9,48,89.58333333333334,89.58333333333334,0.0,replay
+08,r8,Hard unique %,LF3 independent,9,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r8,Hard inclusion %,LF3 independent,9,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r8,Accuracy %,LF3 live,9,48,89.58333333333334,97.91666666666666,8.333333333333314,replay
+08,r8,Hard unique %,LF3 live,9,48,2.08333333333333,8.333333333333332,6.250000000000002,archive
+08,r8,Hard inclusion %,LF3 live,9,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r10,Accuracy %,LF3 independent,0,48,89.58333333333334,87.5,-2.083333333333343,replay
+08,r10,Hard unique %,LF3 independent,0,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r10,Hard inclusion %,LF3 independent,0,48,95.83333333333334,95.83333333333334,0.0,archive
+08,r10,Accuracy %,LF3 live,0,48,89.58333333333334,95.83333333333334,6.25,replay
+08,r10,Hard unique %,LF3 live,0,48,4.16666666666666,6.25,2.08333333333334,archive
+08,r10,Hard inclusion %,LF3 live,0,48,95.83333333333334,95.83333333333334,0.0,archive
+08,r10,Accuracy %,LF3 independent,1,48,87.5,87.5,0.0,replay
+08,r10,Hard unique %,LF3 independent,1,48,12.5,12.5,0.0,archive
+08,r10,Hard inclusion %,LF3 independent,1,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r10,Accuracy %,LF3 live,1,48,87.5,89.58333333333334,2.083333333333343,replay
+08,r10,Hard unique %,LF3 live,1,48,12.5,12.5,0.0,archive
+08,r10,Hard inclusion %,LF3 live,1,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r10,Accuracy %,LF3 independent,2,48,79.16666666666666,75.0,-4.166666666666657,replay
+08,r10,Hard unique %,LF3 independent,2,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r10,Hard inclusion %,LF3 independent,2,48,83.33333333333334,83.33333333333334,0.0,archive
+08,r10,Accuracy %,LF3 live,2,48,79.16666666666666,87.5,8.333333333333343,replay
+08,r10,Hard unique %,LF3 live,2,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r10,Hard inclusion %,LF3 live,2,48,83.33333333333334,83.33333333333334,0.0,archive
+08,r10,Accuracy %,LF3 independent,3,48,72.91666666666666,64.58333333333334,-8.333333333333314,replay
+08,r10,Hard unique %,LF3 independent,3,48,6.25,6.25,0.0,archive
+08,r10,Hard inclusion %,LF3 independent,3,48,77.08333333333334,77.08333333333334,0.0,archive
+08,r10,Accuracy %,LF3 live,3,48,72.91666666666666,79.16666666666666,6.25,replay
+08,r10,Hard unique %,LF3 live,3,48,6.25,6.25,0.0,archive
+08,r10,Hard inclusion %,LF3 live,3,48,77.08333333333334,77.08333333333334,0.0,archive
+08,r10,Accuracy %,LF3 independent,4,48,87.5,85.41666666666666,-2.083333333333343,replay
+08,r10,Hard unique %,LF3 independent,4,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r10,Hard inclusion %,LF3 independent,4,48,85.41666666666666,85.41666666666666,0.0,archive
+08,r10,Accuracy %,LF3 live,4,48,87.5,87.5,0.0,replay
+08,r10,Hard unique %,LF3 live,4,48,4.16666666666666,6.25,2.08333333333334,archive
+08,r10,Hard inclusion %,LF3 live,4,48,85.41666666666666,85.41666666666666,0.0,archive
+08,r10,Accuracy %,LF3 independent,5,48,87.5,81.25,-6.25,replay
+08,r10,Hard unique %,LF3 independent,5,48,6.25,6.25,0.0,archive
+08,r10,Hard inclusion %,LF3 independent,5,48,93.75,93.75,0.0,archive
+08,r10,Accuracy %,LF3 live,5,48,87.5,89.58333333333334,2.083333333333343,replay
+08,r10,Hard unique %,LF3 live,5,48,6.25,8.333333333333332,2.083333333333332,archive
+08,r10,Hard inclusion %,LF3 live,5,48,93.75,93.75,0.0,archive
+08,r10,Accuracy %,LF3 independent,6,48,85.41666666666666,87.5,2.083333333333343,replay
+08,r10,Hard unique %,LF3 independent,6,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r10,Hard inclusion %,LF3 independent,6,48,87.5,87.5,0.0,archive
+08,r10,Accuracy %,LF3 live,6,48,85.41666666666666,89.58333333333334,4.166666666666686,replay
+08,r10,Hard unique %,LF3 live,6,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r10,Hard inclusion %,LF3 live,6,48,87.5,87.5,0.0,archive
+08,r10,Accuracy %,LF3 independent,7,48,83.33333333333334,83.33333333333334,0.0,replay
+08,r10,Hard unique %,LF3 independent,7,48,0.0,0.0,0.0,archive
+08,r10,Hard inclusion %,LF3 independent,7,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r10,Accuracy %,LF3 live,7,48,83.33333333333334,91.66666666666666,8.333333333333314,replay
+08,r10,Hard unique %,LF3 live,7,48,0.0,0.0,0.0,archive
+08,r10,Hard inclusion %,LF3 live,7,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r10,Accuracy %,LF3 independent,8,48,81.25,79.16666666666666,-2.083333333333343,replay
+08,r10,Hard unique %,LF3 independent,8,48,0.0,0.0,0.0,archive
+08,r10,Hard inclusion %,LF3 independent,8,48,87.5,87.5,0.0,archive
+08,r10,Accuracy %,LF3 live,8,48,81.25,89.58333333333334,8.333333333333343,replay
+08,r10,Hard unique %,LF3 live,8,48,0.0,0.0,0.0,archive
+08,r10,Hard inclusion %,LF3 live,8,48,87.5,87.5,0.0,archive
+08,r10,Accuracy %,LF3 independent,9,48,83.33333333333334,75.0,-8.333333333333343,replay
+08,r10,Hard unique %,LF3 independent,9,48,10.41666666666666,10.416666666666668,7.105427357601002e-15,archive
+08,r10,Hard inclusion %,LF3 independent,9,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r10,Accuracy %,LF3 live,9,48,83.33333333333334,95.83333333333334,12.5,replay
+08,r10,Hard unique %,LF3 live,9,48,10.41666666666666,12.5,2.0833333333333393,archive
+08,r10,Hard inclusion %,LF3 live,9,48,89.58333333333334,89.58333333333334,0.0,archive
+08,r15,Accuracy %,LF3 independent,0,48,87.5,85.41666666666666,-2.083333333333343,replay
+08,r15,Hard unique %,LF3 independent,0,48,0.0,0.0,0.0,archive
+08,r15,Hard inclusion %,LF3 independent,0,48,93.75,93.75,0.0,archive
+08,r15,Accuracy %,LF3 live,0,48,87.5,91.66666666666666,4.166666666666657,replay
+08,r15,Hard unique %,LF3 live,0,48,0.0,2.083333333333333,2.083333333333333,archive
+08,r15,Hard inclusion %,LF3 live,0,48,93.75,93.75,0.0,archive
+08,r15,Accuracy %,LF3 independent,1,48,77.08333333333334,75.0,-2.083333333333343,replay
+08,r15,Hard unique %,LF3 independent,1,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r15,Hard inclusion %,LF3 independent,1,48,93.75,93.75,0.0,archive
+08,r15,Accuracy %,LF3 live,1,48,77.08333333333334,85.41666666666666,8.333333333333314,replay
+08,r15,Hard unique %,LF3 live,1,48,2.08333333333333,4.166666666666666,2.083333333333336,archive
+08,r15,Hard inclusion %,LF3 live,1,48,93.75,93.75,0.0,archive
+08,r15,Accuracy %,LF3 independent,2,48,62.5,66.66666666666666,4.166666666666657,replay
+08,r15,Hard unique %,LF3 independent,2,48,0.0,0.0,0.0,archive
+08,r15,Hard inclusion %,LF3 independent,2,48,68.75,68.75,0.0,archive
+08,r15,Accuracy %,LF3 live,2,48,62.5,79.16666666666666,16.666666666666657,replay
+08,r15,Hard unique %,LF3 live,2,48,0.0,0.0,0.0,archive
+08,r15,Hard inclusion %,LF3 live,2,48,68.75,68.75,0.0,archive
+08,r15,Accuracy %,LF3 independent,3,48,75.0,72.91666666666666,-2.083333333333343,replay
+08,r15,Hard unique %,LF3 independent,3,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r15,Hard inclusion %,LF3 independent,3,48,81.25,81.25,0.0,archive
+08,r15,Accuracy %,LF3 live,3,48,75.0,77.08333333333334,2.083333333333343,replay
+08,r15,Hard unique %,LF3 live,3,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r15,Hard inclusion %,LF3 live,3,48,81.25,81.25,0.0,archive
+08,r15,Accuracy %,LF3 independent,4,48,85.41666666666666,75.0,-10.416666666666657,replay
+08,r15,Hard unique %,LF3 independent,4,48,6.25,6.25,0.0,archive
+08,r15,Hard inclusion %,LF3 independent,4,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r15,Accuracy %,LF3 live,4,48,85.41666666666666,87.5,2.083333333333343,replay
+08,r15,Hard unique %,LF3 live,4,48,6.25,6.25,0.0,archive
+08,r15,Hard inclusion %,LF3 live,4,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r15,Accuracy %,LF3 independent,5,48,68.75,66.66666666666666,-2.083333333333343,replay
+08,r15,Hard unique %,LF3 independent,5,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r15,Hard inclusion %,LF3 independent,5,48,81.25,81.25,0.0,archive
+08,r15,Accuracy %,LF3 live,5,48,68.75,81.25,12.5,replay
+08,r15,Hard unique %,LF3 live,5,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r15,Hard inclusion %,LF3 live,5,48,81.25,81.25,0.0,archive
+08,r15,Accuracy %,LF3 independent,6,48,79.16666666666666,79.16666666666666,0.0,replay
+08,r15,Hard unique %,LF3 independent,6,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r15,Hard inclusion %,LF3 independent,6,48,81.25,81.25,0.0,archive
+08,r15,Accuracy %,LF3 live,6,48,79.16666666666666,83.33333333333334,4.166666666666686,replay
+08,r15,Hard unique %,LF3 live,6,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r15,Hard inclusion %,LF3 live,6,48,81.25,81.25,0.0,archive
+08,r15,Accuracy %,LF3 independent,7,48,83.33333333333334,83.33333333333334,0.0,replay
+08,r15,Hard unique %,LF3 independent,7,48,0.0,0.0,0.0,archive
+08,r15,Hard inclusion %,LF3 independent,7,48,93.75,93.75,0.0,archive
+08,r15,Accuracy %,LF3 live,7,48,83.33333333333334,91.66666666666666,8.333333333333314,replay
+08,r15,Hard unique %,LF3 live,7,48,0.0,0.0,0.0,archive
+08,r15,Hard inclusion %,LF3 live,7,48,93.75,93.75,0.0,archive
+08,r15,Accuracy %,LF3 independent,8,48,72.91666666666666,66.66666666666666,-6.25,replay
+08,r15,Hard unique %,LF3 independent,8,48,10.41666666666666,10.416666666666668,7.105427357601002e-15,archive
+08,r15,Hard inclusion %,LF3 independent,8,48,85.41666666666666,85.41666666666666,0.0,archive
+08,r15,Accuracy %,LF3 live,8,48,72.91666666666666,77.08333333333334,4.166666666666686,replay
+08,r15,Hard unique %,LF3 live,8,48,10.41666666666666,10.416666666666668,7.105427357601002e-15,archive
+08,r15,Hard inclusion %,LF3 live,8,48,85.41666666666666,85.41666666666666,0.0,archive
+08,r15,Accuracy %,LF3 independent,9,48,79.16666666666666,68.75,-10.416666666666657,replay
+08,r15,Hard unique %,LF3 independent,9,48,8.33333333333333,8.333333333333332,1.7763568394002505e-15,archive
+08,r15,Hard inclusion %,LF3 independent,9,48,85.41666666666666,85.41666666666666,0.0,archive
+08,r15,Accuracy %,LF3 live,9,48,79.16666666666666,83.33333333333334,4.166666666666686,replay
+08,r15,Hard unique %,LF3 live,9,48,8.33333333333333,14.583333333333334,6.2500000000000036,archive
+08,r15,Hard inclusion %,LF3 live,9,48,85.41666666666666,85.41666666666666,0.0,archive
+08,r20,Accuracy %,LF3 independent,0,48,77.08333333333334,77.08333333333334,0.0,replay
+08,r20,Hard unique %,LF3 independent,0,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r20,Hard inclusion %,LF3 independent,0,48,87.5,87.5,0.0,archive
+08,r20,Accuracy %,LF3 live,0,48,77.08333333333334,81.25,4.166666666666657,replay
+08,r20,Hard unique %,LF3 live,0,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r20,Hard inclusion %,LF3 live,0,48,87.5,87.5,0.0,archive
+08,r20,Accuracy %,LF3 independent,1,48,72.91666666666666,72.91666666666666,0.0,replay
+08,r20,Hard unique %,LF3 independent,1,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r20,Hard inclusion %,LF3 independent,1,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r20,Accuracy %,LF3 live,1,48,72.91666666666666,79.16666666666666,6.25,replay
+08,r20,Hard unique %,LF3 live,1,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r20,Hard inclusion %,LF3 live,1,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r20,Accuracy %,LF3 independent,2,48,62.5,62.5,0.0,replay
+08,r20,Hard unique %,LF3 independent,2,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r20,Hard inclusion %,LF3 independent,2,48,81.25,81.25,0.0,archive
+08,r20,Accuracy %,LF3 live,2,48,62.5,77.08333333333334,14.583333333333343,replay
+08,r20,Hard unique %,LF3 live,2,48,2.08333333333333,4.166666666666666,2.083333333333336,archive
+08,r20,Hard inclusion %,LF3 live,2,48,81.25,81.25,0.0,archive
+08,r20,Accuracy %,LF3 independent,3,48,47.91666666666667,56.25,8.333333333333329,replay
+08,r20,Hard unique %,LF3 independent,3,48,0.0,0.0,0.0,archive
+08,r20,Hard inclusion %,LF3 independent,3,48,79.16666666666666,79.16666666666666,0.0,archive
+08,r20,Accuracy %,LF3 live,3,48,47.91666666666667,66.66666666666666,18.749999999999986,replay
+08,r20,Hard unique %,LF3 live,3,48,0.0,0.0,0.0,archive
+08,r20,Hard inclusion %,LF3 live,3,48,79.16666666666666,79.16666666666666,0.0,archive
+08,r20,Accuracy %,LF3 independent,4,48,75.0,68.75,-6.25,replay
+08,r20,Hard unique %,LF3 independent,4,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r20,Hard inclusion %,LF3 independent,4,48,85.41666666666666,85.41666666666666,0.0,archive
+08,r20,Accuracy %,LF3 live,4,48,75.0,81.25,6.25,replay
+08,r20,Hard unique %,LF3 live,4,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r20,Hard inclusion %,LF3 live,4,48,85.41666666666666,85.41666666666666,0.0,archive
+08,r20,Accuracy %,LF3 independent,5,48,66.66666666666666,60.416666666666664,-6.249999999999993,replay
+08,r20,Hard unique %,LF3 independent,5,48,6.25,6.25,0.0,archive
+08,r20,Hard inclusion %,LF3 independent,5,48,75.0,75.0,0.0,archive
+08,r20,Accuracy %,LF3 live,5,48,66.66666666666666,79.16666666666666,12.5,replay
+08,r20,Hard unique %,LF3 live,5,48,6.25,6.25,0.0,archive
+08,r20,Hard inclusion %,LF3 live,5,48,75.0,75.0,0.0,archive
+08,r20,Accuracy %,LF3 independent,6,48,64.58333333333334,68.75,4.166666666666657,replay
+08,r20,Hard unique %,LF3 independent,6,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r20,Hard inclusion %,LF3 independent,6,48,72.91666666666666,72.91666666666666,0.0,archive
+08,r20,Accuracy %,LF3 live,6,48,64.58333333333334,72.91666666666666,8.333333333333314,replay
+08,r20,Hard unique %,LF3 live,6,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r20,Hard inclusion %,LF3 live,6,48,72.91666666666666,72.91666666666666,0.0,archive
+08,r20,Accuracy %,LF3 independent,7,48,79.16666666666666,79.16666666666666,0.0,replay
+08,r20,Hard unique %,LF3 independent,7,48,0.0,0.0,0.0,archive
+08,r20,Hard inclusion %,LF3 independent,7,48,95.83333333333334,95.83333333333334,0.0,archive
+08,r20,Accuracy %,LF3 live,7,48,79.16666666666666,77.08333333333334,-2.0833333333333144,replay
+08,r20,Hard unique %,LF3 live,7,48,0.0,2.083333333333333,2.083333333333333,archive
+08,r20,Hard inclusion %,LF3 live,7,48,95.83333333333334,95.83333333333334,0.0,archive
+08,r20,Accuracy %,LF3 independent,8,48,75.0,66.66666666666666,-8.333333333333343,replay
+08,r20,Hard unique %,LF3 independent,8,48,6.25,6.25,0.0,archive
+08,r20,Hard inclusion %,LF3 independent,8,48,87.5,87.5,0.0,archive
+08,r20,Accuracy %,LF3 live,8,48,75.0,79.16666666666666,4.166666666666657,replay
+08,r20,Hard unique %,LF3 live,8,48,6.25,8.333333333333332,2.083333333333332,archive
+08,r20,Hard inclusion %,LF3 live,8,48,87.5,87.5,0.0,archive
+08,r20,Accuracy %,LF3 independent,9,48,62.5,62.5,0.0,replay
+08,r20,Hard unique %,LF3 independent,9,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r20,Hard inclusion %,LF3 independent,9,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r20,Accuracy %,LF3 live,9,48,62.5,81.25,18.75,replay
+08,r20,Hard unique %,LF3 live,9,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r20,Hard inclusion %,LF3 live,9,48,91.66666666666666,91.66666666666666,0.0,archive
+08,r30,Accuracy %,LF3 independent,0,48,66.66666666666666,66.66666666666666,0.0,replay
+08,r30,Hard unique %,LF3 independent,0,48,6.25,6.25,0.0,archive
+08,r30,Hard inclusion %,LF3 independent,0,48,81.25,81.25,0.0,archive
+08,r30,Accuracy %,LF3 live,0,48,66.66666666666666,72.91666666666666,6.25,replay
+08,r30,Hard unique %,LF3 live,0,48,6.25,6.25,0.0,archive
+08,r30,Hard inclusion %,LF3 live,0,48,81.25,81.25,0.0,archive
+08,r30,Accuracy %,LF3 independent,1,48,50.0,50.0,0.0,replay
+08,r30,Hard unique %,LF3 independent,1,48,0.0,0.0,0.0,archive
+08,r30,Hard inclusion %,LF3 independent,1,48,79.16666666666666,79.16666666666666,0.0,archive
+08,r30,Accuracy %,LF3 live,1,48,50.0,58.333333333333336,8.333333333333336,replay
+08,r30,Hard unique %,LF3 live,1,48,0.0,0.0,0.0,archive
+08,r30,Hard inclusion %,LF3 live,1,48,79.16666666666666,79.16666666666666,0.0,archive
+08,r30,Accuracy %,LF3 independent,2,48,45.83333333333333,39.58333333333333,-6.25,replay
+08,r30,Hard unique %,LF3 independent,2,48,0.0,0.0,0.0,archive
+08,r30,Hard inclusion %,LF3 independent,2,48,75.0,75.0,0.0,archive
+08,r30,Accuracy %,LF3 live,2,48,45.83333333333333,62.5,16.66666666666667,replay
+08,r30,Hard unique %,LF3 live,2,48,0.0,0.0,0.0,archive
+08,r30,Hard inclusion %,LF3 live,2,48,75.0,75.0,0.0,archive
+08,r30,Accuracy %,LF3 independent,3,48,43.75,45.83333333333333,2.0833333333333286,replay
+08,r30,Hard unique %,LF3 independent,3,48,0.0,0.0,0.0,archive
+08,r30,Hard inclusion %,LF3 independent,3,48,64.58333333333334,64.58333333333334,0.0,archive
+08,r30,Accuracy %,LF3 live,3,48,43.75,52.083333333333336,8.333333333333336,replay
+08,r30,Hard unique %,LF3 live,3,48,0.0,0.0,0.0,archive
+08,r30,Hard inclusion %,LF3 live,3,48,64.58333333333334,62.5,-2.083333333333343,archive
+08,r30,Accuracy %,LF3 independent,4,48,58.333333333333336,50.0,-8.333333333333336,replay
+08,r30,Hard unique %,LF3 independent,4,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r30,Hard inclusion %,LF3 independent,4,48,79.16666666666666,79.16666666666666,0.0,archive
+08,r30,Accuracy %,LF3 live,4,48,58.333333333333336,66.66666666666666,8.333333333333321,replay
+08,r30,Hard unique %,LF3 live,4,48,2.08333333333333,4.166666666666666,2.083333333333336,archive
+08,r30,Hard inclusion %,LF3 live,4,48,79.16666666666666,79.16666666666666,0.0,archive
+08,r30,Accuracy %,LF3 independent,5,48,50.0,52.083333333333336,2.0833333333333357,replay
+08,r30,Hard unique %,LF3 independent,5,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r30,Hard inclusion %,LF3 independent,5,48,75.0,75.0,0.0,archive
+08,r30,Accuracy %,LF3 live,5,48,50.0,64.58333333333334,14.583333333333343,replay
+08,r30,Hard unique %,LF3 live,5,48,4.16666666666666,4.166666666666666,6.217248937900877e-15,archive
+08,r30,Hard inclusion %,LF3 live,5,48,75.0,75.0,0.0,archive
+08,r30,Accuracy %,LF3 independent,6,48,66.66666666666666,70.83333333333334,4.166666666666686,replay
+08,r30,Hard unique %,LF3 independent,6,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r30,Hard inclusion %,LF3 independent,6,48,87.5,87.5,0.0,archive
+08,r30,Accuracy %,LF3 live,6,48,66.66666666666666,70.83333333333334,4.166666666666686,replay
+08,r30,Hard unique %,LF3 live,6,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r30,Hard inclusion %,LF3 live,6,48,87.5,87.5,0.0,archive
+08,r30,Accuracy %,LF3 independent,7,48,64.58333333333334,66.66666666666666,2.0833333333333144,replay
+08,r30,Hard unique %,LF3 independent,7,48,0.0,0.0,0.0,archive
+08,r30,Hard inclusion %,LF3 independent,7,48,79.16666666666666,79.16666666666666,0.0,archive
+08,r30,Accuracy %,LF3 live,7,48,64.58333333333334,77.08333333333334,12.5,replay
+08,r30,Hard unique %,LF3 live,7,48,0.0,0.0,0.0,archive
+08,r30,Hard inclusion %,LF3 live,7,48,79.16666666666666,79.16666666666666,0.0,archive
+08,r30,Accuracy %,LF3 independent,8,48,47.91666666666667,58.333333333333336,10.416666666666664,replay
+08,r30,Hard unique %,LF3 independent,8,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r30,Hard inclusion %,LF3 independent,8,48,83.33333333333334,83.33333333333334,0.0,archive
+08,r30,Accuracy %,LF3 live,8,48,47.91666666666667,54.166666666666664,6.249999999999993,replay
+08,r30,Hard unique %,LF3 live,8,48,2.08333333333333,2.083333333333333,3.1086244689504383e-15,archive
+08,r30,Hard inclusion %,LF3 live,8,48,83.33333333333334,83.33333333333334,0.0,archive
+08,r30,Accuracy %,LF3 independent,9,48,47.91666666666667,52.083333333333336,4.166666666666664,replay
+08,r30,Hard unique %,LF3 independent,9,48,0.0,0.0,0.0,archive
+08,r30,Hard inclusion %,LF3 independent,9,48,64.58333333333334,64.58333333333334,0.0,archive
+08,r30,Accuracy %,LF3 live,9,48,47.91666666666667,62.5,14.583333333333329,replay
+08,r30,Hard unique %,LF3 live,9,48,0.0,0.0,0.0,archive
+08,r30,Hard inclusion %,LF3 live,9,48,64.58333333333334,64.58333333333334,0.0,archive
+09,k5,Hard unique %,LF3 independent,0,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 live,0,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 independent,1,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 live,1,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 independent,2,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 live,2,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 independent,3,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 live,3,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 independent,4,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 live,4,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 independent,5,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 live,5,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 independent,6,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 live,6,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 independent,7,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 live,7,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 independent,8,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 live,8,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 independent,9,48,100.0,100.0,0.0,archive
+09,k5,Hard unique %,LF3 live,9,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 independent,0,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 live,0,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 independent,1,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 live,1,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 independent,2,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 live,2,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 independent,3,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 live,3,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 independent,4,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 live,4,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 independent,5,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 live,5,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 independent,6,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 live,6,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 independent,7,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 live,7,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 independent,8,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 live,8,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 independent,9,48,100.0,100.0,0.0,archive
+09,k8,Hard unique %,LF3 live,9,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 independent,0,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 live,0,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 independent,1,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 live,1,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 independent,2,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 live,2,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 independent,3,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 live,3,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 independent,4,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 live,4,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 independent,5,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 live,5,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 independent,6,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 live,6,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 independent,7,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 live,7,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 independent,8,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 live,8,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 independent,9,48,100.0,100.0,0.0,archive
+09,k16,Hard unique %,LF3 live,9,48,100.0,100.0,0.0,archive
+09,k32,Hard unique %,LF3 independent,0,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 live,0,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 independent,1,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 live,1,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 independent,2,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 live,2,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 independent,3,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 live,3,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 independent,4,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 live,4,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 independent,5,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 live,5,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 independent,6,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 live,6,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 independent,7,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 live,7,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 independent,8,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 live,8,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 independent,9,48,0.0,0.0,0.0,archive
+09,k32,Hard unique %,LF3 live,9,48,0.0,0.0,0.0,archive
+10,Aggiornamento esplicito,Accuracy %,Compatibility,,12,100.0,100.0,0.0,archive
+10,DOVE VIVE {}?,Accuracy %,Compatibility,,12,100.0,100.0,0.0,archive
+10,Dove abita {}?,Accuracy %,Compatibility,,12,0.0,0.0,0.0,archive
+10,Dove vive lei?,Accuracy %,Compatibility,,12,0.0,0.0,0.0,archive
+10,Dove vive {}?,Accuracy %,Compatibility,,12,100.0,100.0,0.0,archive
+10,In quale città vive {}?,Accuracy %,Compatibility,,12,0.0,0.0,0.0,archive
+10,Trasferimento,Accuracy %,Compatibility,,12,0.0,0.0,0.0,archive
+10,{} dove vive?,Accuracy %,Compatibility,,12,0.0,0.0,0.0,archive
+10,Coreference,Accuracy %,Compatibility,,8,0.0,0.0,0.0,archive
+10,Correction,Accuracy %,Compatibility,,8,0.0,0.0,0.0,archive
+10,Exact arithmetic,Accuracy %,Compatibility,,8,100.0,100.0,0.0,archive
+10,Instruction following,Accuracy %,Compatibility,,8,0.0,0.0,0.0,archive
+10,Missing evidence,Accuracy %,Compatibility,,8,50.0,50.0,0.0,archive
+10,Paraphrase,Accuracy %,Compatibility,,8,0.0,0.0,0.0,archive
+10,Template,Accuracy %,Compatibility,,8,100.0,100.0,0.0,archive
+10,English total,Accuracy %,Compatibility,,56,35.714285714285715,35.714285714285715,0.0,archive
+10,Dialogue only,Accuracy %,Compatibility,,40,30.0,30.0,0.0,archive
+11,First all,Accuracy %,Compatibility,,1864,7.671673819742489,7.671673819742489,0.0,archive
+11,First available,Accuracy %,Compatibility,,181,79.00552486187846,79.00552486187846,0.0,archive
+11,First absent,Accuracy %,Compatibility,,1683,0.0,0.0,0.0,archive
+11,First all,chrF,Compatibility,,1864,39.24141811718309,39.24141811718309,0.0,archive
+11,Chat all,Accuracy %,Compatibility,,1864,0.0,0.0,0.0,archive
+11,Chat available,Accuracy %,Compatibility,,181,0.0,0.0,0.0,archive
+11,Chat absent,Accuracy %,Compatibility,,1683,0.0,0.0,0.0,archive
+11,Chat all,chrF,Compatibility,,1864,0.04450988070237607,0.04450988070237607,0.0,archive
+12,addition,Unchanged pairs %,Compatibility,,25,48.0,48.0,0.0,archive
+12,negation,Unchanged pairs %,Compatibility,,25,52.0,52.0,0.0,archive
+12,quantity,Unchanged pairs %,Compatibility,,25,32.0,32.0,0.0,archive
+12,roles,Unchanged pairs %,Compatibility,,25,4.0,4.0,0.0,archive
+04,original,Accuracy %,LF3,,256,34.375,28.515625,-5.859375,archive
+04,changed,Accuracy %,LF3,,256,34.765625,24.21875,-10.546875,archive
+05,seen,Accuracy %,LF3,,240,55.833333333333336,53.75,-2.0833333333333357,archive
+05,held_out,Accuracy %,LF3,,240,52.916666666666664,49.166666666666664,-3.75,archive
+13,100,Accuracy %,LF3,,64,93.75,89.0625,-4.6875,archive
+13,1000,Accuracy %,LF3,,64,93.75,90.625,-3.125,archive
+13,10000,Accuracy %,LF3,,64,93.75,81.25,-12.5,archive
+02M-5000,left1,Accuracy %,LF3,,500,87.4,80.2,-7.200000000000003,matched replay
+02M-5000,right1,Accuracy %,LF3,,500,90.4,80.4,-10.0,matched replay
+02M-5000,left3,Accuracy %,LF3,,500,28.999999999999996,26.0,-2.9999999999999964,matched replay
+02M-5000,right3,Accuracy %,LF3,,500,43.6,34.4,-9.200000000000003,matched replay
+02M-5000,left5,Accuracy %,LF3,,500,11.600000000000001,22.400000000000002,10.8,matched replay
+02M-5000,right5,Accuracy %,LF3,,500,15.6,24.8,9.200000000000001,matched replay
+02M-5000,up3,Accuracy %,LF3,,500,36.199999999999996,21.0,-15.199999999999996,matched replay
+02M-5000,down3,Accuracy %,LF3,,500,44.2,25.2,-19.000000000000004,matched replay
+02M-5000,Original,Accuracy %,LF3,,500,93.4,89.4,-4.0,matched replay
+02M-5000,Original,Macro F1 %,LF3,,500,93.36472241210879,89.33457776193366,-4.0301446501751315,matched replay
+02M-5000,H ±1,Accuracy %,LF3,,1000,88.9,80.30000000000001,-8.599999999999994,matched replay
+02M-5000,H ±3,Accuracy %,LF3,,1000,36.3,30.2,-6.099999999999998,matched replay
+02M-5000,H ±5,Accuracy %,LF3,,1000,13.600000000000001,23.599999999999998,9.999999999999996,matched replay
+02M-5000,V ±3,Accuracy %,LF3,,1000,40.2,23.1,-17.1,matched replay
+04,"10 objects, 5 red",Accuracy %,LF3,0,256,25.0,24.609375,-0.390625,archive
+04,"10 objects, 5 red",Unchanged pairs %,LF3,0,128,62.5,78.125,-15.625,archive
+04,"10 objects, 5 red",Accuracy %,LF3,1,256,26.171875,23.828125,-2.34375,archive
+04,"10 objects, 5 red",Unchanged pairs %,LF3,1,128,70.3125,78.125,-7.8125,archive
+04,"10 objects, 5 red",Accuracy %,LF3,2,256,31.640625,21.875,-9.765625,archive
+04,"10 objects, 5 red",Unchanged pairs %,LF3,2,128,64.84375,83.59375,-18.75,archive
+04,"20 objects, 5 red",Accuracy %,LF3,0,256,30.078125,25.0,-5.078125,archive
+04,"20 objects, 5 red",Unchanged pairs %,LF3,0,128,75.78125,87.5,-11.71875,archive

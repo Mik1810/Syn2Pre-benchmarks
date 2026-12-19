@@ -1,0 +1,6 @@
+:new
+:sequence iid 1 s
+:learn
+:read lecture/data/iid_train.txt
+:freeze
+:test lecture/data/iid_validation.txt

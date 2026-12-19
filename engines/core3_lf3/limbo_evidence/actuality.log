@@ -1,0 +1,10 @@
+{'seed': 0, 'cases': 298, 'live_accuracy': 0.9429530201342282, 'independent_accuracy': 0.41946308724832215, 'temporal_coverage': 1.0, 'live_logloss': np.float64(0.23694473812996913), 'independent_logloss': np.float64(0.8355331170102189), 'temporal_objects': 8}
+{'seed': 1, 'cases': 298, 'live_accuracy': 0.9295302013422819, 'independent_accuracy': 0.5369127516778524, 'temporal_coverage': 1.0, 'live_logloss': np.float64(0.2619476046165407), 'independent_logloss': np.float64(0.6923561453634686), 'temporal_objects': 8}
+{'seed': 2, 'cases': 298, 'live_accuracy': 0.912751677852349, 'independent_accuracy': 0.47651006711409394, 'temporal_coverage': 1.0, 'live_logloss': np.float64(0.30286217695964934), 'independent_logloss': np.float64(0.6988719463998495), 'temporal_objects': 8}
+{
+  "live_accuracy": 0.9284116331096198,
+  "independent_accuracy": 0.4776286353467561,
+  "temporal_coverage": 1.0,
+  "live_logloss": 0.2672515065687197,
+  "independent_logloss": 0.7422537362578456
+}

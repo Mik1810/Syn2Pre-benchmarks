@@ -1,0 +1,1010 @@
+[
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Avelin has made Torvessa their home.",
+    "kind": "assert",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Merodan has made Lunefar their home.",
+    "kind": "assert",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "In which place has Avelin settled?",
+    "kind": "forward",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Avelin"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "In which place has Merodan settled?",
+    "kind": "forward",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Merodan"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Which person has made Torvessa their home?",
+    "kind": "reverse",
+    "predicate": "lives_in",
+    "spans": {
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Which person has made Lunefar their home?",
+    "kind": "reverse",
+    "predicate": "lives_in",
+    "spans": {
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Has Avelin made Torvessa their home?",
+    "kind": "polar",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Has Merodan made Lunefar their home?",
+    "kind": "polar",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Avelin is currently pursuing studies in Torvessa.",
+    "kind": "assert",
+    "predicate": "studies",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Merodan is currently pursuing studies in Lunefar.",
+    "kind": "assert",
+    "predicate": "studies",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Which subject is Avelin currently pursuing?",
+    "kind": "forward",
+    "predicate": "studies",
+    "spans": {
+      "s": "Avelin"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Which subject is Merodan currently pursuing?",
+    "kind": "forward",
+    "predicate": "studies",
+    "spans": {
+      "s": "Merodan"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Which person is pursuing studies in Torvessa?",
+    "kind": "reverse",
+    "predicate": "studies",
+    "spans": {
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Which person is pursuing studies in Lunefar?",
+    "kind": "reverse",
+    "predicate": "studies",
+    "spans": {
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Is Avelin currently pursuing studies in Torvessa?",
+    "kind": "polar",
+    "predicate": "studies",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Is Merodan currently pursuing studies in Lunefar?",
+    "kind": "polar",
+    "predicate": "studies",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Torvessa belongs to Avelin.",
+    "kind": "assert",
+    "predicate": "owns",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Lunefar belongs to Merodan.",
+    "kind": "assert",
+    "predicate": "owns",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "What possession belongs to Avelin?",
+    "kind": "forward",
+    "predicate": "owns",
+    "spans": {
+      "s": "Avelin"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "What possession belongs to Merodan?",
+    "kind": "forward",
+    "predicate": "owns",
+    "spans": {
+      "s": "Merodan"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "To whom does Torvessa belong?",
+    "kind": "reverse",
+    "predicate": "owns",
+    "spans": {
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "To whom does Lunefar belong?",
+    "kind": "reverse",
+    "predicate": "owns",
+    "spans": {
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Does Torvessa belong to Avelin?",
+    "kind": "polar",
+    "predicate": "owns",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Does Lunefar belong to Merodan?",
+    "kind": "polar",
+    "predicate": "owns",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Avelin falls under the category of Torvessa.",
+    "kind": "assert",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Merodan falls under the category of Lunefar.",
+    "kind": "assert",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Under which category does Avelin fall?",
+    "kind": "forward",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Avelin"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Under which category does Merodan fall?",
+    "kind": "forward",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Merodan"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Which things fall under the category of Torvessa?",
+    "kind": "reverse",
+    "predicate": "is_a",
+    "spans": {
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Which things fall under the category of Lunefar?",
+    "kind": "reverse",
+    "predicate": "is_a",
+    "spans": {
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Does Avelin fall under the category of Torvessa?",
+    "kind": "polar",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "en",
+    "text": "Does Merodan fall under the category of Lunefar?",
+    "kind": "polar",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Avelin ha stabilito la propria residenza a Torvessa.",
+    "kind": "assert",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Merodan ha stabilito la propria residenza a Lunefar.",
+    "kind": "assert",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "In quale luogo ha stabilito la residenza Avelin?",
+    "kind": "forward",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Avelin"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "In quale luogo ha stabilito la residenza Merodan?",
+    "kind": "forward",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Merodan"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Chi ha stabilito la propria residenza a Torvessa?",
+    "kind": "reverse",
+    "predicate": "lives_in",
+    "spans": {
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Chi ha stabilito la propria residenza a Lunefar?",
+    "kind": "reverse",
+    "predicate": "lives_in",
+    "spans": {
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Avelin ha stabilito la propria residenza a Torvessa?",
+    "kind": "polar",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Merodan ha stabilito la propria residenza a Lunefar?",
+    "kind": "polar",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Avelin si dedica allo studio di Torvessa.",
+    "kind": "assert",
+    "predicate": "studies",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Merodan si dedica allo studio di Lunefar.",
+    "kind": "assert",
+    "predicate": "studies",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Di quale materia si occupa nello studio Avelin?",
+    "kind": "forward",
+    "predicate": "studies",
+    "spans": {
+      "s": "Avelin"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Di quale materia si occupa nello studio Merodan?",
+    "kind": "forward",
+    "predicate": "studies",
+    "spans": {
+      "s": "Merodan"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Chi si dedica allo studio di Torvessa?",
+    "kind": "reverse",
+    "predicate": "studies",
+    "spans": {
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Chi si dedica allo studio di Lunefar?",
+    "kind": "reverse",
+    "predicate": "studies",
+    "spans": {
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Avelin si dedica allo studio di Torvessa?",
+    "kind": "polar",
+    "predicate": "studies",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Merodan si dedica allo studio di Lunefar?",
+    "kind": "polar",
+    "predicate": "studies",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Torvessa è di proprietà di Avelin.",
+    "kind": "assert",
+    "predicate": "owns",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Lunefar è di proprietà di Merodan.",
+    "kind": "assert",
+    "predicate": "owns",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Quale bene è di proprietà di Avelin?",
+    "kind": "forward",
+    "predicate": "owns",
+    "spans": {
+      "s": "Avelin"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Quale bene è di proprietà di Merodan?",
+    "kind": "forward",
+    "predicate": "owns",
+    "spans": {
+      "s": "Merodan"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "A chi appartiene Torvessa?",
+    "kind": "reverse",
+    "predicate": "owns",
+    "spans": {
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "A chi appartiene Lunefar?",
+    "kind": "reverse",
+    "predicate": "owns",
+    "spans": {
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Torvessa è di proprietà di Avelin?",
+    "kind": "polar",
+    "predicate": "owns",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Lunefar è di proprietà di Merodan?",
+    "kind": "polar",
+    "predicate": "owns",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Avelin rientra nella categoria di Torvessa.",
+    "kind": "assert",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Merodan rientra nella categoria di Lunefar.",
+    "kind": "assert",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "In quale categoria rientra Avelin?",
+    "kind": "forward",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Avelin"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "In quale categoria rientra Merodan?",
+    "kind": "forward",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Merodan"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Quali elementi rientrano nella categoria di Torvessa?",
+    "kind": "reverse",
+    "predicate": "is_a",
+    "spans": {
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Quali elementi rientrano nella categoria di Lunefar?",
+    "kind": "reverse",
+    "predicate": "is_a",
+    "spans": {
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Avelin rientra nella categoria di Torvessa?",
+    "kind": "polar",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "it",
+    "text": "Merodan rientra nella categoria di Lunefar?",
+    "kind": "polar",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "Avelin ha fijado su residencia en Torvessa.",
+    "kind": "assert",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "Merodan ha fijado su residencia en Lunefar.",
+    "kind": "assert",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿En qué lugar ha fijado su residencia Avelin?",
+    "kind": "forward",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Avelin"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿En qué lugar ha fijado su residencia Merodan?",
+    "kind": "forward",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Merodan"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Quién ha fijado su residencia en Torvessa?",
+    "kind": "reverse",
+    "predicate": "lives_in",
+    "spans": {
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Quién ha fijado su residencia en Lunefar?",
+    "kind": "reverse",
+    "predicate": "lives_in",
+    "spans": {
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Avelin ha fijado su residencia en Torvessa?",
+    "kind": "polar",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Merodan ha fijado su residencia en Lunefar?",
+    "kind": "polar",
+    "predicate": "lives_in",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "Avelin se dedica al estudio de Torvessa.",
+    "kind": "assert",
+    "predicate": "studies",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "Merodan se dedica al estudio de Lunefar.",
+    "kind": "assert",
+    "predicate": "studies",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿A qué materia dedica sus estudios Avelin?",
+    "kind": "forward",
+    "predicate": "studies",
+    "spans": {
+      "s": "Avelin"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿A qué materia dedica sus estudios Merodan?",
+    "kind": "forward",
+    "predicate": "studies",
+    "spans": {
+      "s": "Merodan"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Quién se dedica al estudio de Torvessa?",
+    "kind": "reverse",
+    "predicate": "studies",
+    "spans": {
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Quién se dedica al estudio de Lunefar?",
+    "kind": "reverse",
+    "predicate": "studies",
+    "spans": {
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Avelin se dedica al estudio de Torvessa?",
+    "kind": "polar",
+    "predicate": "studies",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Merodan se dedica al estudio de Lunefar?",
+    "kind": "polar",
+    "predicate": "studies",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "Torvessa es propiedad de Avelin.",
+    "kind": "assert",
+    "predicate": "owns",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "Lunefar es propiedad de Merodan.",
+    "kind": "assert",
+    "predicate": "owns",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Qué bien es propiedad de Avelin?",
+    "kind": "forward",
+    "predicate": "owns",
+    "spans": {
+      "s": "Avelin"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Qué bien es propiedad de Merodan?",
+    "kind": "forward",
+    "predicate": "owns",
+    "spans": {
+      "s": "Merodan"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿A quién pertenece Torvessa?",
+    "kind": "reverse",
+    "predicate": "owns",
+    "spans": {
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿A quién pertenece Lunefar?",
+    "kind": "reverse",
+    "predicate": "owns",
+    "spans": {
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Torvessa es propiedad de Avelin?",
+    "kind": "polar",
+    "predicate": "owns",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Lunefar es propiedad de Merodan?",
+    "kind": "polar",
+    "predicate": "owns",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "Avelin pertenece a la categoría de Torvessa.",
+    "kind": "assert",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "Merodan pertenece a la categoría de Lunefar.",
+    "kind": "assert",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿A qué categoría pertenece Avelin?",
+    "kind": "forward",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Avelin"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿A qué categoría pertenece Merodan?",
+    "kind": "forward",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Merodan"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Qué elementos pertenecen a la categoría de Torvessa?",
+    "kind": "reverse",
+    "predicate": "is_a",
+    "spans": {
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Qué elementos pertenecen a la categoría de Lunefar?",
+    "kind": "reverse",
+    "predicate": "is_a",
+    "spans": {
+      "o": "Lunefar"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Avelin pertenece a la categoría de Torvessa?",
+    "kind": "polar",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Avelin",
+      "o": "Torvessa"
+    }
+  },
+  {
+    "phase": "teacher",
+    "language": "es",
+    "text": "¿Merodan pertenece a la categoría de Lunefar?",
+    "kind": "polar",
+    "predicate": "is_a",
+    "spans": {
+      "s": "Merodan",
+      "o": "Lunefar"
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "01_logic.json": 6,
+  "02_binding.json": 13,
+  "pattern_ground_tests": 576,
+  "rejected_matches": 456,
+  "03_resolution.json": 20,
+  "resolution_semantic_cases": 486,
+  "checkpoint_roundtrip": "passed",
+  "audit": {
+    "execute": 1088,
+    "compose": 3,
+    "quotient": 3,
+    "reverse": 1
+  }
+}

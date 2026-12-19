@@ -1,0 +1,215 @@
+{
+  "round": 5,
+  "status": "candidate",
+  "levels": {
+    "1": [
+      "L",
+      "R",
+      "P"
+    ],
+    "2": [],
+    "3": [
+      [
+        "difference",
+        "L",
+        "L"
+      ],
+      [
+        "union",
+        "L",
+        "R"
+      ],
+      [
+        "intersection",
+        "L",
+        "R"
+      ],
+      [
+        "difference",
+        "L",
+        "R"
+      ],
+      [
+        "union",
+        "L",
+        "P"
+      ],
+      [
+        "intersection",
+        "L",
+        "P"
+      ],
+      [
+        "difference",
+        "L",
+        "P"
+      ],
+      [
+        "difference",
+        "R",
+        "L"
+      ],
+      [
+        "union",
+        "R",
+        "P"
+      ],
+      [
+        "intersection",
+        "R",
+        "P"
+      ],
+      [
+        "difference",
+        "R",
+        "P"
+      ]
+    ],
+    "4": [],
+    "5": [
+      [
+        "intersection",
+        "L",
+        [
+          "union",
+          "R",
+          "P"
+        ]
+      ],
+      [
+        "difference",
+        "L",
+        [
+          "union",
+          "R",
+          "P"
+        ]
+      ],
+      [
+        "union",
+        "L",
+        [
+          "difference",
+          "R",
+          "P"
+        ]
+      ],
+      [
+        "intersection",
+        "R",
+        [
+          "union",
+          "L",
+          "P"
+        ]
+      ],
+      [
+        "difference",
+        "R",
+        [
+          "union",
+          "L",
+          "P"
+        ]
+      ],
+      [
+        "union",
+        "R",
+        [
+          "difference",
+          "L",
+          "P"
+        ]
+      ],
+      [
+        "union",
+        "P",
+        [
+          "intersection",
+          "L",
+          "R"
+        ]
+      ],
+      [
+        "union",
+        "P",
+        [
+          "difference",
+          "L",
+          "R"
+        ]
+      ],
+      [
+        "union",
+        "P",
+        [
+          "difference",
+          "R",
+          "L"
+        ]
+      ],
+      [
+        "difference",
+        [
+          "union",
+          "L",
+          "R"
+        ],
+        "P"
+      ]
+    ]
+  },
+  "history": [
+    {
+      "size": 1,
+      "generated": 3,
+      "unique": 3,
+      "best": "P",
+      "residual": 49
+    },
+    {
+      "size": 2,
+      "generated": 0,
+      "unique": 0,
+      "best": null,
+      "residual": null
+    },
+    {
+      "size": 3,
+      "generated": 27,
+      "unique": 11,
+      "best": "union(L,R)",
+      "residual": 49
+    },
+    {
+      "size": 4,
+      "generated": 0,
+      "unique": 0,
+      "best": null,
+      "residual": null
+    },
+    {
+      "size": 5,
+      "generated": 198,
+      "unique": 10,
+      "best": "difference(union(L,R),P)",
+      "residual": 0
+    }
+  ],
+  "recipe": [
+    "difference",
+    [
+      "union",
+      "L",
+      "R"
+    ],
+    "P"
+  ],
+  "active": false,
+  "validation": {
+    "atoms": 5,
+    "cases": 6561,
+    "semantic_failures": 0,
+    "syntactic_failures": 0
+  }
+}

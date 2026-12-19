@@ -1,0 +1,7 @@
+:new
+:educate classifier
+:read school/experiments/data/iris_train.csv header=true
+:freeze
+:test school/experiments/data/iris_validation.csv header=true
+:test school/experiments/data/iris_test.csv header=true
+5.1 NaN 1.4 0.2 ?

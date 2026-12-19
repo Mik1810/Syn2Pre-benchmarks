@@ -1,0 +1,3 @@
+test,condition,metric,route,School04,current,1-NN,CNN
+04,original,Accuracy %,LF3,34.375,28.515625,38.28125,98.95833333333334
+04,changed,Accuracy %,LF3,34.765625,24.21875,31.25,47.91666666666667

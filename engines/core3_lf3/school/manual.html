@@ -1,0 +1,2318 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Graduate laboratory edition" />
+  <meta name="dcterms.date" content="2026-12-04" />
+  <title>Syn²Pre — Technical reference manual</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+</style>
+  <style type="text/css">:root {color-scheme:light;--ink:#172e42;--accent:#146b72;--paper:#fbfcfd;--rule:#d8e2e8} body {font:16px/1.65 system-ui,sans-serif;max-width:980px;margin:0 auto;padding:32px 28px 80px;color:var(--ink);background:var(--paper)} header{border-bottom:3px solid var(--accent);padding-bottom:18px} h1.title{font-size:2.55rem;letter-spacing:-.04em;margin:12px 0} .subtitle{font-size:1.35rem;color:var(--accent);font-weight:500} h1{font-size:1.85rem;margin-top:2.5rem;line-height:1.2;color:var(--ink)} h2{font-size:1.3rem;color:var(--accent);margin-top:2rem} a{color:var(--accent)} nav{background:#edf4f6;padding:20px;border:1px solid var(--rule);margin:24px 0} code{font-family:ui-monospace,Consolas,monospace;font-size:.88em;background:#edf2f5;border-radius:3px;padding:.1em .2em;overflow-wrap:anywhere} pre{background:#152c40;color:#ecf5f7;padding:15px 19px;border-radius:7px;overflow:auto} pre code{background:transparent;color:inherit;padding:0;white-space:pre;overflow-wrap:normal} table{width:100%;border-collapse:collapse;font-size:.92em;margin:18px 0} th{background:#e8f0f3;text-align:left} td,th{padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top} math[display=block]{margin:1rem auto} @media(max-width:700px){body{padding:16px} table{font-size:.82rem}}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<p>Pasquale Caianiello · DISIM · University of L’Aquila · AI-assisted · School 04 / CoreISA 0.1 / 4 December 2026</p><p><a href="/school/manual.pdf">Full relational analysis manual with Appendices A and B (PDF)</a></p><h1 class="title">Syn²Pre — Technical reference manual</h1>
+<p class="subtitle">School 04 · CoreISA 0.1 · Observation console</p>
+<p class="author">Graduate laboratory edition</p>
+<p class="date">4 December 2026</p>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#start-here" id="toc-start-here"><span class="toc-section-number">1</span> Start here</a>
+<ul>
+<li><a href="#installation-and-first-contact" id="toc-installation-and-first-contact"><span class="toc-section-number">1.1</span> Installation and first
+contact</a></li>
+<li><a href="#educate-a-classifier-a-complete-session" id="toc-educate-a-classifier-a-complete-session"><span class="toc-section-number">1.2</span> Educate a classifier: a complete
+session</a></li>
+<li><a href="#educate-a-sequence-predictor" id="toc-educate-a-sequence-predictor"><span class="toc-section-number">1.3</span> Educate a sequence
+predictor</a></li>
+<li><a href="#same-mechanism-other-applications" id="toc-same-mechanism-other-applications"><span class="toc-section-number">1.4</span> Same mechanism, other
+applications</a></li>
+</ul></li>
+<li><a href="#what-the-machine-is" id="toc-what-the-machine-is"><span class="toc-section-number">2</span> What the machine is</a>
+<ul>
+<li><a href="#architectural-levels" id="toc-architectural-levels"><span class="toc-section-number">2.1</span> Architectural levels</a></li>
+<li><a href="#native-instruction-relation-mathematical-object" id="toc-native-instruction-relation-mathematical-object"><span class="toc-section-number">2.2</span> Native instruction-relation:
+mathematical object</a></li>
+<li><a href="#exact-software-representation" id="toc-exact-software-representation"><span class="toc-section-number">2.3</span> Exact software
+representation</a></li>
+<li><a href="#observation-and-reflection" id="toc-observation-and-reflection"><span class="toc-section-number">2.4</span> Observation and
+reflection</a></li>
+<li><a href="#realization-and-readout" id="toc-realization-and-readout"><span class="toc-section-number">2.5</span> Realization and readout</a></li>
+<li><a href="#the-four-coreisa-arithmetic-families" id="toc-the-four-coreisa-arithmetic-families"><span class="toc-section-number">2.6</span> The four CoreISA arithmetic
+families</a></li>
+<li><a href="#from-synpre-to-syn²pre-coupled-fields" id="toc-from-synpre-to-syn²pre-coupled-fields"><span class="toc-section-number">2.7</span> From SynPre to Syn²Pre: coupled
+fields</a></li>
+</ul></li>
+<li><a href="#human-control-language" id="toc-human-control-language"><span class="toc-section-number">3</span> Human Control language</a>
+<ul>
+<li><a href="#syntax-and-execution-model" id="toc-syntax-and-execution-model"><span class="toc-section-number">3.1</span> Syntax and execution
+model</a></li>
+<li><a href="#persistence-and-execution-boundaries" id="toc-persistence-and-execution-boundaries"><span class="toc-section-number">3.2</span> Persistence and execution
+boundaries</a></li>
+</ul></li>
+<li><a href="#practical-experiments-and-batch-execution" id="toc-practical-experiments-and-batch-execution"><span class="toc-section-number">4</span> Practical experiments and batch
+execution</a>
+<ul>
+<li><a href="#classification-and-regression-with-ordinary-data-files" id="toc-classification-and-regression-with-ordinary-data-files"><span class="toc-section-number">4.1</span> Classification and regression with
+ordinary data files</a></li>
+<li><a href="#image-classification-and-missing-observations" id="toc-image-classification-and-missing-observations"><span class="toc-section-number">4.2</span> Image classification and missing
+observations</a></li>
+<li><a href="#sequential-data-and-episodes" id="toc-sequential-data-and-episodes"><span class="toc-section-number">4.3</span> Sequential data and
+episodes</a></li>
+<li><a href="#build-another-experiment" id="toc-build-another-experiment"><span class="toc-section-number">4.4</span> Build another experiment</a></li>
+<li><a href="#batch-execution-is-ordinary-scripts-on-independent-machines" id="toc-batch-execution-is-ordinary-scripts-on-independent-machines"><span class="toc-section-number">4.5</span> Batch execution is ordinary
+scripts on independent machines</a></li>
+<li><a href="#measured-examples-in-this-release" id="toc-measured-examples-in-this-release"><span class="toc-section-number">4.6</span> Measured examples in this
+release</a></li>
+</ul></li>
+<li><a href="#complete-command-reference" id="toc-complete-command-reference"><span class="toc-section-number">5</span> Complete command reference</a>
+<ul>
+<li><a href="#lifecycle-inspection-and-execution" id="toc-lifecycle-inspection-and-execution"><span class="toc-section-number">5.1</span> Lifecycle, inspection and
+execution</a></li>
+<li><a href="#uniform-observation-protocol" id="toc-uniform-observation-protocol"><span class="toc-section-number">5.2</span> Uniform observation
+protocol</a></li>
+<li><a href="#native-construction-completion-and-regulation" id="toc-native-construction-completion-and-regulation"><span class="toc-section-number">5.3</span> Native construction, completion
+and regulation</a></li>
+<li><a href="#coupled-field-and-sensory-controls" id="toc-coupled-field-and-sensory-controls"><span class="toc-section-number">5.4</span> Coupled-field and sensory
+controls</a></li>
+<li><a href="#original-school-application-and-benchmark-extensions" id="toc-original-school-application-and-benchmark-extensions"><span class="toc-section-number">5.5</span> Original School application and
+benchmark extensions</a></li>
+<li><a href="#raw-unicode-and-serial-legacy-lessons" id="toc-raw-unicode-and-serial-legacy-lessons"><span class="toc-section-number">5.6</span> Raw Unicode and serial legacy
+lessons</a></li>
+<li><a href="#linguistic-education" id="toc-linguistic-education"><span class="toc-section-number">5.7</span> Linguistic education</a></li>
+<li><a href="#recursive-linguistic-education" id="toc-recursive-linguistic-education"><span class="toc-section-number">5.8</span> Recursive linguistic
+education</a></li>
+<li><a href="#multilingual-and-acquired-frame-research" id="toc-multilingual-and-acquired-frame-research"><span class="toc-section-number">5.9</span> Multilingual and acquired-frame
+research</a></li>
+<li><a href="#command-coverage-audit" id="toc-command-coverage-audit"><span class="toc-section-number">5.10</span> Command coverage audit</a></li>
+</ul></li>
+<li><a href="#advanced-sensory-and-background-operation" id="toc-advanced-sensory-and-background-operation"><span class="toc-section-number">6</span> Advanced sensory and background
+operation</a></li>
+<li><a href="#shell-command-reference-and-source-map" id="toc-shell-command-reference-and-source-map"><span class="toc-section-number">7</span> Shell command reference and source
+map</a>
+<ul>
+<li><a href="#all-launcher-modes" id="toc-all-launcher-modes"><span class="toc-section-number">7.1</span> All launcher modes</a></li>
+<li><a href="#implementation-map" id="toc-implementation-map"><span class="toc-section-number">7.2</span> Implementation map</a></li>
+</ul></li>
+<li><a href="#troubleshooting-and-experimental-discipline" id="toc-troubleshooting-and-experimental-discipline"><span class="toc-section-number">8</span> Troubleshooting and experimental
+discipline</a></li>
+</ul>
+</nav>
+<h1 data-number="1" id="start-here"><span class="header-section-number">1</span> Start here</h1>
+<p><strong>The machine has one elementary operation: complete an
+observation through an instruction-relation.</strong> A teacher can
+construct that relation from examples. A human can observe either
+boundary, both boundaries, or neither. An unknown coordinate is a free
+variable to be completed. The same machine can be educated to classify
+samples, predict a future observation, reconstruct missing attributes,
+relate states or execute explicitly constructed relations.</p>
+<p>School 04 is the operational edition of the School distribution. It
+contains the audited CoreISA 0.1 arithmetic kernel, the original bipolar
+OS, the Syn²Pre dyad, the original research educations and benchmarks,
+and a new uniform observation interface. The standard console is
+deliberately small. The advanced laboratory and older
+application-specific commands remain available, but are not
+prerequisites for ordinary ML work.</p>
+<h2 data-number="1.1" id="installation-and-first-contact"><span class="header-section-number">1.1</span> Installation and first
+contact</h2>
+<p>On Ubuntu, extract the archive and run from a Linux terminal:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">unzip</span> Syn2Pre_School_04.zip</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> Syn2Pre_School_04</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">bash</span> launch.sh</span></code></pre></div>
+<p>Open <code>http://127.0.0.1:8782</code> in a browser. The browser
+page shows a transcript, an input editor and a compact machine summary.
+A first launch creates <code>.venv</code> and installs NumPy and Pillow
+if needed; Python 3 (3.10 or later), its <code>venv</code> module and an
+internet connection for dependency installation may be required. On
+Ubuntu, if needed, run <code>sudo apt install python3-venv</code>.
+FFmpeg is optional for advanced audio streams. The server listens on
+localhost only. A second launcher must use a different port and
+checkpoint path, for example
+<code>bash launch.sh --port 8783 --state other.json</code>.</p>
+<p>For exactly the same Human Control without a browser:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">bash</span> launch.sh <span class="at">--terminal</span> <span class="at">--state</span> my_machine.json</span></code></pre></div>
+<p>The initial checkpoint is empty if the selected state file does not
+exist. If it already exists, the machine resumes that memory. Use
+<code>:new</code> to explicitly create a newborn. <code>:quit</code>
+exits the terminal; Ctrl+C in the server terminal stops the local
+service. A browser tab closing does not stop the server. Save work with
+<code>:save my_experiment.json</code> before creating a newborn. Browser
+and terminal default checkpoints are distinct
+(<code>syn2pre_state.json</code> and
+<code>syn2pre_terminal.json</code>).</p>
+<h2 data-number="1.2" id="educate-a-classifier-a-complete-session"><span class="header-section-number">1.2</span> Educate a classifier: a
+complete session</h2>
+<p>Enter the following lines one at a time, or paste them into Human
+Control and execute together. Commands begin with <code>:</code>. The
+other lines are observations, not programming statements.</p>
+<pre class="text"><code>:new
+:educate classifier
+5.1 3.5 1.4 0.2 setosa
+4.9 3.0 1.4 0.2 setosa
+7.0 3.2 4.7 1.4 versicolor
+6.3 3.3 6.0 2.5 virginica
+5.0 3.4 1.5 0.2 ?</code></pre>
+<p>The last line returns <code>setosa</code>, with a graded energy and
+symbolic weights. The first labelled row established the dimension of
+the real input (four here). Each subsequent complete row acquired a
+native witness; no external classifier was fitted. The last line has an
+unknown output and requests completion. Once a dimension is established,
+<code>5.0 3.4 1.5 0.2</code> is equivalent to the line ending with
+<code>?</code>.</p>
+<p>Try a missing feature as well:</p>
+<pre class="text"><code>5.0 NaN 1.5 0.2 ?</code></pre>
+<p>For these four teaching rows the response is approximately
+<code>3.25  setosa</code>: the second attribute and the class.
+<code>?</code> and <code>NaN</code> both denote absence of evidence. A
+missing input contributes no residual energy. The observation itself is
+preserved. No imputed value is stored.</p>
+<p>Now reverse the direction. To condition exactly on a known class, use
+a hard clamp:</p>
+<pre class="text"><code>:inference hard=true
+? ? ? ? setosa</code></pre>
+<p>The missing input coordinates are approximately
+<code>5  3.25  1.4  0.2</code>, the mean of the two supported setosa
+witnesses. To retrieve an actual selected witness rather than the mean,
+use <code>:inference readout=map</code>. To return to approximate
+classification, use <code>:inference hard=false readout=mean</code>. One
+native object serves all these queries.</p>
+<p>To stop acquisition while retaining the memory:</p>
+<pre class="text"><code>:freeze
+5.0 3.4 1.5 0.2 setosa</code></pre>
+<p>A fully observed row in frozen mode is examined by hiding its right
+boundary, then reporting the prediction and reference target.
+<code>:learn</code> resumes acquisition. At any moment
+<code>:observation</code> reports the active schema, dictionary, policy
+and current context; <code>:objects</code> lists acquired instructions;
+<code>:inspect classifier</code> exposes its native rows. The commands
+in this session are all implemented. The exact numerical values shown
+are examples from the bundled small script.</p>
+<h2 data-number="1.3" id="educate-a-sequence-predictor"><span class="header-section-number">1.3</span> Educate a sequence
+predictor</h2>
+<pre class="text"><code>:new
+:educate sequence
+1 2 3 1 2 3 1 2 3
+:context
+1 2 ?</code></pre>
+<p>The final line returns <code>3</code>. The standard education
+declares a second-order symbolic relation: two successive observed
+tokens on the left, the following token on the right. Every complete
+temporal window supplied by the stream is one experience. Repeated
+windows increase witness mass. The teacher may select another order, for
+example <code>:sequence text 5 s</code>, or a numerical stream with
+<code>:sequence signal 4 r hard=false</code>. The teacher supplies the
+order; the machine does not yet discover it autonomously.</p>
+<p>You can ask for completion at any time:</p>
+<pre class="text"><code>:context
+1 2
+?
+3
+?
+? 2 3</code></pre>
+<p><code>?</code> uses the last two observed tokens. The prediction is
+not automatically inserted into the stream: the next complete observed
+token <code>3</code> is what advances the context. A full window with a
+missing interior coordinate, here <code>? 2 3</code>, is a read-only
+bilateral query. A long line ending in <code>?</code> is also a query,
+using its last two observed tokens as context; it does not teach the
+preceding tokens. Present training tokens on a separate line first.
+<code>:context</code> clears the rolling context between independent
+episodes without deleting the acquired relation.</p>
+<h2 data-number="1.4" id="same-mechanism-other-applications"><span class="header-section-number">1.4</span> Same mechanism, other
+applications</h2>
+<p>A regressor has a real right boundary. For example:</p>
+<pre class="text"><code>:new
+:educate regression
+0 0
+1 2
+2 4
+1.1 ?</code></pre>
+<p>A Boolean relation has symbolic boundaries, for example:</p>
+<pre class="text"><code>:new
+:educate xor
+0 0 0
+0 1 1
+1 0 1
+1 1 0
+1 0 ?
+? 1 1</code></pre>
+<p>The outputs are respectively <code>1</code> and <code>0</code>. A
+directed transition relation can learn <code>start A</code>,
+<code>A B</code>, <code>B goal</code> under
+<code>:educate transition</code>. A query <code>start ?</code> asks
+which state is compatible with <code>start</code>; <code>? goal</code>
+asks for predecessors. Multi-step paths can be constructed with native
+<code>:compose</code> for aligned numeric representations, or examined
+with the original dyadic graph-search scheduler in the advanced
+laboratory.</p>
+<p>These are examples of one protocol, not separate trained Python
+models. The familiar application names are small text education files,
+which declare the shape and policy of experience. For custom data,
+create your own relation schema rather than modifying the console.</p>
+<h1 data-number="2" id="what-the-machine-is"><span class="header-section-number">2</span> What the machine is</h1>
+<h2 data-number="2.1" id="architectural-levels"><span class="header-section-number">2.1</span> Architectural levels</h2>
+<p>The release has four separable levels. The <strong>CoreISA</strong>
+is an arithmetic semantic model. The <strong>OS</strong> names and
+stores native instruction-relations and schedules their construction,
+execution and regulation. A <strong>sensory or observation
+adapter</strong> translates a human or external stream into real
+boundary coordinates and symbolic witness addresses. The
+<strong>education</strong> specifies examples and compositions or a
+bounded search procedure. The first two levels are unchanged from the
+audited CoreISA School 03. The new interface belongs to the third level.
+This distinction matters scientifically: a teacher-supplied feature
+encoding, context window, host scheduler, explicit algorithm or label
+decoder is not an acquired primitive of the core.</p>
+<pre><code>     observation / partial observation
+                   |
+        encoding and clamping (host)
+                   |
+         R−  &lt;---- B ----&gt;  R+
+              reflect / realize
+                   |
+       completion / support / residual
+                   |
+           external human readout</code></pre>
+<p>A single native relation connects two boundary spaces through a
+symbolic field. In the present implementation, the symbolic field is a
+finite collection of witnesses. It can be observed through the
+compatibility of their endpoints and realized through weighted or
+selected endpoints. The physical distributed circuit is a separate
+research prototype; this release uses explicit NumPy arrays. There is no
+claim of constant-cost exhaustive search, general autonomous algorithm
+discovery, or full first-order logic completeness.</p>
+<h2 data-number="2.2" id="native-instruction-relation-mathematical-object"><span class="header-section-number">2.2</span> Native instruction-relation:
+mathematical object</h2>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mo>−</mo></msup><mo>=</mo><msup><mi>ℝ</mi><msub><mi>d</mi><mo>−</mo></msub></msup></mrow><annotation encoding="application/x-tex">R^- = \mathbb{R}^{d_-}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mo>+</mo></msup><mo>=</mo><msup><mi>ℝ</mi><msub><mi>d</mi><mo>+</mo></msub></msup></mrow><annotation encoding="application/x-tex">R^+ = \mathbb{R}^{d_+}</annotation></semantics></math>
+be the real boundary realization spaces. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>b</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>b</mi><mi>N</mi></msub><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">B=\{b_1,\ldots,b_N\}</annotation></semantics></math>
+be the finite set of witness addresses. A native instruction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>
+consists of</p>
+<p>[ I=(<sup>-,</sup>+,m,c), <sup>-:BR</sup>-,<sup>+:BR</sup>+, ]</p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>m</mi><mi>i</mi></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m_i&gt;0</annotation></semantics></math>
+is witness mass and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mi>i</mi></msub><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c_i\geq 0</annotation></semantics></math>
+is intrinsic cost. Its extensional relation is the set (or weighted
+multiset) of endpoint pairs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">{</mo><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>ϕ</mi><mo>−</mo></msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>b</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><msup><mi>ϕ</mi><mo>+</mo></msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>b</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>:</mo><msub><mi>b</mi><mi>i</mi></msub><mo>∈</mo><mi>B</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\{(\phi^-(b_i),\phi^+(b_i)):b_i\in B\}</annotation></semantics></math>.
+One may regard the instruction as a finite relation on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mo>−</mo></msup><mo>×</mo><mi>B</mi><mo>×</mo><msup><mi>R</mi><mo>+</mo></msup></mrow><annotation encoding="application/x-tex">R^-\times B\times R^+</annotation></semantics></math>.
+Equal endpoint pairs may have distinct witnesses and masses; equality of
+endpoint realizations does not by itself identify two witness addresses.
+Symbolic objects are addresses or structured labels, not necessarily
+bit-vectors. The binary-grid education is the special case in which
+witnesses enumerate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">{</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>1</mn><msup><mo stretchy="false" form="postfix">}</mo><mi>q</mi></msup></mrow><annotation encoding="application/x-tex">\{-1,1\}^q</annotation></semantics></math>.</p>
+<p>The two maps correspond to realization. Reflection maps a partial
+boundary observation back to supported or weighted witnesses. Both
+endpoints take part in the same energy; neither is intrinsically an
+input or a target. A classifier is a relation whose chosen query
+direction usually observes the left endpoint and completes the right.
+The reverse query is equally legitimate.</p>
+<h2 data-number="2.3" id="exact-software-representation"><span class="header-section-number">2.3</span> Exact software
+representation</h2>
+<p><code>Instruction</code> in <code>synpre/core.py</code> is a Python
+dataclass. Its serialized dictionary contains precisely the following
+fields:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Type and shape</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>name</code></td>
+<td>String</td>
+<td>OS object name; installed names may not start with
+<code>@</code>.</td>
+</tr>
+<tr class="even">
+<td><code>minus</code></td>
+<td>finite float64 matrix,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>×</mo><msub><mi>d</mi><mo>−</mo></msub></mrow><annotation encoding="application/x-tex">N\times d_-</annotation></semantics></math></td>
+<td>Row
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+realizes the left boundary of witness
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>.</td>
+</tr>
+<tr class="odd">
+<td><code>plus</code></td>
+<td>finite float64 matrix,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>×</mo><msub><mi>d</mi><mo>+</mo></msub></mrow><annotation encoding="application/x-tex">N\times d_+</annotation></semantics></math></td>
+<td>Row
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+realizes the right boundary of the same witness.</td>
+</tr>
+<tr class="even">
+<td><code>symbols</code></td>
+<td>list of length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math></td>
+<td>Witness addresses/labels, JSON-serializable for checkpoints.</td>
+</tr>
+<tr class="odd">
+<td><code>mass</code></td>
+<td>float vector
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>,
+strictly positive</td>
+<td>Relative multiplicity/prior weight; default ones.</td>
+</tr>
+<tr class="even">
+<td><code>cost</code></td>
+<td>float vector
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>,
+nonnegative</td>
+<td>Intrinsic energy penalty; default zeros.</td>
+</tr>
+<tr class="odd">
+<td><code>provenance</code></td>
+<td>dictionary</td>
+<td>Construction and adapter metadata; default empty.</td>
+</tr>
+</tbody>
+</table>
+<p><code>minus</code> and <code>plus</code> must be 2-dimensional with
+the same nonzero row count. The constructor verifies lengths and finite
+values. <code>I.Y</code> concatenates the two matrices columnwise; it is
+computed from them, not separately stored. The OS is a dictionary
+<code>instructions[name] = Instruction</code>. Native
+<code>install</code> replaces an existing name; some adapters add
+collision checks. Name an output of a composition differently if the old
+object must remain available.</p>
+<p>For example, after <code>:educate identity 0-&gt;0 1-&gt;1</code>,
+<code>:inspect identity</code> returns the fields corresponding to this
+JSON checkpoint representation (the Human Control display itself is
+plain text):</p>
+<div class="sourceCode" id="cb12"><pre class="sourceCode json"><code class="sourceCode json"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;name&quot;</span><span class="fu">:</span> <span class="st">&quot;identity&quot;</span><span class="fu">,</span></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;minus&quot;</span><span class="fu">:</span> <span class="ot">[[</span><span class="dv">0</span><span class="er">.</span><span class="dv">0</span><span class="ot">],</span> <span class="ot">[</span><span class="fl">1.0</span><span class="ot">]]</span><span class="fu">,</span></span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;plus&quot;</span><span class="fu">:</span> <span class="ot">[[</span><span class="dv">0</span><span class="er">.</span><span class="dv">0</span><span class="ot">],</span> <span class="ot">[</span><span class="fl">1.0</span><span class="ot">]]</span><span class="fu">,</span></span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;symbols&quot;</span><span class="fu">:</span> <span class="ot">[</span><span class="st">&quot;w0&quot;</span><span class="ot">,</span> <span class="st">&quot;w1&quot;</span><span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;mass&quot;</span><span class="fu">:</span> <span class="ot">[</span><span class="fl">1.0</span><span class="ot">,</span> <span class="fl">1.0</span><span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;cost&quot;</span><span class="fu">:</span> <span class="ot">[</span><span class="dv">0</span><span class="er">.</span><span class="dv">0</span><span class="ot">,</span> <span class="dv">0</span><span class="er">.</span><span class="dv">0</span><span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;provenance&quot;</span><span class="fu">:</span> <span class="fu">{</span><span class="dt">&quot;education&quot;</span><span class="fu">:</span> <span class="st">&quot;paired examples&quot;</span><span class="fu">}</span></span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div>
+<p>The direct native console works on numeric boundary coordinates. The
+typed observation adapter can present an opaque string class or a
+symbolic input. For every coordinate of type <code>s</code>, it
+maintains a separate vocabulary in insertion order, and realizes a
+symbol as a one-hot vector. For example, teaching <code>1 2 A</code>,
+<code>3 4 B</code> to <code>:relation demo r,r s</code> creates matrices
+<code>minus = [[1,2],[3,4]]</code>, <code>plus = [[1,0],[0,1]]</code>,
+symbols <code>w0,w1</code> and vocabulary
+<code>[[],[],[&quot;A&quot;,&quot;B&quot;]]</code>. Adding <code>C</code> expands the
+corresponding encoded column block of previous rows with zeros. An
+unknown symbolic coordinate masks the entire block. A known symbol never
+becomes an arbitrary ordinal distance. All encoded values still reach
+the same native numeric instruction.</p>
+<p>The native object stores the typed adapter identifier, schema and
+vocabulary in <code>provenance</code>; the active observation settings
+and policy are in the lab checkpoint. Numeric coordinates are
+represented as supplied, without automatic normalization. Scale features
+explicitly, using only training data if doing scientific evaluation. An
+<code>s</code> coordinate containing digits is a symbol:
+<code>&quot;1&quot;</code> is not the real value 1 for the typed console. A
+symbolic value that was never acquired in that coordinate returns
+<code>unseen_symbol</code> during a query. It does not get silently
+converted to a missing value or added to the dictionary.</p>
+<h2 data-number="2.4" id="observation-and-reflection"><span class="header-section-number">2.4</span> Observation and reflection</h2>
+<p>Write the concatenated realization of witness
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><msup><mi>ϕ</mi><mo>−</mo></msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>b</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><msup><mi>ϕ</mi><mo>+</mo></msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>b</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">y_i=[\phi^-(b_i),\phi^+(b_i)]</annotation></semantics></math>.
+Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+be the concatenated observed values and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+the set of observed encoded coordinates. For missing values the host
+supplies <code>None</code>; <code>boundary</code> constructs a numeric
+zero placeholder and a Boolean mask. The placeholder is excluded by the
+mask.</p>
+<p>CoreISA <code>reflect</code> computes</p>
+<p>[ E_i=<em>{jM}(y</em>{ij}-v_j)^2+c_i. ]</p>
+<p>In hard mode it also computes compatibility
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><msub><mi>y</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>−</mo><msub><mi>v</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mi>ϵ</mi></mrow><annotation encoding="application/x-tex">|y_{ij}-v_j|\leq \epsilon</annotation></semantics></math>
+on every observed coordinate. The candidate support is the set of all
+compatible witnesses; in graded mode every witness in the exhaustive
+scan is eligible. <code>:complete</code> defaults to hard mode and
+tolerance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>8</mn></mrow></msup><annotation encoding="application/x-tex">10^{-8}</annotation></semantics></math>;
+the typed adapter defaults to hard for all-symbolic record schemas and
+temporal windows, graded for record schemas containing real coordinates.
+For the typed console hard mode has the native default tolerance.
+Missing coordinates never contribute to energy. All coordinates,
+including known categorical blocks, are soft evidence in graded mode;
+use hard mode when exact class-conditioning is required.</p>
+<p>If no compatible witness exists in hard mode, execution returns
+<code>contradiction</code>, an empty support and no endpoint estimate.
+An empty mask leaves every witness eligible. An uneducated typed
+relation returns <code>uneducated</code> until at least one complete
+example has been acquired.</p>
+<h2 data-number="2.5" id="realization-and-readout"><span class="header-section-number">2.5</span> Realization and readout</h2>
+<p>For the support
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>
+and temperature
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">T&gt;0</annotation></semantics></math>,
+CoreISA <code>realize</code> computes a stable normalized
+contraction:</p>
+<p>[ E_* = <em>{iS} E_i, w_i=, y=</em>{iS}w_i y_i . ]</p>
+<p>The selected witness is the first minimum-energy row (not necessarily
+the highest posterior mass). <code>map_minus</code> and
+<code>map_plus</code> are its endpoint realizations. <code>minus</code>
+and <code>plus</code> in the native execution result are weighted means.
+They are estimates, not automatically clamped versions of the
+observations. The typed console copies known values unchanged into the
+completed record and supplies only the missing coordinates from the
+chosen readout. <code>readout=mean</code> uses weighted numeric means
+and the maximum one-hot marginal for each missing symbolic coordinate.
+<code>readout=map</code> uses the selected witness coordinates instead.
+Marginal modes may not be jointly realized by one witness; a numeric
+mean may not be an actual data row. When several symbolic marginal
+weights tie (within
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>12</mn></mrow></msup><annotation encoding="application/x-tex">10^{-12}</annotation></semantics></math>),
+the display identifies the tied maxima; its deterministic top-one
+convention is the first vocabulary entry. This is not a calibrated
+probability of truth.</p>
+<p>Native <code>execute</code> returns <code>status</code>,
+<code>support</code>, <code>weights</code>, <code>selected</code>,
+<code>index</code>, <code>minus</code>, <code>plus</code>,
+<code>map_minus</code>, <code>map_plus</code>, <code>energy</code>,
+<code>work</code>, <code>trace</code>, <code>exhaustive</code> on
+success. On contradiction, endpoint estimates are <code>None</code>,
+support/weights empty, energy <code>None</code>. Work counts witness
+evaluations in the selected execution path, not physical hardware
+latency. The exhaustive implementation scans the table; for binary-grid
+instructions, direct or local execution first predicts a binary address
+from the decoder and then optionally tests single-bit flips for a chosen
+number of sweeps. Hard mode always performs an exhaustive compatibility
+scan, regardless of <code>mode</code>. Non-grid instructions do not
+support direct/local graded execution.</p>
+<p>Typed query results contain <code>relation</code>,
+<code>completed</code>, zero-based <code>missing_indices</code>,
+<code>missing_values</code>, <code>symbol_weights</code> for missing
+symbolic coordinates, <code>marginal_ties</code>, selected address,
+energy, support count and work. A frozen full record also returns the
+reference right-side <code>target</code>. The compact console prints the
+missing values first, then diagnostics. Batch JSON retains full
+structured results. <code>:inspect</code> always exposes the actual
+stored rows.</p>
+<h2 data-number="2.6" id="the-four-coreisa-arithmetic-families"><span class="header-section-number">2.6</span> The four CoreISA arithmetic
+families</h2>
+<p>The implementation is in <code>synpre/primitives.py</code>; the
+audited native methods in <code>synpre/core.py</code> call them. There
+are five functions in four conceptual families:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Family</th>
+<th>Actual primitives</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reflection</td>
+<td><code>reflect(Y,v,mask,cost,tolerance)</code></td>
+<td>Compute residual energy and compatibility of witness
+realizations.</td>
+</tr>
+<tr class="even">
+<td>Realization</td>
+<td><code>realize(Y,E,mass,temperature)</code></td>
+<td>Select minimum energy and contract weighted realizations.</td>
+</tr>
+<tr class="odd">
+<td>Coupling</td>
+<td><code>bind(left,right,tolerance)</code>,
+<code>consolidate(Y,cost,mass)</code></td>
+<td>Join aligned endpoint realizations; collapse equivalent rows.</td>
+</tr>
+<tr class="even">
+<td>Adaptation</td>
+<td><code>adapt(C,residual,f,eta)</code></td>
+<td>Residual-driven additive update, with optional feature vector.</td>
+</tr>
+</tbody>
+</table>
+<p>Composition of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+identifies all pairs of witnesses satisfying
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>ϕ</mi><mi>A</mi><mo>+</mo></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msubsup><mi>ϕ</mi><mi>B</mi><mo>−</mo></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\phi_A^+(a)=\phi_B^-(b)</annotation></semantics></math>
+(exact by default). It constructs rows with endpoints
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>ϕ</mi><mi>A</mi><mo>−</mo></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\phi_A^-(a)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>ϕ</mi><mi>B</mi><mo>+</mo></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\phi_B^+(b)</annotation></semantics></math>,
+witness labels <code>[a,b]</code>, mass
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>m</mi><mi>a</mi></msub><msub><mi>m</mi><mi>b</mi></msub></mrow><annotation encoding="application/x-tex">m_a m_b</annotation></semantics></math>,
+and cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mi>a</mi></msub><mo>+</mo><msub><mi>c</mi><mi>b</mi></msub></mrow><annotation encoding="application/x-tex">c_a+c_b</annotation></semantics></math>.
+Native <code>compose</code> limits the Cartesian pair budget to one
+million; an empty join is an error. When using typed symbolic objects,
+align the actual encoded interfaces first: the native join does not
+infer a shared vocabulary from column names or labels.
+<code>:reverse</code> exchanges boundary matrices.
+<code>:quotient</code> groups identical concatenated endpoints <em>and
+costs</em> and adds masses, preserving the weighted extensional
+behavior. Reified witnesses may be structured labels of component
+witnesses. <code>:assimilate</code> creates a student relation whose
+endpoints start at zero and move toward explicitly aligned teacher
+endpoints by residual updates. <code>:grid</code> learns real
+realizations over an enumerated binary witness space.
+<code>:study</code> performs bounded candidate construction, quotienting
+and selection using training and validation examples; it is not
+unrestricted automatic program synthesis.</p>
+<p>Education by the typed adapter is an explicit witness acquisition
+protocol, not decoder training. Each new complete encoded row creates a
+witness; an identical complete row increments its mass. The adapter does
+not invent hidden examples, solve classification externally, fit a
+regression curve, or add target information at query time. Partial
+records are queries, not teacher rows. The default witness limit is
+10,000 per named empirical relation; an acquisition exceeding capacity
+raises an error. A schema allows 1–512 coordinates per boundary, 512
+symbols per categorical coordinate, and at most 4096 encoded coordinates
+total. Real inputs must be finite with magnitude at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mn>12</mn></msup><annotation encoding="application/x-tex">10^{12}</annotation></semantics></math>.
+Scaling and floating point numerical precision matter. Exact witness
+tables have memory/work costs that grow with examples and
+dimensions.</p>
+<h2 data-number="2.7" id="from-synpre-to-syn²pre-coupled-fields"><span class="header-section-number">2.7</span> From SynPre to Syn²Pre: coupled
+fields</h2>
+<p>The <code>syn2pre</code> architecture in the advanced laboratory
+additionally has two native instructions for a named dyad:
+<code>dyad.NAME.B1</code> and <code>dyad.NAME.B2</code>. B1 maps
+observed boundary pairs to stable integer witness addresses. B2 maps a
+B1 address to another B1 address if their adjacency was observed within
+a single temporal or paired episode. Repeated observations reinforce
+masses. Across episodes no artificial B2 adjacency is added. In the
+present Boolean dyad, B2 addresses are opaque integers used only with
+exact equality; the real numeric value of an address is meaningless.</p>
+<p>For a chain of clamps, the host obtains exact B1 support sets
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>i</mi></msub><annotation encoding="application/x-tex">D_i</annotation></semantics></math>
+from native reflection. B2 supports
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mi>i</mi></msub><annotation encoding="application/x-tex">Z_i</annotation></semantics></math>
+are initialized to all acquired adjacency witnesses. During a cycle, an
+edge in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mi>i</mi></msub><annotation encoding="application/x-tex">Z_i</annotation></semantics></math>
+is retained only if both endpoint addresses are active in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>i</mi></msub><mo>,</mo><msub><mi>D</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">D_i,D_{i+1}</annotation></semantics></math>.
+The incident projections are intersected back into the neighboring B1
+supports. The sets shrink monotonically; a fixed point is reached when
+neither field changes. An empty B1 set is a contradiction. This is
+finite constraint propagation over a chain, implemented by the external
+<code>dyad.Probe</code> set scheduler. It is not continuous analog
+relaxation, and it does not prove that the fields autonomously generate
+an algorithm. Unique target values can be read out; ambiguous
+alternatives are kept. <code>:dyad-query</code> opens a probe,
+<code>:cycle</code> advances it, <code>:converge</code> runs to the
+scheduler’s convergence bound, and <code>:dyad-last</code> inspects it.
+There are at most 63 successive boundary pairs in a manual probe.</p>
+<p>The new ordinary observation interface uses a single typed native
+instruction-relation for a classification/regression record or a
+fixed-order window. It does not pretend that its order-two predictor
+discovered a dyad or a hierarchy. Use the advanced dyadic sensory
+commands when investigating the coupled-field architecture itself. Both
+use the same persistent OS and unchanged CoreISA, so they can coexist in
+one machine under different names.</p>
+<h1 data-number="3" id="human-control-language"><span class="header-section-number">3</span> Human Control language</h1>
+<h2 data-number="3.1" id="syntax-and-execution-model"><span class="header-section-number">3.1</span> Syntax and execution model</h2>
+<p>Human Control is line-oriented. Leading and trailing whitespace is
+ignored. Blank lines and lines whose first non-whitespace character is
+<code>#</code> are ignored. Inline comments are not stripped from data
+or commands. A first token starting with <code>:</code> selects a
+command; every other nonempty line goes to the active observation
+protocol. Instructions and observations can be mixed in one submitted
+block or a <code>.syn</code> script. Commands use shell-like quoting
+(Python <code>shlex</code>); quote a path or a text argument containing
+spaces. There is no shell execution, Python evaluation, or arbitrary
+arithmetic expression in Human Control. A script is trusted local input,
+however: commands can read or write local files with the privileges of
+the launching user. Never run an unknown script or checkpoint.</p>
+<p>For ordinary data use whitespace-separated tokens (quote a symbol
+with spaces) or one comma-separated CSV record per line (double-quote
+CSV fields). There is no CSV multiline quoted-field support. Empty CSV
+fields are invalid: write <code>?</code> or <code>NaN</code> explicitly.
+<code>?</code> and case-insensitive <code>NaN</code> are reserved
+missing values even in a symbolic coordinate. A record is the left
+coordinates followed by right coordinates; no header is used
+interactively. The first complete record under an automatically sized
+schema must contain the sample <strong>and</strong> all output
+coordinates. To avoid ambiguous dimension inference, never submit an
+unlabeled first row without a <code>?</code>; alternatively declare an
+explicit input width.</p>
+<p>There are two distinct observation layouts:</p>
+<p><strong>Record:</strong>
+<code>:relation NAME LEFT RIGHT [options]</code> declares types using
+<code>r</code> for real or <code>s</code> for symbolic. A list like
+<code>r,r,s</code> specifies a mixed boundary; <code>r*64</code> repeats
+a type. Left <code>r*</code> or <code>s*</code> defers its length to the
+first complete teacher row; the right type list is always fixed. If a
+record contains exactly the established left dimension, its entire right
+boundary is treated as unknown. A full record in learn mode supplies an
+example. A full record in freeze mode examines the right boundary; a
+partial record always queries its missing coordinates in either mode. A
+partial teacher row with known class and unknown features is thus a
+reconstruction query, not an incomplete training example. The current
+kernel only stores finite complete realizations.</p>
+<p><strong>Sequence:</strong>
+<code>:sequence NAME ORDER [r|s] [options]</code> declares a rolling
+left window and one-token right side. Default token type <code>s</code>;
+order 1–63. Complete data tokens advance context. In learn mode each new
+token after a full context teaches the window; in freeze mode the
+context advances without acquiring. A line with missing values is a
+query only. For an interior mask supply exactly <code>ORDER+1</code>
+tokens. A trailing <code>?</code> may also use saved context and an
+explicit prefix, taking the last <code>ORDER</code> known tokens; it
+returns <code>need_context</code> if insufficient. A query never changes
+the context or adds a witness. Use <code>:context</code> between
+independent streams. <code>:read ... episodes=true</code> resets context
+before each nonempty data line. <code>:test</code> maintains its own
+context and never changes the interactive context.</p>
+<p>The active relation is selected by declaration or <code>:use</code>.
+Each name has a typed schema and per-schema inference settings;
+learn/freeze policy is shared by the active observation session.
+Declaring a previously used name with a conflicting shape is rejected.
+Redeclaration of a compatible schema resets context and sets the
+specified/default inference parameters, retaining witnesses; the named
+education convenience files also issue <code>:learn</code>.
+<code>:use</code> retains locally declared settings; a typed native
+object imported by <code>:merge</code> without session settings gets
+defaults when activated. Native commands may construct or replace
+objects independently of this adapter. <code>:freeze</code> is not a
+system-wide write lock: it governs only ordinary observations. Do not
+execute legacy teaching or structural commands during a frozen
+assessment.</p>
+<p>Native numeric commands use the original vector grammar
+<code>V</code>: comma-separated finite numbers, optional square
+brackets, <code>?</code> for an unknown coordinate, <code>*</code> for
+an entirely absent boundary. <code>X-&gt;Y</code> is a pair of full
+numeric vectors with no spaces around the arrow unless quoted as one
+argument. Options are <code>key=value</code>; booleans are
+<code>true</code> or <code>false</code>. Native vectors do not accept
+string class labels or <code>NaN</code>; those belong to the typed
+observation grammar. A complete native
+<code>:educate NAME X-&gt;Y ...</code> replaces NAME with the given set
+of witnesses. A single-argument <code>:educate FILE</code> instead runs
+a text education script. The dispatch is based on argument count, so the
+two forms remain distinct.</p>
+<p>In the browser, Enter executes a single line, Shift+Enter inserts a
+newline, Ctrl+Enter executes a block; the Execute button works for
+either. Select an experiment to load its source into the editor; this
+does not execute it. The basic page is <code>/</code>, and the advanced
+sensory laboratory is <code>/advanced</code> (the older full lab is
+<code>/lab</code>). The advanced sensory text panel treats its
+characters literally; <code>:</code> and <code>?</code> are data there.
+The Human Control panel is the only browser input interpreting commands.
+Terminal <code>input()</code> executes one line at a time; pass
+<code>--script</code> for a file or pipe lines from a file if needed.
+Use a single <code>:script PATH</code> submission to run a trusted file
+with mixed lines.</p>
+<h2 data-number="3.2" id="persistence-and-execution-boundaries"><span class="header-section-number">3.2</span> Persistence and execution
+boundaries</h2>
+<p>The native checkpoint JSON contains <code>version</code>,
+<code>instructions</code>, <code>history</code>, <code>stats</code>,
+<code>pending</code>, <code>ticks</code>, <code>audit</code>. The live
+lab adds <code>lab.trace</code>, <code>lab.activity</code>,
+<code>lab.serial</code>, and under <code>lab.syn2pre</code> the selected
+architecture, dyad settings and typed <code>observation</code> session
+(schemas, active name, policy, context). A resumable background
+presentation can add <code>unified_stream</code> with its input
+identities and progress. Checkpoint writes use a temporary file followed
+by atomic replacement. Ordinary changes are automatically checkpointed
+on the live state path. Frozen queries can increment computational audit
+counters; the acquired witness tables remain unchanged.
+<code>:test</code> leaves the live context and acquisition policy
+unchanged. <code>:save PATH</code> creates a named snapshot.
+<code>:restore PATH</code> replaces the live state and restores saved
+background information without automatically running it.
+<code>:merge PATH</code> imports only native instruction objects
+(including their provenance), rejecting unequal name collisions; it does
+not merge global history, stats or typed session settings. Use
+<code>:use NAME</code> to activate a merged typed object.</p>
+<p>A submitted block or <code>.syn</code> script has at most 2,000
+executable lines and a 200,000 character input limit; a script file has
+at most 200,000 bytes. <code>:script PATH</code> must be submitted
+alone, and nested <code>:script</code> or nested file educations are
+rejected. <code>:educate FILE</code> may appear as a line in an outer
+experiment script; it runs its own educational script and stops the
+outer experiment if it fails. <code>:start</code> must be separate, not
+a script line. The runner reports the completed lines and the exact
+stopping line on an exception; earlier lines remain effective. There is
+no general transaction rollback. Large datasets use <code>:read</code>,
+which streams UTF-8 data records from a file rather than putting every
+record in a script. File errors include the line number and leave
+preceding acquisitions effective. An error partway through a sequence
+line may leave preceding tokens effective. Some legacy extensions have
+their own bounded transaction behavior, detailed in their source
+modules.</p>
+<h1 data-number="4" id="practical-experiments-and-batch-execution"><span class="header-section-number">4</span> Practical experiments and batch
+execution</h1>
+<h2 data-number="4.1" id="classification-and-regression-with-ordinary-data-files"><span class="header-section-number">4.1</span> Classification and regression
+with ordinary data files</h2>
+<p>The built-in classifier education is only two operative lines in
+<code>education/observation/classifier.syn</code>:</p>
+<pre class="text"><code>:relation classifier r* s
+:learn</code></pre>
+<p>The built-in regression education substitutes <code>r</code> for the
+right-side <code>s</code>. The built-in sequence education is
+<code>:sequence sequence 2 s</code> followed by <code>:learn</code>.
+Open any <code>.syn</code> file in a text editor. These files are
+ordinary Human Control scripts, not callbacks or hidden task code. To
+create a 3-real-input, two-real-output regressor with a custom name,
+write an education file containing <code>:relation sensor r*3 r,r</code>
+and <code>:learn</code>; invoke <code>:educate my_sensor.syn</code> or
+use the commands directly. For mixed categorical/real attributes use a
+schema like <code>:relation flower r,r,s s</code>.</p>
+<p>A training file may be as simple as:</p>
+<pre class="text"><code>5.1,3.5,1.4,0.2,setosa
+4.9,3.0,1.4,0.2,setosa
+7.0,3.2,4.7,1.4,versicolor</code></pre>
+<p>If the first line contains column names, add
+<code>header=true</code>. Header names are skipped, not interpreted as
+schema; column order must match the education. A record with a missing
+value is a query and is excluded from acquisition; <code>:read</code>
+reports its status and result. If your data have missing training
+features, explicitly choose a complete-case education or supply a
+separately justified preprocessor; do not silently learn from the
+machine’s own imputed values. A file containing command lines is a
+script and must be run with <code>:script</code>, never
+<code>:read</code>.</p>
+<p>Reproduce the included fixed Iris split:</p>
+<pre class="text"><code>:new
+:educate classifier
+:read school/experiments/data/iris_train.csv header=true
+:freeze
+:test school/experiments/data/iris_validation.csv header=true
+:test school/experiments/data/iris_test.csv header=true
+5.1 NaN 1.4 0.2 ?
+:save iris_educated.json</code></pre>
+<p><code>:test</code> hides the right boundary by default, obtains the
+completion without updating witnesses, compares to the supplied
+reference, and reports total cases, unresolved cases, categorical
+coverage/correctness/accuracy and numeric coverage/RMSE on covered
+targets. For reverse assessment use <code>mask=minus</code>. The
+evaluated targets must be fully observed; <em>other</em> evidence
+coordinates may be <code>?</code> or <code>NaN</code>. For a discrete
+target the reported accuracy counts unresolved cases as incorrect.
+Top-one uses the deterministic readout including ties; inspect weights
+when interpreting ambiguity. Numeric RMSE is on covered targets only, so
+report coverage with it. For temporal data each target is hidden before
+the next observed token is incorporated in the examination’s private
+context; all sequence reference tokens must be known. Empty or too-short
+examinations may have no scored cases; check the denominator.</p>
+<p>Select temperature on validation, then keep it fixed for the final
+test. For a numerical input set, the core uses raw squared distances and
+a fixed default
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">T=0.1</annotation></semantics></math>
+unless changed. If you rescale or standardize, fit the transformation
+only on training data and use the identical transformation for
+validation/test/interactive queries. The new uniform example scripts use
+the raw supplied values (digits are normalized to [0,1] in the prepared
+file). The original School benchmarks retain their separately documented
+train-only scaling, binning, validation selection and comparisons. Do
+not confuse their results with the new uniform-interface
+experiments.</p>
+<h2 data-number="4.2" id="image-classification-and-missing-observations"><span class="header-section-number">4.2</span> Image classification and
+missing observations</h2>
+<p>The very same classifier accepts 64 measurements. The first full
+image record establishes the width automatically. The shipped digit CSV
+files encode 8×8 grayscale images in row-major order with values divided
+by 16, followed by a symbolic digit label. In the masked test file, 32
+alternating pixels per image are replaced by <code>NaN</code>. Nothing
+in the console recognizes an image or a digit specially.</p>
+<pre class="text"><code>:new
+:educate classifier
+:read school/experiments/data/digits_train.csv header=true
+:freeze
+:test school/experiments/data/digits_test.csv header=true
+:test school/experiments/data/digits_test_masked.csv header=true</code></pre>
+<p>For vision or audio as genuine sensory streams rather than
+independent record samples, select the advanced laboratory
+(<code>/advanced</code>) and the appropriate transducer. Record features
+are teacher-supplied real coordinates; semantic image perception is not
+inferred by this simple front end.</p>
+<h2 data-number="4.3" id="sequential-data-and-episodes"><span class="header-section-number">4.3</span> Sequential data and
+episodes</h2>
+<p>Training and exam streams are UTF-8, one or more whitespace- or
+comma-separated tokens per line. A file can contain independent
+sequences as separate lines; <code>episodes=true</code> prevents
+acquisition and scoring across line boundaries. Without that option, a
+file is one continuous stream. For example:</p>
+<pre class="text"><code>1 2 3 0 3 3 1 4
+0 1 1 2 3 0 3 3</code></pre>
+<pre class="text"><code>:new
+:educate sequence
+:read school/experiments/data/recurrence_train.txt episodes=true
+:freeze
+:test school/experiments/data/recurrence_test.txt episodes=true
+1 2 ?</code></pre>
+<p>The shipped modular recurrence has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mi>t</mi><mo>+</mo><mn>2</mn></mrow></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>x</mi><mi>t</mi></msub><mo>+</mo><msub><mi>x</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mspace width="0.222em"></mspace><mo>mod</mo><mspace width="0.222em"></mspace><mn>5</mn></mrow></mrow><annotation encoding="application/x-tex">x_{t+2}=(x_t+x_{t+1})\bmod 5</annotation></semantics></math>.
+The order-two education receives all 25 possible initial contexts, so
+perfect held-out local continuation is expected; it does not establish
+discovery of the recurrence law or generalization to a new alphabet. For
+a different context, use <code>:sequence NAME ORDER s</code> instead of
+<code>:educate sequence</code>. A real-valued temporal series uses type
+<code>r</code>; approximate prediction requires <code>hard=false</code>.
+Plain words can be symbolic tokens, but there is no automatic tokenizer
+or language model in this protocol. The advanced raw-text and dyad
+streams treat each Unicode character literally.</p>
+<h2 data-number="4.4" id="build-another-experiment"><span class="header-section-number">4.4</span> Build another experiment</h2>
+<p>The browser tree is an index of files, not a second language. Add a
+UTF-8 <code>.syn</code> script under
+<code>school/experiments/records/</code> or another subdirectory of
+<code>school/experiments/</code>. A useful experiment contains a
+deliberate newborn or state restoration, education, training data,
+frozen examination and an explicit save if desired. Put data in
+<code>school/experiments/data/</code> or use another trusted path. Paths
+in commands are relative to the release root (the launch script changes
+into it), not relative to the script’s directory.</p>
+<p>Example <code>school/experiments/records/my_problem.syn</code>:</p>
+<pre class="text"><code>:new
+:relation my_problem r,r s
+:learn
+:read school/experiments/data/my_train.csv header=true
+:freeze
+:test school/experiments/data/my_test.csv header=true</code></pre>
+<p>Create the referenced train/test files before executing this example.
+Add a record to the array in
+<code>school/experiments/tree.json</code>:</p>
+<div class="sourceCode" id="cb20"><pre class="sourceCode json"><code class="sourceCode json"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;id&quot;</span><span class="fu">:</span> <span class="st">&quot;my_problem&quot;</span><span class="fu">,</span></span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;title&quot;</span><span class="fu">:</span> <span class="st">&quot;My two-feature classification experiment&quot;</span><span class="fu">,</span></span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;description&quot;</span><span class="fu">:</span> <span class="st">&quot;Independent training and frozen assessment&quot;</span><span class="fu">,</span></span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;script&quot;</span><span class="fu">:</span> <span class="st">&quot;records/my_problem.syn&quot;</span></span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div>
+<p>IDs must be unique strings with letters, digits, underscore or
+hyphen. The registry permits at most 100 entries; the script must reside
+under <code>school/experiments</code>, end in <code>.syn</code>, and be
+no larger than 200 KB. Reload the browser. The new button inserts the
+script into Human Control; it does not execute until you choose Execute.
+Review <code>:new</code> and <code>:restore</code> carefully. You may
+instead open any local <code>.syn</code> text file with the file
+chooser, paste its contents, or type
+<code>:script school/experiments/records/my_problem.syn</code>.</p>
+<h2 data-number="4.5" id="batch-execution-is-ordinary-scripts-on-independent-machines"><span class="header-section-number">4.5</span> Batch execution is ordinary
+scripts on independent machines</h2>
+<p>For a single experiment from the shell:</p>
+<div class="sourceCode" id="cb21"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">bash</span> launch.sh <span class="at">--terminal</span> <span class="at">--state</span> my_iris.json <span class="dt">\</span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">--script</span> school/experiments/records/iris.syn</span></code></pre></div>
+<p>For many independent experiments create an array of
+<code>{id, script}</code> records. The supplied
+<code>school/experiments/script_batch.json</code> is a complete
+example:</p>
+<div class="sourceCode" id="cb22"><pre class="sourceCode json"><code class="sourceCode json"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="ot">[</span></span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">{</span><span class="dt">&quot;id&quot;</span><span class="fu">:</span><span class="st">&quot;iris&quot;</span><span class="fu">,</span> <span class="dt">&quot;script&quot;</span><span class="fu">:</span><span class="st">&quot;school/experiments/records/iris.syn&quot;</span><span class="fu">}</span><span class="ot">,</span></span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">{</span><span class="dt">&quot;id&quot;</span><span class="fu">:</span><span class="st">&quot;sequence&quot;</span><span class="fu">,</span> <span class="dt">&quot;script&quot;</span><span class="fu">:</span><span class="st">&quot;school/experiments/records/recurrence.syn&quot;</span><span class="fu">}</span></span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a><span class="ot">]</span></span></code></pre></div>
+<p>Run the batch from a Linux terminal, not Human Control:</p>
+<div class="sourceCode" id="cb23"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="fu">bash</span> launch.sh <span class="at">--script-batch</span> school/experiments/script_batch.json <span class="dt">\</span></span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">--output-dir</span> school/results/run01</span></code></pre></div>
+<p>Each job starts a separate newborn with its own checkpoint
+<code>run01/JOB/state.json</code>. It executes exactly the same script
+dispatcher as the interactive console. Results, including per-line
+structured outputs and per-case examination, are in
+<code>JOB/result.json</code>; <code>summary.json</code> records
+statuses, runtime, native/adapter source hashes and declared input
+hashes. <code>manifest.json</code> preserves the job specification.
+Existing output directories are rejected; choose a fresh name. The jobs
+run serially and continue after an individual failure; the exit code is
+nonzero if any job fails. IDs are unique, safe file-name strings;
+<code>summary</code> and <code>manifest</code> are reserved. The
+dependency recorder hashes the script and directly named
+<code>:read</code>, <code>:test</code>, <code>:load</code>,
+<code>:restore</code>, <code>:merge</code>, and file-education
+dependencies. It cannot infer all files used indirectly by legacy code.
+Trusted scripts can explicitly save or restore shared paths; avoid doing
+so if you need isolation. There is no shell execution from the
+manifest.</p>
+<p>For legacy standardized benchmarks with original controls, use
+<code>--benchmark</code>, <code>--clique-benchmark</code>, or the older
+task-specific <code>--batch</code> manifest. These are retained
+reference experiments, not required for using the machine as an ordinary
+classifier or predictor. <code>school/README.md</code> and the archived
+School 03 manual describe their experimental protocols and specialized
+manifest. The shell reference below lists the launch flags
+precisely.</p>
+<h2 data-number="4.6" id="measured-examples-in-this-release"><span class="header-section-number">4.6</span> Measured examples in this
+release</h2>
+<p>The following results are from the ordinary scripts in
+<code>school/experiments/records</code>, executed together by
+<code>--script-batch</code> on the integrated CoreISA. They are not the
+older three-seed results and should not be substituted for an
+independent benchmark comparison.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Examination</th>
+<th style="text-align: right;">Cases</th>
+<th style="text-align: right;">Measured result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Iris validation (fixed seed 42 split)</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">29 correct (96.7%)</td>
+</tr>
+<tr class="even">
+<td>Iris held-out test</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">29 correct (96.7%)</td>
+</tr>
+<tr class="odd">
+<td>Digits validation (fixed seed 42)</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">197 correct (98.5%)</td>
+</tr>
+<tr class="even">
+<td>Digits held-out test</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">292 correct (97.3%)</td>
+</tr>
+<tr class="odd">
+<td>Digits, 32/64 observed pixels</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">283 correct (94.3%)</td>
+</tr>
+<tr class="even">
+<td>Modular recurrence, next token</td>
+<td style="text-align: right;">250</td>
+<td style="text-align: right;">250 correct (100%)</td>
+</tr>
+<tr class="odd">
+<td>Scalar sine regression</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">RMSE 0.235716</td>
+</tr>
+</tbody>
+</table>
+<p>All these examinations had full target coverage. The Iris split is
+90/30/30, digits 600/200/300; feature scaling and temperature have not
+been retuned for these new scripts. The regression test includes
+extrapolation at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>±</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">x=\pm3</annotation></semantics></math>,
+outside the training grid. The fixed-order sequence test reuses known
+contexts. See <code>evidence/school04/</code> for the actual structured
+results and verification logs. The original School comparisons against
+nearest-neighbor, flat Markov predictors, BFS, and certificate-verified
+optimization remain in <code>school/results/</code>. No general
+advantage over those baselines is claimed by this interface
+redesign.</p>
+<h1 data-number="5" id="complete-command-reference"><span class="header-section-number">5</span> Complete command reference</h1>
+<p>The following sections specify every command accepted by the current
+default <code>Controller</code>/<code>Syn2Lab</code> dispatch, including
+inherited research extensions. Aliases share entries. <code>:quit</code>
+is the terminal-only command. Square brackets around an argument in the
+syntax denote an optional argument (do not type the brackets);
+<code>V</code> and <code>X-&gt;Y</code> use the native numeric vector
+grammar described above. A name refers to an OS object unless the
+description says it is a dyad or education name. Paths are local paths.
+Every command uses the same dispatcher in the browser, terminal and
+trusted scripts unless stated otherwise. The native and observation
+sections are sufficient for normal ML work. Research-specific command
+families are included for completeness and should be treated as
+experimental host/education protocols.</p>
+<h2 data-number="5.1" id="lifecycle-inspection-and-execution"><span class="header-section-number">5.1</span> Lifecycle, inspection and
+execution</h2>
+<p>These commands manage the machine or the local session. They do not
+depend on a particular competence.</p>
+<p><strong>:new</strong></p>
+<pre class="text"><code>:new</code></pre>
+<p>Replace the live native OS with an empty one, clear observation
+schemas/context, trace, episode and active probe. Architecture selection
+and dyad settings are retained. The live checkpoint is updated;
+separately saved files are untouched. Destructive to unsaved live
+memory. <strong>Returns:</strong> Newborn created.</p>
+<p>Example: <code>:new</code></p>
+<p><strong>:status</strong></p>
+<pre class="text"><code>:status</code></pre>
+<p>Inspect native OS objects, construction history, core ticks/audit,
+regulator state and background progress. No education.
+<strong>Returns:</strong> Structured machine summary.</p>
+<p>Example: <code>:status</code></p>
+<p><strong>:objects</strong></p>
+<pre class="text"><code>:objects</code></pre>
+<p>List names, witness counts, encoded endpoint dimensions and
+provenance. <strong>Returns:</strong> Object descriptions.</p>
+<p>Example: <code>:objects</code></p>
+<p><strong>:inspect</strong></p>
+<pre class="text"><code>:inspect NAME</code></pre>
+<p>Read the full native object NAME, including all witness endpoint
+arrays, masses, costs and provenance. No decoding of typed symbolic
+labels unless you use its vocabulary. <strong>Returns:</strong> Native
+Instruction dictionary as plain report.</p>
+<p>Example: <code>:inspect classifier</code></p>
+<p><strong>:observation</strong></p>
+<pre class="text"><code>:observation</code></pre>
+<p>Read active typed relation name, schema, policy, context, declared
+names and vocabulary. <strong>Returns:</strong> Full typed
+observation-session summary.</p>
+<p>Example: <code>:observation</code></p>
+<p><strong>:save</strong></p>
+<pre class="text"><code>:save PATH</code></pre>
+<p>Write an atomic named checkpoint, including current lab settings and
+resumable background state when present. Allowed during background
+execution. <strong>Returns:</strong> Saved PATH.</p>
+<p>Example: <code>:save iris_educated.json</code></p>
+<p><strong>:restore</strong></p>
+<pre class="text"><code>:restore PATH</code></pre>
+<p>Replace current machine from a trusted checkpoint. Restore its saved
+context and background configuration if present, with stopped or
+finished background phase; also checkpoint the live path.
+<strong>Returns:</strong> Restored PATH, or error.</p>
+<p>Example: <code>:restore iris_educated.json</code></p>
+<p><strong>:merge</strong></p>
+<pre class="text"><code>:merge PATH</code></pre>
+<p>Import native instruction objects from a trusted checkpoint without
+replacing unequal existing names. Equal collisions are retained; any
+unequal collision rejects the merge. Does not import session policy or
+global history. <strong>Returns:</strong> Imported and identical counts,
+names.</p>
+<p>Example: <code>:merge education_library/educated_132.json</code></p>
+<p><strong>:help</strong></p>
+<pre class="text"><code>:help</code></pre>
+<p>Show the complete live command-family syntax summaries. Does not
+change the machine. <strong>Returns:</strong> Plain-text help.</p>
+<p>Example: <code>:help</code></p>
+<p><strong>:script</strong></p>
+<pre class="text"><code>:script PATH</code></pre>
+<p>Read a trusted UTF-8 file (max 200,000 bytes), ignore blank/comment
+lines, execute up to 2,000 command or observation lines serially. Submit
+alone; nested scripts and background starts rejected. Earlier lines
+remain effective on failure. <strong>Returns:</strong> Completed/failed
+status, stopping line, per-line results.</p>
+<p>Example:
+<code>:script school/experiments/records/classification.syn</code></p>
+<p><strong>:load</strong></p>
+<pre class="text"><code>:load PATH</code></pre>
+<p>Run the original JSON curriculum format, dictionary with
+<code>lessons</code>; each lesson has <code>op</code> and arguments.
+Supported ops: educate, grid, study, compose, quotient, reverse,
+assimilate, execute. The OS may replace named objects. This is not a
+.syn script. <strong>Returns:</strong> List of lesson results.</p>
+<p>Example: <code>:load curricula/fol/00_all.json</code></p>
+<p><strong>:start</strong></p>
+<pre class="text"><code>:start</code></pre>
+<p>Start or resume a background stream already configured through the
+advanced dashboard; no arguments. Submit separately. If no configured
+stream, error. <strong>Returns:</strong> Background progress and
+phase.</p>
+<p>Example: <code>:start</code></p>
+<p><strong>:stop</strong></p>
+<pre class="text"><code>:stop</code></pre>
+<p>Stop a running background presentation at a sample boundary and
+checkpoint its resumable state. Does not delete learned memory.
+<strong>Returns:</strong> Background progress and phase.</p>
+<p>Example: <code>:stop</code></p>
+<p><strong>:quit</strong></p>
+<pre class="text"><code>:quit</code></pre>
+<p>Terminal only: leave the terminal loop; stop and checkpoint in
+cleanup. Not a browser/API command, not a script line.
+<strong>Returns:</strong> Process returns.</p>
+<p>Example: <code>:quit</code></p>
+<h2 data-number="5.2" id="uniform-observation-protocol"><span class="header-section-number">5.2</span> Uniform observation
+protocol</h2>
+<p>These are the only commands normally needed for student ML
+experiments. Every observation is encoded into a native Instruction; the
+implementation is <code>observations.py</code>.</p>
+<p><strong>:educate</strong></p>
+<pre class="text"><code>:educate FILE</code></pre>
+<p>One-argument form: run a trusted .syn educational script. A bare word
+resolves to <code>education/observation/WORD.syn</code>; bundled words
+are classifier, regression, sequence, xor, transition. A path with .syn
+is used directly. A file education may appear in an outer experiment
+script; recursive file education is rejected. No implicit newborn.
+<strong>Returns:</strong> Script status and line results; the education
+sets the competence/schema and can acquire examples.</p>
+<p>Example: <code>:educate classifier</code></p>
+<p><strong>:relation</strong></p>
+<pre class="text"><code>:relation NAME LEFT RIGHT [hard=true|false] [temperature=0.1] [readout=mean|map]</code></pre>
+<p>Declare and select a record relation. LEFT/RIGHT are comma-separated
+r/s types or r<em>N/s</em>N. LEFT alone can be r* or s* for dimension
+learned from first complete row. A compatible existing name retains
+witnesses; conflicting schema rejected. Clears context. Default
+hard=true iff all coordinates symbolic. T must be positive.
+<strong>Returns:</strong> Active schema and witness count. A declaration
+by itself has no stored witness table.</p>
+<p>Example: <code>:relation myclassifier r*4 s</code></p>
+<p><strong>:sequence</strong></p>
+<pre class="text"><code>:sequence NAME ORDER [r|s] [hard=true|false] [temperature=0.1] [readout=mean|map]</code></pre>
+<p>Declare and activate a rolling temporal relation of ORDER=1–63 tokens
+to one next token. Default type s and hard=true. A compatible name
+retains witnesses; resets context. The user supplies the window order.
+<strong>Returns:</strong> Active schema and witness count.</p>
+<p>Example: <code>:sequence text 3 s</code></p>
+<p><strong>:use</strong></p>
+<pre class="text"><code>:use NAME</code></pre>
+<p>Select a declared typed relation or a native object with typed
+provenance. Clears temporal context. Locally stored inference settings
+retained; defaults for imported typed objects. Ordinary native objects
+without typed metadata are rejected. <strong>Returns:</strong> Active
+schema and policy.</p>
+<p>Example: <code>:use classifier</code></p>
+<p><strong>:learn</strong></p>
+<pre class="text"><code>:learn</code></pre>
+<p>Set observation policy to learn. Complete records/windows acquire or
+reinforce witnesses. Partial records still query; no automatic
+imputation learning. <strong>Returns:</strong> Observation status.</p>
+<p>Example: <code>:learn</code></p>
+<p><strong>:freeze</strong></p>
+<pre class="text"><code>:freeze</code></pre>
+<p>Set observation policy to freeze. Full record examines right
+boundary, complete temporal tokens update context only, partial inputs
+query. Does not prevent separate native teaching commands.
+<strong>Returns:</strong> Observation status.</p>
+<p>Example: <code>:freeze</code></p>
+<p><strong>:context</strong></p>
+<pre class="text"><code>:context</code></pre>
+<p>Clear the rolling temporal history. Does not remove any relation or
+alter learn/freeze policy. <strong>Returns:</strong> Observation
+status.</p>
+<p>Example: <code>:context</code></p>
+<p><strong>:inference</strong></p>
+<pre class="text"><code>:inference [hard=true|false] [temperature=T] [readout=mean|map]</code></pre>
+<p>Change the active schema’s completion parameters. Hard means exact
+compatible evidence (native tolerance); graded means residual weighting
+over all witnesses. T&gt;0, map selects first minimum-energy row, mean
+uses numeric means and categorical marginal modes. No arguments reports
+current settings. <strong>Returns:</strong> Observation status.</p>
+<p>Example:
+<code>:inference hard=false temperature=0.03 readout=mean</code></p>
+<p><strong>:read</strong></p>
+<pre class="text"><code>:read PATH [header=true|false] [episodes=true|false]</code></pre>
+<p>Read UTF-8 text records exactly as interactive observations. Default
+header=false, episodes=false. Header skips first nonblank/noncomment
+line. For sequence only, episodes=true resets history before each data
+line. Stops at first error, earlier records remain. File may contain
+data only. <strong>Returns:</strong> Record/status counts, witness count
+and query results.</p>
+<p>Example:
+<code>:read school/experiments/data/iris_train.csv header=true</code></p>
+<p><strong>:test</strong></p>
+<pre class="text"><code>:test PATH [header=true|false] [episodes=true|false] [mask=plus|minus]</code></pre>
+<p>Independent frozen assessment. Default mask=plus and other options
+false. Masks all evaluated target coordinates; target values must be
+known, other evidence can be NaN. Sequence requires mask=plus, scores
+next tokens with a fresh private context. Never changes acquired tables,
+live context or policy. Increments execution audit.
+<strong>Returns:</strong> Cases, unresolved, categorical
+coverage/accuracy and numeric coverage/RMSE; per-case detail in
+structured output.</p>
+<p>Example:
+<code>:test school/experiments/data/iris_test.csv header=true</code></p>
+<h2 data-number="5.3" id="native-construction-completion-and-regulation"><span class="header-section-number">5.3</span> Native construction, completion
+and regulation</h2>
+<p>These commands address the actual instruction-relations and operate
+on their numeric endpoint realizations. They are the original bipolar OS
+language. Explicit native composition requires matching encoded
+interfaces. Typed symbolic metadata is not inferred for a native
+composition, reverse or quotient.</p>
+<p><strong>:educate</strong></p>
+<pre class="text"><code>:educate NAME X-&gt;Y X-&gt;Y ...</code></pre>
+<p>Paired-example form (at least one full pair). Construct or replace
+NAME with one witness per example. All examples have equal left/right
+dimensions; X,Y are numeric vectors without masks. Unlike typed
+acquisition, duplicate native examples get separate witness rows
+initially. <strong>Returns:</strong> Native object summary.</p>
+<p>Example:
+<code>:educate xor_native 0,0-&gt;0 0,1-&gt;1 1,0-&gt;1 1,1-&gt;0</code></p>
+<p><strong>:complete / :execute</strong></p>
+<pre class="text"><code>:complete NAME [minus=V] [plus=V] [hard=true|false] [temperature=0.1] [mode=exact|local|direct] [sweeps=1] [tolerance=1e-8]</code></pre>
+<p>Reflect the supplied clamps into the existing relation, then realize
+weighted and selected endpoints. Omitted sides or * are fully free; ?
+masks a coordinate. Console default hard=true, exhaustive exact scan.
+Graded local/direct only for binary-grid instructions; sweeps&gt;=0,
+temperature&gt;0, tolerance&gt;=0. Hard ignores local/direct. Alias
+<code>:execute</code> accepts the identical arguments.
+<strong>Returns:</strong> Native execution dictionary: compatibility,
+support/weights, weighted and selected endpoints, residual energy, work,
+trace; explicit contradiction.</p>
+<p>Example: <code>:complete xor_native minus=1,0</code></p>
+<p><strong>:reverse</strong></p>
+<pre class="text"><code>:reverse A NAME</code></pre>
+<p>Construct NAME from A by swapping left and right endpoint matrices;
+retain symbols, mass and cost. Native name replacement permitted.
+<strong>Returns:</strong> Object summary.</p>
+<p>Example: <code>:reverse identity reverse_identity</code></p>
+<p><strong>:compose</strong></p>
+<pre class="text"><code>:compose A B NAME</code></pre>
+<p>Construct NAME via exact matching of A.plus to B.minus, each row a
+pair of component witnesses. Mass multiplies and cost adds. Dimensions
+must align, Cartesian budget &lt;=1,000,000, nonempty join.
+<strong>Returns:</strong> Object summary and composition provenance.</p>
+<p>Example: <code>:compose edge edge path2</code></p>
+<p><strong>:quotient</strong></p>
+<pre class="text"><code>:quotient A NAME</code></pre>
+<p>Group rows of A having identical left/right realizations and
+identical cost. Sum their masses, retain member witnesses in provenance,
+name the new quotient. <strong>Returns:</strong> Object summary and
+quotient metadata.</p>
+<p>Example: <code>:quotient path2 qpath2</code></p>
+<p><strong>:assimilate</strong></p>
+<pre class="text"><code>:assimilate A NAME [eta=0.2] [epochs=100]</code></pre>
+<p>Create a student relation aligned with A’s witnesses; start
+realizations at zero and adapt toward teacher endpoints for the given
+number of residual updates. Preserve masses/costs. This is explicitly
+aligned imitation, not unsupervised discovery. <strong>Returns:</strong>
+Object summary, including reconstruction error in provenance.</p>
+<p>Example:
+<code>:assimilate identity student_identity eta=0.2 epochs=100</code></p>
+<p><strong>:grid</strong></p>
+<pre class="text"><code>:grid NAME X-&gt;Y X-&gt;Y ... [bits=5] [pairs=false] [seed=0] [eta=0.05] [epochs=1]</code></pre>
+<p>Train a real decoder of an enumerated binary witness space. Bits
+1–12; optional pairwise bit features; random seed initializes decoder,
+epochs/eta control hard-assignment residual updates. Full paired
+observations supplied; target not separately fed to inference.
+<strong>Returns:</strong> Native binary-grid object, learned linear and
+decoder coefficients in provenance.</p>
+<p>Example:
+<code>:grid square 0-&gt;0 1-&gt;1 2-&gt;4 bits=4 epochs=20</code></p>
+<p><strong>:study</strong></p>
+<pre class="text"><code>:study NAME primitives=A,B train=X-&gt;Y;X-&gt;Y validation=X-&gt;Y;X-&gt;Y [depth=4] [budget=512] [patience=2] [penalty=0.00001]</code></pre>
+<p>Bounded breadth-first construction of programs by native composition
+of named primitives. Quotient extensional duplicates; nominate on
+training loss; retain on validation loss plus length penalty.
+Depth/budget/patience positive. No test access.
+<strong>Returns:</strong> Selected composed object, program, losses,
+examined count and stopping status.</p>
+<p>Example:
+<code>:study learned primitives=identity train=0-&gt;0 validation=1-&gt;1 depth=2</code></p>
+<p><strong>:regulate</strong></p>
+<pre class="text"><code>:regulate NAME [minus=V] [plus=V] [weight=0.05] [explore=true]</code></pre>
+<p>Execute a binary-grid relation through an adaptive effort policy that
+chooses direct, one-sweep, four-sweep or exact inference based on prior
+loss, cost and exploration bonus. Requires no outstanding pending
+episode. Leaves pending feedback. <strong>Returns:</strong> Chosen mode,
+completion and work/situation key.</p>
+<p>Example: <code>:regulate square minus=2</code></p>
+<p><strong>:feedback</strong></p>
+<pre class="text"><code>:feedback minus=V plus=V</code></pre>
+<p>Provide full true numeric endpoints for the pending regulation
+episode. Score mean squared error over the previously unknown
+coordinates; update the effort policy and clear pending. Both endpoints
+required; no unknown coordinates. <strong>Returns:</strong> Loss
+scalar.</p>
+<p>Example: <code>:feedback minus=2 plus=4</code></p>
+<h2 data-number="5.4" id="coupled-field-and-sensory-controls"><span class="header-section-number">5.4</span> Coupled-field and sensory
+controls</h2>
+<p>These are the original Syn²Pre Boolean dyad interface. The typed
+record interface is independent of the selected sensory architecture. To
+observe raw text or streams, use the advanced page; its raw sensory
+input is never parsed as Human Control.</p>
+<p><strong>:machine</strong></p>
+<pre class="text"><code>:machine [synpre|syn2pre]</code></pre>
+<p>No argument reports current sensory architecture; one argument
+selects architecture for future presentations, invalidates the
+probe/episode without deleting native instructions. Use synpre for
+legacy raw/serial curricula. <strong>Returns:</strong> Architecture,
+settings and acquired dyads.</p>
+<p>Example: <code>:machine syn2pre</code></p>
+<p><strong>:dyad-settings</strong></p>
+<pre class="text"><code>:dyad-settings [horizon=N] [rounds=N] [quantum=Q]</code></pre>
+<p>Configure future dyad presentations: horizon 1–63, rounds 0–256 (0
+convergence bound), quantum 0–1e12 (0 exact, positive bins at
+multiples). Incompatible quantization/schema cannot extend existing
+memory. No args reports settings. <strong>Returns:</strong> Dyad
+status.</p>
+<p>Example: <code>:dyad-settings horizon=8 rounds=0 quantum=0</code></p>
+<p><strong>:dyad-status</strong></p>
+<pre class="text"><code>:dyad-status</code></pre>
+<p>List B1/B2 native memories, mode/schema/quantum, settings and active
+probe name. <strong>Returns:</strong> Dyad summary.</p>
+<p>Example: <code>:dyad-status</code></p>
+<p><strong>:dyad-learn</strong></p>
+<pre class="text"><code>:dyad-learn NAME &quot;TEXT&quot;</code></pre>
+<p>Teach an independent 2–4000-character Unicode episode under syn2pre
+sensory architecture. Code points are literal, including punctuation;
+append witnessed transitions and within-episode B2 adjacency. Existing
+name must have compatible schema. <strong>Returns:</strong> Dyad status
+and object sizes.</p>
+<p>Example: <code>:dyad-learn letters &quot;abcabcabc&quot;</code></p>
+<p><strong>:dyad-query</strong></p>
+<pre class="text"><code>:dyad-query NAME V V V ...</code></pre>
+<p>Open a temporal manual probe with at least two vector positions, each
+numeric V or * (all unknown); at most 63 boundary pairs. Adjacent
+positions form B1 clamps. Does not converge automatically.
+<strong>Returns:</strong> Initial B1/B2 support counts and target
+alternatives.</p>
+<p>Example: <code>:dyad-query recurrence 49 50 *</code></p>
+<p><strong>:dyad-text</strong></p>
+<pre class="text"><code>:dyad-text NAME &quot;TEXT&quot; MASK</code></pre>
+<p>Open a literal Unicode temporal probe. TEXT length fixes positions;
+MASK is comma-separated zero-based positions to unobserve, or - for
+none. Needs a Unicode dyad, not an arbitrary numeric object.
+<strong>Returns:</strong> Initial supports and Unicode target
+alternatives.</p>
+<p>Example: <code>:dyad-text letters &quot;ab.&quot; 2</code></p>
+<p><strong>:dyad-next</strong></p>
+<pre class="text"><code>:dyad-next NAME &quot;PAST&quot;</code></pre>
+<p>Append an unknown next character to the literal Unicode prefix and
+run the manual probe to convergence. Does not acquire the inferred
+character. <strong>Returns:</strong> Converged support summary and
+Unicode target alternatives.</p>
+<p>Example: <code>:dyad-next letters &quot;ab&quot;</code></p>
+<p><strong>:dyad-pair</strong></p>
+<pre class="text"><code>:dyad-pair NAME V-&gt;V V-&gt;V ...</code></pre>
+<p>Open paired-mode probe, one clamp pair or more. V may contain ? or be
+*; each pair corresponds to a B1 position. Needs acquired paired-mode
+dyad. <strong>Returns:</strong> Initial support summary.</p>
+<p>Example: <code>:dyad-pair xor 0,1-&gt;* 1,0-&gt;*</code></p>
+<p><strong>:dyad-cycle / :cycle, :step</strong></p>
+<pre class="text"><code>:dyad-cycle [N]</code></pre>
+<p>Advance the existing manual probe N internal support-propagation
+cycles (default 1, range 1–256); stop early if converged. Aliases
+:cycle, :step. Does not change acquired relations.
+<strong>Returns:</strong> New supports, trace, convergence status.</p>
+<p>Example: <code>:cycle 1</code></p>
+<p><strong>:dyad-converge / :converge</strong></p>
+<pre class="text"><code>:dyad-converge</code></pre>
+<p>Run current manual probe to convergence bound (no arguments). Alias
+:converge. <strong>Returns:</strong> Support summary, convergence and
+alternatives.</p>
+<p>Example: <code>:converge</code></p>
+<p><strong>:dyad-last</strong></p>
+<pre class="text"><code>:dyad-last</code></pre>
+<p>Inspect current manual probe without advancing it. Error if no active
+probe. <strong>Returns:</strong> Last support summary.</p>
+<p>Example: <code>:dyad-last</code></p>
+<h2 data-number="5.5" id="original-school-application-and-benchmark-extensions"><span class="header-section-number">5.5</span> Original School application and
+benchmark extensions</h2>
+<p>The following commands remain fully available for reproducing
+historical comparisons or investigating particular schedulers. They are
+not required to educate an ordinary classifier, regressor or fixed-order
+predictor. Teacher preprocessing and host search schedules are explicit,
+not new native arithmetic primitives.</p>
+<p><strong>:school-help</strong></p>
+<pre class="text"><code>:school-help</code></pre>
+<p>Show School extension and custom-data command syntax.
+<strong>Returns:</strong> Plain-text help.</p>
+<p>Example: <code>:school-help</code></p>
+<p><strong>:school-demo</strong></p>
+<pre class="text"><code>:school-demo TASK</code></pre>
+<p>Install an inspectable live demonstration and open a probe for TASK
+in classifier, sequence, graph, planner, clique. Existing conflicting
+object names are rejected. Clique delegates to its demonstration.
+<strong>Returns:</strong> Object names, initial support/experiment
+summary.</p>
+<p>Example: <code>:school-demo planner</code></p>
+<p><strong>:school-iris</strong></p>
+<pre class="text"><code>:school-iris</code></pre>
+<p>Install the original fixed-seed-0 Iris graded and Boolean models: 90
+training, 30 validation, 30 test. Training-only scaling/binning and
+validation temperature are host protocol. <strong>Returns:</strong>
+Objects and split/next-command information.</p>
+<p>Example: <code>:school-iris</code></p>
+<p><strong>:school-classify</strong></p>
+<pre class="text"><code>:school-classify V</code></pre>
+<p>Read the installed original Iris models with exactly four real
+measurements. Scales/bin-encodes and performs soft class readout and
+Boolean paired dyad probe. No unknowns in these four values.
+<strong>Returns:</strong> Soft posterior, class index, bins, dyad
+supports.</p>
+<p>Example: <code>:school-classify 5.1,3.5,1.4,0.2</code></p>
+<p><strong>:school-digits</strong></p>
+<pre class="text"><code>:school-digits</code></pre>
+<p>Install the original fixed-seed-0 digit witness classifier,
+600/200/300 train/validation/test, validated temperatures for
+full/masked observations. <strong>Returns:</strong> Objects and next
+command.</p>
+<p>Example: <code>:school-digits</code></p>
+<p><strong>:school-digit</strong></p>
+<pre class="text"><code>:school-digit INDEX [full|checkerboard]</code></pre>
+<p>Classify a held-out index 0–299 in the original digit experiment;
+default full, or hide alternating pixels. <strong>Returns:</strong>
+Predicted class, reference label, class weights and 8x8 observed
+grid.</p>
+<p>Example: <code>:school-digit 0 checkerboard</code></p>
+<p><strong>:school-episode</strong></p>
+<pre class="text"><code>:school-episode NAME temporal V V ...</code></pre>
+<p>Teach an independent sequence of at least two and at most 1000 full
+numeric frames, consistent dimensions, exact quantum; do not connect
+across episode boundaries. <strong>Returns:</strong> B1/B2 witness
+counts.</p>
+<p>Example: <code>:school-episode walk temporal 0 1 2 3</code></p>
+<p><strong>:school-episode</strong></p>
+<pre class="text"><code>:school-episode NAME paired X-&gt;Y X-&gt;Y ...</code></pre>
+<p>Teach an independent paired episode of 2–1000 full numeric pairs;
+consistent left/right dimensions. Uses school-specific schema.
+<strong>Returns:</strong> B1/B2 witness counts.</p>
+<p>Example:
+<code>:school-episode pairs paired 0,1-&gt;1 1,0-&gt;1</code></p>
+<p><strong>:school-bench</strong></p>
+<pre class="text"><code>:school-bench TASK [SEEDS]</code></pre>
+<p>Run a separate benchmark of the chosen School task, no live witness
+acquisition. TASK classifier, sequence, graph, planner, clique; default
+one seed, 1–10 in console. <strong>Returns:</strong> Compact original
+benchmark metrics.</p>
+<p>Example: <code>:school-bench classifier 3</code></p>
+<p><strong>:school-search</strong></p>
+<pre class="text"><code>:school-search NAME START GOAL [MAX]</code></pre>
+<p>Use an educated exact temporal dyad with B2 adjacency to search
+increasing horizons. START full V; GOAL V may contain masks; matching
+state dimension. MAX default 12, 1–63. <strong>Returns:</strong>
+Compatible path or explicit no path within bound, work, cycles, horizon
+trace.</p>
+<p>Example: <code>:school-search walk 0 3 6</code></p>
+<p><strong>:school-path</strong></p>
+<pre class="text"><code>:school-path</code></pre>
+<p>Read a compatible path from the current temporal probe, typically
+after :converge. <strong>Returns:</strong> Path or none, work/cycles;
+action labels for school.planner.</p>
+<p>Example: <code>:school-path</code></p>
+<p><strong>:school-clique</strong></p>
+<pre class="text"><code>:school-clique GRAPH [ROUNDS]</code></pre>
+<p>Run the original bilateral MaxClique demonstration for bundled graph
+case: C5, multipartite, bipartite, ER24_0.3, ER24_0.7, ER50_0.5,
+ER80_0.5, planted8, historical150. Default 20 rounds, 1–100. Install
+graph-related memories. <strong>Returns:</strong> Regime bounds,
+candidates, local reconstruction and educated solver reference; long
+proofs may be truncated in report.</p>
+<p>Example: <code>:school-clique C5 20</code></p>
+<p><strong>:school-clique-educate</strong></p>
+<pre class="text"><code>:school-clique-educate [MODE]</code></pre>
+<p>Install the original cyclic search curriculum in native objects. MODE
+plain, greedy, color (default), multi. <strong>Returns:</strong> Object
+name and row count.</p>
+<p>Example: <code>:school-clique-educate color</code></p>
+<p><strong>:school-clique-solve</strong></p>
+<pre class="text"><code>:school-clique-solve GRAPH [MODE]</code></pre>
+<p>Execute previously installed cyclic search education on bundled
+graph; default color. Budget 1,200,000 scheduler steps. Independent
+certificate verifier checks result. <strong>Returns:</strong> Optimality
+or budget-limited feasibility, clique, counters and certificate
+status.</p>
+<p>Example: <code>:school-clique-solve C5 color</code></p>
+<p><strong>:school-fit</strong></p>
+<pre class="text"><code>:school-fit NAME TRAIN.csv VALID.csv</code></pre>
+<p>Original custom classifier adapter: train/validation CSV final header
+label; complete training features, fit scaling on training, choose
+temperature on validation. Installs a native object and metadata;
+conflicting names rejected. <strong>Returns:</strong> Object provenance,
+validation scores and scaling.</p>
+<p>Example:
+<code>:school-fit iris_custom school/experiments/data/iris_train.csv school/experiments/data/iris_validation.csv</code></p>
+<p><strong>:school-predict</strong></p>
+<pre class="text"><code>:school-predict NAME V</code></pre>
+<p>Read a :school-fit model with numeric comma-vector or *; ? masks
+individual coordinates. Uses its stored scale and temperature.
+<strong>Returns:</strong> Class and class weights, observed count,
+work.</p>
+<p>Example: <code>:school-predict iris_custom 5.1,?,1.4,0.2</code></p>
+<p><strong>:school-fit-regression</strong></p>
+<pre class="text"><code>:school-fit-regression NAME TRAIN.csv VALID.csv</code></pre>
+<p>Original scalar regression adapter: final CSV header target, fit
+scaling from training, choose temperature on validation. Install native
+object. <strong>Returns:</strong> Object/provenance and validation
+MSE.</p>
+<p>Example:
+<code>:school-fit-regression sine_custom school/experiments/data/sine_train.csv school/experiments/data/sine_validation.csv</code></p>
+<p><strong>:school-regress</strong></p>
+<pre class="text"><code>:school-regress NAME V</code></pre>
+<p>Read original :school-fit-regression object, applying stored scaling
+and numeric masks. <strong>Returns:</strong> Weighted real prediction,
+observed count and work.</p>
+<p>Example: <code>:school-regress sine_custom 0.35</code></p>
+<p><strong>:school-fit-sequence</strong></p>
+<pre class="text"><code>:school-fit-sequence NAME TRAIN.jsonl</code></pre>
+<p>Teach integer episodes, each JSON line an array of 3–1000 integers.
+Separate episodes, native B1/B2. <strong>Returns:</strong> Dyad
+counts.</p>
+<p>Example:
+<code>:school-fit-sequence recurrence_custom school/experiments/data/recurrence_train.jsonl</code></p>
+<p><strong>:school-next</strong></p>
+<pre class="text"><code>:school-next NAME A B</code></pre>
+<p>Original integer dyad predictor using the two supplied integer
+tokens; compare B1 and B2 supports. <strong>Returns:</strong> Next-token
+alternatives, weights/status/top-one for both fields.</p>
+<p>Example: <code>:school-next recurrence_custom 1 2</code></p>
+<p><strong>:school-fit-graph</strong></p>
+<pre class="text"><code>:school-fit-graph NAME EDGES.json</code></pre>
+<p>Teach an explicit state-transition graph and its legal adjacent walks
+from JSON. <strong>Returns:</strong> Dyad counts.</p>
+<p>Example:
+<code>:school-fit-graph nav_custom school/experiments/data/graph_edges.json</code></p>
+<h2 data-number="5.6" id="raw-unicode-and-serial-legacy-lessons"><span class="header-section-number">5.6</span> Raw Unicode and serial legacy
+lessons</h2>
+<p>Select <code>:machine synpre</code> first for these legacy commands
+(help is accessible in either architecture). They teach exact native
+temporal windows through the original sensory adapter. The ordinary
+typed observation console has a separate token grammar.</p>
+<p><strong>:raw-help</strong></p>
+<pre class="text"><code>:raw-help</code></pre>
+<p>Read the raw-stream syntax summary. <strong>Returns:</strong> Help
+text.</p>
+<p>Example: <code>:raw-help</code></p>
+<p><strong>:raw-learn</strong></p>
+<pre class="text"><code>:raw-learn NAME WIDTH FILE</code></pre>
+<p>Learn raw UTF-8 characters with a uniform causal delay sensor; WIDTH
+2–32, stream length WIDTH+2 to 4000 chars. Includes punctuation, spaces,
+newlines and literal question marks. <strong>Returns:</strong>
+Delay-width, counts and capacity misses.</p>
+<p>Example:
+<code>:raw-learn grammar 4 raw_education/history.txt</code></p>
+<p><strong>:raw-check</strong></p>
+<pre class="text"><code>:raw-check NAME FILE</code></pre>
+<p>Check all full native windows of a raw UTF-8 file against acquired
+exact support; length from encoded boundary width to 4000.
+<strong>Returns:</strong> Window coverage, unsupported examples and
+work.</p>
+<p>Example:
+<code>:raw-check grammar raw_education/probe_good.txt</code></p>
+<p><strong>:raw-text</strong></p>
+<pre class="text"><code>:raw-text NAME &quot;TEXT&quot;</code></pre>
+<p>Same check on explicit Unicode text argument.
+<strong>Returns:</strong> Window support counts.</p>
+<p>Example: <code>:raw-text grammar &quot;abacabad&quot;</code></p>
+<p><strong>:raw-mask</strong></p>
+<pre class="text"><code>:raw-mask NAME &quot;TEXT&quot; POSITIONS</code></pre>
+<p>Supply exactly the full native window width of characters. Mask
+comma-separated zero-based positions, or - for none.
+<strong>Returns:</strong> Supported alternative strings, weights, work
+and ambiguity.</p>
+<p>Example: <code>:raw-mask grammar &quot;abacabad&quot; 2,3</code></p>
+<p><strong>:raw-next</strong></p>
+<pre class="text"><code>:raw-next NAME &quot;LEFT&quot;</code></pre>
+<p>Supply exactly the left encoded window width of literal characters;
+complete the entirely free right boundary. <strong>Returns:</strong>
+Supported continuation alternatives and weights.</p>
+<p>Example: <code>:raw-next grammar &quot;abac&quot;</code></p>
+<p><strong>:serial-help</strong></p>
+<pre class="text"><code>:serial-help</code></pre>
+<p>Show original Lesson 1–2 serial stream commands.
+<strong>Returns:</strong> Help text.</p>
+<p>Example: <code>:serial-help</code></p>
+<p><strong>:serial-learn</strong></p>
+<pre class="text"><code>:serial-learn FILE</code></pre>
+<p>Teach raw 4–100000-character history to the original lesson.serial
+relation, retaining prior experience. In this interface literal ? is
+reserved as mask marker. <strong>Returns:</strong> Memory and witness
+counts.</p>
+<p>Example: <code>:serial-learn education/history_A.txt</code></p>
+<p><strong>:serial-run</strong></p>
+<pre class="text"><code>:serial-run CHARACTERS</code></pre>
+<p>Frozen serial alternating completion of an explicit string, max 10000
+characters. <strong>Returns:</strong> Serial trace and responses.</p>
+<p>Example: <code>:serial-run &quot;0N01&quot;</code></p>
+<p><strong>:serial-query</strong></p>
+<pre class="text"><code>:serial-query MASK</code></pre>
+<p>Four chronological positions, ? unobserved, internally rearranged
+into past/future delay coordinates. <strong>Returns:</strong> Supported
+strings, multiplicity, determinate/ambiguous/unsupported status.</p>
+<p>Example: <code>:serial-query &quot;0N??&quot;</code></p>
+<h2 data-number="5.7" id="linguistic-education"><span class="header-section-number">5.7</span> Linguistic education</h2>
+<p>These inherited teacher-aligned protocols use native memories plus
+host tokenization, template extraction and dialogue logic. They are
+research examples, not unrestricted natural language ability. ACT is
+assert, ask_object, ask_subject, answer or ack; ? marks a queried
+role.</p>
+<p><strong>:ling-help</strong></p>
+<pre class="text"><code>:ling-help</code></pre>
+<p>Show linguistic command syntax. <strong>Returns:</strong> Help
+text.</p>
+<p>Example: <code>:ling-help</code></p>
+<p><strong>:ling-status</strong></p>
+<pre class="text"><code>:ling-status</code></pre>
+<p>Read acquired lexical/template/fact memory status.
+<strong>Returns:</strong> Counts and status.</p>
+<p>Example: <code>:ling-status</code></p>
+<p><strong>:ling-load</strong></p>
+<pre class="text"><code>:ling-load PATH</code></pre>
+<p>Load a trusted linguistic JSON lesson file, constructing examples and
+relations. <strong>Returns:</strong> Loaded count and status.</p>
+<p>Example: <code>:ling-load curricula/ling/01_contact.json</code></p>
+<p><strong>:ling-ground</strong></p>
+<pre class="text"><code>:ling-ground &quot;UTTERANCE&quot; ACT RELATION SUBJECT OBJECT</code></pre>
+<p>Teach an input utterance aligned by the teacher to a semantic frame;
+rebuild parse memory. <strong>Returns:</strong> Teaching result and
+template status.</p>
+<p>Example:
+<code>:ling-ground &quot;Ada knows Bob&quot; assert knows ada bob</code></p>
+<p><strong>:ling-express</strong></p>
+<pre class="text"><code>:ling-express &quot;UTTERANCE&quot; ACT RELATION SUBJECT OBJECT</code></pre>
+<p>Teach an output realization for a teacher-provided semantic frame.
+<strong>Returns:</strong> Teaching result.</p>
+<p>Example:
+<code>:ling-express &quot;Ada knows Bob&quot; assert knows ada bob</code></p>
+<p><strong>:ling-correct</strong></p>
+<pre class="text"><code>:ling-correct &quot;UTTERANCE&quot; ACT RELATION SUBJECT OBJECT</code></pre>
+<p>Supersede earlier input grounding of this utterance with explicit
+corrected frame. <strong>Returns:</strong> Correction/teaching
+result.</p>
+<p>Example:
+<code>:ling-correct &quot;Ada knows Bob&quot; assert knows ada bob</code></p>
+<p><strong>:ling-pair</strong></p>
+<pre class="text"><code>:ling-pair &quot;UTTERANCE&quot; &quot;REPLY&quot;</code></pre>
+<p>Teach an exact dialogue exchange. <strong>Returns:</strong> Stored
+pair status.</p>
+<p>Example: <code>:ling-pair &quot;Hello&quot; &quot;Hello&quot;</code></p>
+<p><strong>:ling-understand</strong></p>
+<pre class="text"><code>:ling-understand &quot;UTTERANCE&quot;</code></pre>
+<p>Frozen comprehension using acquired parse templates and lexical
+constraints. <strong>Returns:</strong> Candidate frames and status.</p>
+<p>Example: <code>:ling-understand &quot;Ada knows Bob&quot;</code></p>
+<p><strong>:ling-generate</strong></p>
+<pre class="text"><code>:ling-generate ACT RELATION SUBJECT OBJECT</code></pre>
+<p>Generate utterance candidates from the learned emit relation for a
+semantic frame. <strong>Returns:</strong> Possible realizations.</p>
+<p>Example: <code>:ling-generate assert knows ada bob</code></p>
+<p><strong>:ling-say</strong></p>
+<pre class="text"><code>:ling-say &quot;UTTERANCE&quot;</code></pre>
+<p>Interpret and respond, potentially recording supported testimony in
+the dialogue memory. <strong>Returns:</strong> Status, interpretation
+and reply.</p>
+<p>Example: <code>:ling-say &quot;Ada knows Bob&quot;</code></p>
+<h2 data-number="5.8" id="recursive-linguistic-education"><span class="header-section-number">5.8</span> Recursive linguistic
+education</h2>
+<p>Semantic trees are quoted JSON arrays
+<code>[sort,head,child1,...]</code> (the internal curriculum format, not
+a shell expression); supplied sorts include np, s, q. Parsing/generation
+is bounded and externally scheduled.</p>
+<p><strong>:rec-help</strong></p>
+<pre class="text"><code>:rec-help</code></pre>
+<p>Show recursive language command syntax. <strong>Returns:</strong>
+Help text.</p>
+<p>Example: <code>:rec-help</code></p>
+<p><strong>:rec-status</strong></p>
+<pre class="text"><code>:rec-status</code></pre>
+<p>Inspect recursive example/rule/fact counts and constructors.
+<strong>Returns:</strong> Status dictionary.</p>
+<p>Example: <code>:rec-status</code></p>
+<p><strong>:rec-load</strong></p>
+<pre class="text"><code>:rec-load PATH</code></pre>
+<p>Load a recursive JSON lesson file with lessons and optional policy
+(default fifo); acquire constructions. <strong>Returns:</strong>
+Education report.</p>
+<p>Example:
+<code>:rec-load curricula/ling/00_recursive_all.json</code></p>
+<p><strong>:rec-teach</strong></p>
+<pre class="text"><code>:rec-teach &quot;UTTERANCE&quot; &#39;JSON TREE&#39;</code></pre>
+<p>Add one explicitly aligned utterance and semantic tree to recursive
+education. <strong>Returns:</strong> Acquisition report.</p>
+<p>Example: <code>:rec-teach &quot;Ada&quot; &#39;[&quot;np&quot;,&quot;ada&quot;]&#39;</code></p>
+<p><strong>:rec-parse</strong></p>
+<pre class="text"><code>:rec-parse &quot;UTTERANCE&quot; [SORT]</code></pre>
+<p>Parse to possible semantic trees of the requested sort (default s).
+<strong>Returns:</strong> Candidate trees, work/status.</p>
+<p>Example: <code>:rec-parse &quot;Ada&quot; np</code></p>
+<p><strong>:rec-generate</strong></p>
+<pre class="text"><code>:rec-generate &#39;JSON TREE&#39;</code></pre>
+<p>Generate realizations of the supplied semantic tree using learned
+rules. <strong>Returns:</strong> Utterance candidates and
+work/status.</p>
+<p>Example: <code>:rec-generate &#39;[&quot;np&quot;,&quot;ada&quot;]&#39;</code></p>
+<p><strong>:rec-create</strong></p>
+<pre class="text"><code>:rec-create &quot;UTTERANCE&quot; [SORT]</code></pre>
+<p>Parse, generate and verify equivalent paraphrases, then reify their
+relation. Default sort s. <strong>Returns:</strong> Created equivalence
+object and results.</p>
+<p>Example: <code>:rec-create &quot;Ada&quot; np</code></p>
+<p><strong>:rec-equivalents</strong></p>
+<pre class="text"><code>:rec-equivalents &quot;UTTERANCE&quot;</code></pre>
+<p>Query previously compiled paraphrase/equivalence relation.
+<strong>Returns:</strong> Known equivalents or unsupported status.</p>
+<p>Example: <code>:rec-equivalents &quot;Ada&quot;</code></p>
+<p><strong>:rec-say</strong></p>
+<pre class="text"><code>:rec-say &quot;UTTERANCE&quot;</code></pre>
+<p>Interpret utterance; unambiguous s testimony may be recorded, q/ask
+can invoke bounded propositional inference. <strong>Returns:</strong>
+Tree/status, reply, inference when applicable.</p>
+<p>Example: <code>:rec-say &quot;Ada knows Bob&quot;</code></p>
+<h2 data-number="5.9" id="multilingual-and-acquired-frame-research"><span class="header-section-number">5.9</span> Multilingual and acquired-frame
+research</h2>
+<p>LANG, FROM and TO are en, it or es. The multilingual extension is not
+a general translation model. Its corpus and optional external resources
+are distinct from native acquisition. Ollama/OMW features may require
+additional software/models/corpora; no model is needed for the ordinary
+console.</p>
+<p><strong>:ml-help</strong></p>
+<pre class="text"><code>:ml-help</code></pre>
+<p>Show multilingual command syntax. <strong>Returns:</strong> Help
+text.</p>
+<p>Example: <code>:ml-help</code></p>
+<p><strong>:ml-status</strong></p>
+<pre class="text"><code>:ml-status</code></pre>
+<p>Read multilingual memory and corpus status. <strong>Returns:</strong>
+Counts/status.</p>
+<p>Example: <code>:ml-status</code></p>
+<p><strong>:ml-load</strong></p>
+<pre class="text"><code>:ml-load</code></pre>
+<p>Load supplied teacher trilingual lexicon and starter world.
+<strong>Returns:</strong> Acquisition status.</p>
+<p>Example: <code>:ml-load</code></p>
+<p><strong>:ml-teach</strong></p>
+<pre class="text"><code>:ml-teach SUBJECT PREDICATE OBJECT</code></pre>
+<p>Record an explicit canonical testimony triple with provenance.
+<strong>Returns:</strong> Recorded fact status.</p>
+<p>Example: <code>:ml-teach ada knows bob</code></p>
+<p><strong>:ml-alias</strong></p>
+<pre class="text"><code>:ml-alias LANG CONCEPT &quot;FORM&quot;</code></pre>
+<p>Approve a new lexical realization of a concept in the specified
+language. <strong>Returns:</strong> Updated alias status.</p>
+<p>Example: <code>:ml-alias en ada &quot;Ada&quot;</code></p>
+<p><strong>:ml-pair</strong></p>
+<pre class="text"><code>:ml-pair FROM TO &quot;SOURCE&quot; &quot;TARGET&quot;</code></pre>
+<p>Approve an explicit translation pair. <strong>Returns:</strong>
+Stored pair status.</p>
+<p>Example: <code>:ml-pair en it &quot;hello&quot; &quot;ciao&quot;</code></p>
+<p><strong>:ml-retract</strong></p>
+<pre class="text"><code>:ml-retract SUBJECT PREDICATE OBJECT</code></pre>
+<p>Retract exactly the specified triple. <strong>Returns:</strong>
+Retraction status.</p>
+<p>Example: <code>:ml-retract ada knows bob</code></p>
+<p><strong>:ml-query</strong></p>
+<pre class="text"><code>:ml-query LANG SUBJECT PREDICATE OBJECT</code></pre>
+<p>Query known canonical evidence; ? marks any unknown field.
+<strong>Returns:</strong> Matches and rendered response.</p>
+<p>Example: <code>:ml-query en ada knows ?</code></p>
+<p><strong>:ml-lex</strong></p>
+<pre class="text"><code>:ml-lex LANG WORD</code></pre>
+<p>Look up a native lexical concept and corpus examples.
+<strong>Returns:</strong> Lexical matches/evidence.</p>
+<p>Example: <code>:ml-lex it casa</code></p>
+<p><strong>:ml-translate</strong></p>
+<pre class="text"><code>:ml-translate FROM TO &quot;TEXT&quot;</code></pre>
+<p>Retrieve explicit/lexical or corpus translation evidence;
+exact/similar status distinguished. <strong>Returns:</strong>
+Translation evidence and provenance.</p>
+<p>Example: <code>:ml-translate en it &quot;hello&quot;</code></p>
+<p><strong>:ml-say</strong></p>
+<pre class="text"><code>:ml-say LANG &quot;UTTERANCE&quot;</code></pre>
+<p>Run the inherited multilingual dialogue parser: supported assertions,
+questions, translation/arithmetic patterns. May record testimony.
+<strong>Returns:</strong> Interpretation and reply or unparsed
+status.</p>
+<p>Example: <code>:ml-say en &quot;hello&quot;</code></p>
+<p><strong>:ml-chat</strong></p>
+<pre class="text"><code>:ml-chat LANG &quot;UTTERANCE&quot;</code></pre>
+<p>Same as :ml-say; if unparsed and SYNPRE_OLLAMA_MODEL is set, invoke
+optional local model assistance. <strong>Returns:</strong> Native reply
+or proposed assistance result.</p>
+<p>Example: <code>:ml-chat it &quot;ciao&quot;</code></p>
+<p><strong>:ml-omw</strong></p>
+<pre class="text"><code>:ml-omw LANG WORD</code></pre>
+<p>Optional Open Multilingual WordNet lookup through installed NLTK
+resources. <strong>Returns:</strong> Sense/evidence list or dependency
+error.</p>
+<p>Example: <code>:ml-omw it cane</code></p>
+<p><strong>:ml-assist</strong></p>
+<pre class="text"><code>:ml-assist LANG &quot;TEXT&quot;</code></pre>
+<p>Invoke optional locally configured Ollama assistance to propose
+evidence/facts; not automatically trusted. <strong>Returns:</strong>
+Proposed facts and review indices or unavailable/error.</p>
+<p>Example: <code>:ml-assist en &quot;What is a dog?&quot;</code></p>
+<p><strong>:ml-accept</strong></p>
+<pre class="text"><code>:ml-accept INDEX</code></pre>
+<p>Explicitly approve one proposed fact from the last assistance result.
+<strong>Returns:</strong> Recorded testimony/approval status.</p>
+<p>Example: <code>:ml-accept 0</code></p>
+<p><strong>:ml-learn</strong></p>
+<pre class="text"><code>:ml-learn LANG &quot;INPUT&quot; &quot;REPLY&quot;</code></pre>
+<p>Explicitly retain a language-specific dialogue example.
+<strong>Returns:</strong> Stored dialogue status.</p>
+<p>Example: <code>:ml-learn en &quot;hello&quot; &quot;hello&quot;</code></p>
+<p><strong>:ac-help</strong></p>
+<pre class="text"><code>:ac-help</code></pre>
+<p>Show annotated-frame acquisition commands. <strong>Returns:</strong>
+Help text.</p>
+<p>Example: <code>:ac-help</code></p>
+<p><strong>:ac-status</strong></p>
+<pre class="text"><code>:ac-status</code></pre>
+<p>Report counts of frame examples, consolidated frames, facts and
+corrections. <strong>Returns:</strong> Counts.</p>
+<p>Example: <code>:ac-status</code></p>
+<p><strong>:ac-load</strong></p>
+<pre class="text"><code>:ac-load PATH</code></pre>
+<p>Read trusted JSON list of approved annotations with language, text,
+kind, predicate, spans; teach on temporary copy and commit validated
+frame objects. <strong>Returns:</strong> Frame/example counts.</p>
+<p>Example:
+<code>:ac-load curricula/multi/acquisition_frames.json</code></p>
+<p><strong>:ac-observe</strong></p>
+<pre class="text"><code>:ac-observe LANG KIND PREDICATE &quot;UTTERANCE&quot; &quot;SUBJECT SPAN&quot; &quot;OBJECT SPAN&quot;</code></pre>
+<p>Teach an approved annotation. KIND assert/polar require both roles;
+forward requires subject, reverse requires object; write - for missing
+role. Each specified span must occur uniquely and not overlap.
+Productive frame requires distinct teacher examples per role.
+<strong>Returns:</strong> Acquired annotation/frame status.</p>
+<p>Example:
+<code>:ac-observe en assert knows &quot;Ada knows Bob&quot; &quot;Ada&quot; &quot;Bob&quot;</code></p>
+<p><strong>:ac-parse</strong></p>
+<pre class="text"><code>:ac-parse LANG &quot;UTTERANCE&quot;</code></pre>
+<p>Interpret using acquired frame patterns and known lexical
+realizations; does not assert the result. <strong>Returns:</strong>
+Candidate interpretation/status.</p>
+<p>Example: <code>:ac-parse en &quot;Ada knows Bob&quot;</code></p>
+<p><strong>:ac-say</strong></p>
+<pre class="text"><code>:ac-say LANG &quot;UTTERANCE&quot;</code></pre>
+<p>Interpret and respond via acquired frames; supported assertion may
+record testimony. <strong>Returns:</strong> Status, triple and rendered
+reply.</p>
+<p>Example: <code>:ac-say en &quot;Ada knows Bob&quot;</code></p>
+<p><strong>:ac-correct</strong></p>
+<pre class="text"><code>:ac-correct SUBJECT PREDICATE OLD_OBJECT NEW_OBJECT</code></pre>
+<p>Correct a previously recorded triple with explicit provenance.
+<strong>Returns:</strong> Old/new triples and corrected status.</p>
+<p>Example: <code>:ac-correct ada knows bob charlie</code></p>
+<h2 data-number="5.10" id="command-coverage-audit"><span class="header-section-number">5.10</span> Command coverage audit</h2>
+<p>The catalogue covers <strong>120 distinct command names</strong>
+(including aliases and terminal-only quit). The build checked the set of
+exact command literals in the 13 dispatch modules against this
+catalogue. This is a static coverage check, not an execution test of
+every extension or example. The full machine-readable catalogue is
+<code>docs/commands.json</code>.</p>
+<h1 data-number="6" id="advanced-sensory-and-background-operation"><span class="header-section-number">6</span> Advanced sensory and background
+operation</h1>
+<p>The default browser console is for observations and native
+instructions. Its Advanced laboratory link opens the original
+multichannel dashboard. Select the sensory architecture (SynPre or
+Syn²Pre), memory name, and acquisition policy (<code>learn</code>,
+<code>frozen</code>, or <code>capture</code>); choose input format and,
+if desired, a simultaneous paired stream. In temporal mode observed
+frames arrive sequentially; in paired mode they arrive in aligned pairs.
+Capture records activity without acquiring, frozen predicts using the
+stored relation, learn predicts before storing the newly observed
+target. There is no hidden character-command interpretation in the
+sensory input panel. The UI can upload a file to the server’s
+<code>stream_inputs/</code> directory, or use an existing server-local
+path. Read the file-format labels in the advanced panel; textual,
+numeric rows, image and audio transducers are explicit host components.
+See <code>UNIFIED_README.md</code>, <code>STREAM_README.md</code>,
+<code>LAB_README.md</code> and the archived advanced guide for the full
+sensory controls.</p>
+<p>The background controller streams data independently of browser
+refresh. Configure a new presentation from the advanced page, set
+independent publish/checkpoint intervals, witness cap and sample limit.
+A limit of zero reads to end of file; a positive limit ends the
+presentation. Background stop is resumable; start resumes the configured
+stream. A stopped stream’s source file identity is verified before
+checkpoint or resumption. Mutating the machine or starting another
+presentation can abandon a paused presentation, so save first. While
+running, the controller permits the native
+status/objects/inspect/help/save/stop commands and read-only extension
+status/help calls; it rejects normal observation, examination and
+teaching operations. <code>:observation</code> is a read-only status
+call. Native <code>:complete</code> and manual dyad operations require
+the stream to stop (except dyad status/last/settings query as allowed by
+dispatch). Background max-witness setting governs the current stream;
+the ordinary typed protocol uses the default live capacity after the
+background controller is forgotten.</p>
+<h1 data-number="7" id="shell-command-reference-and-source-map"><span class="header-section-number">7</span> Shell command reference and
+source map</h1>
+<h2 data-number="7.1" id="all-launcher-modes"><span class="header-section-number">7.1</span> All launcher modes</h2>
+<p>The following are Linux shell invocations, not Human Control. The
+launcher changes into the release root, prepares <code>.venv</code> and
+sets BLAS thread defaults (2, override with
+<code>SYNPRE_BLAS_THREADS</code>). For parser-specific help append
+<code>--help</code> to that mode.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Invocation</th>
+<th>Purpose and options</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>bash launch.sh</code></td>
+<td>Start local browser server; <code>--port N</code> (8782),
+<code>--state PATH</code> (syn2pre_state.json),
+<code>--architecture synpre|syn2pre</code> (syn2pre),
+<code>--checkpoint-every N</code> (1 interactive step),
+<code>--checkpoint-seconds S</code> (300). A restored state may supply
+its own architecture.</td>
+</tr>
+<tr class="even">
+<td><code>bash launch.sh --terminal</code></td>
+<td>Text console; <code>--state PATH</code> (syn2pre_terminal.json),
+<code>--architecture synpre|syn2pre</code>, <code>--script PATH</code>
+for one noninteractive script.</td>
+</tr>
+<tr class="odd">
+<td><code>bash launch.sh --script-batch MANIFEST --output-dir DIR</code></td>
+<td>Run general <code>.syn</code> scripts on independent newborns.
+Manifest array of unique id/script records.</td>
+</tr>
+<tr class="even">
+<td><code>bash launch.sh --benchmark TASK --seeds N --output PATH</code></td>
+<td>Original School benchmark; TASK classifier, sequence, graph,
+planner, clique or all (default all); default 3 seeds, 1–100; output
+optional.</td>
+</tr>
+<tr class="odd">
+<td><code>bash launch.sh --clique-benchmark</code></td>
+<td>Original bilateral optimization benchmark; <code>--seeds N</code>,
+<code>--rounds N</code>, <code>--historical</code>,
+<code>--graph PATH</code> optional DIMACS 2–200 vertices,
+<code>--output PATH</code> (school/results/clique_dual.json). Choose a
+different output path to preserve reference results.</td>
+</tr>
+<tr class="even">
+<td><code>bash launch.sh --batch MANIFEST --output-dir DIR</code></td>
+<td>Retained School 03 task-specific benchmark runner
+(<code>school/experiments/batch.json</code>), independent built-in,
+classifier, regression, sequence, navigation, clique jobs.</td>
+</tr>
+<tr class="odd">
+<td><code>bash launch.sh --school04-verify</code></td>
+<td>New typed console, persistence, batches, HTTP and core hash
+verification; temporary states.</td>
+</tr>
+<tr class="even">
+<td><code>bash launch.sh --school03-verify</code></td>
+<td>Retained custom-data benchmark and adapter verification; current
+route/version assertions adapted.</td>
+</tr>
+<tr class="odd">
+<td><code>bash launch.sh --school-verify</code></td>
+<td>Original School education and benchmark verification.</td>
+</tr>
+<tr class="even">
+<td><code>bash launch.sh --verify</code></td>
+<td>Original Syn²Pre system checks; <code>--skip-http</code>,
+<code>--skip-resume</code>, <code>--out PATH</code> optional.</td>
+</tr>
+</tbody>
+</table>
+<p>Independent optional verification of the visual browser interface
+uses <code>verify_school04_browser.py</code> with Playwright and
+installed Chromium (not runtime dependencies). The legacy
+<code>verify_browser_syn2.py</code> tests the <code>/advanced</code>
+page; <code>verify_student.py</code> checks the original student
+curricula and proof replay. Tests run on temporary files; use a
+different explicit results path to preserve shipped evidence. The
+archived School 03 manual documents the legacy batch manifest fields and
+result metrics in detail. Specialized stand-alone tools such as
+<code>console.py</code>, <code>development_console.py</code>,
+<code>stream_run.py</code> and the historical <code>reference/</code>
+software have their own interfaces; the command catalogue above is the
+exhaustive <strong>default School 04 Human Control</strong> interface,
+not every command of these separate research executables.</p>
+<h2 data-number="7.2" id="implementation-map"><span class="header-section-number">7.2</span> Implementation map</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>synpre/core.py</code></td>
+<td>Instruction dataclass, numeric masked execution, native
+construction, regulator choice and decoder education.</td>
+</tr>
+<tr class="even">
+<td><code>synpre/primitives.py</code></td>
+<td>CoreISA arithmetic: reflect, realize, bind, consolidate, adapt.</td>
+</tr>
+<tr class="odd">
+<td><code>synpre/os.py</code></td>
+<td>Named native object memory, finite construction search, effort
+policy, checkpoint and JSON curriculum.</td>
+</tr>
+<tr class="even">
+<td><code>observations.py</code></td>
+<td>Uniform typed rows, masks, encoding, acquisition, temporal context,
+file read and frozen examination.</td>
+</tr>
+<tr class="odd">
+<td><code>control_language.py</code></td>
+<td>Original native colon grammar and plain report formatter.</td>
+</tr>
+<tr class="even">
+<td><code>unified_lab.py</code></td>
+<td>Actual shared Controller dispatcher, serial scripts, HTTP routes,
+background scheduler and checkpoint orchestration.</td>
+</tr>
+<tr class="odd">
+<td><code>syn2lab.py</code>, <code>dyad.py</code>,
+<code>lab.py</code></td>
+<td>Live laboratory, original/dual architecture, sensory acquisition,
+finite dyadic support propagation.</td>
+</tr>
+<tr class="even">
+<td><code>syn2_terminal.py</code>, <code>simple_console.html</code>,
+<code>syn2pre.html</code></td>
+<td>Shared terminal, minimal browser console, advanced browser
+laboratory.</td>
+</tr>
+<tr class="odd">
+<td><code>stream_run.py</code>, <code>stream_audio.py</code></td>
+<td>Streaming I/O and numerical/audio transducers.</td>
+</tr>
+<tr class="even">
+<td><code>education/observation/*.syn</code></td>
+<td>Inspectable generic education scripts.</td>
+</tr>
+<tr class="odd">
+<td><code>school/experiments/records/</code>, <code>data/</code>,
+<code>tree.json</code></td>
+<td>Ordinary examples, data and experiment registry.</td>
+</tr>
+<tr class="even">
+<td><code>school/script_batch.py</code></td>
+<td>General script batch executor and provenance recorder.</td>
+</tr>
+<tr class="odd">
+<td><code>school/bench.py</code>, <code>school/custom.py</code>,
+<code>school/batch.py</code>, <code>school/clique_dual.py</code></td>
+<td>Original experimental schedulers and controls.</td>
+</tr>
+<tr class="even">
+<td><code>school/clique_education/</code></td>
+<td>Cyclic search education, host relation interpreter and independent
+certificate verifier.</td>
+</tr>
+<tr class="odd">
+<td><code>linguistic.py</code>, <code>recursive_linguistic.py</code>,
+<code>multilingual.py</code>, <code>assimilation.py</code>,
+<code>raw_stream.py</code>, <code>lesson_console.py</code></td>
+<td>Research adapters and teaching protocols.</td>
+</tr>
+<tr class="even">
+<td><code>docs/commands.json</code>,
+<code>docs/append_reference.py</code></td>
+<td>Audited command catalogue and generator; distinct from
+execution.</td>
+</tr>
+<tr class="odd">
+<td><code>core_audit/</code>, <code>evidence/school04/</code></td>
+<td>Source hashes, earlier core-equivalence evidence, current regression
+logs and executed example results.</td>
+</tr>
+</tbody>
+</table>
+<p>The School 04 patch changes the observation adapter, live dispatcher,
+terminal label, browser console and experiment infrastructure. It does
+not modify the four audited native files <code>synpre/core.py</code>,
+<code>synpre/primitives.py</code>, <code>synpre/os.py</code>,
+<code>dyad.py</code>. The command catalogue is static documentation
+checked against dispatch code; the new observation tests, original
+system tests and batch examples are separately executable evidence. An
+earlier benchmark result is not proof of a later modification’s
+performance. In particular, this release does not establish that the
+generic typed predictor has the same behavior as an advanced dyad for
+multistep horizons, or that a native field automatically learns a new
+algorithm.</p>
+<h1 data-number="8" id="troubleshooting-and-experimental-discipline"><span class="header-section-number">8</span> Troubleshooting and experimental
+discipline</h1>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Symptom</th>
+<th>Interpretation and remedy</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>First observation returns uneducated</td>
+<td>A declaration is not a learned relation. Enter a complete labelled
+row first. Under auto-width, the first complete row must include the
+target(s).</td>
+</tr>
+<tr class="even">
+<td>Unknown coordinate or unexpected dimension</td>
+<td>Check <code>:observation</code>. Use ? or NaN; write all expected
+record positions or omit the whole right side after width is
+established. Use <code>:relation</code> with explicit types if
+needed.</td>
+</tr>
+<tr class="odd">
+<td><code>unseen_symbol</code></td>
+<td>A supplied opaque label/token is absent from that coordinate’s
+acquired vocabulary. A query does not add symbols; supply an actual
+complete observed training record if appropriate.</td>
+</tr>
+<tr class="even">
+<td><code>contradiction</code> in hard mode</td>
+<td>No stored witness satisfies all observed coordinates at tolerance.
+Inspect data/encoding. Use <code>:inference hard=false</code> only when
+graded completion is appropriate; do not interpret it as exact
+proof.</td>
+</tr>
+<tr class="odd">
+<td>A categorical answer is tied</td>
+<td>The display reports equal top marginal weights; first vocabulary
+entry is the deterministic tie convention. Retain the alternatives or
+request more evidence.</td>
+</tr>
+<tr class="even">
+<td>Strange numeric averages</td>
+<td>A weighted mean need not be an observed row; try map or a lower
+temperature. Scale features consistently. A query outside the observed
+target range cannot extrapolate beyond witness values with this mean
+readout.</td>
+</tr>
+<tr class="odd">
+<td>Sequence says need_context</td>
+<td>Supply at least ORDER known prefix tokens or enter complete context
+tokens after :context. A masked query never advances history.</td>
+</tr>
+<tr class="even">
+<td>Training file has missing features</td>
+<td>Partial records query; they do not train. Explicitly preprocess or
+choose complete-case acquisition. A test file can have missing evidence
+as long as evaluated targets are known.</td>
+</tr>
+<tr class="odd">
+<td>Query appears to learn</td>
+<td>Inspect :observation, :objects and :inspect. Audit ticks increase on
+queries but witness tables remain unchanged; full rows in learn mode
+legitimately acquire. Use :freeze for assessment.</td>
+</tr>
+<tr class="even">
+<td>Name collision / incompatible schema</td>
+<td>Use a fresh name, restore an intended checkpoint, or deliberately
+create a newborn. The native OS allows overwrites; typed objects need
+their provenance.</td>
+</tr>
+<tr class="odd">
+<td>Script stopped</td>
+<td>Read the exact stopping line. Previous lines remain effective;
+restore a saved checkpoint if you need rollback. Use :read for large
+data, :script for commands and data mixed.</td>
+</tr>
+<tr class="even">
+<td>Server or files not found</td>
+<td>Start from the extracted release root with launch.sh. Use correct
+quoted local paths. Different simultaneous servers need separate
+checkpoint files and ports.</td>
+</tr>
+<tr class="odd">
+<td>Large memory/work</td>
+<td>Native table execution scans witnesses; repeated education
+consolidates identical typed rows by mass. The default 10000-witness cap
+and 4096 encoded-coordinate cap limit growth. Native joins also have a
+Cartesian budget.</td>
+</tr>
+<tr class="even">
+<td>Browser doesn’t show new interface</td>
+<td>Reload <code>http://127.0.0.1:8782/</code>, inspect the displayed
+School 04 version, and ensure the old server has stopped.
+<code>/advanced</code> retains the old dashboard.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A useful student experiment:</strong> define the education
+and fixed representation; keep training, validation and test separate;
+report acquisition size, coverage, errors, tie/contradiction rates and
+work; compare to the simplest equivalent reference (nearest neighbor,
+weighted kernel estimate, finite Markov table, exact relational
+composition, BFS). Distinguish the effect of encoded observations,
+native operations, host scheduling and supplied knowledge. The machine
+is a substrate for investigating these distinctions, not an opaque
+learning library.</p>
+</body>
+</html>

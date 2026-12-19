@@ -1,0 +1,98 @@
+{
+  "recurrence": {
+    "status": "completed",
+    "tests": [
+      {
+        "status": "examined",
+        "cases": 250,
+        "categorical_covered": 250,
+        "accuracy": 1.0,
+        "rmse_on_covered": null,
+        "command": ":test school/experiments/data/recurrence_test.txt episodes=true"
+      }
+    ]
+  },
+  "iris": {
+    "status": "completed",
+    "tests": [
+      {
+        "status": "examined",
+        "cases": 30,
+        "categorical_covered": 30,
+        "accuracy": 0.9666666666666667,
+        "rmse_on_covered": null,
+        "command": ":test school/experiments/data/iris_validation.csv header=true"
+      },
+      {
+        "status": "examined",
+        "cases": 30,
+        "categorical_covered": 30,
+        "accuracy": 0.9666666666666667,
+        "rmse_on_covered": null,
+        "command": ":test school/experiments/data/iris_test.csv header=true"
+      }
+    ]
+  },
+  "regression": {
+    "status": "completed",
+    "tests": [
+      {
+        "status": "examined",
+        "cases": 22,
+        "categorical_covered": 0,
+        "accuracy": null,
+        "rmse_on_covered": 0.2321997535793369,
+        "command": ":test school/experiments/data/sine_test.csv header=true"
+      }
+    ]
+  },
+  "xor": {
+    "status": "completed",
+    "tests": []
+  },
+  "sequence": {
+    "status": "completed",
+    "tests": []
+  },
+  "transition": {
+    "status": "completed",
+    "tests": []
+  },
+  "composition": {
+    "status": "completed",
+    "tests": []
+  },
+  "classification": {
+    "status": "completed",
+    "tests": []
+  },
+  "digits": {
+    "status": "completed",
+    "tests": [
+      {
+        "status": "examined",
+        "cases": 200,
+        "categorical_covered": 200,
+        "accuracy": 0.965,
+        "rmse_on_covered": null,
+        "command": ":test school/experiments/data/digits_validation.csv header=true"
+      },
+      {
+        "status": "examined",
+        "cases": 300,
+        "categorical_covered": 300,
+        "accuracy": 0.96,
+        "rmse_on_covered": null,
+        "command": ":test school/experiments/data/digits_test.csv header=true"
+      },
+      {
+        "status": "examined",
+        "cases": 300,
+        "categorical_covered": 300,
+        "accuracy": 0.9333333333333333,
+        "rmse_on_covered": null,
+        "command": ":test school/experiments/data/digits_test_masked.csv header=true"
+      }
+    ]
+  }
+}

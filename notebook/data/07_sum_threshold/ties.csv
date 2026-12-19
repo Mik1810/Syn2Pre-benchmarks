@@ -1,0 +1,61 @@
+model,seed,n,ties
+Logistic regression,42,128,0
+MLP,42,128,0
+Logistic regression,42,512,0
+MLP,42,512,0
+Logistic regression,42,2048,0
+MLP,42,2048,0
+SynPre,42,128,6
+SynPre,42,512,0
+SynPre,42,2048,0
+SynPre + logic,42,128,0
+SynPre + logic,42,512,0
+SynPre + logic,42,2048,0
+Logistic regression,43,128,0
+MLP,43,128,0
+Logistic regression,43,512,0
+MLP,43,512,0
+Logistic regression,43,2048,0
+MLP,43,2048,0
+SynPre,43,128,91
+SynPre,43,512,0
+SynPre,43,2048,0
+SynPre + logic,43,128,91
+SynPre + logic,43,512,53
+SynPre + logic,43,2048,0
+Logistic regression,44,128,0
+MLP,44,128,0
+Logistic regression,44,512,0
+MLP,44,512,0
+Logistic regression,44,2048,0
+MLP,44,2048,0
+SynPre,44,128,118
+SynPre,44,512,0
+SynPre,44,2048,0
+SynPre + logic,44,128,0
+SynPre + logic,44,512,0
+SynPre + logic,44,2048,0
+Logistic regression,45,128,0
+MLP,45,128,0
+Logistic regression,45,512,0
+MLP,45,512,0
+Logistic regression,45,2048,0
+MLP,45,2048,0
+SynPre,45,128,106
+SynPre,45,512,0
+SynPre,45,2048,0
+SynPre + logic,45,128,106
+SynPre + logic,45,512,0
+SynPre + logic,45,2048,0
+Logistic regression,46,128,0
+MLP,46,128,0
+Logistic regression,46,512,0
+MLP,46,512,0
+Logistic regression,46,2048,0
+MLP,46,2048,0
+SynPre,46,128,125
+SynPre,46,512,0
+SynPre,46,2048,0
+SynPre + logic,46,128,125
+SynPre + logic,46,512,0
+SynPre + logic,46,2048,0

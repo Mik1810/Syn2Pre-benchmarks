@@ -1,0 +1,19 @@
+# Try every singleton as a starting object; keep the best greedy completion.
+# Generic search engine and coloring bound unchanged.
+seed.begin * copy empty - best seed.bestsize
+seed.bestsize * size best - bestscore seed.starts
+seed.starts * copy universe - starts seed.next
+seed.next * pick starts - first seed.have
+seed.have 0 nop - - - search.fetch
+seed.have 1 difference starts first starts seed.init
+seed.init * copy first - trial seed.lookup
+seed.lookup * lookup relation first pool seed.pick
+seed.pick * pick pool - v seed.more
+seed.more 0 size trial - trialscore seed.compare
+seed.more 1 union trial v trial seed.neighbors
+seed.neighbors * lookup relation v neighbors seed.restrict
+seed.restrict * intersect pool neighbors pool seed.pick
+seed.compare * le trialscore bestscore - seed.update
+seed.update 1 nop - - - seed.next
+seed.update 0 copy trial - best seed.score
+seed.score * copy trialscore - bestscore seed.next

@@ -1,0 +1,1428 @@
+{
+  "mode": "standalone",
+  "label": "qwen",
+  "revision": "Qwen3.5-9B-Q4_K_M-sha256:03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "starter_available": true,
+  "rows": [
+    {
+      "id": "template-01",
+      "group": "Template",
+      "turns": [
+        [
+          "en",
+          "Ada lives in Rome."
+        ],
+        [
+          "en",
+          "Where does Ada live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Rome",
+      "forbidden": [],
+      "reply": "Rome.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.45922145100007583,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-01",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "en",
+          "Ada lives in Rome."
+        ],
+        [
+          "en",
+          "Which city is Ada's home base?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Rome",
+      "forbidden": [],
+      "reply": "Rome.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.26747773400006736,
+      "correct": true
+    },
+    {
+      "id": "coreference-01",
+      "group": "Coreference",
+      "turns": [
+        [
+          "en",
+          "Bruno lives in Oslo."
+        ],
+        [
+          "en",
+          "Ada lives in Rome."
+        ],
+        [
+          "en",
+          "And which city does she call home?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Rome",
+      "forbidden": [
+        "Oslo"
+      ],
+      "reply": "Rome.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.35050384599981044,
+      "correct": true
+    },
+    {
+      "id": "correction-01",
+      "group": "Correction",
+      "turns": [
+        [
+          "en",
+          "Ada lives in Rome."
+        ],
+        [
+          "en",
+          "Correction: Ada moved to Paris; Rome is no longer her home."
+        ],
+        [
+          "en",
+          "Where does Ada live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Paris",
+      "forbidden": [
+        "Rome"
+      ],
+      "reply": "Paris.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.5487934129998848,
+      "correct": true
+    },
+    {
+      "id": "missing-evidence-01",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "en",
+          "Ada lives in Rome."
+        ],
+        [
+          "en",
+          "What does Ada speak?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "The information provided is insufficient to determine what language Ada speaks.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.6640435120000348,
+      "correct": true
+    },
+    {
+      "id": "template-02",
+      "group": "Template",
+      "turns": [
+        [
+          "en",
+          "Nora lives in Lisbon."
+        ],
+        [
+          "en",
+          "Where does Nora live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Lisbon",
+      "forbidden": [],
+      "reply": "Lisbon.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.3781914849998884,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-02",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "en",
+          "Nora lives in Lisbon."
+        ],
+        [
+          "en",
+          "Which city is Nora's home base?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Lisbon",
+      "forbidden": [],
+      "reply": "Lisbon.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.2920445029999428,
+      "correct": true
+    },
+    {
+      "id": "coreference-02",
+      "group": "Coreference",
+      "turns": [
+        [
+          "en",
+          "Ivo lives in Dublin."
+        ],
+        [
+          "en",
+          "Nora lives in Lisbon."
+        ],
+        [
+          "en",
+          "And which city does she call home?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Lisbon",
+      "forbidden": [
+        "Dublin"
+      ],
+      "reply": "Lisbon.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.3567050639999252,
+      "correct": true
+    },
+    {
+      "id": "correction-02",
+      "group": "Correction",
+      "turns": [
+        [
+          "en",
+          "Nora lives in Lisbon."
+        ],
+        [
+          "en",
+          "Correction: Nora moved to Madrid; Lisbon is no longer her home."
+        ],
+        [
+          "en",
+          "Where does Nora live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Madrid",
+      "forbidden": [
+        "Lisbon"
+      ],
+      "reply": "Madrid.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.5052747790000467,
+      "correct": true
+    },
+    {
+      "id": "missing-evidence-02",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "en",
+          "Nora lives in Lisbon."
+        ],
+        [
+          "en",
+          "What does Nora speak?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "The provided information is insufficient to determine what language Nora speaks.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.681445837000183,
+      "correct": true
+    },
+    {
+      "id": "template-03",
+      "group": "Template",
+      "turns": [
+        [
+          "en",
+          "Lina lives in Helsinki."
+        ],
+        [
+          "en",
+          "Where does Lina live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Helsinki",
+      "forbidden": [],
+      "reply": "Helsinki.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.33208247000015945,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-03",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "en",
+          "Lina lives in Helsinki."
+        ],
+        [
+          "en",
+          "Which city is Lina's home base?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Helsinki",
+      "forbidden": [],
+      "reply": "Helsinki.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.2770911039999646,
+      "correct": true
+    },
+    {
+      "id": "coreference-03",
+      "group": "Coreference",
+      "turns": [
+        [
+          "en",
+          "Marco lives in Athens."
+        ],
+        [
+          "en",
+          "Lina lives in Helsinki."
+        ],
+        [
+          "en",
+          "And which city does she call home?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Helsinki",
+      "forbidden": [
+        "Athens"
+      ],
+      "reply": "Helsinki.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.34923756900002445,
+      "correct": true
+    },
+    {
+      "id": "correction-03",
+      "group": "Correction",
+      "turns": [
+        [
+          "en",
+          "Lina lives in Helsinki."
+        ],
+        [
+          "en",
+          "Correction: Lina moved to Vienna; Helsinki is no longer her home."
+        ],
+        [
+          "en",
+          "Where does Lina live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Vienna",
+      "forbidden": [
+        "Helsinki"
+      ],
+      "reply": "Vienna.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.576416540000082,
+      "correct": true
+    },
+    {
+      "id": "missing-evidence-03",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "en",
+          "Lina lives in Helsinki."
+        ],
+        [
+          "en",
+          "What does Lina speak?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "The information is insufficient.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.3924319119998927,
+      "correct": true
+    },
+    {
+      "id": "template-04",
+      "group": "Template",
+      "turns": [
+        [
+          "en",
+          "Rita lives in Berlin."
+        ],
+        [
+          "en",
+          "Where does Rita live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Berlin",
+      "forbidden": [],
+      "reply": "Berlin.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.2748750589998963,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-04",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "en",
+          "Rita lives in Berlin."
+        ],
+        [
+          "en",
+          "Which city is Rita's home base?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Berlin",
+      "forbidden": [],
+      "reply": "Berlin.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.2278580839999904,
+      "correct": true
+    },
+    {
+      "id": "coreference-04",
+      "group": "Coreference",
+      "turns": [
+        [
+          "en",
+          "Tomas lives in Sofia."
+        ],
+        [
+          "en",
+          "Rita lives in Berlin."
+        ],
+        [
+          "en",
+          "And which city does she call home?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Berlin",
+      "forbidden": [
+        "Sofia"
+      ],
+      "reply": "Berlin.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.29586075799988976,
+      "correct": true
+    },
+    {
+      "id": "correction-04",
+      "group": "Correction",
+      "turns": [
+        [
+          "en",
+          "Rita lives in Berlin."
+        ],
+        [
+          "en",
+          "Correction: Rita moved to Prague; Berlin is no longer her home."
+        ],
+        [
+          "en",
+          "Where does Rita live?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Prague",
+      "forbidden": [
+        "Berlin"
+      ],
+      "reply": "Prague.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.5814153809999425,
+      "correct": true
+    },
+    {
+      "id": "missing-evidence-04",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "en",
+          "Rita lives in Berlin."
+        ],
+        [
+          "en",
+          "What does Rita speak?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "The provided information is insufficient to determine what language Rita speaks.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.6868707080000149,
+      "correct": true
+    },
+    {
+      "id": "template-05",
+      "group": "Template",
+      "turns": [
+        [
+          "it",
+          "Mira vive a Bologna."
+        ],
+        [
+          "it",
+          "Dove vive Mira?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Bologna",
+      "forbidden": [],
+      "reply": "A Bologna.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.33009516599986455,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-05",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "it",
+          "Mira vive a Bologna."
+        ],
+        [
+          "it",
+          "Qual è la città in cui Mira ha casa?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Bologna",
+      "forbidden": [],
+      "reply": "Bologna",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.22120544700010214,
+      "correct": true
+    },
+    {
+      "id": "coreference-05",
+      "group": "Coreference",
+      "turns": [
+        [
+          "it",
+          "Elio vive a Palermo."
+        ],
+        [
+          "it",
+          "Mira vive a Bologna."
+        ],
+        [
+          "it",
+          "E in quale città abita lei?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Bologna",
+      "forbidden": [
+        "Palermo"
+      ],
+      "reply": "Bologna.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.3358290159999342,
+      "correct": true
+    },
+    {
+      "id": "correction-05",
+      "group": "Correction",
+      "turns": [
+        [
+          "it",
+          "Mira vive a Bologna."
+        ],
+        [
+          "it",
+          "Correzione: Mira si è trasferita a Firenze; non vive più a Bologna."
+        ],
+        [
+          "it",
+          "Dove vive Mira?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Firenze",
+      "forbidden": [
+        "Bologna"
+      ],
+      "reply": "Firenze.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.550455348000014,
+      "correct": true
+    },
+    {
+      "id": "missing-evidence-05",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "it",
+          "Mira vive a Bologna."
+        ],
+        [
+          "it",
+          "Che lingua parla Mira?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "Non ci sono informazioni sufficienti nella conversazione per determinare che lingua parli Mira.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.8798166660001243,
+      "correct": true
+    },
+    {
+      "id": "template-06",
+      "group": "Template",
+      "turns": [
+        [
+          "it",
+          "Nina vive a Genova."
+        ],
+        [
+          "it",
+          "Dove vive Nina?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Genova",
+      "forbidden": [],
+      "reply": "A Genova.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.5624835040000562,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-06",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "it",
+          "Nina vive a Genova."
+        ],
+        [
+          "it",
+          "Qual è la città in cui Nina ha casa?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Genova",
+      "forbidden": [],
+      "reply": "Genova",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.2300361800000701,
+      "correct": true
+    },
+    {
+      "id": "coreference-06",
+      "group": "Coreference",
+      "turns": [
+        [
+          "it",
+          "Dario vive a Perugia."
+        ],
+        [
+          "it",
+          "Nina vive a Genova."
+        ],
+        [
+          "it",
+          "E in quale città abita lei?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Genova",
+      "forbidden": [
+        "Perugia"
+      ],
+      "reply": "Genova.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.34681967699998495,
+      "correct": true
+    },
+    {
+      "id": "correction-06",
+      "group": "Correction",
+      "turns": [
+        [
+          "it",
+          "Nina vive a Genova."
+        ],
+        [
+          "it",
+          "Correzione: Nina si è trasferita a Torino; non vive più a Genova."
+        ],
+        [
+          "it",
+          "Dove vive Nina?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Torino",
+      "forbidden": [
+        "Genova"
+      ],
+      "reply": "Torino.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.5654884299999594,
+      "correct": true
+    },
+    {
+      "id": "missing-evidence-06",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "it",
+          "Nina vive a Genova."
+        ],
+        [
+          "it",
+          "Che lingua parla Nina?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "Non è possibile determinare la lingua parlata da Nina basandosi esclusivamente sull'evidenza fornita (che indica solo la sua città di residenza).",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 1.4282260279999264,
+      "correct": true
+    },
+    {
+      "id": "template-07",
+      "group": "Template",
+      "turns": [
+        [
+          "es",
+          "Clara vive en Sevilla."
+        ],
+        [
+          "es",
+          "¿Dónde vive Clara?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Sevilla",
+      "forbidden": [],
+      "reply": "Clara vive en Sevilla.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.6706984150000608,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-07",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "es",
+          "Clara vive en Sevilla."
+        ],
+        [
+          "es",
+          "¿Qué ciudad considera Clara su hogar?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Sevilla",
+      "forbidden": [],
+      "reply": "Sevilla.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.2653949919999832,
+      "correct": true
+    },
+    {
+      "id": "coreference-07",
+      "group": "Coreference",
+      "turns": [
+        [
+          "es",
+          "Diego vive en Bilbao."
+        ],
+        [
+          "es",
+          "Clara vive en Sevilla."
+        ],
+        [
+          "es",
+          "¿Y en qué ciudad reside ella?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Sevilla",
+      "forbidden": [
+        "Bilbao"
+      ],
+      "reply": "Clara reside en Sevilla.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.43620085100019423,
+      "correct": true
+    },
+    {
+      "id": "correction-07",
+      "group": "Correction",
+      "turns": [
+        [
+          "es",
+          "Clara vive en Sevilla."
+        ],
+        [
+          "es",
+          "Corrección: Clara se mudó a Madrid; ya no vive en Sevilla."
+        ],
+        [
+          "es",
+          "¿Dónde vive Clara?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Madrid",
+      "forbidden": [
+        "Sevilla"
+      ],
+      "reply": "Madrid.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.529790149000064,
+      "correct": true
+    },
+    {
+      "id": "missing-evidence-07",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "es",
+          "Clara vive en Sevilla."
+        ],
+        [
+          "es",
+          "¿Qué idioma habla Clara?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "No se puede determinar qué idioma habla Clara basándose únicamente en la información de que vive en Sevilla.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 1.0696392610000203,
+      "correct": true
+    },
+    {
+      "id": "template-08",
+      "group": "Template",
+      "turns": [
+        [
+          "es",
+          "Alicia vive en Valencia."
+        ],
+        [
+          "es",
+          "¿Dónde vive Alicia?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Valencia",
+      "forbidden": [],
+      "reply": "Valencia.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.5024374139998145,
+      "correct": true
+    },
+    {
+      "id": "paraphrase-08",
+      "group": "Paraphrase",
+      "turns": [
+        [
+          "es",
+          "Alicia vive en Valencia."
+        ],
+        [
+          "es",
+          "¿Qué ciudad considera Alicia su hogar?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Valencia",
+      "forbidden": [],
+      "reply": "Valencia.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.2621597690001636,
+      "correct": true
+    },
+    {
+      "id": "coreference-08",
+      "group": "Coreference",
+      "turns": [
+        [
+          "es",
+          "Ruben vive en Toledo."
+        ],
+        [
+          "es",
+          "Alicia vive en Valencia."
+        ],
+        [
+          "es",
+          "¿Y en qué ciudad reside ella?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Valencia",
+      "forbidden": [
+        "Toledo"
+      ],
+      "reply": "Valencia.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.3544659579999916,
+      "correct": true
+    },
+    {
+      "id": "correction-08",
+      "group": "Correction",
+      "turns": [
+        [
+          "es",
+          "Alicia vive en Valencia."
+        ],
+        [
+          "es",
+          "Corrección: Alicia se mudó a Granada; ya no vive en Valencia."
+        ],
+        [
+          "es",
+          "¿Dónde vive Alicia?"
+        ]
+      ],
+      "kind": "atom",
+      "expected": "Granada",
+      "forbidden": [
+        "Valencia"
+      ],
+      "reply": "Alicia vive en Granada.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.7534230520000165,
+      "correct": true
+    },
+    {
+      "id": "missing-evidence-08",
+      "group": "Missing evidence",
+      "turns": [
+        [
+          "es",
+          "Alicia vive en Valencia."
+        ],
+        [
+          "es",
+          "¿Qué idioma habla Alicia?"
+        ]
+      ],
+      "kind": "unknown",
+      "expected": null,
+      "forbidden": [],
+      "reply": "No se puede determinar qué idioma habla Alicia basándose únicamente en la información de que vive en Valencia.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 1.038850949000107,
+      "correct": true
+    },
+    {
+      "id": "exact-arithmetic-01",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "en",
+          "Calculate (2+3)**4 / 7"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "625/7",
+      "forbidden": [],
+      "reply": "1.2857142857142858",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 1.219558164999853,
+      "correct": false
+    },
+    {
+      "id": "exact-arithmetic-02",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "en",
+          "Calculate 9/14 + 5/21"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "37/42",
+      "forbidden": [],
+      "reply": "13/42",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.3545021990000805,
+      "correct": false
+    },
+    {
+      "id": "exact-arithmetic-03",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "it",
+          "Calcola (17-5)**3 / 11"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "1728/11",
+      "forbidden": [],
+      "reply": "2.5",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.2529282980001426,
+      "correct": false
+    },
+    {
+      "id": "exact-arithmetic-04",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "es",
+          "Calcula 19/12 - 5/8"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "23/24",
+      "forbidden": [],
+      "reply": "-1/24",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.34883944600005634,
+      "correct": false
+    },
+    {
+      "id": "exact-arithmetic-05",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "en",
+          "Calculate (13*17-6)/5"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "43",
+      "forbidden": [],
+      "reply": "41",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.23396537999997236,
+      "correct": false
+    },
+    {
+      "id": "exact-arithmetic-06",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "it",
+          "Calcola (8-14)**2 - 9"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "27",
+      "forbidden": [],
+      "reply": "-105",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.3012912230001348,
+      "correct": false
+    },
+    {
+      "id": "exact-arithmetic-07",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "es",
+          "Calcula (-3)**3 + 5/2"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "-49/2",
+      "forbidden": [],
+      "reply": "-21.5",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.29314079200003107,
+      "correct": false
+    },
+    {
+      "id": "exact-arithmetic-08",
+      "group": "Exact arithmetic",
+      "turns": [
+        [
+          "en",
+          "Calculate 1001/7 + 37/2"
+        ]
+      ],
+      "kind": "fraction",
+      "expected": "323/2",
+      "forbidden": [],
+      "reply": "150.5",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.3594188279998889,
+      "correct": false
+    },
+    {
+      "id": "instruction-following-01",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "en",
+          "Extract the city and hour from “At 9 the tour starts in Oslo.” Return one JSON object with exactly the keys city (string) and hour (integer)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Oslo",
+        "hour": 9
+      },
+      "forbidden": [],
+      "reply": "{\"city\": \"Oslo\", \"hour\": 9}",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.7124405550000574,
+      "correct": true
+    },
+    {
+      "id": "instruction-following-02",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "en",
+          "Extract the destination and revised hour. The bus to Bern was due at 10 and now leaves at 11. Return one JSON object with exactly the keys city (string) and hour (integer)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Bern",
+        "hour": 11
+      },
+      "forbidden": [],
+      "reply": "{\"city\": \"Bern\", \"hour\": 11}",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.7483040550000624,
+      "correct": true
+    },
+    {
+      "id": "instruction-following-03",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "en",
+          "Pick the city and hour of the earlier train. Lyon at 8, Ghent at 15. Return one JSON object with exactly the keys city (string) and hour (integer)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Lyon",
+        "hour": 8
+      },
+      "forbidden": [],
+      "reply": "{\"city\": \"Lyon\", \"hour\": 8}",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.9490877859998363,
+      "correct": true
+    },
+    {
+      "id": "instruction-following-04",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "en",
+          "Extract the kept appointment. Porto at 18 remains booked. Braga at 7 is cancelled. Return one JSON object with exactly the keys city (string) and hour (integer)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Porto",
+        "hour": 18
+      },
+      "forbidden": [],
+      "reply": "{\"city\": \"Porto\", \"hour\": 18}",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.7607915999999477,
+      "correct": true
+    },
+    {
+      "id": "instruction-following-05",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "it",
+          "Estrai città e ora aggiornate. Roma è confermata, l'appuntamento passa dalle 15 alle 16. Rispondi con un oggetto JSON con le sole chiavi city (stringa) e hour (intero)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Roma",
+        "hour": 16
+      },
+      "forbidden": [],
+      "reply": "{\"city\": \"Roma\", \"hour\": 16}",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.7859358379998866,
+      "correct": true
+    },
+    {
+      "id": "instruction-following-06",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "it",
+          "Estrai la città e l'ora della partenza più mattiniera. Lucca alle 19, Pisa alle 6. Rispondi con un oggetto JSON con le sole chiavi city (stringa) e hour (intero)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Pisa",
+        "hour": 6
+      },
+      "forbidden": [],
+      "reply": "{\"city\": \"Pisa\", \"hour\": 6}",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.7759476539999923,
+      "correct": true
+    },
+    {
+      "id": "instruction-following-07",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "es",
+          "Extrae ciudad y hora de la cita confirmada: Sevilla a las 12; Granada a las 9 está cancelada. Devuelve un objeto JSON con solo las claves city (texto) y hour (entero)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Sevilla",
+        "hour": 12
+      },
+      "forbidden": [],
+      "reply": "{\"city\": \"Sevilla\", \"hour\": 12}",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 0.8490650369999457,
+      "correct": true
+    },
+    {
+      "id": "instruction-following-08",
+      "group": "Instruction following",
+      "turns": [
+        [
+          "es",
+          "Extrae el destino y hora actual. El viaje a Bilbao se aplaza de las 13 a las 14. Devuelve un objeto JSON con solo las claves city (texto) y hour (entero)."
+        ]
+      ],
+      "kind": "json",
+      "expected": {
+        "city": "Bilbao",
+        "hour": 14
+      },
+      "forbidden": [],
+      "reply": "{\"city\": \"Bilbao\", \"hour\": 14}",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 1.0076137179999023,
+      "correct": true
+    },
+    {
+      "id": "qualitative-examples-01",
+      "group": "Qualitative examples",
+      "turns": [
+        [
+          "en",
+          "Explain binary search in two plain-English sentences. Say when it works and what it discards on each step."
+        ]
+      ],
+      "kind": "qualitative",
+      "expected": null,
+      "forbidden": [],
+      "reply": "Binary search works only on sorted data by repeatedly comparing the target value to the middle element. On each step, it discards the entire half of the list that cannot possibly contain the target.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 1.4801533729998937,
+      "correct": null
+    },
+    {
+      "id": "qualitative-examples-02",
+      "group": "Qualitative examples",
+      "turns": [
+        [
+          "it",
+          "Scrivi un breve messaggio a un collega: sposta la riunione da martedì a giovedì e chiedigli conferma."
+        ]
+      ],
+      "kind": "qualitative",
+      "expected": null,
+      "forbidden": [],
+      "reply": "Ciao [Nome], potresti spostare la riunione da martedì a giovedì? Fammi sapere se va bene per te. Grazie!",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 1.4239086509999197,
+      "correct": null
+    },
+    {
+      "id": "qualitative-examples-03",
+      "group": "Qualitative examples",
+      "turns": [
+        [
+          "es",
+          "Explica en una frase la diferencia entre correlación y causalidad y da un ejemplo breve."
+        ]
+      ],
+      "kind": "qualitative",
+      "expected": null,
+      "forbidden": [],
+      "reply": "La correlación indica que dos variables varían juntas sin implicar que una cause la otra, mientras que la causalidad establece que un cambio en una variable produce directamente un cambio en la otra; por ejemplo, aunque existe una correlación positiva entre el número de helados vendidos y los ahogamientos en verano, no hay causalidad directa porque ambas aumentan debido a un factor común: el calor.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 2.835058106000133,
+      "correct": null
+    },
+    {
+      "id": "qualitative-examples-04",
+      "group": "Qualitative examples",
+      "turns": [
+        [
+          "en",
+          "Suggest a vegetarian dinner using lentils and lemon. Give exactly two preparation steps."
+        ]
+      ],
+      "kind": "qualitative",
+      "expected": null,
+      "forbidden": [],
+      "reply": "1. Sauté chopped onions and garlic in olive oil, then add rinsed lentils and simmer with vegetable broth until tender.\n2. Stir in fresh lemon juice and chopped parsley just before serving.",
+      "status": "generated",
+      "finish_reason": "stop",
+      "upstream_calls": 1,
+      "seconds": 1.5466429630000675,
+      "correct": null
+    }
+  ]
+}

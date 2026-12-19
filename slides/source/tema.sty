@@ -1,0 +1,36 @@
+\ProvidesPackage{tema}[School 04]
+\definecolor{navy}{HTML}{23373B}
+\definecolor{teal}{HTML}{006862}
+\definecolor{muted}{HTML}{42585B}
+\definecolor{paper}{HTML}{FAFAFA}
+\definecolor{arancio}{HTML}{EB811B}
+\definecolor{verde}{HTML}{00FF00}
+\definecolor{giallo}{HTML}{FFF200}
+\definecolor{rosso}{HTML}{FF0000}
+\setbeamercolor{background canvas}{bg=paper}
+\setbeamercolor{normal text}{fg=navy,bg=paper}
+\setbeamercolor{structure}{fg=navy}
+\setbeamercolor{frametitle}{fg=white,bg=navy}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamersize{text margin left=10mm,text margin right=10mm}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip\begin{beamercolorbox}[wd=\paperwidth,ht=6.7mm,dp=3.7mm,leftskip=3.7mm]{frametitle}%
+    \usebeamerfont{frametitle}\strut\insertframetitle
+  \end{beamercolorbox}}
+\setbeamertemplate{footline}{\hfill\textcolor{navy}{\scriptsize\insertframenumber}\hspace{3mm}\vspace{3mm}}
+\setbeamertemplate{section in toc}{\hspace{3mm}\raisebox{.18em}{\rule{.32em}{.32em}}\hspace{3mm}\inserttocsection\par}
+\setlength{\parskip}{4pt}
+\renewcommand{\arraystretch}{1.13}
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamerfont{block title}{size=\normalsize,series=\bfseries}
+\newcommand{\riquadro}[3]{%
+ \begingroup
+ \setbeamercolor{block title}{fg=black,bg=#1}
+ \setbeamercolor{block body}{fg=navy,bg=#1!18!white}
+ \begin{block}{#2}\raggedright #3\end{block}
+ \endgroup}
+\newcommand{\syn}{Syn\textsuperscript{2}Pre}
+\newcommand{\focus}[1]{\textbf{\textcolor{teal}{#1}}}
+\newcommand{\smallprint}[1]{\par{\small\color{muted}#1\par}}
+\newcommand{\fonte}[2]{\note{#1\par\medskip\textbf{Fonti}\par #2}}

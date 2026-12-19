@@ -1,0 +1,4 @@
+# Fit a custom classifier with explicitly separate splits.
+:school-fit student.iris school/experiments/data/iris_train.csv school/experiments/data/iris_validation.csv
+:school-predict student.iris 5.1,3.5,1.4,0.2
+:school-predict student.iris 5.1,?,1.4,0.2

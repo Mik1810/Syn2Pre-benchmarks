@@ -1,0 +1,4 @@
+1 1.3673666539998521 {'wine_accuracy': 0.9705882352941176}
+2 0.5612341169999127 {'wine_accuracy': 0.9705882352941176, 'mixed_completed': ['a', 'x', 'b', 33.0, 4.1, 8.21145586307311, 'z', 3.0, 'C']}
+3 23.424538321 {'wine_accuracy': 0.9705882352941176, 'mixed_completed': ['a', 'x', 'b', 33.0, 4.1, 8.21145586307311, 'z', 3.0, 'C'], 'numeric_sequence_rmse': 0.05773355538231435, 'symbolic_streams': [('iid', 0.1761006289308176), ('periodic', 1.0), ('markov', 0.8679245283018868)]}
+4 0.4369350110009691 {'wine_accuracy': 0.9705882352941176, 'mixed_completed': ['a', 'x', 'b', 33.0, 4.1, 8.21145586307311, 'z', 3.0, 'C'], 'numeric_sequence_rmse': 0.05773355538231435, 'symbolic_streams': [('iid', 0.1761006289308176), ('periodic', 1.0), ('markov', 0.8679245283018868)], 'regression_rmse': 0.2321997535793369, 'regions': [{'name': 'Within train range', 'n': 20, 'rmse': 0.012742517578256724}, {'name': 'Outside train range', 'n': 2, 'rmse': 0.769064538022025}]}

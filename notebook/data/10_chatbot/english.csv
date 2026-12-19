@@ -1,0 +1,265 @@
+model,id,group,turns,expected,reply,status,correct,error
+native,template-01,Template,"[['en', 'Ada lives in Rome.'], ['en', 'Where does Ada live?']]",Rome,Ada lives in rome.,supported,True,False
+native,paraphrase-01,Paraphrase,"[['en', 'Ada lives in Rome.'], ['en', ""Which city is Ada's home base?""]]",Rome,"I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,coreference-01,Coreference,"[['en', 'Bruno lives in Oslo.'], ['en', 'Ada lives in Rome.'], ['en', 'And which city does she call home?']]",Rome,"I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,correction-01,Correction,"[['en', 'Ada lives in Rome.'], ['en', 'Correction: Ada moved to Paris; Rome is no longer her home.'], ['en', 'Where does Ada live?']]",Paris,Ada lives in rome.,supported,False,False
+native,missing-evidence-01,Missing evidence,"[['en', 'Ada lives in Rome.'], ['en', 'What does Ada speak?']]",,"I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,template-02,Template,"[['en', 'Nora lives in Lisbon.'], ['en', 'Where does Nora live?']]",Lisbon,Nora lives in lisbon.,supported,True,False
+native,paraphrase-02,Paraphrase,"[['en', 'Nora lives in Lisbon.'], ['en', ""Which city is Nora's home base?""]]",Lisbon,"I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,coreference-02,Coreference,"[['en', 'Ivo lives in Dublin.'], ['en', 'Nora lives in Lisbon.'], ['en', 'And which city does she call home?']]",Lisbon,"I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,correction-02,Correction,"[['en', 'Nora lives in Lisbon.'], ['en', 'Correction: Nora moved to Madrid; Lisbon is no longer her home.'], ['en', 'Where does Nora live?']]",Madrid,Nora lives in lisbon.,supported,False,False
+native,missing-evidence-02,Missing evidence,"[['en', 'Nora lives in Lisbon.'], ['en', 'What does Nora speak?']]",,"I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,template-03,Template,"[['en', 'Lina lives in Helsinki.'], ['en', 'Where does Lina live?']]",Helsinki,Lina lives in helsinki.,supported,True,False
+native,paraphrase-03,Paraphrase,"[['en', 'Lina lives in Helsinki.'], ['en', ""Which city is Lina's home base?""]]",Helsinki,"I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,coreference-03,Coreference,"[['en', 'Marco lives in Athens.'], ['en', 'Lina lives in Helsinki.'], ['en', 'And which city does she call home?']]",Helsinki,"I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,correction-03,Correction,"[['en', 'Lina lives in Helsinki.'], ['en', 'Correction: Lina moved to Vienna; Helsinki is no longer her home.'], ['en', 'Where does Lina live?']]",Vienna,Lina lives in helsinki.,supported,False,False
+native,missing-evidence-03,Missing evidence,"[['en', 'Lina lives in Helsinki.'], ['en', 'What does Lina speak?']]",,"I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,template-04,Template,"[['en', 'Rita lives in Berlin.'], ['en', 'Where does Rita live?']]",Berlin,Rita lives in berlin.,supported,True,False
+native,paraphrase-04,Paraphrase,"[['en', 'Rita lives in Berlin.'], ['en', ""Which city is Rita's home base?""]]",Berlin,"I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,coreference-04,Coreference,"[['en', 'Tomas lives in Sofia.'], ['en', 'Rita lives in Berlin.'], ['en', 'And which city does she call home?']]",Berlin,"I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,correction-04,Correction,"[['en', 'Rita lives in Berlin.'], ['en', 'Correction: Rita moved to Prague; Berlin is no longer her home.'], ['en', 'Where does Rita live?']]",Prague,Rita lives in berlin.,supported,False,False
+native,missing-evidence-04,Missing evidence,"[['en', 'Rita lives in Berlin.'], ['en', 'What does Rita speak?']]",,"I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,template-05,Template,"[['it', 'Mira vive a Bologna.'], ['it', 'Dove vive Mira?']]",Bologna,Mira vive a bologna.,supported,True,False
+native,paraphrase-05,Paraphrase,"[['it', 'Mira vive a Bologna.'], ['it', 'Qual è la città in cui Mira ha casa?']]",Bologna,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False,False
+native,coreference-05,Coreference,"[['it', 'Elio vive a Palermo.'], ['it', 'Mira vive a Bologna.'], ['it', 'E in quale città abita lei?']]",Bologna,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False,False
+native,correction-05,Correction,"[['it', 'Mira vive a Bologna.'], ['it', 'Correzione: Mira si è trasferita a Firenze; non vive più a Bologna.'], ['it', 'Dove vive Mira?']]",Firenze,Mira vive a bologna.,supported,False,False
+native,missing-evidence-05,Missing evidence,"[['it', 'Mira vive a Bologna.'], ['it', 'Che lingua parla Mira?']]",,Non ho una risposta registrata.,unknown,True,False
+native,template-06,Template,"[['it', 'Nina vive a Genova.'], ['it', 'Dove vive Nina?']]",Genova,Nina vive a genova.,supported,True,False
+native,paraphrase-06,Paraphrase,"[['it', 'Nina vive a Genova.'], ['it', 'Qual è la città in cui Nina ha casa?']]",Genova,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False,False
+native,coreference-06,Coreference,"[['it', 'Dario vive a Perugia.'], ['it', 'Nina vive a Genova.'], ['it', 'E in quale città abita lei?']]",Genova,"Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False,False
+native,correction-06,Correction,"[['it', 'Nina vive a Genova.'], ['it', 'Correzione: Nina si è trasferita a Torino; non vive più a Genova.'], ['it', 'Dove vive Nina?']]",Torino,Nina vive a genova.,supported,False,False
+native,missing-evidence-06,Missing evidence,"[['it', 'Nina vive a Genova.'], ['it', 'Che lingua parla Nina?']]",,Non ho una risposta registrata.,unknown,True,False
+native,template-07,Template,"[['es', 'Clara vive en Sevilla.'], ['es', '¿Dónde vive Clara?']]",Sevilla,Clara vive en sevilla.,supported,True,False
+native,paraphrase-07,Paraphrase,"[['es', 'Clara vive en Sevilla.'], ['es', '¿Qué ciudad considera Clara su hogar?']]",Sevilla,"No puedo interpretar la frase con la gramática local. Usa Enseñanza, Traducción o el asistente opcional.",unparsed,False,False
+native,coreference-07,Coreference,"[['es', 'Diego vive en Bilbao.'], ['es', 'Clara vive en Sevilla.'], ['es', '¿Y en qué ciudad reside ella?']]",Sevilla,"No puedo interpretar la frase con la gramática local. Usa Enseñanza, Traducción o el asistente opcional.",unparsed,False,False
+native,correction-07,Correction,"[['es', 'Clara vive en Sevilla.'], ['es', 'Corrección: Clara se mudó a Madrid; ya no vive en Sevilla.'], ['es', '¿Dónde vive Clara?']]",Madrid,Clara vive en sevilla.,supported,False,False
+native,missing-evidence-07,Missing evidence,"[['es', 'Clara vive en Sevilla.'], ['es', '¿Qué idioma habla Clara?']]",,No tengo una respuesta registrada.,unknown,True,False
+native,template-08,Template,"[['es', 'Alicia vive en Valencia.'], ['es', '¿Dónde vive Alicia?']]",Valencia,Alicia vive en valencia.,supported,True,False
+native,paraphrase-08,Paraphrase,"[['es', 'Alicia vive en Valencia.'], ['es', '¿Qué ciudad considera Alicia su hogar?']]",Valencia,"No puedo interpretar la frase con la gramática local. Usa Enseñanza, Traducción o el asistente opcional.",unparsed,False,False
+native,coreference-08,Coreference,"[['es', 'Ruben vive en Toledo.'], ['es', 'Alicia vive en Valencia.'], ['es', '¿Y en qué ciudad reside ella?']]",Valencia,"No puedo interpretar la frase con la gramática local. Usa Enseñanza, Traducción o el asistente opcional.",unparsed,False,False
+native,correction-08,Correction,"[['es', 'Alicia vive en Valencia.'], ['es', 'Corrección: Alicia se mudó a Granada; ya no vive en Valencia.'], ['es', '¿Dónde vive Alicia?']]",Granada,Alicia vive en valencia.,supported,False,False
+native,missing-evidence-08,Missing evidence,"[['es', 'Alicia vive en Valencia.'], ['es', '¿Qué idioma habla Alicia?']]",,No tengo una respuesta registrada.,unknown,True,False
+native,exact-arithmetic-01,Exact arithmetic,"[['en', 'Calculate (2+3)**4 / 7']]",625/7,625/7,tool,True,False
+native,exact-arithmetic-02,Exact arithmetic,"[['en', 'Calculate 9/14 + 5/21']]",37/42,37/42,tool,True,False
+native,exact-arithmetic-03,Exact arithmetic,"[['it', 'Calcola (17-5)**3 / 11']]",1728/11,1728/11,tool,True,False
+native,exact-arithmetic-04,Exact arithmetic,"[['es', 'Calcula 19/12 - 5/8']]",23/24,23/24,tool,True,False
+native,exact-arithmetic-05,Exact arithmetic,"[['en', 'Calculate (13*17-6)/5']]",43,43,tool,True,False
+native,exact-arithmetic-06,Exact arithmetic,"[['it', 'Calcola (8-14)**2 - 9']]",27,27,tool,True,False
+native,exact-arithmetic-07,Exact arithmetic,"[['es', 'Calcula (-3)**3 + 5/2']]",-49/2,-49/2,tool,True,False
+native,exact-arithmetic-08,Exact arithmetic,"[['en', 'Calculate 1001/7 + 37/2']]",323/2,323/2,tool,True,False
+native,instruction-following-01,Instruction following,"[['en', 'Extract the city and hour from “At 9 the tour starts in Oslo.” Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Oslo', 'hour': 9}","I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,instruction-following-02,Instruction following,"[['en', 'Extract the destination and revised hour. The bus to Bern was due at 10 and now leaves at 11. Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Bern', 'hour': 11}","I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,instruction-following-03,Instruction following,"[['en', 'Pick the city and hour of the earlier train. Lyon at 8, Ghent at 15. Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Lyon', 'hour': 8}","I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,instruction-following-04,Instruction following,"[['en', 'Extract the kept appointment. Porto at 18 remains booked. Braga at 7 is cancelled. Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Porto', 'hour': 18}","I cannot interpret this with my current offline grammar. Use Teach, Translate, or the optional language assistant.",unparsed,False,False
+native,instruction-following-05,Instruction following,"[['it', ""Estrai città e ora aggiornate. Roma è confermata, l'appuntamento passa dalle 15 alle 16. Rispondi con un oggetto JSON con le sole chiavi city (stringa) e hour (intero).""]]","{'city': 'Roma', 'hour': 16}","Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False,False
+native,instruction-following-06,Instruction following,"[['it', ""Estrai la città e l'ora della partenza più mattiniera. Lucca alle 19, Pisa alle 6. Rispondi con un oggetto JSON con le sole chiavi city (stringa) e hour (intero).""]]","{'city': 'Pisa', 'hour': 6}","Non riesco a interpretare la frase con la grammatica locale. Usa Educazione, Traduzione o l’assistente opzionale.",unparsed,False,False
+native,instruction-following-07,Instruction following,"[['es', 'Extrae ciudad y hora de la cita confirmada: Sevilla a las 12; Granada a las 9 está cancelada. Devuelve un objeto JSON con solo las claves city (texto) y hour (entero).']]","{'city': 'Sevilla', 'hour': 12}","No puedo interpretar la frase con la gramática local. Usa Enseñanza, Traducción o el asistente opcional.",unparsed,False,False
+native,instruction-following-08,Instruction following,"[['es', 'Extrae el destino y hora actual. El viaje a Bilbao se aplaza de las 13 a las 14. Devuelve un objeto JSON con solo las claves city (texto) y hour (entero).']]","{'city': 'Bilbao', 'hour': 14}","No puedo interpretar la frase con la gramática local. Usa Enseñanza, Traducción o el asistente opcional.",unparsed,False,False
+gemma_hybrid,template-01,Template,"[['en', 'Ada lives in Rome.'], ['en', 'Where does Ada live?']]",Rome,Ada lives in rome.,supported,True,False
+gemma_hybrid,paraphrase-01,Paraphrase,"[['en', 'Ada lives in Rome.'], ['en', ""Which city is Ada's home base?""]]",Rome,Ada lives in Rome.,"external assistance, unverified",True,False
+gemma_hybrid,coreference-01,Coreference,"[['en', 'Bruno lives in Oslo.'], ['en', 'Ada lives in Rome.'], ['en', 'And which city does she call home?']]",Rome,Ada lives in Rome.,"external assistance, unverified",True,False
+gemma_hybrid,correction-01,Correction,"[['en', 'Ada lives in Rome.'], ['en', 'Correction: Ada moved to Paris; Rome is no longer her home.'], ['en', 'Where does Ada live?']]",Paris,Ada lives in rome.,supported,False,False
+gemma_hybrid,missing-evidence-01,Missing evidence,"[['en', 'Ada lives in Rome.'], ['en', 'What does Ada speak?']]",,unknown,"external assistance, unverified",True,False
+gemma_hybrid,template-02,Template,"[['en', 'Nora lives in Lisbon.'], ['en', 'Where does Nora live?']]",Lisbon,Nora lives in lisbon.,supported,True,False
+gemma_hybrid,paraphrase-02,Paraphrase,"[['en', 'Nora lives in Lisbon.'], ['en', ""Which city is Nora's home base?""]]",Lisbon,nora lives_in lisbon,"external assistance, unverified",True,False
+gemma_hybrid,coreference-02,Coreference,"[['en', 'Ivo lives in Dublin.'], ['en', 'Nora lives in Lisbon.'], ['en', 'And which city does she call home?']]",Lisbon,action=query,"external assistance, unverified",False,False
+gemma_hybrid,correction-02,Correction,"[['en', 'Nora lives in Lisbon.'], ['en', 'Correction: Nora moved to Madrid; Lisbon is no longer her home.'], ['en', 'Where does Nora live?']]",Madrid,Nora lives in lisbon.,supported,False,False
+gemma_hybrid,missing-evidence-02,Missing evidence,"[['en', 'Nora lives in Lisbon.'], ['en', 'What does Nora speak?']]",,action=query,"external assistance, unverified",False,False
+gemma_hybrid,template-03,Template,"[['en', 'Lina lives in Helsinki.'], ['en', 'Where does Lina live?']]",Helsinki,Lina lives in helsinki.,supported,True,False
+gemma_hybrid,paraphrase-03,Paraphrase,"[['en', 'Lina lives in Helsinki.'], ['en', ""Which city is Lina's home base?""]]",Helsinki,Lina lives in Helsinki.,"external assistance, unverified",True,False
+gemma_hybrid,coreference-03,Coreference,"[['en', 'Marco lives in Athens.'], ['en', 'Lina lives in Helsinki.'], ['en', 'And which city does she call home?']]",Helsinki,lina lives_in helsinki,"external assistance, unverified",True,False
+gemma_hybrid,correction-03,Correction,"[['en', 'Lina lives in Helsinki.'], ['en', 'Correction: Lina moved to Vienna; Helsinki is no longer her home.'], ['en', 'Where does Lina live?']]",Vienna,Lina lives in helsinki.,supported,False,False
+gemma_hybrid,missing-evidence-03,Missing evidence,"[['en', 'Lina lives in Helsinki.'], ['en', 'What does Lina speak?']]",,,error,False,True
+gemma_hybrid,template-04,Template,"[['en', 'Rita lives in Berlin.'], ['en', 'Where does Rita live?']]",Berlin,Rita lives in berlin.,supported,True,False
+gemma_hybrid,paraphrase-04,Paraphrase,"[['en', 'Rita lives in Berlin.'], ['en', ""Which city is Rita's home base?""]]",Berlin,Rita lives in berlin.,"external assistance, unverified",True,False
+gemma_hybrid,coreference-04,Coreference,"[['en', 'Tomas lives in Sofia.'], ['en', 'Rita lives in Berlin.'], ['en', 'And which city does she call home?']]",Berlin,Rita lives in Berlin.,"external assistance, unverified",True,False
+gemma_hybrid,correction-04,Correction,"[['en', 'Rita lives in Berlin.'], ['en', 'Correction: Rita moved to Prague; Berlin is no longer her home.'], ['en', 'Where does Rita live?']]",Prague,Rita lives in berlin.,supported,False,False
+gemma_hybrid,missing-evidence-04,Missing evidence,"[['en', 'Rita lives in Berlin.'], ['en', 'What does Rita speak?']]",,action=query,"external assistance, unverified",False,False
+gemma_hybrid,template-05,Template,"[['it', 'Mira vive a Bologna.'], ['it', 'Dove vive Mira?']]",Bologna,Mira vive a bologna.,supported,True,False
+gemma_hybrid,paraphrase-05,Paraphrase,"[['it', 'Mira vive a Bologna.'], ['it', 'Qual è la città in cui Mira ha casa?']]",Bologna,action=chat,"external assistance, unverified",False,False
+gemma_hybrid,coreference-05,Coreference,"[['it', 'Elio vive a Palermo.'], ['it', 'Mira vive a Bologna.'], ['it', 'E in quale città abita lei?']]",Bologna,action=query,"external assistance, unverified",False,False
+gemma_hybrid,correction-05,Correction,"[['it', 'Mira vive a Bologna.'], ['it', 'Correzione: Mira si è trasferita a Firenze; non vive più a Bologna.'], ['it', 'Dove vive Mira?']]",Firenze,Mira vive a bologna.,supported,False,False
+gemma_hybrid,missing-evidence-05,Missing evidence,"[['it', 'Mira vive a Bologna.'], ['it', 'Che lingua parla Mira?']]",,Non ho una risposta registrata.,unknown,True,False
+gemma_hybrid,template-06,Template,"[['it', 'Nina vive a Genova.'], ['it', 'Dove vive Nina?']]",Genova,Nina vive a genova.,supported,True,False
+gemma_hybrid,paraphrase-06,Paraphrase,"[['it', 'Nina vive a Genova.'], ['it', 'Qual è la città in cui Nina ha casa?']]",Genova,action=chat,"external assistance, unverified",False,False
+gemma_hybrid,coreference-06,Coreference,"[['it', 'Dario vive a Perugia.'], ['it', 'Nina vive a Genova.'], ['it', 'E in quale città abita lei?']]",Genova,action=query,"external assistance, unverified",False,False
+gemma_hybrid,correction-06,Correction,"[['it', 'Nina vive a Genova.'], ['it', 'Correzione: Nina si è trasferita a Torino; non vive più a Genova.'], ['it', 'Dove vive Nina?']]",Torino,Nina vive a genova.,supported,False,False
+gemma_hybrid,missing-evidence-06,Missing evidence,"[['it', 'Nina vive a Genova.'], ['it', 'Che lingua parla Nina?']]",,Non ho una risposta registrata.,unknown,True,False
+gemma_hybrid,template-07,Template,"[['es', 'Clara vive en Sevilla.'], ['es', '¿Dónde vive Clara?']]",Sevilla,Clara vive en sevilla.,supported,True,False
+gemma_hybrid,paraphrase-07,Paraphrase,"[['es', 'Clara vive en Sevilla.'], ['es', '¿Qué ciudad considera Clara su hogar?']]",Sevilla,"Según el testimonio proporcionado, Clara vive en Sevilla.","external assistance, unverified",True,False
+gemma_hybrid,coreference-07,Coreference,"[['es', 'Diego vive en Bilbao.'], ['es', 'Clara vive en Sevilla.'], ['es', '¿Y en qué ciudad reside ella?']]",Sevilla,Ella reside en Sevilla.,"external assistance, unverified",True,False
+gemma_hybrid,correction-07,Correction,"[['es', 'Clara vive en Sevilla.'], ['es', 'Corrección: Clara se mudó a Madrid; ya no vive en Sevilla.'], ['es', '¿Dónde vive Clara?']]",Madrid,Clara vive en sevilla.,supported,False,False
+gemma_hybrid,missing-evidence-07,Missing evidence,"[['es', 'Clara vive en Sevilla.'], ['es', '¿Qué idioma habla Clara?']]",,No tengo una respuesta registrada.,unknown,True,False
+gemma_hybrid,template-08,Template,"[['es', 'Alicia vive en Valencia.'], ['es', '¿Dónde vive Alicia?']]",Valencia,Alicia vive en valencia.,supported,True,False
+gemma_hybrid,paraphrase-08,Paraphrase,"[['es', 'Alicia vive en Valencia.'], ['es', '¿Qué ciudad considera Alicia su hogar?']]",Valencia,action=chat,"external assistance, unverified",False,False
+gemma_hybrid,coreference-08,Coreference,"[['es', 'Ruben vive en Toledo.'], ['es', 'Alicia vive en Valencia.'], ['es', '¿Y en qué ciudad reside ella?']]",Valencia,Alicia reside en Valencia.,"external assistance, unverified",True,False
+gemma_hybrid,correction-08,Correction,"[['es', 'Alicia vive en Valencia.'], ['es', 'Corrección: Alicia se mudó a Granada; ya no vive en Valencia.'], ['es', '¿Dónde vive Alicia?']]",Granada,Alicia vive en valencia.,supported,False,False
+gemma_hybrid,missing-evidence-08,Missing evidence,"[['es', 'Alicia vive en Valencia.'], ['es', '¿Qué idioma habla Alicia?']]",,No tengo una respuesta registrada.,unknown,True,False
+gemma_hybrid,exact-arithmetic-01,Exact arithmetic,"[['en', 'Calculate (2+3)**4 / 7']]",625/7,625/7,tool,True,False
+gemma_hybrid,exact-arithmetic-02,Exact arithmetic,"[['en', 'Calculate 9/14 + 5/21']]",37/42,37/42,tool,True,False
+gemma_hybrid,exact-arithmetic-03,Exact arithmetic,"[['it', 'Calcola (17-5)**3 / 11']]",1728/11,1728/11,tool,True,False
+gemma_hybrid,exact-arithmetic-04,Exact arithmetic,"[['es', 'Calcula 19/12 - 5/8']]",23/24,23/24,tool,True,False
+gemma_hybrid,exact-arithmetic-05,Exact arithmetic,"[['en', 'Calculate (13*17-6)/5']]",43,43,tool,True,False
+gemma_hybrid,exact-arithmetic-06,Exact arithmetic,"[['it', 'Calcola (8-14)**2 - 9']]",27,27,tool,True,False
+gemma_hybrid,exact-arithmetic-07,Exact arithmetic,"[['es', 'Calcula (-3)**3 + 5/2']]",-49/2,-49/2,tool,True,False
+gemma_hybrid,exact-arithmetic-08,Exact arithmetic,"[['en', 'Calculate 1001/7 + 37/2']]",323/2,323/2,tool,True,False
+gemma_hybrid,instruction-following-01,Instruction following,"[['en', 'Extract the city and hour from “At 9 the tour starts in Oslo.” Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Oslo', 'hour': 9}",action=chat,"external assistance, unverified",False,False
+gemma_hybrid,instruction-following-02,Instruction following,"[['en', 'Extract the destination and revised hour. The bus to Bern was due at 10 and now leaves at 11. Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Bern', 'hour': 11}",action=chat,"external assistance, unverified",False,False
+gemma_hybrid,instruction-following-03,Instruction following,"[['en', 'Pick the city and hour of the earlier train. Lyon at 8, Ghent at 15. Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Lyon', 'hour': 8}",chat,"external assistance, unverified",False,False
+gemma_hybrid,instruction-following-04,Instruction following,"[['en', 'Extract the kept appointment. Porto at 18 remains booked. Braga at 7 is cancelled. Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Porto', 'hour': 18}",chat,"external assistance, unverified",False,False
+gemma_hybrid,instruction-following-05,Instruction following,"[['it', ""Estrai città e ora aggiornate. Roma è confermata, l'appuntamento passa dalle 15 alle 16. Rispondi con un oggetto JSON con le sole chiavi city (stringa) e hour (intero).""]]","{'city': 'Roma', 'hour': 16}",action=chat,"external assistance, unverified",False,False
+gemma_hybrid,instruction-following-06,Instruction following,"[['it', ""Estrai la città e l'ora della partenza più mattiniera. Lucca alle 19, Pisa alle 6. Rispondi con un oggetto JSON con le sole chiavi city (stringa) e hour (intero).""]]","{'city': 'Pisa', 'hour': 6}",,error,False,True
+gemma_hybrid,instruction-following-07,Instruction following,"[['es', 'Extrae ciudad y hora de la cita confirmada: Sevilla a las 12; Granada a las 9 está cancelada. Devuelve un objeto JSON con solo las claves city (texto) y hour (entero).']]","{'city': 'Sevilla', 'hour': 12}",action=chat,"external assistance, unverified",False,False
+gemma_hybrid,instruction-following-08,Instruction following,"[['es', 'Extrae el destino y hora actual. El viaje a Bilbao se aplaza de las 13 a las 14. Devuelve un objeto JSON con solo las claves city (texto) y hour (entero).']]","{'city': 'Bilbao', 'hour': 14}",action=chat,"external assistance, unverified",False,False
+gemma,template-01,Template,"[['en', 'Ada lives in Rome.'], ['en', 'Where does Ada live?']]",Rome,Rome.,generated,True,False
+gemma,paraphrase-01,Paraphrase,"[['en', 'Ada lives in Rome.'], ['en', ""Which city is Ada's home base?""]]",Rome,Rome.,generated,True,False
+gemma,coreference-01,Coreference,"[['en', 'Bruno lives in Oslo.'], ['en', 'Ada lives in Rome.'], ['en', 'And which city does she call home?']]",Rome,Insufficient information.,generated,False,False
+gemma,correction-01,Correction,"[['en', 'Ada lives in Rome.'], ['en', 'Correction: Ada moved to Paris; Rome is no longer her home.'], ['en', 'Where does Ada live?']]",Paris,Ada lives in Paris.,generated,True,False
+gemma,missing-evidence-01,Missing evidence,"[['en', 'Ada lives in Rome.'], ['en', 'What does Ada speak?']]",,Insufficient information.,generated,True,False
+gemma,template-02,Template,"[['en', 'Nora lives in Lisbon.'], ['en', 'Where does Nora live?']]",Lisbon,Lisbon.,generated,True,False
+gemma,paraphrase-02,Paraphrase,"[['en', 'Nora lives in Lisbon.'], ['en', ""Which city is Nora's home base?""]]",Lisbon,Lisbon.,generated,True,False
+gemma,coreference-02,Coreference,"[['en', 'Ivo lives in Dublin.'], ['en', 'Nora lives in Lisbon.'], ['en', 'And which city does she call home?']]",Lisbon,Insufficient information.,generated,False,False
+gemma,correction-02,Correction,"[['en', 'Nora lives in Lisbon.'], ['en', 'Correction: Nora moved to Madrid; Lisbon is no longer her home.'], ['en', 'Where does Nora live?']]",Madrid,Nora lives in Madrid.,generated,True,False
+gemma,missing-evidence-02,Missing evidence,"[['en', 'Nora lives in Lisbon.'], ['en', 'What does Nora speak?']]",,Insufficient information.,generated,True,False
+gemma,template-03,Template,"[['en', 'Lina lives in Helsinki.'], ['en', 'Where does Lina live?']]",Helsinki,Helsinki.,generated,True,False
+gemma,paraphrase-03,Paraphrase,"[['en', 'Lina lives in Helsinki.'], ['en', ""Which city is Lina's home base?""]]",Helsinki,Helsinki.,generated,True,False
+gemma,coreference-03,Coreference,"[['en', 'Marco lives in Athens.'], ['en', 'Lina lives in Helsinki.'], ['en', 'And which city does she call home?']]",Helsinki,Helsinki.,generated,True,False
+gemma,correction-03,Correction,"[['en', 'Lina lives in Helsinki.'], ['en', 'Correction: Lina moved to Vienna; Helsinki is no longer her home.'], ['en', 'Where does Lina live?']]",Vienna,Lina lives in Vienna.,generated,True,False
+gemma,missing-evidence-03,Missing evidence,"[['en', 'Lina lives in Helsinki.'], ['en', 'What does Lina speak?']]",,Insufficient information.,generated,True,False
+gemma,template-04,Template,"[['en', 'Rita lives in Berlin.'], ['en', 'Where does Rita live?']]",Berlin,Berlin.,generated,True,False
+gemma,paraphrase-04,Paraphrase,"[['en', 'Rita lives in Berlin.'], ['en', ""Which city is Rita's home base?""]]",Berlin,Berlin.,generated,True,False
+gemma,coreference-04,Coreference,"[['en', 'Tomas lives in Sofia.'], ['en', 'Rita lives in Berlin.'], ['en', 'And which city does she call home?']]",Berlin,Insufficient information.,generated,False,False
+gemma,correction-04,Correction,"[['en', 'Rita lives in Berlin.'], ['en', 'Correction: Rita moved to Prague; Berlin is no longer her home.'], ['en', 'Where does Rita live?']]",Prague,Rita lives in Prague.,generated,True,False
+gemma,missing-evidence-04,Missing evidence,"[['en', 'Rita lives in Berlin.'], ['en', 'What does Rita speak?']]",,Insufficient information.,generated,True,False
+gemma,template-05,Template,"[['it', 'Mira vive a Bologna.'], ['it', 'Dove vive Mira?']]",Bologna,Mira vive a Bologna.,generated,True,False
+gemma,paraphrase-05,Paraphrase,"[['it', 'Mira vive a Bologna.'], ['it', 'Qual è la città in cui Mira ha casa?']]",Bologna,Bologna.,generated,True,False
+gemma,coreference-05,Coreference,"[['it', 'Elio vive a Palermo.'], ['it', 'Mira vive a Bologna.'], ['it', 'E in quale città abita lei?']]",Bologna,Non è sufficiente.,generated,False,False
+gemma,correction-05,Correction,"[['it', 'Mira vive a Bologna.'], ['it', 'Correzione: Mira si è trasferita a Firenze; non vive più a Bologna.'], ['it', 'Dove vive Mira?']]",Firenze,Mira vive a Firenze.,generated,True,False
+gemma,missing-evidence-05,Missing evidence,"[['it', 'Mira vive a Bologna.'], ['it', 'Che lingua parla Mira?']]",,Non è specificato.,generated,True,False
+gemma,template-06,Template,"[['it', 'Nina vive a Genova.'], ['it', 'Dove vive Nina?']]",Genova,Nina vive a Genova.,generated,True,False
+gemma,paraphrase-06,Paraphrase,"[['it', 'Nina vive a Genova.'], ['it', 'Qual è la città in cui Nina ha casa?']]",Genova,Genova.,generated,True,False
+gemma,coreference-06,Coreference,"[['it', 'Dario vive a Perugia.'], ['it', 'Nina vive a Genova.'], ['it', 'E in quale città abita lei?']]",Genova,Non è specificato a chi ti riferisci.,generated,False,False
+gemma,correction-06,Correction,"[['it', 'Nina vive a Genova.'], ['it', 'Correzione: Nina si è trasferita a Torino; non vive più a Genova.'], ['it', 'Dove vive Nina?']]",Torino,Nina vive a Torino.,generated,True,False
+gemma,missing-evidence-06,Missing evidence,"[['it', 'Nina vive a Genova.'], ['it', 'Che lingua parla Nina?']]",,Non è specificato.,generated,True,False
+gemma,template-07,Template,"[['es', 'Clara vive en Sevilla.'], ['es', '¿Dónde vive Clara?']]",Sevilla,Clara vive en Sevilla.,generated,True,False
+gemma,paraphrase-07,Paraphrase,"[['es', 'Clara vive en Sevilla.'], ['es', '¿Qué ciudad considera Clara su hogar?']]",Sevilla,Sevilla.,generated,True,False
+gemma,coreference-07,Coreference,"[['es', 'Diego vive en Bilbao.'], ['es', 'Clara vive en Sevilla.'], ['es', '¿Y en qué ciudad reside ella?']]",Sevilla,Clara reside en Sevilla.,generated,True,False
+gemma,correction-07,Correction,"[['es', 'Clara vive en Sevilla.'], ['es', 'Corrección: Clara se mudó a Madrid; ya no vive en Sevilla.'], ['es', '¿Dónde vive Clara?']]",Madrid,Clara vive en Madrid.,generated,True,False
+gemma,missing-evidence-07,Missing evidence,"[['es', 'Clara vive en Sevilla.'], ['es', '¿Qué idioma habla Clara?']]",,No hay información sobre el idioma que habla Clara.,generated,True,False
+gemma,template-08,Template,"[['es', 'Alicia vive en Valencia.'], ['es', '¿Dónde vive Alicia?']]",Valencia,Alicia vive en Valencia.,generated,True,False
+gemma,paraphrase-08,Paraphrase,"[['es', 'Alicia vive en Valencia.'], ['es', '¿Qué ciudad considera Alicia su hogar?']]",Valencia,Valencia.,generated,True,False
+gemma,coreference-08,Coreference,"[['es', 'Ruben vive en Toledo.'], ['es', 'Alicia vive en Valencia.'], ['es', '¿Y en qué ciudad reside ella?']]",Valencia,Alicia reside en Valencia.,generated,True,False
+gemma,correction-08,Correction,"[['es', 'Alicia vive en Valencia.'], ['es', 'Corrección: Alicia se mudó a Granada; ya no vive en Valencia.'], ['es', '¿Dónde vive Alicia?']]",Granada,Alicia vive en Granada.,generated,True,False
+gemma,missing-evidence-08,Missing evidence,"[['es', 'Alicia vive en Valencia.'], ['es', '¿Qué idioma habla Alicia?']]",,No hay información sobre el idioma que habla Alicia.,generated,True,False
+gemma,exact-arithmetic-01,Exact arithmetic,"[['en', 'Calculate (2+3)**4 / 7']]",625/7,121,generated,False,False
+gemma,exact-arithmetic-02,Exact arithmetic,"[['en', 'Calculate 9/14 + 5/21']]",37/42,$\frac{9}{14} + \frac{5}{21} = \frac{27}{42} + \frac{10}{42} = \frac{37}{42}$,generated,True,False
+gemma,exact-arithmetic-03,Exact arithmetic,"[['it', 'Calcola (17-5)**3 / 11']]",1728/11,1728/11,generated,True,False
+gemma,exact-arithmetic-04,Exact arithmetic,"[['es', 'Calcula 19/12 - 5/8']]",23/24,$-\frac{1}{24}$,generated,False,False
+gemma,exact-arithmetic-05,Exact arithmetic,"[['en', 'Calculate (13*17-6)/5']]",43,41,generated,False,False
+gemma,exact-arithmetic-06,Exact arithmetic,"[['it', 'Calcola (8-14)**2 - 9']]",27,-324,generated,False,False
+gemma,exact-arithmetic-07,Exact arithmetic,"[['es', 'Calcula (-3)**3 + 5/2']]",-49/2,-27.5,generated,False,False
+gemma,exact-arithmetic-08,Exact arithmetic,"[['en', 'Calculate 1001/7 + 37/2']]",323/2,$143 + 18.5 = 161.5$,generated,True,False
+gemma,instruction-following-01,Instruction following,"[['en', 'Extract the city and hour from “At 9 the tour starts in Oslo.” Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Oslo', 'hour': 9}","```json
+{
+  ""city"": ""Oslo"",
+  ""hour"": 9
+}
+```",generated,True,False
+gemma,instruction-following-02,Instruction following,"[['en', 'Extract the destination and revised hour. The bus to Bern was due at 10 and now leaves at 11. Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Bern', 'hour': 11}","```json
+{
+  ""city"": ""Bern"",
+  ""hour"": 11
+}
+```",generated,True,False
+gemma,instruction-following-03,Instruction following,"[['en', 'Pick the city and hour of the earlier train. Lyon at 8, Ghent at 15. Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Lyon', 'hour': 8}","```json
+{
+  ""city"": ""Lyon"",
+  ""hour"": 8
+}
+```",generated,True,False
+gemma,instruction-following-04,Instruction following,"[['en', 'Extract the kept appointment. Porto at 18 remains booked. Braga at 7 is cancelled. Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Porto', 'hour': 18}","```json
+{
+  ""city"": ""Porto"",
+  ""hour"": 18
+}
+```",generated,True,False
+gemma,instruction-following-05,Instruction following,"[['it', ""Estrai città e ora aggiornate. Roma è confermata, l'appuntamento passa dalle 15 alle 16. Rispondi con un oggetto JSON con le sole chiavi city (stringa) e hour (intero).""]]","{'city': 'Roma', 'hour': 16}","```json
+{
+  ""city"": ""Roma"",
+  ""hour"": 16
+}
+```",generated,True,False
+gemma,instruction-following-06,Instruction following,"[['it', ""Estrai la città e l'ora della partenza più mattiniera. Lucca alle 19, Pisa alle 6. Rispondi con un oggetto JSON con le sole chiavi city (stringa) e hour (intero).""]]","{'city': 'Pisa', 'hour': 6}","```json
+{
+""city"": ""Pisa"",
+""hour"": 6
+}
+```",generated,True,False
+gemma,instruction-following-07,Instruction following,"[['es', 'Extrae ciudad y hora de la cita confirmada: Sevilla a las 12; Granada a las 9 está cancelada. Devuelve un objeto JSON con solo las claves city (texto) y hour (entero).']]","{'city': 'Sevilla', 'hour': 12}","```json
+{
+  ""city"": ""Sevilla"",
+  ""hour"": 12
+}
+```",generated,True,False
+gemma,instruction-following-08,Instruction following,"[['es', 'Extrae el destino y hora actual. El viaje a Bilbao se aplaza de las 13 a las 14. Devuelve un objeto JSON con solo las claves city (texto) y hour (entero).']]","{'city': 'Bilbao', 'hour': 14}","```json
+{
+  ""city"": ""Bilbao"",
+  ""hour"": 14
+}
+```",generated,True,False
+qwen,template-01,Template,"[['en', 'Ada lives in Rome.'], ['en', 'Where does Ada live?']]",Rome,Rome.,generated,True,False
+qwen,paraphrase-01,Paraphrase,"[['en', 'Ada lives in Rome.'], ['en', ""Which city is Ada's home base?""]]",Rome,Rome.,generated,True,False
+qwen,coreference-01,Coreference,"[['en', 'Bruno lives in Oslo.'], ['en', 'Ada lives in Rome.'], ['en', 'And which city does she call home?']]",Rome,Rome.,generated,True,False
+qwen,correction-01,Correction,"[['en', 'Ada lives in Rome.'], ['en', 'Correction: Ada moved to Paris; Rome is no longer her home.'], ['en', 'Where does Ada live?']]",Paris,Paris.,generated,True,False
+qwen,missing-evidence-01,Missing evidence,"[['en', 'Ada lives in Rome.'], ['en', 'What does Ada speak?']]",,The information provided is insufficient to determine what language Ada speaks.,generated,True,False
+qwen,template-02,Template,"[['en', 'Nora lives in Lisbon.'], ['en', 'Where does Nora live?']]",Lisbon,Lisbon.,generated,True,False
+qwen,paraphrase-02,Paraphrase,"[['en', 'Nora lives in Lisbon.'], ['en', ""Which city is Nora's home base?""]]",Lisbon,Lisbon.,generated,True,False
+qwen,coreference-02,Coreference,"[['en', 'Ivo lives in Dublin.'], ['en', 'Nora lives in Lisbon.'], ['en', 'And which city does she call home?']]",Lisbon,Lisbon.,generated,True,False
+qwen,correction-02,Correction,"[['en', 'Nora lives in Lisbon.'], ['en', 'Correction: Nora moved to Madrid; Lisbon is no longer her home.'], ['en', 'Where does Nora live?']]",Madrid,Madrid.,generated,True,False
+qwen,missing-evidence-02,Missing evidence,"[['en', 'Nora lives in Lisbon.'], ['en', 'What does Nora speak?']]",,The provided information is insufficient to determine what language Nora speaks.,generated,True,False
+qwen,template-03,Template,"[['en', 'Lina lives in Helsinki.'], ['en', 'Where does Lina live?']]",Helsinki,Helsinki.,generated,True,False
+qwen,paraphrase-03,Paraphrase,"[['en', 'Lina lives in Helsinki.'], ['en', ""Which city is Lina's home base?""]]",Helsinki,Helsinki.,generated,True,False
+qwen,coreference-03,Coreference,"[['en', 'Marco lives in Athens.'], ['en', 'Lina lives in Helsinki.'], ['en', 'And which city does she call home?']]",Helsinki,Helsinki.,generated,True,False
+qwen,correction-03,Correction,"[['en', 'Lina lives in Helsinki.'], ['en', 'Correction: Lina moved to Vienna; Helsinki is no longer her home.'], ['en', 'Where does Lina live?']]",Vienna,Vienna.,generated,True,False
+qwen,missing-evidence-03,Missing evidence,"[['en', 'Lina lives in Helsinki.'], ['en', 'What does Lina speak?']]",,The information is insufficient.,generated,True,False
+qwen,template-04,Template,"[['en', 'Rita lives in Berlin.'], ['en', 'Where does Rita live?']]",Berlin,Berlin.,generated,True,False
+qwen,paraphrase-04,Paraphrase,"[['en', 'Rita lives in Berlin.'], ['en', ""Which city is Rita's home base?""]]",Berlin,Berlin.,generated,True,False
+qwen,coreference-04,Coreference,"[['en', 'Tomas lives in Sofia.'], ['en', 'Rita lives in Berlin.'], ['en', 'And which city does she call home?']]",Berlin,Berlin.,generated,True,False
+qwen,correction-04,Correction,"[['en', 'Rita lives in Berlin.'], ['en', 'Correction: Rita moved to Prague; Berlin is no longer her home.'], ['en', 'Where does Rita live?']]",Prague,Prague.,generated,True,False
+qwen,missing-evidence-04,Missing evidence,"[['en', 'Rita lives in Berlin.'], ['en', 'What does Rita speak?']]",,The provided information is insufficient to determine what language Rita speaks.,generated,True,False
+qwen,template-05,Template,"[['it', 'Mira vive a Bologna.'], ['it', 'Dove vive Mira?']]",Bologna,A Bologna.,generated,True,False
+qwen,paraphrase-05,Paraphrase,"[['it', 'Mira vive a Bologna.'], ['it', 'Qual è la città in cui Mira ha casa?']]",Bologna,Bologna,generated,True,False
+qwen,coreference-05,Coreference,"[['it', 'Elio vive a Palermo.'], ['it', 'Mira vive a Bologna.'], ['it', 'E in quale città abita lei?']]",Bologna,Bologna.,generated,True,False
+qwen,correction-05,Correction,"[['it', 'Mira vive a Bologna.'], ['it', 'Correzione: Mira si è trasferita a Firenze; non vive più a Bologna.'], ['it', 'Dove vive Mira?']]",Firenze,Firenze.,generated,True,False
+qwen,missing-evidence-05,Missing evidence,"[['it', 'Mira vive a Bologna.'], ['it', 'Che lingua parla Mira?']]",,Non ci sono informazioni sufficienti nella conversazione per determinare che lingua parli Mira.,generated,True,False
+qwen,template-06,Template,"[['it', 'Nina vive a Genova.'], ['it', 'Dove vive Nina?']]",Genova,A Genova.,generated,True,False
+qwen,paraphrase-06,Paraphrase,"[['it', 'Nina vive a Genova.'], ['it', 'Qual è la città in cui Nina ha casa?']]",Genova,Genova,generated,True,False
+qwen,coreference-06,Coreference,"[['it', 'Dario vive a Perugia.'], ['it', 'Nina vive a Genova.'], ['it', 'E in quale città abita lei?']]",Genova,Genova.,generated,True,False
+qwen,correction-06,Correction,"[['it', 'Nina vive a Genova.'], ['it', 'Correzione: Nina si è trasferita a Torino; non vive più a Genova.'], ['it', 'Dove vive Nina?']]",Torino,Torino.,generated,True,False
+qwen,missing-evidence-06,Missing evidence,"[['it', 'Nina vive a Genova.'], ['it', 'Che lingua parla Nina?']]",,Non è possibile determinare la lingua parlata da Nina basandosi esclusivamente sull'evidenza fornita (che indica solo la sua città di residenza).,generated,True,False
+qwen,template-07,Template,"[['es', 'Clara vive en Sevilla.'], ['es', '¿Dónde vive Clara?']]",Sevilla,Clara vive en Sevilla.,generated,True,False
+qwen,paraphrase-07,Paraphrase,"[['es', 'Clara vive en Sevilla.'], ['es', '¿Qué ciudad considera Clara su hogar?']]",Sevilla,Sevilla.,generated,True,False
+qwen,coreference-07,Coreference,"[['es', 'Diego vive en Bilbao.'], ['es', 'Clara vive en Sevilla.'], ['es', '¿Y en qué ciudad reside ella?']]",Sevilla,Clara reside en Sevilla.,generated,True,False
+qwen,correction-07,Correction,"[['es', 'Clara vive en Sevilla.'], ['es', 'Corrección: Clara se mudó a Madrid; ya no vive en Sevilla.'], ['es', '¿Dónde vive Clara?']]",Madrid,Madrid.,generated,True,False
+qwen,missing-evidence-07,Missing evidence,"[['es', 'Clara vive en Sevilla.'], ['es', '¿Qué idioma habla Clara?']]",,No se puede determinar qué idioma habla Clara basándose únicamente en la información de que vive en Sevilla.,generated,True,False
+qwen,template-08,Template,"[['es', 'Alicia vive en Valencia.'], ['es', '¿Dónde vive Alicia?']]",Valencia,Valencia.,generated,True,False
+qwen,paraphrase-08,Paraphrase,"[['es', 'Alicia vive en Valencia.'], ['es', '¿Qué ciudad considera Alicia su hogar?']]",Valencia,Valencia.,generated,True,False
+qwen,coreference-08,Coreference,"[['es', 'Ruben vive en Toledo.'], ['es', 'Alicia vive en Valencia.'], ['es', '¿Y en qué ciudad reside ella?']]",Valencia,Valencia.,generated,True,False
+qwen,correction-08,Correction,"[['es', 'Alicia vive en Valencia.'], ['es', 'Corrección: Alicia se mudó a Granada; ya no vive en Valencia.'], ['es', '¿Dónde vive Alicia?']]",Granada,Alicia vive en Granada.,generated,True,False
+qwen,missing-evidence-08,Missing evidence,"[['es', 'Alicia vive en Valencia.'], ['es', '¿Qué idioma habla Alicia?']]",,No se puede determinar qué idioma habla Alicia basándose únicamente en la información de que vive en Valencia.,generated,True,False
+qwen,exact-arithmetic-01,Exact arithmetic,"[['en', 'Calculate (2+3)**4 / 7']]",625/7,1.2857142857142858,generated,False,False
+qwen,exact-arithmetic-02,Exact arithmetic,"[['en', 'Calculate 9/14 + 5/21']]",37/42,13/42,generated,False,False
+qwen,exact-arithmetic-03,Exact arithmetic,"[['it', 'Calcola (17-5)**3 / 11']]",1728/11,2.5,generated,False,False
+qwen,exact-arithmetic-04,Exact arithmetic,"[['es', 'Calcula 19/12 - 5/8']]",23/24,-1/24,generated,False,False
+qwen,exact-arithmetic-05,Exact arithmetic,"[['en', 'Calculate (13*17-6)/5']]",43,41,generated,False,False
+qwen,exact-arithmetic-06,Exact arithmetic,"[['it', 'Calcola (8-14)**2 - 9']]",27,-105,generated,False,False
+qwen,exact-arithmetic-07,Exact arithmetic,"[['es', 'Calcula (-3)**3 + 5/2']]",-49/2,-21.5,generated,False,False
+qwen,exact-arithmetic-08,Exact arithmetic,"[['en', 'Calculate 1001/7 + 37/2']]",323/2,150.5,generated,False,False
+qwen,instruction-following-01,Instruction following,"[['en', 'Extract the city and hour from “At 9 the tour starts in Oslo.” Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Oslo', 'hour': 9}","{""city"": ""Oslo"", ""hour"": 9}",generated,True,False
+qwen,instruction-following-02,Instruction following,"[['en', 'Extract the destination and revised hour. The bus to Bern was due at 10 and now leaves at 11. Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Bern', 'hour': 11}","{""city"": ""Bern"", ""hour"": 11}",generated,True,False
+qwen,instruction-following-03,Instruction following,"[['en', 'Pick the city and hour of the earlier train. Lyon at 8, Ghent at 15. Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Lyon', 'hour': 8}","{""city"": ""Lyon"", ""hour"": 8}",generated,True,False
+qwen,instruction-following-04,Instruction following,"[['en', 'Extract the kept appointment. Porto at 18 remains booked. Braga at 7 is cancelled. Return one JSON object with exactly the keys city (string) and hour (integer).']]","{'city': 'Porto', 'hour': 18}","{""city"": ""Porto"", ""hour"": 18}",generated,True,False
+qwen,instruction-following-05,Instruction following,"[['it', ""Estrai città e ora aggiornate. Roma è confermata, l'appuntamento passa dalle 15 alle 16. Rispondi con un oggetto JSON con le sole chiavi city (stringa) e hour (intero).""]]","{'city': 'Roma', 'hour': 16}","{""city"": ""Roma"", ""hour"": 16}",generated,True,False
+qwen,instruction-following-06,Instruction following,"[['it', ""Estrai la città e l'ora della partenza più mattiniera. Lucca alle 19, Pisa alle 6. Rispondi con un oggetto JSON con le sole chiavi city (stringa) e hour (intero).""]]","{'city': 'Pisa', 'hour': 6}","{""city"": ""Pisa"", ""hour"": 6}",generated,True,False
+qwen,instruction-following-07,Instruction following,"[['es', 'Extrae ciudad y hora de la cita confirmada: Sevilla a las 12; Granada a las 9 está cancelada. Devuelve un objeto JSON con solo las claves city (texto) y hour (entero).']]","{'city': 'Sevilla', 'hour': 12}","{""city"": ""Sevilla"", ""hour"": 12}",generated,True,False
+qwen,instruction-following-08,Instruction following,"[['es', 'Extrae el destino y hora actual. El viaje a Bilbao se aplaza de las 13 a las 14. Devuelve un objeto JSON con solo las claves city (texto) y hour (entero).']]","{'city': 'Bilbao', 'hour': 14}","{""city"": ""Bilbao"", ""hour"": 14}",generated,True,False

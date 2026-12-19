@@ -1,0 +1,9 @@
+test,condition,metric,route,School04,current,LSTM,Transformer
+09,k5,Hard unique %,LF3 independent,100.0,100.0,100.0,97.70833333333334
+09,k5,Hard unique %,LF3 live,100.0,100.0,100.0,97.70833333333334
+09,k8,Hard unique %,LF3 independent,100.0,100.0,100.0,95.41666666666666
+09,k8,Hard unique %,LF3 live,100.0,100.0,100.0,95.41666666666666
+09,k16,Hard unique %,LF3 independent,100.0,100.0,95.20833333333331,84.375
+09,k16,Hard unique %,LF3 live,100.0,100.0,95.20833333333331,84.375
+09,k32,Hard unique %,LF3 independent,0.0,0.0,53.541666666666664,57.08333333333333
+09,k32,Hard unique %,LF3 live,0.0,0.0,53.541666666666664,57.08333333333333

@@ -1,0 +1,20 @@
+# Repeated independent-set construction is greedy coloring.
+# Each class contributes at most one element to a clique.
+bound.begin * empty_list - - colors bound.remain
+bound.remain * copy pending - uncolored color.outer
+color.outer * nonempty uncolored - - color.outerresult
+color.outerresult 0 size colors - ncolors color.upper
+color.outerresult 1 copy uncolored - available color.init
+color.init * copy empty - group color.pick
+color.pick * pick available - picked color.pickresult
+color.pickresult 0 push colors group - color.outer
+color.pickresult 1 copy picked - v color.add
+color.add * union group v group color.remove
+color.remove * difference uncolored v uncolored color.lookup
+color.lookup * lookup relation v neighbors color.drop
+color.drop * difference available neighbors available color.dropv
+color.dropv * difference available v available color.pick
+# Generic list length plus objective: use disjoint packed counting? arithmetic add primitive.
+color.upper * add score ncolors upper color.kind
+color.kind * copy color_kind - cut_kind color.witness
+color.witness * copy colors - witness search.boundtest

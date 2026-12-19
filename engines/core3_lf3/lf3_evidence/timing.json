@@ -1,0 +1,276 @@
+{
+  "reference_local": {
+    "runs": [
+      [
+        {
+          "family": "binary iid",
+          "train": 0.22280430800014983,
+          "test": 0.052942508000114685,
+          "bytes": 1103
+        },
+        {
+          "family": "16-symbol iid",
+          "train": 0.3658783329999551,
+          "test": 0.09830110100006095,
+          "bytes": 28057
+        },
+        {
+          "family": "sine phase table",
+          "train": 0.22209430099997007,
+          "test": 0.057761729000048945,
+          "bytes": 5390
+        },
+        {
+          "family": "English text",
+          "train": 0.2236185999997815,
+          "test": 0.05343971199999942,
+          "bytes": 8378
+        },
+        {
+          "family": "nested trees",
+          "train": 0.22649163300002328,
+          "test": 0.06478605999996034,
+          "bytes": 6943
+        }
+      ],
+      [
+        {
+          "family": "binary iid",
+          "train": 0.20741556899997704,
+          "test": 0.05399174400008633,
+          "bytes": 1103
+        },
+        {
+          "family": "16-symbol iid",
+          "train": 0.354348625999819,
+          "test": 0.07956152300016583,
+          "bytes": 28057
+        },
+        {
+          "family": "sine phase table",
+          "train": 0.209410804999834,
+          "test": 0.06255894900004932,
+          "bytes": 5390
+        },
+        {
+          "family": "English text",
+          "train": 0.21054286100002173,
+          "test": 0.04728505100001712,
+          "bytes": 8378
+        },
+        {
+          "family": "nested trees",
+          "train": 0.22039483200001087,
+          "test": 0.06461458299986589,
+          "bytes": 6943
+        }
+      ],
+      [
+        {
+          "family": "binary iid",
+          "train": 0.19091366999987258,
+          "test": 0.052189628999940396,
+          "bytes": 1103
+        },
+        {
+          "family": "16-symbol iid",
+          "train": 0.35894495599995935,
+          "test": 0.09079210499999135,
+          "bytes": 28057
+        },
+        {
+          "family": "sine phase table",
+          "train": 0.20993963999990228,
+          "test": 0.059750137000037284,
+          "bytes": 5390
+        },
+        {
+          "family": "English text",
+          "train": 0.26239676500017595,
+          "test": 0.1085613560001093,
+          "bytes": 8378
+        },
+        {
+          "family": "nested trees",
+          "train": 0.29381663499998467,
+          "test": 0.07714418000000478,
+          "bytes": 6943
+        }
+      ]
+    ],
+    "per_family_median": [
+      {
+        "family": "binary iid",
+        "train": 0.20741556899997704,
+        "test": 0.052942508000114685,
+        "bytes": 1103
+      },
+      {
+        "family": "16-symbol iid",
+        "train": 0.35894495599995935,
+        "test": 0.09079210499999135,
+        "bytes": 28057
+      },
+      {
+        "family": "sine phase table",
+        "train": 0.20993963999990228,
+        "test": 0.059750137000037284,
+        "bytes": 5390
+      },
+      {
+        "family": "English text",
+        "train": 0.2236185999997815,
+        "test": 0.05343971199999942,
+        "bytes": 8378
+      },
+      {
+        "family": "nested trees",
+        "train": 0.22649163300002328,
+        "test": 0.06478605999996034,
+        "bytes": 6943
+      }
+    ],
+    "sum_medians": {
+      "train": 1.2264103979996435,
+      "test": 0.3217105220001031,
+      "bytes": 49871
+    }
+  },
+  "Syn2Pre_Core3_LF3": {
+    "runs": [
+      [
+        {
+          "family": "binary iid",
+          "train": 0.16782038100018326,
+          "test": 0.04955256299990651,
+          "bytes": 944
+        },
+        {
+          "family": "16-symbol iid",
+          "train": 0.31851130500012914,
+          "test": 0.08054794200006654,
+          "bytes": 19805
+        },
+        {
+          "family": "sine phase table",
+          "train": 0.24962607800011938,
+          "test": 0.058113309999953344,
+          "bytes": 4150
+        },
+        {
+          "family": "English text",
+          "train": 0.23990831699984483,
+          "test": 0.06877644700011842,
+          "bytes": 5898
+        },
+        {
+          "family": "nested trees",
+          "train": 0.3432711420000487,
+          "test": 0.08474374899992654,
+          "bytes": 5099
+        }
+      ],
+      [
+        {
+          "family": "binary iid",
+          "train": 0.19770418200005224,
+          "test": 0.05538638299981358,
+          "bytes": 944
+        },
+        {
+          "family": "16-symbol iid",
+          "train": 0.3199248040000384,
+          "test": 0.09046642599992083,
+          "bytes": 19805
+        },
+        {
+          "family": "sine phase table",
+          "train": 0.25824892499986163,
+          "test": 0.06577413900004103,
+          "bytes": 4150
+        },
+        {
+          "family": "English text",
+          "train": 0.28753021300008186,
+          "test": 0.05589534599994295,
+          "bytes": 5898
+        },
+        {
+          "family": "nested trees",
+          "train": 0.22512529000005088,
+          "test": 0.0701974229998541,
+          "bytes": 5099
+        }
+      ],
+      [
+        {
+          "family": "binary iid",
+          "train": 0.21094870199999605,
+          "test": 0.05156999799987716,
+          "bytes": 944
+        },
+        {
+          "family": "16-symbol iid",
+          "train": 0.4005098679999719,
+          "test": 0.09616584099990177,
+          "bytes": 19805
+        },
+        {
+          "family": "sine phase table",
+          "train": 0.20507548100022177,
+          "test": 0.055381548000013936,
+          "bytes": 4150
+        },
+        {
+          "family": "English text",
+          "train": 0.2196136679999654,
+          "test": 0.061865548000014314,
+          "bytes": 5898
+        },
+        {
+          "family": "nested trees",
+          "train": 0.23435194300009243,
+          "test": 0.06936348499993983,
+          "bytes": 5099
+        }
+      ]
+    ],
+    "per_family_median": [
+      {
+        "family": "binary iid",
+        "train": 0.19770418200005224,
+        "test": 0.05156999799987716,
+        "bytes": 944
+      },
+      {
+        "family": "16-symbol iid",
+        "train": 0.3199248040000384,
+        "test": 0.09046642599992083,
+        "bytes": 19805
+      },
+      {
+        "family": "sine phase table",
+        "train": 0.24962607800011938,
+        "test": 0.058113309999953344,
+        "bytes": 4150
+      },
+      {
+        "family": "English text",
+        "train": 0.23990831699984483,
+        "test": 0.061865548000014314,
+        "bytes": 5898
+      },
+      {
+        "family": "nested trees",
+        "train": 0.23435194300009243,
+        "test": 0.0701974229998541,
+        "bytes": 5099
+      }
+    ],
+    "sum_medians": {
+      "train": 1.2415153240001473,
+      "test": 0.33221270499961975,
+      "bytes": 35896
+    }
+  }
+}

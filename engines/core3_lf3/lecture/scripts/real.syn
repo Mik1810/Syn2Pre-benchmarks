@@ -1,0 +1,11 @@
+:new
+:sequence real 3 r hard=false
+:learn
+:read lecture/data/real_train.txt
+:freeze
+:inference temperature=0.001
+:test lecture/data/real_validation.txt
+:inference temperature=0.01
+:test lecture/data/real_validation.txt
+:inference temperature=0.1
+:test lecture/data/real_validation.txt

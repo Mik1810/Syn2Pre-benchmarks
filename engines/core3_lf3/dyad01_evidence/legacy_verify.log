@@ -1,0 +1,11 @@
+PASS: Archived reference CoreISA and unchanged OS/dyad hashes match original audit; running compatibility branch
+PASS: Auto dimension, categorical expansion, repeated mass, NaNs, forward/reverse, freeze and masked examination
+PASS: Save/restore typed metadata; :merge native dictionary; :use
+PASS: Sequence contexts, arbitrary masked window, no self-feeding, frozen test context independent
+PASS: Exact symbolic XOR and ambiguity
+PASS: File and script errors stop at correct boundary; earlier observations retained
+bad failed
+good completed
+PASS: Independent scripts and failure isolation
+PASS: Actual HTTP console, observation execution, tree, advanced route and manual
+All School 04 checks passed.

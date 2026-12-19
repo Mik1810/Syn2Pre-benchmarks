@@ -1,0 +1,7 @@
+{
+  "python.analysis.extraPaths": [
+    "./notebook",
+    "./engines/core3_lf3",
+    "./engines/school04"
+  ]
+}

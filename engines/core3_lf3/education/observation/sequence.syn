@@ -1,0 +1,3 @@
+# A two-token symbolic context and next-token boundary.
+:sequence sequence 2 s
+:learn

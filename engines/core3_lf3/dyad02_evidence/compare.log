@@ -1,0 +1,18 @@
+global_feedback0 1 {'accuracy': 0.9705882352941176} seconds 0.53
+global_feedback0 3 {'rmse': 0.23940469666162012, 'stream_accuracy': {'iid': 0.1761006289308176, 'periodic': 1.0, 'markov': 0.8679245283018868}} seconds 9.04
+global_feedback0 4 {'rmse': 0.38180444951215226, 'regions': [{'name': 'Within train range', 'n': 20, 'rmse': 0.3330025712001585}, {'name': 'Outside train range', 'n': 2, 'rmse': 0.7032879140728122}]} seconds 0.23
+global_feedback1 1 {'accuracy': 0.9705882352941176} seconds 0.64
+global_feedback1 3 {'rmse': 0.24118656277217063, 'stream_accuracy': {'iid': 0.1761006289308176, 'periodic': 1.0, 'markov': 0.8679245283018868}} seconds 11.88
+global_feedback1 4 {'rmse': 0.4142182874931378, 'regions': [{'name': 'Within train range', 'n': 20, 'rmse': 0.37993073891142964}, {'name': 'Outside train range', 'n': 2, 'rmse': 0.6662364617261473}]} seconds 0.29
+neighbor_feedback0 1 {'accuracy': 0.8823529411764706} seconds 0.56
+neighbor_feedback0 3 {'rmse': 0.04547347600253173, 'stream_accuracy': {'iid': 0.1761006289308176, 'periodic': 1.0, 'markov': 0.8679245283018868}} seconds 10.45
+neighbor_feedback0 4 {'rmse': 0.23205271498806107, 'regions': [{'name': 'Within train range', 'n': 20, 'rmse': 0.013946460056759874}, {'name': 'Outside train range', 'n': 2, 'rmse': 0.7683671325515461}]} seconds 0.35
+neighbor_feedback1 1 {'accuracy': 0.8823529411764706} seconds 0.65
+neighbor_feedback1 3 {'rmse': 0.055542808510580986, 'stream_accuracy': {'iid': 0.1761006289308176, 'periodic': 1.0, 'markov': 0.8679245283018868}} seconds 14.25
+neighbor_feedback1 4 {'rmse': 0.23225784668740776, 'regions': [{'name': 'Within train range', 'n': 20, 'rmse': 0.017507265730675528}, {'name': 'Outside train range', 'n': 2, 'rmse': 0.7683200747689342}]} seconds 0.34
+compact_feedback0 1 {'accuracy': 0.9705882352941176} seconds 0.6
+compact_feedback0 3 {'rmse': 0.05751020086833344, 'stream_accuracy': {'iid': 0.1761006289308176, 'periodic': 1.0, 'markov': 0.8679245283018868}} seconds 10.91
+compact_feedback0 4 {'rmse': 0.23165448887566537, 'regions': [{'name': 'Within train range', 'n': 20, 'rmse': 0.004530757749131006}, {'name': 'Outside train range', 'n': 2, 'rmse': 0.768177418778299}]} seconds 0.3
+compact_feedback1 1 {'accuracy': 0.9411764705882353} seconds 0.67
+compact_feedback1 3 {'rmse': 0.05836512601916695, 'stream_accuracy': {'iid': 0.1761006289308176, 'periodic': 1.0, 'markov': 0.8679245283018868}} seconds 13.79
+compact_feedback1 4 {'rmse': 0.23183041154353065, 'regions': [{'name': 'Within train range', 'n': 20, 'rmse': 0.010498524542152641}, {'name': 'Outside train range', 'n': 2, 'rmse': 0.7681774187681182}]} seconds 0.31

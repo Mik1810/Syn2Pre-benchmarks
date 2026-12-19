@@ -1,0 +1,8 @@
+# Construct one feasible maximal object by repeated compatible extension.
+seed.begin * copy empty - best seed.init
+seed.init * copy universe - pool seed.pick
+seed.pick * pick pool - v seed.more
+seed.more 0 size best - bestscore search.fetch
+seed.more 1 union best v best seed.neighbors
+seed.neighbors * lookup relation v neighbors seed.restrict
+seed.restrict * intersect pool neighbors pool seed.pick

@@ -1,0 +1,3 @@
+# Directed transition relation, learned from pairs of opaque states.
+:relation transition s s
+:learn

@@ -1,0 +1,19 @@
+# Generic constructive maximization over states (object, extensions).
+# Domain supplies initial state, objective, bound and exhaustive partition.
+start * empty_list - - frontier startproof
+startproof * empty_list - - proof initial
+initial * pack empty universe state root
+root * push frontier state - seed.begin
+search.fetch * pop frontier - state search.fetched
+search.fetched 0 halt - - - search.fetched
+search.fetched 1 first state - current search.second
+search.second * second state - pending search.score
+search.score * size current - score search.compare
+search.compare * le score bestscore - search.update
+search.update 1 nop - - - bound.begin
+search.update 0 copy current - best search.bestscore
+search.bestscore * copy score - bestscore bound.begin
+search.boundtest * le upper bestscore - search.boundresult
+search.boundresult 0 nop - - - branch.begin
+search.boundresult 1 pack cut_kind witness event search.cut
+search.cut * push proof event - search.fetch

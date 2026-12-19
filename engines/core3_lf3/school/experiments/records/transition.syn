@@ -1,0 +1,10 @@
+:new
+:educate transition
+start A
+A B
+B goal
+start C
+C goal
+:freeze
+start ?
+? goal

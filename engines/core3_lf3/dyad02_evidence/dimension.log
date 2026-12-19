@@ -1,0 +1,10 @@
+dim1_dim2_0 wine {'accuracy': 0.9705882352941176, 'validation': 0.9411764705882353} seconds 0.9
+dim1_dim2_0 real {'rmse': 0.05770466034970975, 'validation': 0.06424222695326934} seconds 3.28
+dim1_dim2_0 sine {'rmse': 0.23203676048619307, 'regions': [{'name': 'Within train range', 'n': 20, 'rmse': 0.008956937240288905}, {'name': 'Outside train range', 'n': 2, 'rmse': 0.7690574576316983}], 'validation': 0.011000885592975856} seconds 0.42
+dim1_dim2_0 iris {'tests': [(':test school/experiments/data/iris_validation.csv header=true', 0.9666666666666667), (':test school/experiments/data/iris_test.csv header=true', 0.9666666666666667)]} seconds 0.44
+dim1_dim2_0 digits {'tests': [(':test school/experiments/data/digits_validation.csv header=true', 0.965), (':test school/experiments/data/digits_test.csv header=true', 0.96), (':test school/experiments/data/digits_test_masked.csv header=true', 0.9333333333333333)]} seconds 13.38
+dim1_dim2_1 wine {'accuracy': 0.9705882352941176, 'validation': 0.9411764705882353} seconds 0.99
+dim1_dim2_1 real {'rmse': 0.05773355538231435, 'validation': 0.06443055351833847} seconds 2.97
+dim1_dim2_1 sine {'rmse': 0.2321997535793369, 'regions': [{'name': 'Within train range', 'n': 20, 'rmse': 0.012742517578256724}, {'name': 'Outside train range', 'n': 2, 'rmse': 0.769064538022025}], 'validation': 0.010619281521433864} seconds 0.45
+dim1_dim2_1 iris {'tests': [(':test school/experiments/data/iris_validation.csv header=true', 0.9666666666666667), (':test school/experiments/data/iris_test.csv header=true', 0.9666666666666667)]} seconds 0.52
+dim1_dim2_1 digits {'tests': [(':test school/experiments/data/digits_validation.csv header=true', 0.965), (':test school/experiments/data/digits_test.csv header=true', 0.96), (':test school/experiments/data/digits_test_masked.csv header=true', 0.9333333333333333)]} seconds 15.21

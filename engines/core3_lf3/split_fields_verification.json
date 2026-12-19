@@ -1,0 +1,7 @@
+{
+  "separate_maps": true,
+  "signed_distinctions": true,
+  "actual_fields_exposed": true,
+  "checkpoint_policy_invariant": true,
+  "old_adaptive_checkpoint_rejected": true
+}

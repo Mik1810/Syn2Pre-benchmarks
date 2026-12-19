@@ -1,0 +1,52 @@
+[
+  {
+    "id": "iris_csv",
+    "kind": "classifier",
+    "train": "school/experiments/data/iris_train.csv",
+    "validation": "school/experiments/data/iris_validation.csv",
+    "test": "school/experiments/data/iris_test.csv"
+  },
+  {
+    "id": "sine_regression",
+    "kind": "regression",
+    "train": "school/experiments/data/sine_train.csv",
+    "validation": "school/experiments/data/sine_validation.csv",
+    "test": "school/experiments/data/sine_test.csv"
+  },
+  {
+    "id": "integer_recurrence",
+    "kind": "sequence",
+    "train": "school/experiments/data/recurrence_train.jsonl",
+    "test": "school/experiments/data/recurrence_test.jsonl"
+  },
+  {
+    "id": "custom_navigation",
+    "kind": "navigation",
+    "edges": "school/experiments/data/graph_edges.json",
+    "queries": "school/experiments/data/graph_queries.json"
+  },
+  {
+    "id": "reference_classification",
+    "kind": "builtin",
+    "task": "classifier",
+    "seeds": 3
+  },
+  {
+    "id": "reference_sequence",
+    "kind": "builtin",
+    "task": "sequence",
+    "seeds": 3
+  },
+  {
+    "id": "reference_graph",
+    "kind": "builtin",
+    "task": "graph",
+    "seeds": 3
+  },
+  {
+    "id": "reference_planner",
+    "kind": "builtin",
+    "task": "planner",
+    "seeds": 3
+  }
+]

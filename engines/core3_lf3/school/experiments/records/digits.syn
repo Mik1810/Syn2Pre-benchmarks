@@ -1,0 +1,7 @@
+:new
+:educate classifier
+:read school/experiments/data/digits_train.csv header=true
+:freeze
+:test school/experiments/data/digits_validation.csv header=true
+:test school/experiments/data/digits_test.csv header=true
+:test school/experiments/data/digits_test_masked.csv header=true

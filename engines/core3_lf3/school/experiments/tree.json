@@ -1,0 +1,98 @@
+[
+  {
+    "id": "obs_classification",
+    "title": "01 / First classifier",
+    "description": "Four real features, opaque class; partial observations and reverse completion",
+    "script": "records/classification.syn"
+  },
+  {
+    "id": "obs_iris",
+    "title": "02 / Iris",
+    "description": "Ordinary CSV observations, frozen examination",
+    "script": "records/iris.syn"
+  },
+  {
+    "id": "obs_digits",
+    "title": "03 / Digits, including masked pixels",
+    "description": "Same classifier education; automatically discovers 64 features from first CSV row.",
+    "script": "records/digits.syn"
+  },
+  {
+    "id": "obs_xor",
+    "title": "03 / Boolean relation",
+    "description": "Exact two-way completion",
+    "script": "records/xor.syn"
+  },
+  {
+    "id": "obs_regression",
+    "title": "04 / Regression",
+    "description": "Continuous target through native weighted realization",
+    "script": "records/regression.syn"
+  },
+  {
+    "id": "obs_sequence",
+    "title": "05 / First sequence",
+    "description": "Learn a rolling window and predict the next token",
+    "script": "records/sequence.syn"
+  },
+  {
+    "id": "obs_recurrence",
+    "title": "06 / Sequence benchmark",
+    "description": "Separate episodes, fixed-order native memory",
+    "script": "records/recurrence.syn"
+  },
+  {
+    "id": "obs_transition",
+    "title": "07 / Transition relation",
+    "description": "Observe directed edges and complete either endpoint",
+    "script": "records/transition.syn"
+  },
+  {
+    "id": "obs_composition",
+    "title": "08 / Native graph composition",
+    "description": "Construct 2- and 3-edge relations using native composition.",
+    "script": "records/composition.syn"
+  },
+  {
+    "id": "legacy_graph",
+    "title": "Advanced / graph",
+    "description": "Original School research experiment; uses the older dyad/search scheduler",
+    "script": "records/legacy_graph.syn"
+  },
+  {
+    "id": "legacy_planner",
+    "title": "Advanced / planner",
+    "description": "Original School research experiment; uses the older dyad/search scheduler",
+    "script": "records/legacy_planner.syn"
+  },
+  {
+    "id": "legacy_clique",
+    "title": "Advanced / clique",
+    "description": "Original School research experiment; uses the older dyad/search scheduler",
+    "script": "records/legacy_clique.syn"
+  },
+  {
+    "id": "csv_iris",
+    "title": "Custom / CSV classifier",
+    "description": "Train, validate, and predict from numeric CSV files",
+    "script": "scripts/csv_iris.syn"
+  },
+  {
+    "id": "scalar_regression",
+    "title": "Custom / Scalar regression",
+    "description": "Fit continuous targets with graded completion",
+    "script": "scripts/scalar_regression.syn"
+  },
+  {
+    "id": "integer_sequence",
+    "title": "Custom / Integer predictor",
+    "description": "Learn separate integer episodes; predict and complete",
+    "script": "scripts/integer_sequence.syn"
+  },
+  {
+    "id": "custom_graph",
+    "title": "Custom / State navigation",
+    "description": "Supply a directed transition relation and query horizons",
+    "script": "scripts/custom_graph.syn"
+  }
+]

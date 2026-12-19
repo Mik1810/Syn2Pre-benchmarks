@@ -1,0 +1,12 @@
+{
+  "project": "SynPre / Syn²Pre",
+  "release": "School 04",
+  "documentation_edition": "2026-12-04 AB",
+  "core": "CoreISA 0.1",
+  "author": "Pasquale Caianiello",
+  "affiliation": "DISIM, University of L’Aquila, Italy",
+  "ai_assistance": "OpenAI ChatGPT — assisted development, experimentation and documentation",
+  "manual": "TECHNICAL_MANUAL.pdf",
+  "manual_pages": 65,
+  "note": "Research and teaching distribution; institutional affiliation is identification, not an assertion of official university endorsement. Native core and experiment results are unchanged."
+}

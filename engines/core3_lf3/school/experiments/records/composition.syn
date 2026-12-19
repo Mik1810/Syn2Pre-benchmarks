@@ -1,0 +1,6 @@
+:new
+:educate edge 0->1 1->2 2->3 0->4 4->3
+:compose edge edge path2
+:compose path2 edge path3
+:complete path3 minus=0 plus=?
+:inspect path3

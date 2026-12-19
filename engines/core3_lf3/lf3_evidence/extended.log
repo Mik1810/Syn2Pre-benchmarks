@@ -1,0 +1,42 @@
+LF3 0 categorical Italian text 0 False 56 73 0.7
+LF3 2 categorical Italian text 1 False 103 148 0.9
+LF3 1 categorical Italian text 0 True 185 346 1.0
+LF3 4 categorical Italian text 2 False 89 128 0.8
+LF3 3 categorical Italian text 1 True 202 353 1.2
+LF3 5 categorical Italian text 2 True 203 358 1.1
+LF3 6 categorical English text 0 False 58 71 0.7
+LF3 8 categorical English text 1 False 66 79 0.7
+LF3 7 categorical English text 0 True 201 358 1.0
+LF3 9 categorical English text 1 True 187 345 1.0
+LF3 10 categorical English text 2 False 62 78 0.7
+LF3 11 categorical English text 2 True 192 352 0.8
+LF3 12 typed DFS trees 0 False 39 142 0.6
+LF3 13 typed DFS trees 0 True 60 240 0.8
+LF3 14 graph branching 0 False 14 28 0.6
+LF3 15 graph branching 0 True 49 232 0.6
+LF3 16 graph direction 0 False 14 16 0.5
+LF3 17 graph direction 0 True 49 225 0.7
+LF3 18 typed DFS trees 1 False 39 136 0.5
+LF3 19 typed DFS trees 1 True 56 242 0.6
+LF3 20 graph branching 1 False 14 28 0.5
+LF3 21 graph branching 1 True 49 220 0.8
+LF3 22 graph direction 1 False 14 16 0.5
+LF3 23 graph direction 1 True 49 236 0.7
+LF3 24 typed DFS trees 2 False 39 128 0.6
+LF3 25 typed DFS trees 2 True 56 238 0.7
+LF3 26 graph branching 2 False 14 28 0.5
+LF3 27 graph branching 2 True 49 221 0.6
+LF3 28 graph direction 2 False 14 16 0.4
+LF3 29 graph direction 2 True 49 234 0.7
+LF3 30 typed DFS trees 3 False 39 125 0.6
+LF3 31 typed DFS trees 3 True 56 234 0.6
+LF3 32 graph branching 3 False 14 28 0.5
+LF3 34 graph direction 3 False 14 16 0.6
+LF3 33 graph branching 3 True 49 230 0.7
+LF3 35 graph direction 3 True 49 229 0.6
+LF3 38 graph branching 4 False 14 28 0.4
+LF3 36 typed DFS trees 4 False 39 133 0.7
+LF3 37 typed DFS trees 4 True 58 242 0.7
+LF3 40 graph direction 4 False 14 16 0.5
+LF3 39 graph branching 4 True 49 229 0.6
+LF3 41 graph direction 4 True 49 240 0.6

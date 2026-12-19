@@ -1,0 +1,3 @@
+# Numerical sample of any fixed dimension, scalar real target.
+:relation regression r* r
+:learn

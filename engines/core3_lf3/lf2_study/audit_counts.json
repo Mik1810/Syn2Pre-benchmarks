@@ -1,0 +1,9 @@
+{
+  "original_runs": 440,
+  "growth_checkpoints": 2200,
+  "original_B1_matches": 2200,
+  "original_B2_matches": 2200,
+  "matched_LF1": 64,
+  "extended_runs_each": 42,
+  "mixed_runs": 24
+}

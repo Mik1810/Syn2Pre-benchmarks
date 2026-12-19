@@ -1,0 +1,159 @@
+{
+  "lessons": [
+    [
+      "Red book",
+      [
+        "np",
+        "red",
+        [
+          "np",
+          "book"
+        ]
+      ]
+    ],
+    [
+      "Red cup",
+      [
+        "np",
+        "red",
+        [
+          "np",
+          "cup"
+        ]
+      ]
+    ],
+    [
+      "Small book",
+      [
+        "np",
+        "small",
+        [
+          "np",
+          "book"
+        ]
+      ]
+    ],
+    [
+      "Small cup",
+      [
+        "np",
+        "small",
+        [
+          "np",
+          "cup"
+        ]
+      ]
+    ],
+    [
+      "The book",
+      [
+        "np",
+        "the",
+        [
+          "np",
+          "book"
+        ]
+      ]
+    ],
+    [
+      "The cup",
+      [
+        "np",
+        "the",
+        [
+          "np",
+          "cup"
+        ]
+      ]
+    ],
+    [
+      "Friend of book",
+      [
+        "np",
+        "friend",
+        [
+          "np",
+          "book"
+        ]
+      ]
+    ],
+    [
+      "Friend of cup",
+      [
+        "np",
+        "friend",
+        [
+          "np",
+          "cup"
+        ]
+      ]
+    ],
+    [
+      "Owner of book",
+      [
+        "np",
+        "owner",
+        [
+          "np",
+          "book"
+        ]
+      ]
+    ],
+    [
+      "Owner of cup",
+      [
+        "np",
+        "owner",
+        [
+          "np",
+          "cup"
+        ]
+      ]
+    ],
+    [
+      "Pair of alice and alice",
+      [
+        "np",
+        "pair",
+        [
+          "np",
+          "alice"
+        ],
+        [
+          "np",
+          "alice"
+        ]
+      ]
+    ],
+    [
+      "Pair of bob and bob",
+      [
+        "np",
+        "pair",
+        [
+          "np",
+          "bob"
+        ],
+        [
+          "np",
+          "bob"
+        ]
+      ]
+    ],
+    [
+      "Pair of alice and bob",
+      [
+        "np",
+        "pair",
+        [
+          "np",
+          "alice"
+        ],
+        [
+          "np",
+          "bob"
+        ]
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "manifest_sha256": "00c921410e529b5fe5c0f8c20b0aa26551afdf0514713777bde373aa3d121403",
+  "source_sha256": {
+    "synpre/core.py": "41831e3395e8b39fea1c1d8bc26fabf1135c5bfdd43c9b62ba29bf84e8252089",
+    "synpre/coupled.py": "4d7da203899fe4b768b0213f6068e566de75c74d274ece8093c5fc785231dd42",
+    "synpre/primitives.py": "fb23b4074830c522d1971f9cc69545e903ee146e1456346d312c808588d8fcb5",
+    "synpre/os.py": "5a4b1404e6e49a790c7cedce6e35b502f748eff7ad66653c7c1dcea2a6bbfdf8",
+    "observations.py": "72acd026e2a25a2a1dcbb4c48c3f2454a78f16eab7d7da5bb2d7c8ec9f7155f9",
+    "unified_lab.py": "fe7ffe35c1e68b9fc905a3220e2af13b91ca19d3e2d37262037d9f572fe03ea4",
+    "syn2lab.py": "1bb1cb19aa28b84352afc221f49fc535f86e5c73864ef217ae04b9afe3936370"
+  },
+  "cwd": "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03",
+  "jobs": [
+    {
+      "id": "classification",
+      "script": "school/experiments/records/classification.syn",
+      "inputs": {
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/records/classification.syn": "53f9f6d04d0157bab2cad7a0313ea47c82935f4331e61ff2316070cb4379f512",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/education/observation/classifier.syn": "bd5c7f2a920d6da6388b93e8bf105b9560a9cafb069cfa4d418f30e21f320af6"
+      },
+      "status": "completed",
+      "error": null,
+      "result": "classification/result.json",
+      "seconds": 0.033737
+    },
+    {
+      "id": "iris",
+      "script": "school/experiments/records/iris.syn",
+      "inputs": {
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/records/iris.syn": "4bf779286260842c2564d103ddd070a5d974731ad86e3ef7df9a3081b64c8698",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/education/observation/classifier.syn": "bd5c7f2a920d6da6388b93e8bf105b9560a9cafb069cfa4d418f30e21f320af6",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/data/iris_train.csv": "f76cd84519bf7a2fb92d8f155151d8c089fe3209c86ccfe01118980e325f6c4f",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/data/iris_validation.csv": "af20b67956640c13f165e7eae87bb881bddb7f880d6d76dfcbf7205d56235a17",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/data/iris_test.csv": "27be23bc7be42adae211ba48787fcd35e0420ae0186f8c76f41c49361028fd5a"
+      },
+      "status": "completed",
+      "error": null,
+      "result": "iris/result.json",
+      "seconds": 0.81066
+    },
+    {
+      "id": "xor",
+      "script": "school/experiments/records/xor.syn",
+      "inputs": {
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/records/xor.syn": "2204b33a93eaa4b696e8f71e9701c0dfa471423cb29a8426871bc93611b66f42",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/education/observation/xor.syn": "b6d868ecafd1e577ab8f0a49d7ac618d004381dbc5e198f3c6419af5234b9b66"
+      },
+      "status": "completed",
+      "error": null,
+      "result": "xor/result.json",
+      "seconds": 0.021939
+    },
+    {
+      "id": "regression",
+      "script": "school/experiments/records/regression.syn",
+      "inputs": {
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/records/regression.syn": "b6b808a9c0da7f079eac64ceee854ddb1cac4c5383db071cd1a146da4cec42b1",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/education/observation/regression.syn": "86efec2894daab01243e62ae165fc4c7ea1e2a335e1a4e9afc01cc685ed9696f",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/data/sine_train.csv": "24e3cbb1ef147cc3df3556299f9b689b848d6a5a045e47e77337a23136cfc390",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/data/sine_test.csv": "5aa5424681ae802a7587003159eece77142d810c6ce630b09a7167f6f99def23"
+      },
+      "status": "completed",
+      "error": null,
+      "result": "regression/result.json",
+      "seconds": 0.154925
+    },
+    {
+      "id": "sequence",
+      "script": "school/experiments/records/sequence.syn",
+      "inputs": {
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/records/sequence.syn": "959b7fa8ca204de5f4436a93589a1f0142adbe5687638cc82b2e5b8507c805cd",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/education/observation/sequence.syn": "368e4887121ac8436ac06d9c31958c41541ac295b165ab030060260b0e73afe2"
+      },
+      "status": "completed",
+      "error": null,
+      "result": "sequence/result.json",
+      "seconds": 0.048302
+    },
+    {
+      "id": "recurrence",
+      "script": "school/experiments/records/recurrence.syn",
+      "inputs": {
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/records/recurrence.syn": "f0d8a7eeef597ddcc9ff905fc608d29c26b1bd588904fd238aabe925967d602c",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/education/observation/sequence.syn": "368e4887121ac8436ac06d9c31958c41541ac295b165ab030060260b0e73afe2",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/data/recurrence_train.txt": "7b124f319d54a26ef189c0931bfeab4a5d1860f002dff4a8d1a6e6a1614bda5a",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/data/recurrence_test.txt": "7e92df613db31066f496ccfe455428185a27d3d6d8a28c891568cefa8114c9cb"
+      },
+      "status": "completed",
+      "error": null,
+      "result": "recurrence/result.json",
+      "seconds": 0.889977
+    },
+    {
+      "id": "transition",
+      "script": "school/experiments/records/transition.syn",
+      "inputs": {
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/records/transition.syn": "41992788bfa00fcaacc35f091750b367c375b62d6ade340e522ca42fe250a5b5",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/education/observation/transition.syn": "f878051395b120c7cb21958a5613d2a9285ac25924a0799f68d71429d029d7cb"
+      },
+      "status": "completed",
+      "error": null,
+      "result": "transition/result.json",
+      "seconds": 0.031882
+    },
+    {
+      "id": "digits",
+      "script": "school/experiments/records/digits.syn",
+      "inputs": {
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/records/digits.syn": "60aebc15488adb34190a925a66482f5dbd638354c879c4ff978e5dd582f181f8",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/education/observation/classifier.syn": "bd5c7f2a920d6da6388b93e8bf105b9560a9cafb069cfa4d418f30e21f320af6",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/data/digits_train.csv": "0a9c4ce71c8f98f5e0b879634c6c755fa4dad6bf8001f497cc04b4df021da381",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/data/digits_validation.csv": "d32ae369bb675f53b0a763d64564cd159e1d2928e89e214215e5f99a3bbd51a4",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/data/digits_test.csv": "f35ed675ce9ad87247f8467c56c4dd3769244c53b5c9f2bcf16748d3c6a649db",
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/data/digits_test_masked.csv": "3fdeb4803d3894a388248fa77f802e673ef9087c81748bb2d191101ce2fbf777"
+      },
+      "status": "completed",
+      "error": null,
+      "result": "digits/result.json",
+      "seconds": 15.357564
+    },
+    {
+      "id": "composition",
+      "script": "school/experiments/records/composition.syn",
+      "inputs": {
+        "/mnt/data/dyad03/Syn2Pre_Coupled_Dyad_03/school/experiments/records/composition.syn": "762dbcaf76b8f7724505586f5885b9b87e6ebebab385268389d472387b304e4c"
+      },
+      "status": "completed",
+      "error": null,
+      "result": "composition/result.json",
+      "seconds": 0.006145
+    }
+  ]
+}
